@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map088.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.307Z",
+    "formattedAt": "2026-07-06T18:34:59.830Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"那是什么声音？蜜蜂？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "这个房间里摆满了架子，架子上又摆满了文件夹，文件夹里又装满了文件，文件里又写满了与警察工作相关的信息。大概吧。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "这里摆了几十张桌子，供警员调查案件和整理文书。每个人看起来都很忙。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"最新的振动棒非常安静。不相关的是，我站不起来了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"欢迎来到警察局。你好，你是来公民逮捕的吗？不是？那你是来被逮捕的吗？不是？那你来干嘛？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"你好，如果你是要找警官谈话或报案，请通过你身后的门，找到你要找的警官。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

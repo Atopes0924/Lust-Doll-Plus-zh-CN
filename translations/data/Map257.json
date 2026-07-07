@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map257.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:18.885Z",
+    "formattedAt": "2026-07-06T18:35:00.777Z"
+  },
+  "entries": {
+    "e2.p0.c4.405": {
+      "target": "你找到的钥匙正好合适！你打开锁，推开了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c13.405": {
+      "target": "你试了试找到的钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c15.405": {
+      "target": "……似乎不合适。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c20.405": {
+      "target": "看起来需要一把钥匙。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "前往入口",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

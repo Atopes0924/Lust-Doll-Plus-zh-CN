@@ -1,0 +1,123 @@
+{
+  "_meta": {
+    "sourceFile": "Map479.json",
+    "entryCount": 16,
+    "translatedCount": 16,
+    "updatedAt": "2026-07-06T18:34:19.573Z",
+    "formattedAt": "2026-07-06T18:35:02.000Z"
+  },
+  "entries": {
+    "e6.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c2.405": {
+      "target": "\"南门守卫本该在城外站岗，但他们总把自己停在绿洲旁，舒舒服服地待着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "而我们北门守卫呢？只能享受竞技场传来的烦人噪音。如果你哪天当了守卫，一定要选南门！别落得跟我们一样！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "\"……这鬼地方怎么这么热！？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "一名守卫向你喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "\"你是从北边来的吗？没遇到什么奴隶贩子吧？他们常在城北一带出没。要是看到篷车，\\c[18]躲起来别被发现。\\c[0]\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "\"你要是往这边走，小心点。奴隶贩子常在城北一带出没。要是看到篷车，\\c[18]躲起来别被发现。\\c[0]\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "艾琳",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c8.405": {
+      "target": "\"好了，咱们去那座金字塔吧！首先，往西走2个街区，再往北走4个街区。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"好了，咱们去那座金字塔吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "\"呃……我不想带来坏消息，`name，但我好像……把金字塔地图弄丢了。我明明记得之前还拿着的..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.405": {
+      "target": "会不会掉在哪儿了？也许我们该原路找找。没有地图，我实在记不清去金字塔的路了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c23.102.0": {
+      "target": "告诉他你拿着地图",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c23.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c27.405": {
+      "target": "\"什么？你拿着？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "……太棒了！是我不小心掉落后你捡起来的吗？你真是弥补了我所有的不足！那我们出发吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

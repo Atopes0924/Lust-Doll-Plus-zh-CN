@@ -1,0 +1,1061 @@
+{
+  "_meta": {
+    "sourceFile": "Map489.json",
+    "entryCount": 150,
+    "translatedCount": 150,
+    "updatedAt": "2026-07-06T18:34:19.600Z",
+    "formattedAt": "2026-07-06T18:35:02.038Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "被挡住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.405": {
+      "target": "被挡住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "尼莫萨",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "尼姆芙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "被挡住了。不过也无所谓。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "被挡住了。门上有个箭头指向你旁边的壁龛。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "被挡住了。不过也无所谓。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "被挡住了。门上有个箭头指向你旁边的壁龛。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "你又来到了一个巨大的洞穴空间。前方的路似乎被一扇门挡住了。但与之前的石门不同，这扇门看起来更……普通？还有某种结构连接着`term和你的路径。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "你看向另一边的尼姆芙。他似乎没有被那些蜘蛛吓到。也许是因为他户外生活方式让他习惯了对付这种爬虫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "他身上还有几只蜘蛛。他小心翼翼地摘下来，放在地上。它们匆匆爬回了家。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c36.405": {
+      "target": "你看向另一边的尼莫萨。她似乎被吓到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "“哈啊……蜘蛛太可怕了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c41.405": {
+      "target": "看来她受到了严重的精神伤害。这有点令人惊讶，考虑到……嗯，她不是住在森林深处一个满是虫子的棚屋里吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "“笨、笨蛋！蜘蛛很可怕。就是可怕！我受不了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "当你们俩都站在门前时，门很快打开了，让你们通过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "你走向通往下一个区域的门。尼姆芙已经在那里等你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c19.405": {
+      "target": "你走向通往下一个区域的门。看起来尼姆芙还没到。他出来得真慢……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c21.405": {
+      "target": "不过，你大概知道是什么拖住了他~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c23.405": {
+      "target": "他总得出来的。你只能耐心等待。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c32.405": {
+      "target": "然后你看到他走了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "等等，那是树叶遮羞布吗？他花了最后几分钟拼凑出那片遮羞叶吊带，就为了把自己藏起来？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c38.405": {
+      "target": "……他真是一点都不让你省心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c40.405": {
+      "target": "不过，那片叶子最多只能勉强遮羞。它根本经不起任何攻击，甚至一阵轻风都挡不住。只需要再推一把，他就会暴露在你眼前！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c44.405": {
+      "target": "但不止他换了新装。宁芙站在那里，盯着你，而你正穿着他的阴茎护鞘。你得意地炫耀着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c46.405": {
+      "target": "你不能确定，但有可能他正在后悔成为你的搭档。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c57.405": {
+      "target": "当你接近大门时，你看到宁芙从他那侧到达。他似乎正瞪着你。如果你不了解情况，你可能会以为他的态度与你刚才试图偷走他的护鞘有关。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c61.405": {
+      "target": "然后，出乎意料地，他给了你一个得意的笑容！仿佛在说：‘不错嘛，但你还得再努力点！’",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c72.405": {
+      "target": "当你接近大门时，你看到宁芙从他那侧到达。他似乎努力不朝你的方向看。他是不是因为什么事感到尴尬？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c80.405": {
+      "target": "除非你和`term都在这里，否则它似乎不会打开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c94.405": {
+      "target": "你走向通往下一个区域的大门。尼莫萨已经在那里等你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c100.405": {
+      "target": "除非你和`term都在这里，否则它似乎不会打开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "大门现在打开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c17.405": {
+      "target": "这里有个洞。你看不到`term在另一边。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c25.405": {
+      "target": "墙上有个洞，大约拳头大小，位于腰部以下。这面墙并不厚，至少在这一侧。透过洞看过去，你可以看到一个和你现在所处的空间差不多的空间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.405": {
+      "target": "你看到`term从洞的另一边靠近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c46.102.0": {
+      "target": "把你的阴茎伸过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c46.102.1": {
+      "target": "把你的阴部凑上去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c46.102.2": {
+      "target": "看看`he做什么",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c46.102.3": {
+      "target": "告诉`him关于隐藏路径的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c46.102.4": {
+      "target": "暂时什么都不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c61.405": {
+      "target": "你暂时退开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c85.102.0": {
+      "target": "把你的鸡巴伸进去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c85.102.1": {
+      "target": "把你的小穴伸进去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c85.102.2": {
+      "target": "看看`he做什么",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c85.102.3": {
+      "target": "告诉`him关于隐藏路径的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c85.102.4": {
+      "target": "暂时什么都不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c100.405": {
+      "target": "你暂时退开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "你把鸡巴塞进了洞里！这肯定就是用来干这个的，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c9.405": {
+      "target": "你站在那里等着。你听到宁芙在墙的另一边对你说了些什么。很可能是某种抗议。你扭动臀部作为回应，甩动着你的鸡巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "你听到一声无奈的叹息。然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "一阵温热湿滑的舌头轻轻触碰！那一定是宁芙，绝对没错！想到那个害羞可爱的猎人跪在墙的另一边，不情愿地舔着你勃起的肉棒，一阵兴奋的战栗涌遍全身。你的鸡巴猛地挺起，兴奋地跳动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c19.405": {
+      "target": "不过他太爱捉弄人了，只是小心翼翼地舔着你的龟头，别的什么都不做。你真想让他把你的整根肉棒都含进去，吞进嘴里一直顶到喉咙……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c21.405": {
+      "target": "也许到时候就会了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "宁芙勤快地舔弄着你的龟头，用他灵巧的舌头一下又一下温柔地舔舐。尽管方式挑逗，或许正因为如此，你开始感到高潮将至。你靠在墙上，准备好释放……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c31.405": {
+      "target": "你在宁芙的舌头上射精了！他震惊地缩了回去，而你把精液喷在了他那边的墙上。他真是害羞得让人想逗弄……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "你站在洞里，小穴露在外面！这肯定就是用来干这个的，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c9.405": {
+      "target": "你站在那里等着。你听到宁芙在墙的另一边对你说了些什么。很可能是某种抗议。你在洞口前扭动臀部作为回应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "你听到一声无奈的叹息。然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c17.405": {
+      "target": "一阵温热湿滑的舌头轻轻触碰！那一定是宁芙，绝对没错！想到那个害羞可爱的猎人跪在墙的另一边，不情愿地舔着你湿润的小穴，一阵兴奋的战栗涌遍全身。你的阴蒂猛地挺起，兴奋地跳动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.405": {
+      "target": "可他实在太会挑逗了，只是用舌头轻轻舔着你的花蕾，别的什么也不做。你真想让他把嘴凑进去，好好用舌头干你，直到他的舌头因为操你的小穴而抽筋……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "也许到时候再说吧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "Nymph 勤恳地舔着你的阴蒂，用他灵巧的舌头一下又一下温柔地舔舐。尽管方式挑逗，或许正因为如此，你开始感到高潮将至。你靠在墙上，准备好迎接释放……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c31.405": {
+      "target": "你在 Nymph 的舌头上高潮了！他震惊地后退，因为你的液体喷到了他那一侧的墙上。他真是害羞得让人想逗弄……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "现在轮到他了。完事后，你从墙边退开，跪在墙前，准备回报他。说起来，这是你看到他鸡巴的机会，对吧？他为什么能带着它进来，而你不许穿衣服，这确实令人好奇。但现在他别无选择，只能让你看。而且不只是看，还要摸和尝~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.405": {
+      "target": "你能透过洞看到他犹豫不决。也许他害怕一旦把东西伸过来会发生什么。但拖延没有意义。他知道自己必须做什么~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c13.405": {
+      "target": "他朝洞口走来，然后……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c20.405": {
+      "target": "等等，什么？你没有看到 Nymph 的肉棒，反而看到了他雕刻的阴茎鞘！这不对啊！你推回鞘，试图告诉他你需要的是他火热的 Nymph 鸡巴，而不是这个冰冷无感的阳具装饰！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c22.405": {
+      "target": "Nymph 抵抗着你的推搡，固执地待在墙边，阴茎鞘穿过洞口。首先，这玩意儿能符合这里那个奇怪的等价交换规则吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "……算了。要么这有用，要么没用，然后他就真的别无选择，只能脱掉它让你为所欲为。你停止推搡，开始“服务”那个阴茎鞘。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c27.405": {
+      "target": "……你觉得自己很傻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c31.405": {
+      "target": "在看似足够的时间和努力之后，你坐回去，对 Nymph 喊话，说你“完事了”。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "他似乎明白了你的意思，开始收回他的鞘。突然，你想到一个主意！如果你……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c36.102.0": {
+      "target": "抓住他的鞘",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c36.102.1": {
+      "target": "什么也不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c41.405": {
+      "target": "趁他还没完全收回，你迅速抓住他的鞘猛地一拉！你立刻感觉到他也在抓紧鞘，抵抗着你，试图把它拉回他那一边！他早就料到你会这么做吗？如果不是，那反应也太快了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c43.405": {
+      "target": "不过，这仍然是揭露 Nymph 秘密的绝佳机会！如果你能偷走这个鞘，他就没法再隐藏自己了！你一定要抓住这个机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c45.102.0": {
+      "target": "拉！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c45.102.1": {
+      "target": "放手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c57.405": {
+      "target": "你使出全力拉！他很强壮，但……你想看他脱鞘的欲望更强烈！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c59.405": {
+      "target": "你把阴茎鞘从洞里拽了出来！你赶紧透过洞看，但 Nymph 已经遮住自己转过身去了。没关系。现在他的保护没了，要弄清他藏着什么就容易多了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c65.405": {
+      "target": "你低头看着手中的阴茎鞘……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c67.102.0": {
+      "target": "戴上它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c67.102.1": {
+      "target": "不戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c81.405": {
+      "target": "你使出全力拉扯！但他也在用力拉……而且他很强壮！太强壮了！你感觉手指滑脱，无法阻止他把阴茎鞘从洞里拉回去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c86.405": {
+      "target": "该死，就差那么一点！你不快地呻吟着，明白宁芙不会再给你第二次这样的机会了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c88.405": {
+      "target": "他透过洞盯着你，无声地指责你刚才的恶行。好吧，他不能怪你尝试，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c96.405": {
+      "target": "他已经当场抓住了你。你最好别再做什么了。你松开他的鞘，他立刻缩了回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c98.405": {
+      "target": "他从洞里偷看你，眼神带着指责。好吧，他不能怪你尝试，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c106.405": {
+      "target": "……他大概不会欣赏你试图偷走他的鞘来暴露他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c108.405": {
+      "target": "你看着他把自己的鞘从洞里拉回去。是时候看看这够不够打开前方的路了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c5.405": {
+      "target": "看看宁芙决定做什么。你等着，透过洞看着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.405": {
+      "target": "宁芙看起来在向你打手势。他是想告诉你什么吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c9.102.0": {
+      "target": "理解他的手势",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c9.102.1": {
+      "target": "不明白",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c31.405": {
+      "target": "你试图弄明白他在说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c33.405": {
+      "target": "他似乎是在说你身后有什么东西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c39.405": {
+      "target": "你试图弄明白他在说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c41.405": {
+      "target": "……你完全不知道他想说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c46.405": {
+      "target": "……等等，他正朝洞口移动！他要做什么？这么大的洞，位置这样……没有别的理由吧？这个洞只能有一个用途，对吧？对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c50.405": {
+      "target": "这是什么？他从洞里捅出了什么东西！是他身体的一部分。又长又硬……还在晃动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c52.405": {
+      "target": "如果你的眼睛没看错，宁芙似乎决定把光手指穿过洞来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c55.405": {
+      "target": "……这可不是你原本期望的。这样真的能满足他那位神明对你们俩设下的扭曲标准吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c57.405": {
+      "target": "不过话说回来，你觉得宁芙应该最清楚如何通过这个试炼。他不需要说什么。基本上，你只要吮他的手指就行了吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c64.405": {
+      "target": "你跪下来，低下头，把宁芙的手指含进嘴里。他猛地一颤，吃了一惊！这很奇怪，因为他应该预料到才对。不管怎样，你开始吮吸、舔舐，用嘴唇和舌头膜拜他的手指。你的嘴里充满了他皮肤的味道，像泥土、水和草药……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c70.405": {
+      "target": "宁芙把手指从洞里抽了出来！他对你说了些什么。你听不懂，但他听起来很慌乱。也许你也该把手指伸过去？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c76.405": {
+      "target": "你模仿宁芙的动作，把手指放进洞里，等待着。你听到宁芙发出更多声音，抗议着眼前发生的事。或者他只是在给自己打气，准备完成手头的任务。或者在这种情况下，是嘴边的任务。他大概是在这么做吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c79.405": {
+      "target": "过了一会儿，你感到一张热乎乎的嘴包裹住了你的手指。一条湿滑的舌头舔过它，不是用力地，而是羞怯地，仿佛只想尝一小口。多么挑逗的技巧……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c86.405": {
+      "target": "这一切结束得太快了。宁芙松开你的手指，向后退去。你迅速透过洞瞥了一眼，在他尴尬地转身之前捕捉到了他的脸。太棒了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c88.405": {
+      "target": "是时候看看这对门有没有影响了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c4.405": {
+      "target": "你向宁芙示意，试图告诉他你发现的那条通往锁着的门后的隐形路径。也许他那边也有一条！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.405": {
+      "target": "语言不通真是麻烦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "你试着向他指出你这边路径的位置，然后穿过洞指向他那边可能的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c22.405": {
+      "target": "他开始点头，并兴奋地指回来！然后他离开了壁龛！他明白了吗？只有一种方法能知道！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c8.405": {
+      "target": "你决定把鸡巴插进洞里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c10.405": {
+      "target": "“`name。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c12.405": {
+      "target": "你听到另一边的尼莫萨叫你的名字。如果她有更好的主意，你愿意听听。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c16.405": {
+      "target": "“……没有。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c18.405": {
+      "target": "那就这么定了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c20.405": {
+      "target": "尼莫萨在另一边挪动身体，摆好姿势。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c26.405": {
+      "target": "然后，一条热舌缠绕住你的鸡巴，带来刺激的快感！你的膝盖微微发软，你靠在墙上，感受着快感冲击全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c28.405": {
+      "target": "尼莫莎毫不羞涩地取悦你，将你的肉棒塞进嘴里，贪婪地吞食！她那看似熟练的舌头舔遍你挺立的阴茎，彻底清洁，让你因极乐而紧绷……！感觉太棒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c33.405": {
+      "target": "你紧贴着墙壁，迅速高潮，将精液射入尼莫莎等待的口中！她把你含在嘴里，继续榨取，直到全部出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c8.405": {
+      "target": "你决定把你的小穴贴到洞口上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c10.405": {
+      "target": "\"`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c12.405": {
+      "target": "你听到另一边的尼莫莎叫你的名字。如果她有更好的主意，你愿意听听。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c16.405": {
+      "target": "\"……没有。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c18.405": {
+      "target": "那就这么定了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c20.405": {
+      "target": "尼莫莎在另一边挪动身体，摆好姿势。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c26.405": {
+      "target": "然后，一条热舌舔弄你的阴蒂，带来令人兴奋的感觉！你的膝盖微微发软，靠在墙上，感受快感冲击身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c28.405": {
+      "target": "尼莫莎毫不羞涩地取悦你，将舌头插入你的小穴，舔舐你所有的汁液！她的嘴唇吸吮你勃起的花蕾，彻底吮吸，让你因极乐而紧绷……！感觉太棒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c33.405": {
+      "target": "你紧贴着墙壁，迅速高潮，将体液射入尼莫莎等待的口中！她继续用舌头舔你的小穴，直到你完全释放。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c11.405": {
+      "target": "现在轮到她了。你跪在洞口前，尼莫莎靠墙站起。你看到她的阴部就在你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c13.405": {
+      "target": "是时候回报她了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c17.405": {
+      "target": "你把脸埋进她的胯部，开始舔舐和吮吸，用她对待你的热情回报她。她的味道和气息包围着你的嘴，刺激着你的感官。你一边取悦她的小穴，一边抚摸自己，已经再次感到兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c19.405": {
+      "target": "在墙的另一边，尼莫莎似乎也很享受。她像你之前那样紧贴着墙壁。当你专注于手头的事时，你能感觉到她的身体紧绷，小穴泛滥，她越来越接近高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c23.405": {
+      "target": "尼莫莎高潮了，将体液溅到你脸上！你像她对你那样继续舔她，取悦她，直到她的胯部停止颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c25.405": {
+      "target": "嗯，真是愉快的消遣~。现在看看门是否开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c4.405": {
+      "target": "你等着看尼莫莎怎么做。也许她知道你们俩在这里该做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c6.405": {
+      "target": "\"`name，你有什么主意吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c8.405": {
+      "target": "……或者没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c12.405": {
+      "target": "这个大小的洞，在这个位置……看着它，自然会想到某种用途，但……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c14.405": {
+      "target": "\"我知道`name在想什么。也许……是正确答案。但波尔科波拉是个狡猾的神。可能还有其他正确答案。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c16.405": {
+      "target": "她这么说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c3.405": {
+      "target": "你告诉尼莫萨身后有条隐形小路。也许她那边也有一条！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c5.405": {
+      "target": "\"我会看看。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c7.405": {
+      "target": "尼莫萨离开去查看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c17.405": {
+      "target": "她回来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c19.405": {
+      "target": "\"我这边也有。可以沿着它到达大门。很好，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c21.405": {
+      "target": "她朝大门走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

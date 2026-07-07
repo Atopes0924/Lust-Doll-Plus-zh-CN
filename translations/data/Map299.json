@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map299.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:19.014Z",
+    "formattedAt": "2026-07-06T18:35:00.986Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "现在正在扫描中。你不应该进去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"想知道里面发生了什么吗？他们会让你躺在一台大机器里，从头到脚扫描你。很神奇吧？在这样的时代还能有这样的技术，真是不可思议。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"你好，你有预约吗？没有医生的推荐，你不能做身体扫描。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"虽然我和其他人一样都是科学家，但他们总是让我在这里做秘书的工作，因为我们一直把拨付的资金花在别处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "这不公平！看在上帝的份上，雇个真正的秘书吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"我体内可能有个寄生虫。如果是的话，它会吸走我身体几个月的营养。最终，它会大到足以离开我的身体。之后，它会吸干我的银行账户，直到它长大到可以搬出去。至少我或许能训练它做家务？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"虽然我和其他人一样都是科学家，但他们总是让我在这里做秘书的工作，因为我们一直把拨付的资金花在别处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "这不公平！看在上帝的份上，雇个真正的秘书吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "医生现在正在见别人。你不应该进去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

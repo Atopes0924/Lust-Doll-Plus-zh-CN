@@ -1,0 +1,2006 @@
+{
+  "_meta": {
+    "sourceFile": "Map538.json",
+    "entryCount": 285,
+    "translatedCount": 285,
+    "updatedAt": "2026-07-06T18:34:19.723Z",
+    "formattedAt": "2026-07-06T18:35:02.254Z"
+  },
+  "entries": {
+    "e1.p0.c6.405": {
+      "target": "你试图让宁芙躺到床上。但就在你打算把他绑起来时，他立刻退缩了，摆出了防御姿态！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c8.405": {
+      "target": "也许还不是时候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c34.102.0": {
+      "target": "和他玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c34.102.1": {
+      "target": "对他使用物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c34.102.2": {
+      "target": "对他使用技能",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c34.102.3": {
+      "target": "移除物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c34.102.4": {
+      "target": "释放他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c34.102.5": {
+      "target": "不释放他就离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c53.405": {
+      "target": "解开宁芙的绳子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c54.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c54.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c69.405": {
+      "target": "把宁芙留在这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c70.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c70.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c15.405": {
+      "target": "你用怪鱼威胁宁芙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c19.405": {
+      "target": "他目不转睛地盯着它，直到你把它移开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "你对卡西施展了阳具生长咒，让她两腿之间长出了一根！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "\"唔嗯...又来了..!? `Name..!\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c25.405": {
+      "target": "你对着卡西坏笑。她怀疑地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c27.405": {
+      "target": "\"怎、怎么了？你打算做坏事，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c31.405": {
+      "target": "什么，做坏事？你？才没有~！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c33.405": {
+      "target": "\"喵啊！你肯定要干坏事！我就知道！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c35.405": {
+      "target": "好吧，既然她已经这么认定了，那也没必要再克制了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c40.405": {
+      "target": "你将手指伸入卡西的两腿之间，念诵阳具生长咒。起初，没什么特别的事情发生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c42.405": {
+      "target": "然后……卡西的阴蒂开始膨胀并向外生长！她倒吸一口气，感受着变化蔓延到整个腹股沟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c52.405": {
+      "target": "转眼间，一根可爱的阴茎从她原本阴蒂的位置突了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c54.405": {
+      "target": "\"`Name`！你做了什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c58.405": {
+      "target": "没什么。只是让她两腿之间长出了一根鸡巴。就这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c60.405": {
+      "target": "\"喵啊！你为什么要这么做！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c62.405": {
+      "target": "还能为什么，当然是为了玩它啦~？你玩完之后当然会把她变回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c64.405": {
+      "target": "\"你最好说到做到！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c78.405": {
+      "target": "你对卡西重新施放了阴茎生长咒，移除了她的阴茎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c20.102.0": {
+      "target": "取下眼罩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c20.102.1": {
+      "target": "取下阴部振动器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c20.102.2": {
+      "target": "取下自动假阳具",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c20.102.3": {
+      "target": "清理乳汁",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c20.102.4": {
+      "target": "取下自动阴茎套",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c26.405": {
+      "target": "你取下了她的眼罩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c34.405": {
+      "target": "你取下了她的阴部振动器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c43.405": {
+      "target": "你关掉了设备，从卡西双腿之间取下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c50.405": {
+      "target": "你清理了卡西的乳房，擦掉了她的乳汁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c58.405": {
+      "target": "你关掉了设备，从卡西的阴茎上取下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c61.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c3.405": {
+      "target": "看来你得引诱他行动。嗯，这本身可能也很有趣~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "你非常诱人地扭动臀部，向宁芙眨眼，送上你最撩人的‘媚眼’。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "宁芙脸红了，也许现在才明白这项练习的真正目的。好在性吸引力超越了语言障碍。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c15.405": {
+      "target": "他停顿了一下，似乎被什么事困扰着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c25.405": {
+      "target": "然后，他思考片刻后走到你身边，用一块布蒙住你的眼睛，并系紧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c27.405": {
+      "target": "等等，这不会太色情了吗？你感觉他给你蒙上眼睛并非出于这种原因，但这丝毫无损于它的刺激。突然看不见他，也不知道他在做什么……你感到一阵紧张兴奋涌遍全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "你闭上眼睛躺在那儿，一动不动，等待着。他现在可以对你为所欲为，而你完全无法反抗。当一个热血沸腾的年轻男性面前摆着一块鲜嫩多汁、捆绑好的肉，正待享用，只有一种合适的做法，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "不过，以你对宁芙的了解，他真的会利用这种情况吗？你实在怀疑他在村里是否遇到过类似的事。而且他极度害羞，尽管你无法确定这有多少是因为他的秘密。事到如今，你们已经彼此坦诚相待，他应该不再受那个秘密的束缚了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "现在……他会怎么做？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "你听到他开始移动……看来他已经明白，除非他采取行动，否则事情不会进一步发展！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "你屏息等待，他正缩短你们之间的距离！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "他爬上床，躺在了你身边！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c21.405": {
+      "target": "他……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "你感觉不到任何动静了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "你睁开眼睛，偷偷瞥了他一眼。他只是躺在那里，也闭着眼睛。难道他……打算就这么睡觉？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.102.0": {
+      "target": "也睡觉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c33.102.1": {
+      "target": "叫醒他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c38.405": {
+      "target": "那你也……睡觉好了。你闭上眼睛，放松下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c48.405": {
+      "target": "小睡片刻后，你醒来发现自己已被解开。宁芙正尽职地等着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c50.405": {
+      "target": "好吧，这可不是这次小练习的预期结果，但你觉得还是挺不错的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.405": {
+      "target": "你在床上气鼓鼓地上下蹦跳，明确表示现在不允许睡觉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c62.405": {
+      "target": "宁芙迅速起身。他看着你，试图弄明白在这种奇特情况下你想要他做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c64.405": {
+      "target": "你可能需要‘引导’他往正确的方向走……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c66.102.0": {
+      "target": "淫荡地扭动臀部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c66.102.1": {
+      "target": "解开束缚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c3.405": {
+      "target": "也许你应该重新考虑一下。你让宁芙帮你解开绳子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "……或者至少，你试着这么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "实际上，你怎么让他知道你想被解开呢？你没法直接告诉他，毕竟你们之间有语言障碍。也许在让他把你绑起来之前，你就该想到这一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "宁芙看着你挣扎着反抗束缚。他确实把绳子系得很紧。很快，你就能确认，没有外援的话，你一时半会儿哪儿也去不了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "你好奇宁芙看着你挣扎时脑子里在想什么。也许他觉得这是你的爱好？既然你刚让他把你绑起来，他大概也不会很快给你解开……所以他只是看着你，直到他觉得你累够了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.405": {
+      "target": "……你真该好好想想的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "你徒劳地挣扎了一会儿，然后哀求地看着宁芙。他似乎明白了，开始给你松绑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c41.405": {
+      "target": "好吧，本来可以更好的。至少你现在站起来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "看起来宁芙快撑不住了。他呼吸粗重，阴茎剧烈搏动，前液滴落在双腿之间。他随时都可能射精……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "宁芙还被困在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.405": {
+      "target": "你让宁芙躺在床上（在经历并恢复了他的‘麻痹蛇’之后），然后绑住他的手臂。他在你身下伸展身体，紧实肌肉的身体看起来确实非常诱人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "你让宁芙知道你一会儿就回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "你解开宁芙的绳子。他站了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "你躺到床上，四肢张开。宁芙疑惑地看着你。他明白你想要什么吗？这可能需要费点功夫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你抓住上方的绳子，笨拙地绕在手腕上。你用脚碰了碰脚踝边的绳子。你抬头看着他，用点头示意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "宁芙眯起眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "……然后他开始绑你的手脚！他明白了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.405": {
+      "target": "转眼间，你被绑在了床上。完成后，宁芙起身下床，盯着你。他似乎在等待进一步的指示。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c20.102.0": {
+      "target": "淫荡地扭动臀部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c20.102.1": {
+      "target": "闭上眼睛等待",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c20.102.2": {
+      "target": "挣脱束缚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c4.405": {
+      "target": "你听到他在附近移动，然后感觉到床垫在你身下晃动，他爬上了床。此刻他一定正俯视着你被束缚的身体……他是不是在看着你，被绑着、无助地躺在他身下？你咽了口唾沫，满怀期待地等待着他的下一步行动……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "他俯下身靠近你，你感觉到他紧实而肌肉发达的身体贴上了你的。当宁芙的呼吸拂过你的脖颈时，你倒吸一口气。他的嘴唇压在你的脸颊上，舌头顺着你的皮肤滑下，轻柔地挑逗着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "他的双手抓握并爱抚着你的身体，温柔地与你做爱。由于看不见任何东西，你的其他感官变得敏锐，沉浸在宁芙给予你的温暖和愉悦的爱抚中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "当他取悦你时，你感觉到一根又长又硬、还跳动着的东西抵住了你的大腿……！你用腿摩擦它，传达出你想要它进入你体内的意愿，就是现在……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "你感觉到宁芙从你身上抬起身体。他重新调整位置，来到你的双腿之间。他那粗壮勃起的阴茎抵着你的胯部，寻找着你的穴口！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.405": {
+      "target": "然后，他插了进去……！你倒吸一口气，感觉到那根巨大的、火热的肉棒向上推进你的体内。他抽插着，用他那又大又粗的阴茎摩擦着你的内壁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "你感觉到宁芙绷紧身体，射在了你体内！他的精液涌入你的内腔，填满了你体内的空间。最终，当他完全释放完毕后，他拔了出来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "当他解开你的眼罩时，宁芙已经重新穿戴整齐了。嗯，你觉得这倒也合理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "至少现在，他应该明白这个空间是用来做什么的了。也许他会让你把他绑起来呢～。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c21.405": {
+      "target": "你上了床。宁芙把你绑在上面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.102.0": {
+      "target": "做爱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c32.405": {
+      "target": "宁芙走过来，用他的布条蒙住了你的眼睛……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c38.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c11.405": {
+      "target": "宁芙默默地恢复了端庄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.102.0": {
+      "target": "和她玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.1": {
+      "target": "对她使用物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.2": {
+      "target": "对她使用技能",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.3": {
+      "target": "移除物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.4": {
+      "target": "释放她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.5": {
+      "target": "离开而不释放她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c53.405": {
+      "target": "解开卡西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c54.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c54.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c69.405": {
+      "target": "把卡西留在这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c70.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c70.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c34.405": {
+      "target": "你把跳蛋塞到她脚掌下，然后打开了开关！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c41.405": {
+      "target": "等等，你是不是忘了什么步骤？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c43.405": {
+      "target": "“……我还以为你没注意到呢。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c45.405": {
+      "target": "你取出了跳蛋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c50.405": {
+      "target": "你问她感觉如何。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c52.405": {
+      "target": "“嗯……就像有什么东西在我脚底下震动？……抱歉，我觉得这不是你想从我这里得到的反应，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c54.405": {
+      "target": "也许不是。你取出了跳蛋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c76.405": {
+      "target": "你拔开一支墨笔的笔帽，开始用笔尖摩擦卡西的脚底。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c78.405": {
+      "target": "“呀哈！？不要！太痒了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c80.405": {
+      "target": "她的脚掌疯狂扭动，根本写不出任何清晰的字！看来你得先想办法让它们固定住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c104.405": {
+      "target": "你把卡西的脚趾绑在足枷上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c106.405": {
+      "target": "“哦不，又来……请别对我可怜的脚掌这么狠……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c111.405": {
+      "target": "你把卡西的脚趾绑在足枷上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c113.405": {
+      "target": "“喵……这有点吓人……你真的需要把我的脚掌绑得这么紧吗？我现在几乎动不了它们了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c124.405": {
+      "target": "你已经在她身上用过一个瓶子了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.102.0": {
+      "target": "解开脚趾绳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.102.1": {
+      "target": "擦掉记号",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.102.2": {
+      "target": "移除自动挠痒器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c31.405": {
+      "target": "你解开了卡西的脚趾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "你用抹布和水把卡西的脚底擦干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c42.405": {
+      "target": "“嗯……其实感觉还不错。尤其是在那里被挠了那么久之后。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c50.405": {
+      "target": "你关掉并移除了自动挠痒器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c55.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c36.405": {
+      "target": "卡西被锁在足枷里，振动棒还在挑逗她的脚掌。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c38.405": {
+      "target": "“啊，你回来了！快把这些振动棒拿掉，`name！它们让我的脚感觉怪怪的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c42.405": {
+      "target": "嗯，她现在看起来没那么焦虑了。难道说……她已经因为脚被振动而高潮了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c44.405": {
+      "target": "“什—什么！？你在说什么？快把它们拿掉！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c46.405": {
+      "target": "但她到底高潮了没有呢。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c48.405": {
+      "target": "“喵啊..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c53.405": {
+      "target": "“……好—好吧，我确实高潮了，行了吧？虽然感觉很奇怪，但真的很舒服，而且等你回来的时候我也没什么别的事可做。满意了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c55.405": {
+      "target": "诚实是好事~。你帮她拿掉了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c67.405": {
+      "target": "卡西被锁在足枷里，振动棒还在挑逗她沾满催情药水的脚掌。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c69.405": {
+      "target": "“啊嗯..！你回来了！快把这些振动棒拿掉，`name！它们让我的脚感觉……好奇怪..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c70.102.0": {
+      "target": "移除振动棒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c70.102.1": {
+      "target": "让她多戴一会儿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c75.405": {
+      "target": "你移除了振动棒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c77.405": {
+      "target": "\"哈……谢谢……好险。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c92.405": {
+      "target": "卡西仍被困在这里，自动挠痒机继续搔着她的脚底。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c94.405": {
+      "target": "\"嗯……我的脚底好痒……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c101.405": {
+      "target": "卡西仍被困在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c103.405": {
+      "target": "\"啊！你回来了！好吓人……请别再那样做了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c109.405": {
+      "target": "卡西坐下，让你把她锁进脚镣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c111.405": {
+      "target": "\"你要对我的脚爪做什么吗？它们很敏感，所以请温柔点……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c36.405": {
+      "target": "你把卡西从脚镣中放出来。她站了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c38.405": {
+      "target": "\"喵……我的脚爪还从没被那样对待过。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c14.405": {
+      "target": "\"你想让我玩你的脚？……好吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c16.405": {
+      "target": "她帮你把自己锁起来，把你的手臂绑在背后。然后她走到脚镣的另一边蹲下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c18.405": {
+      "target": "\"嗯……这感觉有点奇怪。但如果你高兴的话。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c20.405": {
+      "target": "她用一根手指戳了戳你的脚掌。你的脚趾随之扭动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c22.405": {
+      "target": "\"……我想它们确实有点可爱。以一种奇怪的方式。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c47.102.0": {
+      "target": "猫舌搔痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c47.102.1": {
+      "target": "舌之愉悦",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c59.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c3.405": {
+      "target": "你爬上床，跨坐在宁芙的腰上。多么结实强壮的肌肉……他那粗壮的阴茎在你背后抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "宁芙抬头盯着你，看起来有点担心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "你伸手抚摸他结实的胸膛。他微微退缩。他可能不习惯被触碰，尤其是像这样被绑住无法逃脱的时候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c9.405": {
+      "target": "也许你可以借此找点乐子……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c15.102.0": {
+      "target": "触摸他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c15.102.1": {
+      "target": "挠他痒痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c15.102.2": {
+      "target": "用你的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c21.405": {
+      "target": "你再次用手指抚摸他，擦过他的乳头。他在你玩弄他时在你身下绷紧。你感觉到他屏住呼吸，因你的动作而抽搐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c23.405": {
+      "target": "你俯下身，把脸凑过去，嘴唇贴上他的。一路向下，你舔舐轻咬他的皮肤，享受着他身体发出的轻柔喘息和颤抖。顺着他的胸膛往下，你轻咬、爱抚、取悦他，直到抵达他的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c38.102.0": {
+      "target": "用屄骑他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c38.102.1": {
+      "target": "口交",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c38.102.2": {
+      "target": "别管他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c51.405": {
+      "target": "你决定不再做任何事，让他保持原样。宁芙轻声呻吟，被动地表达着他的需求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c3.405": {
+      "target": "卡西扭动着，感觉到你抓住了她被束缚的脚爪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c5.405": {
+      "target": "\"喵啊……我好紧张……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "是吗？也许这能让她平静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c10.405": {
+      "target": "你温柔地揉捏挤压她的脚垫和脚趾，用拇指按压她肉感的趾头。她起初很僵硬，但很快就放松下来，在你的按摩中愉悦地叹息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "\"哦，这还不错。我喜欢这样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c14.405": {
+      "target": "她的脚爪相当匀称，摸起来很柔软。当你轮流按摩一只脚时，她圆鼓鼓的大脚趾可爱地蜷缩又伸展。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c19.405": {
+      "target": "按摩了几分钟后，你放开了她的脚。全部搞定~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c21.405": {
+      "target": "\"嗯？哦，好吧……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c23.405": {
+      "target": "你被她听起来有多失望的样子逗笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c25.405": {
+      "target": "\"感觉真的很棒。我本来希望我们就在这里做这些就够了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c30.102.0": {
+      "target": "崇拜她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c30.102.1": {
+      "target": "挠她的脚痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c3.405": {
+      "target": "你把宁芙放了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c2.405": {
+      "target": "你告诉宁芙你一会儿就回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c12.102.0": {
+      "target": "和她玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c12.102.1": {
+      "target": "对她使用物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c12.102.2": {
+      "target": "对她使用技能",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c12.102.3": {
+      "target": "移除物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c12.102.4": {
+      "target": "释放她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c12.102.5": {
+      "target": "不释放她直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c31.405": {
+      "target": "解开卡西的绳子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c32.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c32.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c47.405": {
+      "target": "把卡西留在这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c48.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e26.p0.c48.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c5.405": {
+      "target": "宁芙释放了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c5.405": {
+      "target": "宁芙释放了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c3.405": {
+      "target": "你观察着宁芙在他急需的时刻，看着他呻吟着挺出臀部。他……真的很想射，对吧？他的阴茎抽动得如此规律，流出的前液多到把床垫都弄脏了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c5.405": {
+      "target": "你凑近，用手指小心翼翼地触碰他的阴茎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c10.405": {
+      "target": "你一碰，他就弓起身体，把阴茎压向你！你迅速抽回手指，免得他射出来。宁芙恳求地看着你，清楚地表达了他的欲望……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c15.405": {
+      "target": "你小心翼翼地移动，确保他不会太快射精，双手握住他粗壮的阴茎。你轻柔地触碰，施加一些压力，但又不至于让他高潮。这是一项非常敏感的操作，从宁芙急切的呻吟声来看，他似乎并不欣赏~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c17.405": {
+      "target": "你继续小心地触碰，随着宁芙抽搐般的挺动而移动，挑逗他，让他兴奋起来，即使他正处在高潮的边缘……！只差一点……再接近高潮一点，但还没到……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c22.405": {
+      "target": "然后，你收紧双手，开始快速挤压和套弄宁芙的阴茎！他立刻从床上猛地弓起，大声呻吟着，迅速开始高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c27.405": {
+      "target": "宁芙射了，大量滚烫的白浊喷向空中！他阴茎里积压的所有性欲瞬间释放，形成一股精液喷泉从你双手间喷涌而出！溅得到处都是——你身上、床上、宁芙身上，到处都是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c29.405": {
+      "target": "等他射完，你花时间休息和清理……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c3.405": {
+      "target": "你俯下身，小心翼翼地用调皮的手指抚过他暴露的腋窝。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c10.405": {
+      "target": "宁芙猛地一弹！你被抛到空中，重重摔在他身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c12.405": {
+      "target": "看来他可能有点怕痒~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c16.405": {
+      "target": "你弯下腰，双臂从他身下穿过，紧紧抱住他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c20.405": {
+      "target": "察觉到危险逼近，宁芙用母语慌乱地说了些什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c25.405": {
+      "target": "你抬头看向宁芙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c30.405": {
+      "target": "你对他露出最温柔、最天使般的微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c36.405": {
+      "target": "然后你开始疯狂地挤压和搔弄他毫无防备的肋骨！宁芙尖叫着，剧烈地上下弹跳，把你颠得七上八下！你紧紧抓住他，一边坚持一边继续挠他痒痒。他精力真充沛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c42.405": {
+      "target": "终于，你停了下来。宁芙疯狂地喘着气，显然被你恶作剧搞得筋疲力尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c44.405": {
+      "target": "嗯，真有趣~。现在来看看他的这根鸡巴……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c3.405": {
+      "target": "你在他身上挪动位置，把腿伸到身前，双脚踩在宁芙的胸口上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c5.405": {
+      "target": "宁芙一言不发，但脸上的表情相当复杂。更重要的是，他身下的鸡巴正剧烈地跳动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c10.405": {
+      "target": "你狡黠地笑着，用脚在他胸口游走，用脚尖揉搓他的乳头。你向上移动圆润的脚趾，在他身上踩踏揉搓，将柔软的脚底压在他脸上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c12.405": {
+      "target": "宁芙在你脚下呻吟，硬挺的鸡巴在你仅用双脚玩弄他时剧烈抽动。向下，再向下，你踩过他的胸口、腹肌，直到抵达他的胯部……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c16.405": {
+      "target": "你坐在宁芙双腿之间，用脚掌夹住他的鸡巴。你感觉到那根大肉棒在双脚间搏动。用不了多久它就会爆发，尤其是被你的双脚这样挤压揉搓……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c18.405": {
+      "target": "你双腿发力，用脚掌夹紧宁芙的大鸡巴！你开始上下套弄，用脚底摩擦那根搏动的肉棒。宁芙呻吟着，无法抗拒你的双脚将他一步步推向高潮……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c23.405": {
+      "target": "宁芙射了！滚烫的精液大股大股喷出，溅满你的双脚，瞬间变得黏糊糊的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c25.405": {
+      "target": "你继续用脚抚弄宁芙的肉棒，完成他的高潮，让双脚彻底浸透在他的精液中。等他射空后，你松开他，清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c4.405": {
+      "target": "你爬到宁芙身上，跪在他的胯部上方。他的鸡巴从下面顶着你，抵在你的阴唇上搏动。又大又硬……要把它塞进去可不容易。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c9.405": {
+      "target": "你尽可能张开身体，开始将宁芙的鸡巴挤进你的小穴！他在你身下呻吟，感受着你肉洞从四面八方压迫着他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c11.405": {
+      "target": "你不停地挤压，把宁芙越推越深……！你感觉下面好充实！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c16.405": {
+      "target": "终于，你把他塞到了最深处。他紧紧地塞在你体内，你几乎动弹不得……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c18.405": {
+      "target": "毫无疑问，压力也影响到了宁芙。他急促地呼吸着，看起来正竭尽全力控制自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c20.405": {
+      "target": "然后，再用力一挤，也许……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c25.405": {
+      "target": "就在你收缩小穴的那一刻，宁芙射了！你感觉到他的阴茎绷紧，在你紧窄的通道里释放出大量精液！里面塞得太满了，一滴都没有流出来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c27.405": {
+      "target": "之后，你让宁芙从你体内退出来。你们休息了一会儿，然后清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c32.405": {
+      "target": "你感觉有点不一样……刚才他射在你里面的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c3.405": {
+      "target": "你把手伸下去，握住宁芙勃起的阴茎。光是握在手里就能感觉到它有多大。你嘴里能塞进多少呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c8.405": {
+      "target": "只能试试看了！你把他的龟头尽可能往嘴里塞！它轻易地填满了你的口腔，压住了你的舌头。这……肯定不可能全部塞进去。除非你真的想被噎死……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c13.405": {
+      "target": "你用双手握住剩下的部分，开始上下套弄，同时用舌头按压和摩擦他的龟头。你感觉到宁芙在你身下绷紧了身体，对你的舌头和手指的触碰做出反应。即使不能全部吞进去，你仍然能让他舒服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c15.405": {
+      "target": "你不停地吮吸和摩擦他的阴茎，把他越推越高，直到你感觉到他开始高潮……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c21.405": {
+      "target": "宁芙在你嘴里射了！你感觉到剩余的空间被他的精液填满，逼得你不得不咽下去，否则就有呛到的危险。你刚咽下去，更多的精液又喷进你的喉咙深处，迫使你继续吞咽。他简直是在喂你一顿大餐……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c23.405": {
+      "target": "终于，宁芙筋疲力尽了。你把他从嘴里拉出来，感觉非常饱。他的精液味道残留在你的舌头上……咸咸的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c5.405": {
+      "target": "你放开了宁芙。他站起来穿好衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c9.405": {
+      "target": "宁芙离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c3.405": {
+      "target": "选择宁芙的衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c5.405": {
+      "target": "注意：某些衣服可能无法搭配穿着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c65.102.0": {
+      "target": "身体彩绘",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c65.102.1": {
+      "target": "佩戴阴茎鞘",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c65.102.2": {
+      "target": "佩戴头羽",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c65.102.3": {
+      "target": "佩戴项链",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c65.102.4": {
+      "target": "佩戴仪式面具",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c65.102.5": {
+      "target": "佩戴叶子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c91.102.0": {
+      "target": "穿着衬衫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c91.102.1": {
+      "target": "穿着短裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c91.102.2": {
+      "target": "腰包佩戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c91.102.3": {
+      "target": "穿着运动短裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c112.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c131.405": {
+      "target": "趁你不注意时，宁芙悄悄把刀鞘套了回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c12.405": {
+      "target": "你把眼罩蒙在卡西的眼睛上，系紧固定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c17.405": {
+      "target": "她已经戴着眼罩了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c8.102.0": {
+      "target": "摘下眼罩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c8.102.1": {
+      "target": "取下吸奶器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c15.405": {
+      "target": "你摘下了她的眼罩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c25.405": {
+      "target": "你把吸奶器的吸杯从卡西的胸部取下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c28.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e42.p0.c3.405": {
+      "target": "卡西在这里，被锁在颈手枷里等着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c9.405": {
+      "target": "卡西走到颈手枷后面，弯腰俯身，将脖子和手腕放入相应的凹槽。你把枷板放下，锁住她，将她困在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c11.405": {
+      "target": "“这……有点难为情。我感觉好脆弱。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c32.405": {
+      "target": "你把她从颈手枷中释放出来，让她站起来伸展身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c34.405": {
+      "target": "“喵……刚才有点吓人……不过，我没事……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c15.405": {
+      "target": "你摆好姿势，把手和脖子放进颈手枷。卡西小心地合上枷板，把你锁住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c21.102.0": {
+      "target": "打屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e44.p0.c28.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c4.102.0": {
+      "target": "挑逗她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c4.102.1": {
+      "target": "打她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c4.102.2": {
+      "target": "拍拍她的头",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c4.102.3": {
+      "target": "轻点她的鼻子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

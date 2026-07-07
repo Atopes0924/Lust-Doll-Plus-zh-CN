@@ -1,0 +1,788 @@
+{
+  "_meta": {
+    "sourceFile": "Map223.json",
+    "entryCount": 111,
+    "translatedCount": 111,
+    "updatedAt": "2026-07-06T18:34:18.775Z",
+    "formattedAt": "2026-07-06T18:35:00.599Z"
+  },
+  "entries": {
+    "e1.p0.c0.320": {
+      "target": "皮克西巢穴",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e1.p0.c8.405": {
+      "target": "不知怎的，林妮设法把你带出了房子，带到了相对安全的地方。你建议去皮克茜的巢穴避难。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c10.405": {
+      "target": "在你的指引下，她把你抱到那里，然后瘫倒在里面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c14.405": {
+      "target": "皮克茜出来迎接你们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c16.405": {
+      "target": "“……你缺了肢体。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c18.405": {
+      "target": "敏锐的观察。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c21.405": {
+      "target": "你向皮克茜解释了庄园里发生的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c23.405": {
+      "target": "“这是伊迪丝的魔法。如果你看她的眼睛，她就会催眠你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c25.405": {
+      "target": "你问她如何阻止这种情况发生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c27.405": {
+      "target": "“别看。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c29.405": {
+      "target": "说得容易做起来难。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c32.405": {
+      "target": "“……我们必须找回你的肢体。我可以把它们重新接回你的身体。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c34.405": {
+      "target": "“但是……它们现在可能在任何地方..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c36.405": {
+      "target": "皮克茜摇了摇头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c38.405": {
+      "target": "“它们会在庄园里。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c40.405": {
+      "target": "你想知道她的自信从何而来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c42.405": {
+      "target": "“你对他们的计划不重要。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c44.405": {
+      "target": "她说的确实有道理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c46.405": {
+      "target": "“在这里休息。我会准备重新接合你肢体的法术材料。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c50.405": {
+      "target": "皮克茜留下你们俩恢复体力，自己出去找需要的东西。不过主要是林妮在休息，而你躺在她旁边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c52.405": {
+      "target": "“对不起，`name。如果我的魔法更熟练些，也许就能把你的肢体一起带走了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c54.405": {
+      "target": "林妮看向你。她用一根手指触碰你的手臂‘残端’。这是一种相当奇怪的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c57.405": {
+      "target": "\"如果我们真的拿回你的肢体，能重新接上吗？如果你永远这样，那可就糟了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c59.405": {
+      "target": "你甚至不愿去想那种可能。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c61.405": {
+      "target": "\"抱歉抱歉。不过小精灵似乎很确信它们能接回去。……说起来，她到底是谁？我们能信任她吗？我在这里住了一辈子，好像从没见过她……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c63.405": {
+      "target": "她又戳了戳你的残端几次，指尖沿着它滑动。她似乎以此为乐，但你不能否认这让你感觉有点奇怪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c65.405": {
+      "target": "\"算了，反正我也不可能认识镇上所有人。要拿回你的肢体可不容易。就算我们知道它们在庄园里，搜索范围也很大，尤其是还得偷偷摸摸地找。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c68.405": {
+      "target": "你们两个应该睡觉恢复体力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c70.405": {
+      "target": "\"是啊……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c72.405": {
+      "target": "你们俩转过身，试图睡上一觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c79.405": {
+      "target": "林妮停止了触碰你的残端。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c81.405": {
+      "target": "\"呃，顺便说一句，`name……我有个请求……你知道，我被抓的时候，伊迪丝对我的身体做了……很多事……但她没让我高潮……我知道你现在是‘那个’状态，但……你觉得我们能……你懂的……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c83.405": {
+      "target": "她紧张地扭动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c85.102.0": {
+      "target": "和她做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c85.102.1": {
+      "target": "不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c92.405": {
+      "target": "你蹭向林妮，表示同意。她笑了笑，毫不浪费时间地将你推倒，然后在你身上摩擦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c94.405": {
+      "target": "\"所以别误会。但你现在的这个形态？其实有点性感……我知道你现在无法保护自己，所以我会尽量不对你太粗暴，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c98.405": {
+      "target": "她开始舔你的脖子，轻咬你的锁骨，同时双手抚过你的躯干，沿着你的两侧爱抚。她丰满的乳房紧压着你，乳头已经变硬，摩擦着你的胸膛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c100.405": {
+      "target": "你扭动着身体，感觉相当敏感，部分原因是现在无法抵抗或自卫。她急切地利用这一点，用手、嘴唇和尾巴挑逗你全身的弱点。她的手指滑下，爱抚你裸露的背部，引起一阵刺痛。她的嘴用力吸吮和舔舐你的乳头，激起淫荡的感觉。她的尾巴尖沿着你敏感的后缝挑逗，让你呻吟得越来越大声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c104.405": {
+      "target": "她把你抱起来，紧紧搂着你，向后靠在墙上。她将你坚硬的阴茎对准位置，滑入她的体内，让她的腔壁完全包裹住你。你感到林妮的阴道紧紧收缩，快速抽插，像挤奶一样榨取你的精液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c106.405": {
+      "target": "她的尾巴也抬起来，探向你的后穴。你尽力放松，让她橡胶般的尖端一寸一寸地推进。她把你紧紧压在怀里，不给你任何抵抗的空间，用尽一切手段取悦你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c111.405": {
+      "target": "她的尾巴尖很快找到了你的前列腺。感受到它的存在后，她快速用尾巴在上面按压，同时更用力地夹紧你的肉棒。双重夹击迅速将你推向高潮。你大声呻吟着射精，用你的白色种子填满她，巨大的快感流遍全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c115.405": {
+      "target": "她把你举起来，然后躺下，把你翻转过来，让你们俩面对面看着彼此的胯部。她紧紧抱住你，开始舔舐你的小穴入口，用舌头挑逗着肉壁内部。你也照做，低下头用舌头和嘴唇取悦她的阴蒂和阴道内部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c118.405": {
+      "target": "她的乳房摩擦着你的肚子，坚挺的乳头挑逗着你。你想知道你的乳房是否对她也有同样的效果。然后你有了个主意。你停下舔舐，只够时间告诉琳妮试着把她的尾巴尖夹在你的双乳之间。她欣然照办，用你柔软的双峰取悦她的尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c129.405": {
+      "target": "她双臂紧紧抱住你，手指在你裸露的背上挑逗爱抚，你们俩互相舔舐直到高潮。她先高潮了，因为她本来就相当欲火中烧。你紧随其后，快感流遍全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c135.405": {
+      "target": "她抱着你，你们俩一起睡着了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c144.405": {
+      "target": "你告诉她你需要休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c146.405": {
+      "target": "“啊，好吧……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c148.405": {
+      "target": "琳妮沮丧地说。她走到房间角落悲伤地自慰，留下你睡觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c165.405": {
+      "target": "你醒来时皮克西就在那里。没过多久，琳妮也醒了，看起来精神焕发。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c167.405": {
+      "target": "“等你准备好了，我们就可以去取回你的四肢。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c169.405": {
+      "target": "她点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c173.405": {
+      "target": "“嗯，`name，我想你应该在这里等着，把这个交给我们，”琳妮说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c175.405": {
+      "target": "考虑到所有情况，你实在无法反驳。所以当皮克西不同意时，你感到很惊讶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c177.405": {
+      "target": "“我们会带上`them。`They 可以感知到`their 四肢的位置，只要`they 离得够近。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c179.405": {
+      "target": "琳妮看向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c181.405": {
+      "target": "“但是……我是说，`name，我不是说你重……但你确实不算轻。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c188.405": {
+      "target": "“我来改变这一点。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c190.405": {
+      "target": "皮克西挥了挥手，念出一道奥术咒语。一股神秘的力量笼罩了你，让你变得轻了许多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c194.405": {
+      "target": "琳妮试着把你抱起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c196.405": {
+      "target": "“哇！你现在好轻啊，`name！我和其他魅魔也会用类似的法术飞行，但皮克西的完全不在一个层次上！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c198.405": {
+      "target": "也许这终究能行。好！我们上吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c200.405": {
+      "target": "皮克茜开始朝出口走去。你们俩跟在她身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c1.320": {
+      "target": "庄园",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c7.405": {
+      "target": "你感觉到右臂在动！它似乎就在附近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "感觉像是在一个坚硬的平面上……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "\"也许在柜子里？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c26.405": {
+      "target": "警告：此路线剩余部分将涉及大量时间处于无肢状态。强烈建议，如果你至少能承受此类内容，请不要跳过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c28.405": {
+      "target": "不过，如果你愿意，可以提供一份摘要，你将直接跳到本段结束后紧接着的部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c30.405": {
+      "target": "你想跳过吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c31.102.0": {
+      "target": "跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c31.102.1": {
+      "target": "不跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c48.405": {
+      "target": "你刚通过秘密通道退出来，就迎面碰上一个威严的身影：一位身穿黑色连衣裙、苍白高挑的女士。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "\"嗯哼，我就觉得有老鼠味。你以为你能带着我的新宠物去哪？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c53.405": {
+      "target": "琳妮躲在你身后，瞪着她。她还有些力气，但你绝不能让她以现在的状态战斗。你安慰地点头示意她退后，然后上前迎战这个新敌人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c55.405": {
+      "target": "\"我叫伊迪丝。让我看看……你挺可爱的嘛？我会让你也加入她的行列，一起待在我的地牢里哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c61.405": {
+      "target": "她的眼睛闪着红光。幸运的是，不知是运气好还是早有预见，你的`term让你避开了她的目光，阻止了她的法术影响你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c66.405": {
+      "target": "不幸的是，你仍然无法看清她其他动作。她走近你，毫不犹豫地，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c69.405": {
+      "target": "划开你的衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c73.405": {
+      "target": "把你肢解，一肢一肢地砍断！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c78.405": {
+      "target": "她的眼睛闪着红光。突然，你的动作慢了下来。你感觉自己像漂浮在水中。每一个动作都变得迟缓，仿佛被周围的空气所抵抗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c84.405": {
+      "target": "当你还在努力适应这种状态时，那女人召唤出一把凶险的红色镰刀。你惊慌地想后退。她走近你，毫不犹豫地，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c87.405": {
+      "target": "将你的衣服劈开，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c91.405": {
+      "target": "把你肢解，一块块砍下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c105.405": {
+      "target": "你跌倒在地，双腿已无法支撑身体。双臂也无力地垂落。伤口并不疼。你怀疑自己是不是因为震惊而麻木了。但与此同时，也没有流血。本该是四肢的位置并没有豁开的伤口，而是……什么都没有？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c107.405": {
+      "target": "“惊讶吗？我的镰刀可以分离任何被它切割的东西，却不会造成伤口。你的身体会继续运作，仿佛四肢还在一样。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c111.405": {
+      "target": "她说的是真的。虽然你的手臂和腿不再与身体相连，但当你命令它们动时，它们依然会动。你的手可以张开合拢，腿也能按你的指令踢动和移动。你甚至还能感受到它们的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c113.405": {
+      "target": "但当你与四肢分离时，这并没有什么用。你不可能这样战斗，你们俩都清楚。女人收起镰刀，召唤她的仆人来带走你和你的身体部件。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c115.405": {
+      "target": "“现在，琳妮，乖乖过来。如果你听话，我也许会放过你这次小小的逃跑企图。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c119.405": {
+      "target": "“去你的吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c121.405": {
+      "target": "琳妮立刻朝她竖了个中指。然后她一把抱起你的躯干，在任何人阻止她之前，念了一个咒语，瞬间让房间里充满了粉色的烟雾！她带着你逃出了房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c123.405": {
+      "target": "不幸的是，你分离的四肢已经无能为力了。它们被留在了原地，让仆人们收走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c137.405": {
+      "target": "当你从秘密通道出来时，一个高挑苍白的女人正在等你和琳妮。她用奇怪的技术打了你一个措手不及，并用镰刀把你砍成了几块。然而，她的镰刀具有魔法属性，虽然你的四肢与身体分离，但没有疼痛或伤口。你仍然可以移动分离的四肢，并感受到它们的一切感觉。然而，你无法再这样战斗了。琳妮用尽最后的力气把你的躯干带到安全的地方，留下了你的四肢。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c139.405": {
+      "target": "你们俩前往小精灵的巢穴。她承诺，如果你能找回四肢，就帮你恢复身体。你在那里休息，然后和小精灵一起回到庄园。她分散主人仆人的注意力时，你和琳妮进去找到了你的四肢。找回后，你在主卧室与小精灵会合，那是一个看起来异常熟悉的房间……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c141.405": {
+      "target": "小精灵施法将你的四肢恢复到身体上，让你恢复完整。就在这时，伊迪丝冲进了房间。她揭露小精灵才是庄园真正的主人，并且一直在逃避自己的职责。她用某种方法安抚了小精灵，然后与`name和琳妮战斗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c143.405": {
+      "target": "这是一场艰苦的战斗，但最终你取得了胜利……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "这里有一双荷叶边手套。大概是某个仆人为了做饭摘下来，然后忘在了这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "墙板滑开，露出了向下的楼梯……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p1.c3.405": {
+      "target": "墙板滑开，露出了向下的楼梯……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p2.c3.405": {
+      "target": "墙板滑开，露出了向下的楼梯……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "琳妮检查了桌子底下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "“下面相当干净。仆人们的辛勤工作确实可见一斑。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "你催促她集中注意力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "\"……不，我觉得不在这里，`name。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "林妮检查了抽屉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "\"这里面有一些非常锋利的刀……我希望你的手臂没靠近它们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "……看起来不在这里。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "林妮检查了储藏室的架子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "……她找到了你的右臂！她把它放进了背包里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "\"你觉得他们打算吃掉它？……不，不可能，对吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "\"我当时在度假，所以错过了这里发生的一切。真倒霉。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

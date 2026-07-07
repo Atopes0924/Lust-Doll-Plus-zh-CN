@@ -1,0 +1,1551 @@
+{
+  "_meta": {
+    "sourceFile": "Map486.json",
+    "entryCount": 220,
+    "translatedCount": 220,
+    "updatedAt": "2026-07-06T18:34:19.590Z",
+    "formattedAt": "2026-07-06T18:35:02.022Z"
+  },
+  "entries": {
+    "e2.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e6.p0.c7.405": {
+      "target": "这里有一座供奉研究员索尼娅的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c9.405": {
+      "target": "索尼娅应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c32.405": {
+      "target": "你感到变化在世界各地回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "索尼娅现在变成了毛茸茸的形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c38.405": {
+      "target": "你感到变化在世界各地回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c40.405": {
+      "target": "索尼娅现在变成了人类形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "这里有一个大水槽。你喝了个够。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c1.320": {
+      "target": "研究站",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e9.p0.c20.405": {
+      "target": "你到达了一个似乎是研究团队驻地的地方。这里搭着几顶帐篷，人们穿着适合户外工作的衣服。中央有一块区域似乎用胶带标记了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "一名保镖上前拦住你，但似乎认出了你。他们去叫来了之前的那位研究员，对方向你打招呼并确认了你的身份。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c27.405": {
+      "target": "另一名研究员随后走上前来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c32.405": {
+      "target": "\"你好，很高兴你能来。你就是我同事提到的那个人。我叫索尼娅，负责这里的项目。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "希望旅途不算太累？请随意享用我们的水。准备好讨论提议时，来找我谈谈。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "她回到了自己的岗位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c41.405": {
+      "target": "一名保镖站在你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c43.405": {
+      "target": "\"这是私人集会。你必须立即离开。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c45.102.0": {
+      "target": "要水",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c45.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c48.405": {
+      "target": "\"...好吧，但你之后必须离开。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c52.405": {
+      "target": "他们给你取了些水，然后送你上路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"有钱人真奇怪。比如，哪个正常人会把这么多钱投在沙—",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "哇，好险。差点就说出来了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c0.108t": {
+      "target": "索尼亚",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c2.405": {
+      "target": "\"嘿，小心！我不能让你进去。太危险了。对我来说危险，因为如果有什么东西进去打扰研究对象，索尼亚会扒了我的皮！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"索尼亚小姐对这个项目非常上心。她主导一切，我们其他人只是尽力支持她。这样也好。我可受不了她投入在这件事上的时间和精力。真不知道是什么在驱使她？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "\"你知道吗，我就直说了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "我们带的水太多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "一位研究员叫住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c4.405": {
+      "target": "\"别太靠近标记区域！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "一名保镖站在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c4.405": {
+      "target": "\"我们在这里确保研究人员的安全，并防止他们卷走项目资金。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.405": {
+      "target": "不过看索尼亚这么投入，倒也不用担心这种事发生。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c2.405": {
+      "target": "一名保镖站在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "\"在我工作过的所有地方里，这里其实还不算最糟的。最糟的是我不得不保护前男友的母亲那次。那之后我明白了两件事：我永远不会离开这个行业，而且再也没有什么能让我动摇了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c0.108t": {
+      "target": "传送点",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e20.p0.c3.405": {
+      "target": "\"你准备好谈谈这个项目了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c5.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c5.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c10.405": {
+      "target": "\"好吧，我们来谈谈细节。正如我的同事告诉你的，我们在找人帮忙。具体来说，我们在寻找一个测试对象，一个愿意至少献出身体一个月的人。当然，这段时间你会得到丰厚的报酬。而且相当安全。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "那么具体要做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c18.405": {
+      "target": "\"嗯，关于这个……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c20.405": {
+      "target": "她沉默下来，脸红着移开视线，看起来非常不自在。是只有你这么觉得，还是这一切都极其可疑？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c24.405": {
+      "target": "\"在……在我说什么之前，我只想重申你会得到丰厚的报酬！我们出……5万信用点怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c26.405": {
+      "target": "但工作内容是什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c31.405": {
+      "target": "“……我们需要一个……孵蛋器。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c33.405": {
+      "target": "孵蛋器？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c35.405": {
+      "target": "“具体来说，就是有人愿意让自己的身体用来保存卵几周，然后产下它们。男性或女性都行。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c39.405": {
+      "target": "……什么样的卵？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c41.405": {
+      "target": "“……沙虫。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c45.102.0": {
+      "target": "难以置信地回应",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c45.102.1": {
+      "target": "不赞成地回应",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c45.102.2": {
+      "target": "厌恶地回应",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c45.102.3": {
+      "target": "热情地回应",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c50.405": {
+      "target": "这……真是个艰巨的任务。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c52.405": {
+      "target": "“我——我知道！你以为我为什么犹豫着不想说？但这就是工作。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c58.405": {
+      "target": "这似乎不太合适。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c60.405": {
+      "target": "“什——什么，别评判我！工作就是这样要求的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c68.405": {
+      "target": "“什——什么？听着，我理解，但这就是工作！……好吧，我们会考虑提高报酬的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c74.405": {
+      "target": "听起来不错！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c76.405": {
+      "target": "“……等等，真的吗？那么……你懂了吧？你明白我们在这里研究的美妙之处了？我没想到你会……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c81.405": {
+      "target": "所以你会做吗？\\c[18]我们至少需要你一个月，最好更久……\\c[0]”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c83.102.0": {
+      "target": "你会做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c83.102.1": {
+      "target": "你不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c89.405": {
+      "target": "“太好了！说实话，这真是太好了！我们会尽快开始！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c102.405": {
+      "target": "“什么？你什么意思？刚才你还那么热情！为什么现在说不？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c104.405": {
+      "target": "“……呃，好吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c109.405": {
+      "target": "“我猜到了。好吧，”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c113.405": {
+      "target": "“算了。如果你看不出这是个多好的机会，那你只会拖项目的后腿。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c115.405": {
+      "target": "索妮娅扭过头去，不再看你，显然是将你从她的视线中赶走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c3.405": {
+      "target": "“怎么，你还在这儿？如果你不帮忙，那就请你离开这里。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c5.102.0": {
+      "target": "说你会做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c5.102.1": {
+      "target": "说你会用其他方式帮忙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c5.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c13.405": {
+      "target": "“你想帮忙，但不想当孵化器？那正是目前最大的障碍。原本我们打算买个奴隶来做这件事，但阳光镇的奴隶市场突然意外关门了。真是倒霉。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c17.405": {
+      "target": "事实上，你恰好认识那个奴隶贩子的头目。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c19.405": {
+      "target": "“等等，真的吗？你居然认识这种人……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c21.405": {
+      "target": "“好吧，如果你没撒谎，那个人正好能解决这个难题。你能告诉他，这里有人愿意出高价买个奴隶吗？当然，如果事情办成了，你也会得到报酬。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "“你跟那个奴隶贩子联系上了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.102.0": {
+      "target": "说你会当孵化器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c5.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c3.405": {
+      "target": "“什么，真的吗？好吧，我不多问了。只要你按要求做，我们会为你的时间和服务付给你丰厚的报酬。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c6.405": {
+      "target": "你同意为索妮娅的项目当孵化器！你被带到一顶帐篷里，等待准备工作完成。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c14.405": {
+      "target": "终于，她来找你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c16.405": {
+      "target": "“好了，我们准备好了。你呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c18.405": {
+      "target": "已经准备好了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c20.405": {
+      "target": "“好，那我们开始”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c23.405": {
+      "target": "进行中。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c27.405": {
+      "target": "进行中。脱掉你的衣服。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c35.405": {
+      "target": "她走到你身后。等等，她是在绑你的手臂吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c37.405": {
+      "target": "\"这是为了防止你乱动，伤到沙虫母亲，或者你自己。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c39.405": {
+      "target": "为什么最后一点听起来像是临时加上去的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c49.405": {
+      "target": "你被带到外面，营地附近一个标记好的地点。显然这就是沙虫设下陷阱的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c51.405": {
+      "target": "索妮娅和其他研究人员站在附近，围着你和你所在的封闭区域。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c53.405": {
+      "target": "\"准备好了就走进那个区域。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c57.405": {
+      "target": "你低头看着那片不起眼的沙子。看来现在没有回头路了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c59.405": {
+      "target": "深吸一口气，你跨过了屏障。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c67.405": {
+      "target": "脚下的地面塌陷了！你向下坠落，深深陷入沙中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c69.405": {
+      "target": "你感到有什么东西夹住了你的脚踝，开始把你往下拖！在你上方，研究人员们睁大眼睛看着你越沉越深，直到你只能勉强把头露出沙面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c71.405": {
+      "target": "没过多久，你被拖入了黑暗之中……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c85.405": {
+      "target": "当你醒来时，你发现自己身处沙漠地表下一个昏暗的洞穴里。有什么沉重的东西压在你身上……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c90.405": {
+      "target": "你感到的重量在移动！当你的眼睛适应后，你第一次看清了袭击者……一条巨大的蠕虫，长着巨大的、嘎吱作响的大嘴！这就是……沙虫母亲！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c92.405": {
+      "target": "你挣扎着站起来，至少试图站起来。就在这时你发现，你的身体被某种网状物粘在了地板上！你站不起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c95.405": {
+      "target": "你惊恐地看着蠕虫在你身上滑行，用它又长又恶心的身体摩擦着你。知道它打算在你体内产卵，这并没有减轻你在这种紧张局势下的恐惧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c97.405": {
+      "target": "索妮娅和她的团队在哪里？如果出了什么差错，或者他们决定把你丢在这里怎么办？你躺在那里，满脑子都是可怕的想法，除了祈祷一切按计划进行，你什么也做不了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c104.405": {
+      "target": "然后，你看到了……手电筒的光在洞穴墙壁上反射！那一定是索妮娅的团队！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c110.405": {
+      "target": "或者说，只有索妮娅一个人。其他研究人员似乎没有跟着她进来。但能看到有人和你在一起，还是让人无比宽慰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c112.405": {
+      "target": "\"你还好吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c114.405": {
+      "target": "除了被一只巨大的沙虫从沙底深处拖出来以及目前的处境带来的震惊之外，你基本上没事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c118.405": {
+      "target": "\"抱歉，那经历一定很吓人，但这是让沙虫抓住你并进入其繁殖周期下一阶段的唯一方法。到目前为止，事情似乎按预期发展。接下来，沙虫会把受精卵产在你体内。准备好，应该快了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c123.405": {
+      "target": "仿佛应验一般，母沙虫开始用它那球状的尾巴尖端顶住你的身体！尾巴末端有一个开口，里面有什么东西正鼓出来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c130.405": {
+      "target": "沙虫的尾巴找到你双腿之间的位置，猛地插入，深入你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c133.405": {
+      "target": "小穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c137.405": {
+      "target": "屁眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c141.405": {
+      "target": "你很快感觉到有巨大的东西被推进你的体内。而且不止一个，而是多个巨大的物体！一次又一次地推进！把你填满，直到你的胃因体内大量的卵而膨胀。即使如此，更多的卵还在挤进来，不知怎么地找到了空间塞进你体内，尽管你显然已经远远超出了你的携卵能力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c148.405": {
+      "target": "在一片混乱中，你注意到索尼亚蜷缩在一块大岩石后面，看着这一切发生。她的表情……难以形容。你看到关切和兴奋的混合，一种暗示这个研究项目不仅仅是为了科学研究的表情……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c152.405": {
+      "target": "\"什、什么？你不能说我不许看！观察和记录数据是我的工作！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c154.405": {
+      "target": "如果她没有一只手伸向一个非常明显的地方，那会更有说服力。尽管它藏在岩石后面，但你毫不怀疑那只手此刻正在忙什么……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c158.405": {
+      "target": "……基本上，她正看着你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c161.405": {
+      "target": "阴部",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c165.405": {
+      "target": "肛门",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c169.405": {
+      "target": "被塞满卵而兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c171.405": {
+      "target": "\"什么？不！我……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c175.405": {
+      "target": "被逮个正着，她尴尬地把手移开。然后，她恼羞成怒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c177.405": {
+      "target": "\"所、所以呢？谁管我在这干嘛！你不如担心你自己！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c179.405": {
+      "target": "虽然你确实没有闲心去注意她在做什么，但你无法不在脑海中看到她。此刻，索尼亚正对着发生在你身上的淫秽行为自慰。你感到肚子鼓胀，被体内挤满的卵撑到了极限……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c185.405": {
+      "target": "你高潮了，被沙虫卵填得满满当当！被困在粘稠的网中，你尽可能弓起身体，感受着快感随着卵在你体内挤压而贯穿全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c194.405": {
+      "target": "谢天谢地，沙虫似乎已经释放了剩下的卵。你看到它把尾巴从你体内滑出。虽然说实话，你几乎感觉不到区别。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c196.405": {
+      "target": "索尼亚似乎也停止了自慰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c198.405": {
+      "target": "\"管好你自己的事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c202.405": {
+      "target": "那么……你现在会怎么样？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c204.405": {
+      "target": "\"嗯……沙虫会照顾你，确保你活着，这样你就能继续培育它珍贵的卵。几周后，卵就会孵化，小沙虫会从你的身体里出生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c208.405": {
+      "target": "等你生下它的宝宝后，只要你继续充当孵化器，沙虫就会让你活着。它会找个新配偶，好重新开始这个过程。你可能会这样被关很久……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c210.405": {
+      "target": "当她谈到这个令人担忧的时间线时，你看到索尼娅的眼睛亮了起来。她呼吸沉重，脸颊上泛起令人担忧的红晕。这真的是为了研究，还是只是为了她自己的乐趣？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c214.405": {
+      "target": "\"当、当然是为了研究！这个过程确实需要广泛研究。我很高兴你愿意献出身体来参与这项事业。别担心，即使沙虫母亲照顾不周，这里还有一整个研究团队支持你，这样你就能专心成为最好的孵化器了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c216.405": {
+      "target": "当索尼娅继续说着这些不祥的话时，你意识到自己答应的事情有多严重。你真的要这样过整整一个月吗？如果真这样，等一切结束后，你的身体会变成什么样子？这只是许多日子中的第一天……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c218.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c2.405": {
+      "target": "\"你和奴隶贩子的头领谈过了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c6.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c6.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c11.405": {
+      "target": "你把米哈伊尔告诉你的话告诉了索尼娅。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c13.405": {
+      "target": "\"什么？他拒绝了？搞什么鬼？找个自愿的受试者？要是那么容易，我还用得着求他！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c15.405": {
+      "target": "索尼娅生气地踢着沙子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c17.405": {
+      "target": "\"他是个奴隶贩子！他有什么资格跟我谈道德？至少我在这里做的事是为了研究目的！毫无疑问，他做的事比我想要的恶劣得多！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c21.405": {
+      "target": "该死。要是能直接买个奴隶就简单多了。以我们得到的资助金额，那根本不是问题。为什么事情就不能顺利一次呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c26.405": {
+      "target": "然后过了一会儿，她看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c28.405": {
+      "target": "\"……听着，抱歉刚才态度不好。我很感激你在帮忙。只是当别人不理解我想完成的事情时，难免会这样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c32.405": {
+      "target": "她到底为什么做这项研究？谁资助的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c34.405": {
+      "target": "\"那是机密信息。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c36.405": {
+      "target": "好吧。但如果她真的得到这么多钱和资源来做这个项目，她的客户就不能想办法解决这个挫折吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c38.405": {
+      "target": "\"我不能再要求更多了。一开始能得到这么多支持已经是奇迹了。我必须拿出成果。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c42.405": {
+      "target": "那让一个研究员当孵化器呢？如果真像她说的那么安全，应该没问题吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c44.405": {
+      "target": "“那件事我们已经详细讨论过了。不管出多少钱，他们都不会干的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c48.405": {
+      "target": "那么……她呢？她自己不能当孵化器吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c50.405": {
+      "target": "听到这话，索尼娅显得很吃惊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c56.405": {
+      "target": "“我……我绝对不行！我得保持活跃来组织和管理事务。还得和上级沟通，让他们了解项目进展！更别说如果出现问题，我得随时处理。而且，而且……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c58.405": {
+      "target": "她对此真是滔滔不绝。简直就像她手下没有团队似的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c60.405": {
+      "target": "“其他人不像我这么关心这个项目。他们会偷懒，不好好干活！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c64.405": {
+      "target": "如果她连团队都不信任，那要团队有什么用？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c66.405": {
+      "target": "“嗯，那是……我……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c68.405": {
+      "target": "她似乎动摇了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c70.102.0": {
+      "target": "试图说服她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c70.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c79.405": {
+      "target": "你进一步施压，试图让她站出来当孵化器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c81.405": {
+      "target": "“我……我想这说得通。否则这个项目真的陷入僵局了。也许我应该……当孵化器……然后相信我的团队能做好。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c87.405": {
+      "target": "“……好吧，我干！这确实是唯一合理的做法，不是吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c89.405": {
+      "target": "……是的，毫无疑问。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c95.405": {
+      "target": "这样一来，剩下的就只有启动项目了。索尼娅去告诉团队她的决定。她花时间做安排，准备并训练她的团队，告诉他们在她……‘不方便’之后该怎么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c97.405": {
+      "target": "终于，时机到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c106.405": {
+      "target": "索尼娅站在研究场地中央标记好的区域前，其他研究人员在附近观看。她脱掉了所有衣物，让微晒过的皮肤暴露在强烈的阳光下。当然，她不打算长时间暴露……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c108.405": {
+      "target": "“就是现在。我把事情托付给大家了。我……应该也会，嗯……定期保持‘清醒’，所以如果有事，你们可以来洞里问我……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c110.405": {
+      "target": "其他研究人员点了点头。他们都尊敬地看着。大概吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c114.405": {
+      "target": "剩下的就是让索尼娅触发陷阱了。她低头看着看似无害的沙面，咽了口唾沫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c116.405": {
+      "target": "\"好吧……我……我这就走！我真的要去了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c121.405": {
+      "target": "……然而，话虽如此，她的脚却一步也没迈出去。她站在原地，紧张地扭动着身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c123.405": {
+      "target": "\"哈……哈……好吧……好吧……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c125.405": {
+      "target": "她开始跨过胶带！她的脚尖碰到了另一边的沙子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c131.405": {
+      "target": "然后，她退缩了，把脚收了回来！她喘着粗气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c133.405": {
+      "target": "\"再……再等一下！我得做好准备！哈……哈……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c135.102.0": {
+      "target": "推她一把",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c135.102.1": {
+      "target": "等着",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c140.405": {
+      "target": "你悄悄走到她身后。一只手放在她的后腰上，用力推了她一把。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c142.405": {
+      "target": "\"呃！？等、等等，别推！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c144.405": {
+      "target": "她失去平衡，跌跌撞撞地跨到了另一边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c150.405": {
+      "target": "索妮娅闭着眼睛站在那里。几分钟后，她看起来准备好了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c152.405": {
+      "target": "\"好了，我要去了！去……去啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c154.405": {
+      "target": "她动了！她的脚抬了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c158.405": {
+      "target": "脚落在了一旁，没有踩到陷阱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c164.405": {
+      "target": "她是不是有暴露癖？她知道自己现在光着身子，在大家面前这样拖延时间，是在炫耀身体吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c166.405": {
+      "target": "仿佛才意识到这一点，索妮娅试图遮住自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c168.405": {
+      "target": "\"住……住手！别看！别盯着看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c172.405": {
+      "target": "那她最好快点进陷阱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c174.405": {
+      "target": "\"唔……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c178.405": {
+      "target": "似乎获得了所需的动力，她犹豫了一秒，然后跨过了警戒线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c188.405": {
+      "target": "你进一步施压，试图让她亲自担任孵化器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c190.405": {
+      "target": "但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c192.405": {
+      "target": "“……我实在无法信任别人来完成这个项目所需的工作。不，就算我想，也真的做不到。必须是别人。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c194.405": {
+      "target": "看来就这么定了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c3.405": {
+      "target": "“……唉，我也不想走到这一步，但我想非常时期就得用非常手段。如果找不到人自愿承担这个角色，那……我们就只能绑架一个人了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c5.405": {
+      "target": "事情突然变得非常危险。她不是还在说她的工作比奴隶贩子道德得多吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c9.405": {
+      "target": "“嘿——嘿！我又不是想绑架任何人！但照现在的情况来看，我们基本上别无选择！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c11.405": {
+      "target": "你觉得干脆不做这个项目是不是一个选项？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c13.405": {
+      "target": "“我的上级已经在这个项目上投入太多，我现在没法退出。如果拿不出成果，我甚至可能被抹杀掉，你知道吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c17.405": {
+      "target": "这似乎有点极端了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c19.405": {
+      "target": "“好吧，也许是有点。但我绝对再也不会遇到这样的机会了，这毫不夸张。如果我想保住这份工作，就必须尽一切努力让这个项目成功。随你怎么说，但我能走到今天这一步付出了很多努力。我绝不会因为害怕弄脏手就放弃这一切。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c21.405": {
+      "target": "关于这件事……你大概还有很多话可以说，但也许暂时还是先别说了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c25.405": {
+      "target": "那她有没有计划绑架谁以及怎么动手？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c27.405": {
+      "target": "“嗯，这个……我还得想想！在此期间，如果你能帮我们绑架一个人，我们会付给你丰厚的报酬！肯定会让事情简单很多。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c29.405": {
+      "target": "这份工作真是越来越可疑了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c5.405": {
+      "target": "她直接掉进沙子里，沙子没过了她的胸口！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c9.405": {
+      "target": "索尼娅没有叫出声，但她此刻不可能不感到极度恐惧，只能等着被拖下去。不过，她本来也想让别人经历这一切，所以这很公平，对吧？见鬼，现在在下面的很可能就是你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c12.405": {
+      "target": "然后突然之间，她的身体又往下沉了！有什么东西正把她往沙子里拉！一定是沙虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c14.405": {
+      "target": "她的头很快没入了沙子。其他研究员迅速行动起来，准备进入洞穴。据他们说，沙虫的巢穴就在里面，现在正把索尼娅拖进去，准备给她注入满满的虫卵。你尽量不挡着他们工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c18.405": {
+      "target": "事情最终平息了下来。从声音判断，一切似乎或多或少按计划进行。你想知道他们会不会让你进洞穴看看？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

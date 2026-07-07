@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map302.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:19.022Z",
+    "formattedAt": "2026-07-06T18:35:01.000Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

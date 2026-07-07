@@ -1,0 +1,459 @@
+{
+  "_meta": {
+    "sourceFile": "Map139.json",
+    "entryCount": 64,
+    "translatedCount": 64,
+    "updatedAt": "2026-07-06T18:34:18.470Z",
+    "formattedAt": "2026-07-06T18:35:00.121Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "楼上只是更多单位。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c0.108t": {
+      "target": "你的单位",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c2.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c0.108t": {
+      "target": "你的单位",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p1.c3.405": {
+      "target": "这是你的公寓单元。有一个小厨房和两人餐桌，还有一张沙发和电视可以看视频。后面两个房间是卫生间和你的卧室。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c2.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p1.c0.108t": {
+      "target": "小鹿的单位",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p2.c0.108t": {
+      "target": "小鹿的单位",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p2.c7.405": {
+      "target": "\"嘿，你刚才穿的衣服怎么了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p2.c9.405": {
+      "target": "...好吧，我想我也不太介意。快点进来吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p3.c2.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "这里有一个供奉隔壁女孩小鹿的神龛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "小鹿应该以什么形态出现？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c12.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c12.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c33.405": {
+      "target": "你感到变化在全世界共鸣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c35.405": {
+      "target": "小鹿现在有毛茸茸的皮毛。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c39.405": {
+      "target": "你感到变化在全世界共鸣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c41.405": {
+      "target": "小鹿现在是人类。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "这是小鹿的单位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "你最近已经找过她了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "这是福恩的房间。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.102.0": {
+      "target": "敲门",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c14.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c23.405": {
+      "target": "没人应答。据刑架前台说，福恩现在住在上新方舟。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "没人应答。也许她出去了？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c35.405": {
+      "target": "没人应答。也许她出去了？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c45.405": {
+      "target": "福恩打开了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c47.405": {
+      "target": "“嘿！……哇，你穿的是什么？需要我帮你脱掉吗？不用？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "“好吧，等你先处理完那件事，我们再一起玩，好吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "福恩打开了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.405": {
+      "target": "“哦！嗯，你是不是不小心把自己锁在外面了？我帮你叫房东。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c62.405": {
+      "target": "“嗯？不是这样？如果你想一起玩，不如先穿件像样的衣服，嗯？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "当你转身离开时，福恩抓住了你的手腕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "“你还真是个捣蛋鬼，对吧？作为惩罚，我强迫你忍受我的陪伴一会儿！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "“而且，我不在乎你穿没穿好衣服。不管裸不裸，你都得进来陪我玩，明白吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c16.405": {
+      "target": "她把你拉进来，关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.405": {
+      "target": "当你转身离开时，福恩抓住了你的手腕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "“你还真是个捣蛋鬼，对吧？作为惩罚，我强迫你忍受我的陪伴一会儿！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "她把你拉进来，关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c57.405": {
+      "target": "福恩关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c65.405": {
+      "target": "“嗯……？好吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c67.405": {
+      "target": "小鹿关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c74.405": {
+      "target": "\"嗯，好吧，随时欢迎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c76.405": {
+      "target": "小鹿关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "路线跳过",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c3.405": {
+      "target": "跳过小鹿的路线？将跳过直到能与小鹿同居的部分。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c7.405": {
+      "target": "你确定要跳过吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.102.0": {
+      "target": "跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c8.102.1": {
+      "target": "不跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c23.405": {
+      "target": "你感到世界各处传来变化……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "小鹿打开了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "\"你。为。什。么。不。进。来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "小鹿打开了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c17.405": {
+      "target": "\"你无聊吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c24.405": {
+      "target": "小鹿打开了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "\"哦嘿！你果然还是想聊天吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c32.405": {
+      "target": "小鹿打开了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c34.405": {
+      "target": "\"嘿，进来吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

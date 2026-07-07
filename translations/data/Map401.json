@@ -1,0 +1,410 @@
+{
+  "_meta": {
+    "sourceFile": "Map401.json",
+    "entryCount": 57,
+    "translatedCount": 57,
+    "updatedAt": "2026-07-06T18:34:19.380Z",
+    "formattedAt": "2026-07-06T18:35:01.666Z"
+  },
+  "entries": {
+    "e5.p0.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p1.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c3.405": {
+      "target": "这里有一个又大又软的植物球茎。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.102.0": {
+      "target": "揉搓它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c4.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c12.405": {
+      "target": "你抓住球茎，开始上下揉搓！它在你掌中微微颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "在那边，你看到巨型植物绷紧了！然后它又静止不动了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c20.405": {
+      "target": "你继续揉搓植物球茎！它的颤抖加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c26.405": {
+      "target": "你继续揉搓植物球茎！它的颤抖加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "你不停地抚摸着球茎，欣喜地看着它在掌中颤抖和悸动。你的手指在它柔软丝滑的表面上下挑逗，一遍又一遍地轻松滑过，无休止地刺激着它的每一处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "你跟在猎人后面。他面前又有一株那种巨型植物挡住了去路。他迅速揉搓了附近的一个球茎，然后从植物旁溜了过去！片刻之后，植物再次变得凶猛起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.405": {
+      "target": "他继续向西走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "看到你靠近，猎人向北走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "看到你靠近，猎人向西走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "宁芙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c11.405": {
+      "target": "看起来宁芙又在外出觅食了。你大概不该打扰他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "他跋涉进了树林。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "你看到了宁芙！他蹲在灌木丛中，手里拿着一把原始但制作精良的弓，箭已搭在弦上。他似乎正在跟踪猎物……一头巨大的野猪！他正准备射箭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.102.0": {
+      "target": "观看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c21.102.1": {
+      "target": "阻止他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c27.405": {
+      "target": "你看着他瞄准弓……然后放箭！箭以精湛的准头命中目标，瞬间击杀了那头野兽！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "宁芙走向尸体。他沉默地站在那里，或许是在向他的神默默祈祷。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c33.405": {
+      "target": "然后他开始捆扎野兽，准备把它拖回村庄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c35.405": {
+      "target": "不过猎物相当大。即使以宁芙强壮的体格，他抬起来似乎也有些吃力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c37.102.0": {
+      "target": "观看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c37.102.1": {
+      "target": "去帮忙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c40.405": {
+      "target": "你待在原地观望。宁芙最终还是设法搬运起了野兽。他把它拖向村庄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c47.405": {
+      "target": "你走向宁芙。他立刻对你戒备起来！你模仿抬起野兽的动作，并指向村庄，尽可能清楚地表达你的意图。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c51.405": {
+      "target": "意识到你不是来找麻烦，而是来帮忙的，他弯下腰抬起野兽。你也跟着照做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c53.405": {
+      "target": "你们俩一起把野兽抬到村庄，交给他们准备接下来的餐食。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c72.405": {
+      "target": "你不能让他伤害那只可怜的动物！你跳出来，兴奋地大喊，吓了宁芙一跳，野猪也跑掉了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c76.405": {
+      "target": "宁芙用责备的眼神瞪着你。你也许救了野猪，但这样一来，你让宁芙和他的村庄失去了晚餐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c78.102.0": {
+      "target": "提供鱼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c78.102.1": {
+      "target": "什么都不给",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c86.405": {
+      "target": "没有理由再逗留，宁芙离开去寻找更多猎物。他很快就消失在视野中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "也许你可以给他鱼来补偿他本应带回家的野猪。但那么大的野猪，需要相当多的鱼才能弥补损失。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "当前提供：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "-无",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "-`v2 小鱼",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "-`v3 鱼",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "-`v4 大鱼",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "-1 怪鱼",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "`v1/10 鱼点数``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c65.102.0": {
+      "target": "添加小鱼（+1）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c65.102.1": {
+      "target": "添加鱼（+2）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c65.102.2": {
+      "target": "添加大鱼（+4）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c65.102.3": {
+      "target": "添加怪鱼（-1）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c65.102.4": {
+      "target": "（重置供品）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c65.102.5": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c102.102.0": {
+      "target": "呈上供品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c102.102.1": {
+      "target": "稍等",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c142.405": {
+      "target": "你向宁芙呈上你的鱼供品！他盯着那条怪鱼，不确定是否该收下这种东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c147.405": {
+      "target": "片刻后，他叹了口气，接受了你的礼物，将它们带回村庄。就在这时，怪鱼从鱼群中滑落，掉在地上。你捡起了它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c153.405": {
+      "target": "你向宁芙呈上你的鱼供品！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c158.405": {
+      "target": "片刻后，他叹了口气，接受了你的礼物，将它们带回村庄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c171.405": {
+      "target": "这些鱼不足以弥补野猪的损失。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c173.405": {
+      "target": "没有理由再逗留，宁芙动身去猎取更多猎物。他很快就消失在视野中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

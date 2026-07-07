@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map054.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.237Z",
+    "formattedAt": "2026-07-06T18:34:59.660Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "这里有一个小舱门，部分被沙子遮住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c3.102.0": {
+      "target": "打开它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c3.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p1.c2.405": {
+      "target": "这里有一个小舱门，部分被沙子遮住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p1.c3.102.0": {
+      "target": "打开它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p1.c3.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p2.c3.405": {
+      "target": "好臭的味道！这个梯子通向城市的下水道。水面上覆盖着污物和污水植物，形成了一个由奇怪细菌组成的繁盛生态系统。总之，如果你珍惜自己的健康，就不应该在里面游泳。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.320": {
+      "target": "荒野",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

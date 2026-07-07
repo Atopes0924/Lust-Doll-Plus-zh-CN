@@ -1,0 +1,626 @@
+{
+  "_meta": {
+    "sourceFile": "System.json",
+    "entryCount": 88,
+    "translatedCount": 88,
+    "updatedAt": "2026-07-06T18:34:19.803Z",
+    "formattedAt": "2026-07-06T18:35:02.368Z"
+  },
+  "entries": {
+    "gameTitle": {
+      "target": "欲望玩偶 Plus",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "system"
+    },
+    "equipTypes.1": {
+      "target": "(束缚?)",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.2": {
+      "target": "头部",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.3": {
+      "target": "面部",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.4": {
+      "target": "右耳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.5": {
+      "target": "左耳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.6": {
+      "target": "颈部",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.7": {
+      "target": "乳头",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.8": {
+      "target": "上内衣",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.9": {
+      "target": "上衣",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.10": {
+      "target": "右手",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.11": {
+      "target": "左手",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.12": {
+      "target": "阴茎",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.13": {
+      "target": "睾丸",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.14": {
+      "target": "阴部",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.15": {
+      "target": "肛门",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.16": {
+      "target": "下内衣",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.17": {
+      "target": "下身",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.18": {
+      "target": "脚部内衣",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.19": {
+      "target": "脚",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.20": {
+      "target": "右手持",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "equipTypes.21": {
+      "target": "左手持",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemArray",
+      "field": "equipTypes"
+    },
+    "terms.commands.9": {
+      "target": "保存",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.10": {
+      "target": "退出",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.11": {
+      "target": "选项",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.12": {
+      "target": "姿势",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.13": {
+      "target": "束缚",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.14": {
+      "target": "钥匙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.15": {
+      "target": "装备",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.16": {
+      "target": "优化",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.17": {
+      "target": "清除",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.18": {
+      "target": "新游戏",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.19": {
+      "target": "读取",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.21": {
+      "target": "退出游戏",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.22": {
+      "target": "取消",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.24": {
+      "target": "购买",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.commands.25": {
+      "target": "出售",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "commands"
+    },
+    "terms.messages.actionFailure": {
+      "target": "对`name没有效果！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.actorDamage": {
+      "target": "`name受到了`dmg点伤害！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.actorDrain": {
+      "target": "%1 被吸取了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.actorGain": {
+      "target": "%1 获得了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.actorLoss": {
+      "target": "%1 失去了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.actorNoDamage": {
+      "target": "%1 没有受到伤害！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.actorNoHit": {
+      "target": "未命中！%1 没有受到伤害！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.actorRecovery": {
+      "target": "%1 恢复了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.alwaysDash": {
+      "target": "始终冲刺",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.bgmVolume": {
+      "target": "BGM 音量",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.bgsVolume": {
+      "target": "BGS 音量",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.buffAdd": {
+      "target": "%1 的 %2 提升了！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.buffRemove": {
+      "target": "%1 的 %2 恢复了正常！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.commandRemember": {
+      "target": "记住指令",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.counterAttack": {
+      "target": "%1 进行了反击！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.criticalToActor": {
+      "target": "一次痛苦的打击！！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.criticalToEnemy": {
+      "target": "一次精彩的命中！！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.debuffAdd": {
+      "target": "%1 的 %2 下降了！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.defeat": {
+      "target": "%1 被击败了。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.emerge": {
+      "target": "%1 出现了！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.enemyDamage": {
+      "target": "%1 受到了 %2 点伤害！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.enemyDrain": {
+      "target": "%1 被吸取了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.enemyGain": {
+      "target": "%1 获得了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.enemyLoss": {
+      "target": "%1 失去了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.enemyNoDamage": {
+      "target": "%1 没有受到伤害！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.enemyNoHit": {
+      "target": "未命中！%1 没有受到伤害！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.enemyRecovery": {
+      "target": "%1 恢复了 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.escapeFailure": {
+      "target": "然而，它无法逃脱！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.escapeStart": {
+      "target": "%1 开始逃跑！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.evasion": {
+      "target": "%1 闪避了攻击！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.expNext": {
+      "target": "到下一级 %1",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.expTotal": {
+      "target": "当前 %1",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.file": {
+      "target": "文件",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.levelUp": {
+      "target": "%1 现在是 %2 %3！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.loadMessage": {
+      "target": "加载哪个文件？",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.magicEvasion": {
+      "target": "%1 无效化了魔法！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.magicReflection": {
+      "target": "%1 反射了魔法！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.meVolume": {
+      "target": "ME 音量",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.obtainExp": {
+      "target": "%1 %2 获得！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.obtainGold": {
+      "target": "%1\\G 找到！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.obtainItem": {
+      "target": "%1 找到！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.obtainSkill": {
+      "target": "%1 学会！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.partyName": {
+      "target": "%1 的队伍",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.possession": {
+      "target": "持有",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.preemptive": {
+      "target": "%1 先发制人！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.saveMessage": {
+      "target": "保存到哪个文件？",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.seVolume": {
+      "target": "SE 音量",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.substitute": {
+      "target": "%1 保护了 %2！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.surprise": {
+      "target": "%1 被吓了一跳！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.useItem": {
+      "target": "%1使用了%2！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    },
+    "terms.messages.victory": {
+      "target": "%1获得了胜利！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "systemTerms",
+      "group": "messages"
+    }
+  }
+}

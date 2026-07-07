@@ -1,0 +1,1432 @@
+{
+  "_meta": {
+    "sourceFile": "Map555.json",
+    "entryCount": 203,
+    "translatedCount": 203,
+    "updatedAt": "2026-07-06T18:34:19.760Z",
+    "formattedAt": "2026-07-06T18:35:02.320Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "外星人领袖",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p0.c8.405": {
+      "target": "\\c[1][赞美你巨大的乳房，受祝福的母牛！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c12.405": {
+      "target": "\\c[1][你为什么来，母牛？]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c31.102.0": {
+      "target": "询问关于贝尔的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c31.102.1": {
+      "target": "请求长出巨乳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c31.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c6.405": {
+      "target": "\\c[1][要成为真正的乳房鉴赏家，你必须将所有形状的乳房接纳进你的灵魂。大乳头。小乳头。宽乳晕。窄乳晕。肥乳。平胸。下垂或挺拔。只要有爱。阿门。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.405": {
+      "target": "\\c[1][我们是否应该在挤奶前先了解这些母牛？每只似乎都展现出独特的个性。根据它们对过程的享受程度，甚至挤出的牛奶质量也会改变。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.405": {
+      "target": "\\c[1][领袖总是在我身后，监视我的工作。我不能偷懒。真是痛苦。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "你和贝尔到达了似乎是UFO的主控制室！你可以看到外星人领袖就在前方。和其他人一样，他们似乎没有注意到你，即使你就在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c9.405": {
+      "target": "...你仍然被锁在这个漂浮平台上，基本上无助；这绝对是发动攻击的最佳时机..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.405": {
+      "target": "\"别担心，我也在这里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.102.0": {
+      "target": "立即攻击",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c13.102.1": {
+      "target": "撤退",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c22.405": {
+      "target": "\"我们……我们为和平而来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c24.405": {
+      "target": "贝尔哭着跑过去抓住外星人领袖，将其挟持为人质！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "\\c[1][各位。母牛挟持了我。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "其他外星人迅速注意到！他们面对你和贝尔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "\"和……和平与爱！我们只想要和平与爱！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c36.405": {
+      "target": "贝尔结结巴巴地说着，希望他们能理解她的信息。很难想象他们会理解，毕竟她那样抓着他们亲爱的领袖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c41.405": {
+      "target": "\\c[1][我们该怎么办，领袖？母牛挟持了你。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c43.405": {
+      "target": "\\c[1][……是的，母牛挟持了我。但并非全盘皆输。同志们，我们不会动摇我们崇高的使命。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c48.405": {
+      "target": "\\c[1]……你必须射杀我。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c50.405": {
+      "target": "\\c[1][首领！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c52.405": {
+      "target": "被首领崇高牺牲所震撼的外星人们举起了他们的光束枪……！情况恐怕不太妙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c58.102.0": {
+      "target": "劝他们停下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c58.102.1": {
+      "target": "叫贝尔躲起来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c58.102.2": {
+      "target": "挣脱束缚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c58.102.3": {
+      "target": "什么都不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c73.405": {
+      "target": "你将力量注入手臂和双腿，随着一声怒吼，你猛地挣脱了束缚，跳落在地，准备迎战这些外星人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c81.405": {
+      "target": "……如果真能那样就好了。但当然，如果你能做到，你早就做到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "你大喊着让他们等等！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "\\c[1][被绑着的奶牛大喊着让我们等等。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "你赶紧告诉他们重新考虑攻击！至少该听听你的话！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "\\c[1][我们会听。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "看来他们愿意听！外星人仍然举着枪，但至少还没开火。最好抓住这个机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "\\c[1][我们不会听。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "他们不听你说任何话……！他们要开火了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "你朝贝尔大喊让她躲起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "“好、好的！躲起来！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "贝尔抱着外星首领，躲到了最近的掩体后面：你的平台！这直接导致所有外星人都把枪口对准了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "\\c[1][向那头奶牛开火。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "你被面前的外星人射击！无数激光束击中你的胸部，全身传来阵阵电击般的冲击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "\"哦不！对不起，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c28.405": {
+      "target": "立刻，你的胸部开始隆起！你的乳头变得肿胀……它们在充盈，向外突出……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c35.405": {
+      "target": "……这离谱的尺寸是什么？你的乳房变得巨大……！如果不是平台托着你，你肯定会因为重量而翻倒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c37.405": {
+      "target": "话说回来，它们一点也不觉得重！这个平台的反重力技术太神奇了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c44.405": {
+      "target": "外星人停止射击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c46.405": {
+      "target": "\\c[1][……这壮观的乳房！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "\\c[1][……乳房……！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c50.405": {
+      "target": "\\c[1][……壮观……！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c52.405": {
+      "target": "它们似乎被你的壮观乳房迷住了。也许现在是尝试谈判的好时机……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "外星人向贝尔开火！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "\"呀！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "贝尔的工装裤慢慢撕裂。它们从她身上脱落，掉在地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c26.405": {
+      "target": "外星人再次向贝尔开火！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c28.405": {
+      "target": "\"呀！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c39.405": {
+      "target": "你看着贝尔的胸部开始膨胀！她的乳头挺立，兴奋地抽动！她大声叫喊，随着乳房狂热地向外突出，发出哞哞的叫声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c51.405": {
+      "target": "大……贝尔的胸部好大！她几乎站不稳，不得不把新变得巨大的乳房搁在外星首领的头上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c57.405": {
+      "target": "外星人停止射击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c59.405": {
+      "target": "\\c[1][……这壮观的乳房！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c61.405": {
+      "target": "\\c[1][……乳房……！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c63.405": {
+      "target": "\\c[1][……光荣……！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c65.405": {
+      "target": "看来贝尔的胸部让他们冷静下来了。也许现在是谈判的好时机？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "你向外星人打招呼。据你所知，他们在找一个胸部特别大的牛仔女？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "\\c[1][不是大。是最大！乳房的弥赛亚！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "\\c[1][弥赛亚！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "\\c[1][弥赛亚！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "好吧，但他们为什么找她？如果那是目标，为什么还需要其他牛仔女？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "\\c[1][弥赛亚是牛奶的带来者，神圣的液体。她将为我们带来神圣的花蜜！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c20.405": {
+      "target": "\\c[1][花蜜！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "\\c[1][花蜜！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "这里有回声吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c29.405": {
+      "target": "\\c[1][被绑的奶牛不是弥赛亚，但它们也产奶。奶虽少，但很好。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "那如果他们找到这个弥赛亚，就不再需要囚禁其他牛仔女了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "\\c[1][我们……不需要。也许吧。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c36.405": {
+      "target": "……那么他们的弥赛亚信号现在指向哪里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c38.405": {
+      "target": "\\c[1][我们查一下。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c40.405": {
+      "target": "外星人首领向一个追随者做了个手势，那人匆匆走向控制台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "\\c[1][首领！信号来自飞船内部！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "\\c[1][哪里？]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c51.405": {
+      "target": "\\c[1][你所在的地方！束缚你的那头奶牛！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c56.405": {
+      "target": "所有人都震惊地看着贝尔！而且……不知为何，贝尔也震惊地看着你？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c58.405": {
+      "target": "\"你、你能和外星人交流？你在和他们交流，对吧？你太厉害了，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c60.405": {
+      "target": "哦对了，你可能忘了提那部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c66.405": {
+      "target": "\\c[1][弥赛亚？]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c68.405": {
+      "target": "\\c[1][弥赛亚..！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c70.405": {
+      "target": "\\c[1][奶子！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c72.405": {
+      "target": "外星人们激动得东倒西歪！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c80.405": {
+      "target": "他们开始向贝尔射击！不停地射击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c82.405": {
+      "target": "\"哇！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c87.405": {
+      "target": "贝尔的工作服被撕裂了，但这并没有阻止他们继续射击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c104.405": {
+      "target": "片刻之间，贝尔的胸部向外推挤，膨胀到了极限！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c106.405": {
+      "target": "\"呀！好强力！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c113.405": {
+      "target": "\\c[1][带来营养！快！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c115.405": {
+      "target": "首领命令他的追随者！他们迅速服从！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c123.405": {
+      "target": "他们很快就带着乳白色的小球回来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c125.405": {
+      "target": "\\c[1][滋养！滋养！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c131.405": {
+      "target": "他们聚集在贝尔面前，把小球推向她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c133.405": {
+      "target": "\"好吧，好吧！我想这样也行！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c141.405": {
+      "target": "贝尔吸收了一个小球。她的乳汁流了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c143.405": {
+      "target": "\\c[1][更多！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c147.405": {
+      "target": "它们把更多的小球推到她身上，直接压进她的奶子里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c149.405": {
+      "target": "“哇！太多了！我的乳头要爆了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c151.405": {
+      "target": "小球一个接一个地流进她体内！这绝对太多了，对吧！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c161.405": {
+      "target": "到最后，贝尔的乳头和乳房都油光发亮，里面充满了溢出的乳汁..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c163.405": {
+      "target": "“啊……好满……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c165.405": {
+      "target": "外星人围着她爬来爬去，看起来五彩斑斓。它们伸手去够她肿胀的乳头，想要挤它们！贝尔被挤得退缩了一下，一点点乳汁渗了出来，但只有一点点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c171.405": {
+      "target": "首领从贝尔的乳房下方转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c173.405": {
+      "target": "\\c[1][释放这头被绑的母牛。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c175.405": {
+      "target": "在首领的命令下，外星人走到你的平台前，摆弄着它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c181.405": {
+      "target": "你的镣铐打开了，你摔到了地板上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c184.405": {
+      "target": "你自己巨大的乳房让你失去平衡！这得花点时间才能适应……不如说，拥有这么大的奶子真的是能适应的事情吗！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c188.405": {
+      "target": "外星人围着你俩爬来爬去。贝尔跪在你面前。她看起来快要撑不住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c195.405": {
+      "target": "“哈啊……哈啊……`miss `name..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c197.405": {
+      "target": "\\c[1][触摸母牛。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c199.405": {
+      "target": "\\c[1][触摸母牛。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c201.405": {
+      "target": "\\c[1][现在就做。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c209.102.0": {
+      "target": "触摸她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c209.102.1": {
+      "target": "（跳过场景）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c216.405": {
+      "target": "你以一种非常柏拉图式的方式，帮贝尔缓解了她乳房里的奶压。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c226.405": {
+      "target": "\\c[1][乳汁流出来了！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c228.405": {
+      "target": "\\c[1][流得真多！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c230.405": {
+      "target": "\\c[1][赞美救世主！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c232.405": {
+      "target": "外星人在你周围庆祝，变得五彩缤纷！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c238.405": {
+      "target": "你问贝尔她是否还好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c240.405": {
+      "target": "\"我……还好……！哇……这么多奶……我想这么久以来一定都憋在我体内了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c242.405": {
+      "target": "是这样的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c248.405": {
+      "target": "外星人首领对你说话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c250.405": {
+      "target": "\\c[1][你的任务完成了，松散的母牛。回到平台上，再次成为被束缚的母牛。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c254.405": {
+      "target": "……才不要。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c256.405": {
+      "target": "与其那样，既然你终于摆脱了那个平台，是时候用武力让一些外星人屈服了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c263.405": {
+      "target": "过了一会儿……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c265.405": {
+      "target": "\\c[1][我们投降……]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c269.405": {
+      "target": "那就这样了~。从现在起，如果他们想要贝尔的奶，或者其他任何奶牛女的奶，他们最好排队！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c271.405": {
+      "target": "\\c[1][明白了。我们会通过正当渠道。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c273.405": {
+      "target": "首领与贝尔建立了精神连接，让她以后也能与他们交流。外星人被制服了，是时候回家了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c280.405": {
+      "target": "\"`miss `name，我这样走不了路……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c286.405": {
+      "target": "哦对了。他们能逆转贝尔胸部区域的巨大化吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c288.405": {
+      "target": "\\c[1][我们不想。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c291.405": {
+      "target": "你威胁地瞪了一眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c293.405": {
+      "target": "\\c[1][……但我们会照做。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c309.405": {
+      "target": "她们把贝尔缩小后，她看向了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c311.405": {
+      "target": "\"那你呢，`miss `name？带着那些东西一定很辛苦吧。你也要把它们去掉吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c313.405": {
+      "target": "看起来你确实没法像平时那样活动了。而且，它们基本上就是两个大靶子。不过另一方面，它们确实很好看……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c315.102.0": {
+      "target": "缩小胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c315.102.1": {
+      "target": "不缩小",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c323.405": {
+      "target": "还是去掉吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c325.405": {
+      "target": "你也接受了缩小手术。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c332.405": {
+      "target": "你要留着它们~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c334.405": {
+      "target": "\"真的吗？哇，你真厉害！一如既往！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c344.405": {
+      "target": "之后，外星人放了你和其他奶牛女孩，把你们送回了农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你把手伸向贝尔颤抖的乳头。它们已经变得这么大，现在几乎能完全握在你的掌心里了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你温柔地挤压。乳汁立刻喷涌而出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "\"嗯……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "疼吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "\"不——不疼……感觉很舒服……很解压……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.405": {
+      "target": "你用手掌揉搓她的乳头，让她的乳汁浸湿你的双手。你感觉它们在你触碰下变得越来越大！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c23.405": {
+      "target": "当贝尔因你挤弄她巨大的乳头而呻吟紧绷时，你不由自主地被她的景象迷住了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "你的阴茎因眼前展开的不可思议景象而勃起。她从那对巨乳中喷出这么多乳汁的样子……当你缓解她乳房内的压力时，她因满足而颤抖的样子……你无法控制自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c31.405": {
+      "target": "你把你肿胀的阴茎压在她巨大的奶子之间，一边挤奶一边让自己兴奋不已！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c34.405": {
+      "target": "你自己的巨乳碍事，很难做到，但你还是设法做到了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "\"`M-Miss `name..!?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c44.405": {
+      "target": "贝尔感到慌乱，感觉到你进入了她的乳房！但她没有抗拒，继续享受着你顶着她释放的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.405": {
+      "target": "她双峰般的巨乳覆盖了你小兄弟的每一寸……它被贝尔的乳肉包裹着！它们如此温暖沉重……每一次摩擦和挤压她的乳头，你都能感受到它们的重量，让你迅速达到高潮！与此同时，贝尔的叹息声加剧，表明她的急切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "\"`Miss `name..! 它……它要出来了..!\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c59.405": {
+      "target": "当你在她巨大的双乳之间射精时，一股名副其实的白色热奶瀑布从她身上喷涌而出！你的种子被白色的奶流冲走！贝尔的奶水淹没了地板，流向房间的每个角落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c63.405": {
+      "target": "你的小穴因眼前这难以置信的景象而湿润。她巨大的乳房喷出如此多的奶水……当你缓解她乳房内的压力时，她因满足而颤抖……你无法自控！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c68.405": {
+      "target": "你把脸埋在她巨大的双乳之间，舔舐、用舌头玩弄，同时用手指拨弄她的乳头，给她挤奶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c71.405": {
+      "target": "你自己巨大的乳房压得你很难做到，但你还是设法做到了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c79.405": {
+      "target": "\"`M-Miss `name..!?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c81.405": {
+      "target": "贝尔感到慌乱，感觉到你进入了她的乳房！但她没有抗拒，继续享受着你用脸蹭她带来的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c86.405": {
+      "target": "她双峰般的巨乳覆盖了你脸的每一寸……你被贝尔的乳肉包裹着！它们如此温暖沉重……每一次摩擦和挤压她的乳头，你都能感受到它们的重量，让你迅速达到高潮！与此同时，贝尔的叹息声加剧，表明她的急切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c88.405": {
+      "target": "\"`Miss `name..! 它……它要出来了..!\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c96.405": {
+      "target": "当你在她巨大的双乳之间射精时，一股名副其实的白色热奶瀑布从她身上喷涌而出！你的体液被白色的奶流冲走！贝尔的奶水淹没了地板，流向房间的每个角落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c102.405": {
+      "target": "你把手伸向贝尔颤抖的乳头。它们因内部流淌的奶水而变得又大又肿..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c104.405": {
+      "target": "你温柔地挤压。奶水立刻喷涌而出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c106.405": {
+      "target": "\"嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c111.405": {
+      "target": "疼吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c113.405": {
+      "target": "\"不……不疼……感觉很舒服……很缓解……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c115.405": {
+      "target": "你用手掌揉搓她的乳头，让她的奶水浸湿你的双手。感觉它们在你触碰时变得更大！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c120.405": {
+      "target": "当贝尔因你挤她的乳头而呻吟和紧绷时，你不禁被她的景象迷住了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c123.405": {
+      "target": "你的肉棒在你面前展开的不可思议景象中勃起。她从那对惊人的乳房中喷出如此多的乳汁……当你缓解她乳房内的压力时，她满足地颤抖和震动……你无法控制自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c128.405": {
+      "target": "你把你肿胀的肉棒压在她的双乳之间，一边挤奶一边让自己兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c130.405": {
+      "target": "\"`M-Miss `name..!?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c132.405": {
+      "target": "贝尔感到你在她乳房里，变得慌乱！但她没有抵抗，继续享受着你对着她抽插带来的缓解！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c137.405": {
+      "target": "她的双峰覆盖了你的小士兵……它被贝尔的乳房肉淹没！它们感觉如此温暖和沉重……每次揉捏和挤压她的乳头，你都能感受到它们的重量，让你迅速达到高潮！当你这样做时，贝尔的叹息加剧，表明她的急切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c139.405": {
+      "target": "\"`Miss `name..! It's... It's coming out..!\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c147.405": {
+      "target": "当你射在她的双乳之间时，一股名副其实的白色热奶瀑布从她身上流出！你的种子被白色的溪流冲走！贝尔的奶水淹没了地板，流向房间的每个角落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c151.405": {
+      "target": "你的小穴在你面前展开的不可思议景象中湿润。她从那对惊人的乳房中喷出如此多的乳汁……当你缓解她乳房内的压力时，她满足地颤抖和震动……你无法控制自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c156.405": {
+      "target": "你把脸埋在她的双乳之间，舔舐、用舌头玩弄，并手指她的乳头，同时给她挤奶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c158.405": {
+      "target": "\"`M-Miss `name..!?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c160.405": {
+      "target": "贝尔感到你在她乳房里，变得慌乱！但她没有抵抗，继续享受着你用脸蹭她带来的缓解！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c165.405": {
+      "target": "她的双峰覆盖了你脸上的每一寸……你被贝尔的乳房肉淹没！它们感觉如此温暖和沉重……每次揉捏和挤压她的乳头，你都能感受到它们的重量，让你迅速达到高潮！当你这样做时，贝尔的叹息加剧，表明她的急切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c167.405": {
+      "target": "\"`Miss `name..! It's... It's coming out..!\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c175.405": {
+      "target": "当你射在她的双乳之间时，一股名副其实的白色热奶瀑布从她身上流出！你的体液被白色的溪流冲走！贝尔的奶水淹没了地板，流向房间的每个角落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c1.405": {
+      "target": "\\c[1][这就办。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "外星人拿出射线枪，反复射击你的胸部！你感觉到他们奇怪的能量束在你体内运作！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "你的乳房膨胀到最大程度！它们好大！你立刻感到它们把你向前拉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "\\c[1][太棒了。和乳房救世主一样辉煌的胸部！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "\\c[1][赞美！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c25.405": {
+      "target": "\\c[1][赞美！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "\\c[1][赞美！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

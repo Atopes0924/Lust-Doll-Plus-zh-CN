@@ -1,0 +1,193 @@
+{
+  "_meta": {
+    "sourceFile": "Map111.json",
+    "entryCount": 26,
+    "translatedCount": 26,
+    "updatedAt": "2026-07-06T18:34:18.370Z",
+    "formattedAt": "2026-07-06T18:34:59.951Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"一开始可能会觉得有点幽闭恐惧，但一旦习惯了，睡在这种胶囊里其实还挺放松的。而且，比酒店房间便宜多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.320": {
+      "target": "新方舟市",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c2.405": {
+      "target": "房间密封严实，外面的声音一点都传不进来。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "公牛",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c3.405": {
+      "target": "\"唉，看来今晚是我住在城里的最后一晚了。谁知道这里的东西都这么贵？也许从今以后我该过游牧生活了……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.102.0": {
+      "target": "邀请他去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c5.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c8.405": {
+      "target": "\"嗯？荒野里的牛奶农场？好啊，为什么不呢？反正我也没别的地方可去了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.405": {
+      "target": "公牛离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "房间密封严实，外面的声音一点都传不进来。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "房间密封严实，外面的声音一点都传不进来。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "房间密封严实，外面的声音一点都传不进来。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "房间密封严实，外面的声音一点都传不进来。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"一开始可能会觉得有点幽闭恐惧，但一旦习惯了，睡在这种胶囊里其实还挺放松的。而且，比酒店房间便宜多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "\"一开始可能会觉得有点幽闭恐惧，但一旦习惯了，睡在这种胶囊里其实还挺放松的。而且，比酒店房间便宜多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "\"一开始可能会觉得有点幽闭恐惧，但一旦习惯了，睡在这种胶囊里其实还挺放松的。而且，比酒店房间便宜多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "\"一开始可能会觉得有点幽闭恐惧，但一旦习惯了，睡在这种胶囊里其实还挺放松的。而且，比酒店房间便宜多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "\"一开始可能会觉得有点幽闭恐惧，但一旦习惯了，睡在这种胶囊里其实还挺放松的。而且，比酒店房间便宜多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "\"谢谢。祝您入住愉快。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "\"欢迎来到‘安睡胶囊旅馆’。您要预订一个胶囊吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.102.0": {
+      "target": "预订一个胶囊",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c9.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c13.405": {
+      "target": "\"谢谢。祝您入住愉快。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c3.405": {
+      "target": "你爬进胶囊，躺在里面的床上。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.102.0": {
+      "target": "睡觉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c4.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map521.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:19.683Z",
+    "formattedAt": "2026-07-06T18:35:02.184Z"
+  },
+  "entries": {
+    "e9.p0.c2.405": {
+      "target": "一道厚重华丽的屏障挡住了向内的路。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "当你靠近时，火把被点燃了！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

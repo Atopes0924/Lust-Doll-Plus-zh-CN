@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map059.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:18.247Z",
+    "formattedAt": "2026-07-06T18:34:59.683Z"
+  },
+  "entries": {
+    "e1.p0.c0.108t": {
+      "target": "公寓",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.320": {
+      "target": "新方舟市",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e6.p0.c2.405": {
+      "target": "\"我胖了！……胖了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"请不要闹事。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "前往贫民窟",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map281.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.979Z",
+    "formattedAt": "2026-07-06T18:35:00.912Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "医院",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c2.405": {
+      "target": "\"继续走，市民。这里没什么好看的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "...好吧，我其实不是什么重要人物。我只是想试试听起来像那么回事。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

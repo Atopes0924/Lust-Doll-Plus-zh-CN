@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map144.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.488Z",
+    "formattedAt": "2026-07-06T18:35:00.150Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "警察局后面是牢房。每个牢房都配有一张长凳，可以睡觉或坐着，还有一个马桶。它们看起来不太舒服，但也许比睡在街上好？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "“我才不会在这里涂脚趾甲！就那一次！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "“我在这里站了很久了。连续灌下七杯咖啡就会这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "我还用了中间的小便池，所以其他人想用的话只能站我旁边。我为什么要那样做？嘿嘿嘿~...”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "“嘿，你想不想在监狱里过夜？这买卖不亏。有床睡，有屋顶遮头，还有一顿热乎饭。我其实正在考虑犯个罪，好让自己被抓进去。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "“啊！到巡逻时间了吗？请稍等，我马上出来！别丢下我！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

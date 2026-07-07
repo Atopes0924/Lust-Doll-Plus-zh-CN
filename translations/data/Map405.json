@@ -1,0 +1,130 @@
+{
+  "_meta": {
+    "sourceFile": "Map405.json",
+    "entryCount": 17,
+    "translatedCount": 17,
+    "updatedAt": "2026-07-06T18:34:19.388Z",
+    "formattedAt": "2026-07-06T18:35:01.685Z"
+  },
+  "entries": {
+    "e5.p0.c9.405": {
+      "target": "这里的花粉气味特别浓烈。\\c[10]你对前方有种不祥的预感……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.102.0": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c10.102.1": {
+      "target": "撤退",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c21.405": {
+      "target": "看到你靠近，猎人迅速揉搓了另一个植物球茎，然后向东走去，经过另一株巨型植物。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "这里有一个又大又软的植物球茎。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.102.0": {
+      "target": "揉搓它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c4.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.405": {
+      "target": "你抓住球茎，开始上下揉搓！它似乎在你掌中颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "在那边，你看到那株巨型植物绷紧了！然后它静止不动了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c21.405": {
+      "target": "你继续揉搓植物球茎！它的颤抖加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c27.405": {
+      "target": "你继续揉搓植物球茎！它的颤抖加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c33.405": {
+      "target": "你不停地抚摸球茎，享受着它在掌中颤动和颤抖的感觉。你的手指在它柔软丝滑的表面上下挑逗，轻松地一遍又一遍滑过，无休止地刺激着它的每一处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p1.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p1.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c0.108t": {
+      "target": "猎人",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

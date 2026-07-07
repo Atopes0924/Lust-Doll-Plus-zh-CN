@@ -1,0 +1,342 @@
+{
+  "_meta": {
+    "sourceFile": "Map370.json",
+    "entryCount": 47,
+    "translatedCount": 47,
+    "updatedAt": "2026-07-06T18:34:19.245Z",
+    "formattedAt": "2026-07-06T18:35:01.392Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "骚扰他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c4.405": {
+      "target": "你凑近并挑逗被感染的男性身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "……他似乎不受影响！难道是他身上的那些寄生虫在作祟？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.405": {
+      "target": "琳达责骂你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.405": {
+      "target": "“嘿！你以为你在干什么？就算他们被感染了，那也是我的同事，你在这玩弄他们！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c20.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.405": {
+      "target": "你将魔力注入双眼，试图催眠`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "`eThey似乎没有眼睛可以让你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "`enemy看起来被吓到了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.320": {
+      "target": "感染科学家",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c5.405": {
+      "target": "你发现一名科学家转过拐角。你正要叫他，却注意到他头上粘着一块怪异的肉，以及一条巨大恶心的肉质附肢，像手一样诡异灵活地摆动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "察觉到你的存在，他开始蹒跚向前！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了`enemy的抓握！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你无法挣脱`enemy的抓握！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "`Enemy看起来有些恍惚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "`Enemy用他那巨大的肉手把你按在墙上！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "`Enemy蹒跚向前……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c36.405": {
+      "target": "`Enemy用他那巨大的寄生虫手抓向你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "你迅速闪避开来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "`Enemy用他那巨大的寄生虫手抓住了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.122": {
+      "target": "你被`enemy的肉手抓住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You are gripped by `enemy's meat hand!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而犹豫不决。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公、公平竞争！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子猛击你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c1.405": {
+      "target": "被感染的科学家蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "科学家逼近了你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.102.0": {
+      "target": "从背后被侵犯",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c14.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c21.405": {
+      "target": "`enemy蹒跚地走向别处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "你无力反抗，那只肉手把你按在附近的桌面上！你感觉到它",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.405": {
+      "target": "撕扯你的衣服，并且",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "把你按住，让你无法逃脱！然后，你感觉到被感染的科学家从你身后靠近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.405": {
+      "target": "某种又热又湿又硬的东西戳着你裸露的臀部！你大叫着挣扎，但肉手把你牢牢按住，粉碎了你所有逃脱的希望！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.405": {
+      "target": "你咬着嘴唇，做好准备，感觉有东西蠕动着钻进了你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c25.405": {
+      "target": "小穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c29.405": {
+      "target": "屁眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c33.405": {
+      "target": "你以为是他的鸡巴，但感觉有点奇怪，好像上面有很多凸起和棱纹，在他抽动时摩擦着你的内壁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c36.405": {
+      "target": "然后令你惊讶的是，那些球状物自己动了起来！它们咕叽咕叽地摩擦着你的内壁，在你的洞里上下移动，尽管你感到惊慌和厌恶，却带来了极度的快感。科学家自己也活塞般抽插着，他的活力撞得你的臀部来回晃动，满足着他被寄生虫驱使的需求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c40.405": {
+      "target": "……这太难以承受了！你大叫一声，达到了高潮，在束缚中颤抖着，感觉到他用滚烫的白精灌满了你。他又抽送了几下，把最后的种子也射进了你的体内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "……至少，你以为会是这样。但不知为何，即使射了这么多股进去，他居然还在继续！你咬紧牙关，感觉体内被大量的精液填满。这……绝对不正常！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c47.405": {
+      "target": "你的腹部鼓胀起来，随着不断涌入的精液感到饱胀。他还没结束吗？科学家什么时候有过这么猛烈的射精？就好像他的精液正在扩散到你身体的每个角落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c52.405": {
+      "target": "终于，在似乎往你体内倒了一整桶精液之后，那只手松开了你。或者说，被感染的科学家瘫倒在地，躺在那儿抽搐着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c57.405": {
+      "target": "你感觉有点不一样……刚才他射在你体内的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c65.405": {
+      "target": "之后，他放开了你，蹒跚地走向别处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c69.405": {
+      "target": "你感觉有点不一样……刚才他进来的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`Enemy紧紧挤压你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

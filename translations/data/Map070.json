@@ -1,0 +1,228 @@
+{
+  "_meta": {
+    "sourceFile": "Map070.json",
+    "entryCount": 31,
+    "translatedCount": 31,
+    "updatedAt": "2026-07-06T18:34:18.268Z",
+    "formattedAt": "2026-07-06T18:34:59.727Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "前往商场",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.108t": {
+      "target": "前往下水道",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c4.405": {
+      "target": "好臭的味道！这梯子通向城市下水道。水面上覆盖着污物和污水植物，形成了一个由奇异细菌组成的繁荣生态系统。总之，如果你珍惜健康，就不该在里面游泳。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.320": {
+      "target": "新方舟贫民窟",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c2.405": {
+      "target": "沟里有个男人以别扭的姿势躺着。他要么睡着了，要么昏过去了，要么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "\"把酒都给我……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "醉了。他喝醉了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "牛仔女",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c8.405": {
+      "target": "\"呃啊……我真是个白痴。这毫无疑问。我死活找不到一份正常的工作。反而又被那些营销套路给骗了，现在手里全是这些没人会买的破玩意儿小工具！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "……杀了我吧……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.102.0": {
+      "target": "和她说话",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c11.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c15.405": {
+      "target": "\"要不要来点小工具？它们呃……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "……你知道吗，我甚至没法假装这些垃圾有任何实用价值。我就是个自以为聪明的蠢牛仔女，以为买一堆没人要的破烂再高价卖出去就能领先别人。像我这样的人活该倒霉。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.102.0": {
+      "target": "买1个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c48.102.1": {
+      "target": "买5个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c48.102.2": {
+      "target": "买10个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c48.102.3": {
+      "target": "买20个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c48.102.4": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c51.405": {
+      "target": "\"我……我很抱歉。谢谢你总是买我的垃圾……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c58.405": {
+      "target": "\"我……我很抱歉。谢谢你总是买我的垃圾……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c65.405": {
+      "target": "\"我……我很抱歉。谢谢你总是买我的垃圾……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c72.405": {
+      "target": "\"我……我很抱歉。谢谢你总是买我的垃圾……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c85.405": {
+      "target": "\"现在想想，你是唯一一个真正从我这儿买过东西的人。但照这样下去，我肯定又会被骗。我敢肯定。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c87.405": {
+      "target": "你告诉她关于牛奶农场的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c89.405": {
+      "target": "\"呃？他们真的会收留像我这样没用的奶牛吗？……好吧，也许我可以在那里重新开始生活。谢谢你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c91.405": {
+      "target": "牛仔女离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.320": {
+      "target": "新方舟贫民窟",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e9.p0.c7.405": {
+      "target": "你一进入贫民窟，就被几个男人围住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "\"跟我们走。老大在等你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "前往城市",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

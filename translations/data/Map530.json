@@ -1,0 +1,781 @@
+{
+  "_meta": {
+    "sourceFile": "Map530.json",
+    "entryCount": 110,
+    "translatedCount": 110,
+    "updatedAt": "2026-07-06T18:34:19.703Z",
+    "formattedAt": "2026-07-06T18:35:02.223Z"
+  },
+  "entries": {
+    "e2.p0.c25.405": {
+      "target": "拿走宝藏？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c26.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c26.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c25.405": {
+      "target": "拿走宝藏？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c26.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c25.405": {
+      "target": "拿走宝藏？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c26.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c26.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c25.405": {
+      "target": "拿走宝藏？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c26.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c25.405": {
+      "target": "拿走宝藏？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c26.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c26.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c8.405": {
+      "target": "这个房间里堆满了黄金首饰和珍贵宝石！这就是传说中的法老宝藏吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "\"哇！看看这奇妙的景象，`name！这一定就是传说中的金字塔财富！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "这个房间里堆满了黄金首饰和珍贵宝石！这就是传说中的法老宝藏吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p1.c2.405": {
+      "target": "火把被点燃了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "当你离开房间时，一个声音从房间某处回荡而出。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "\\c[30]偷窃法老的宝藏是犯罪……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "你猛地转身，寻找那神秘声音的来源，但没看到任何人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c17.405": {
+      "target": "\\c[30]你的恶行必将受到惩罚……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "一阵寒意传遍全身。也许你不该拿走这些宝藏。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "\"哦不……！我们是不是太草率了？我们该怎么办，`name？这个诅咒会给我们带来怎样可怕的命运？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c27.405": {
+      "target": "你很快就会知道了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "一个声音在房间里回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "\\c[30]小偷回来了……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.102.0": {
+      "target": "请求原谅",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c12.102.1": {
+      "target": "一言不发",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c16.405": {
+      "target": "\\c[30]归还被偷走之物……\\c[0]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c44.102.0": {
+      "target": "归还宝物",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c44.102.1": {
+      "target": "给予等值之物",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c44.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c57.405": {
+      "target": "你的法老宝物飞过空中，回到了它们原本的位置！你感到肩上的负担减轻了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c59.405": {
+      "target": "\\c[30]够了。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "你感到胸口有热流在充盈！它正在膨胀，变得丰满而沉重，每分每秒都在增加……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "你的乳房猛地鼓胀起来，厚实而淫荡！连乳头都变得如此巨大！根本藏不住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c20.405": {
+      "target": "一股无形的力量将你向前推，使你面朝下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c23.405": {
+      "target": "你的乳房自由地垂着，因流淌的乳汁而沉重……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c27.405": {
+      "target": "你感到胸口有液体在汇聚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c31.405": {
+      "target": "一个巨大的圆形盆子直接出现在你身下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "\\c[30]直到它满……你才能被释放。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "你震惊地睁大了眼睛。那得有多少奶啊！你体内根本不可能有那么多奶来填满它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c37.405": {
+      "target": "\\c[30]有的……你会填满它的。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c43.405": {
+      "target": "你倒吸一口气，感受到灵体般的手指在你的`breasts下抚摸。它们绕着你的乳头打转，挑逗着你乳晕的边缘，让你对接下来的一切充满期待。你的`breasts感到沉重。如此沉重……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c45.405": {
+      "target": "你感到左`tit被挤压，一股白色的乳汁喷涌而出。随着乳汁开始流出，一阵解脱感涌遍全身。当这股乳汁流尽后，你的左`tit被松开，右`tit被挤压，带来同样程度的解脱。然后是左`tit，再是右`tit。慢慢地，盆子开始满了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c53.405": {
+      "target": "在你被挤奶的过程中，你感到Alynn炽热的目光聚焦在你身上。他在看着你..！他的眼睛正捕捉着你`chest被挤奶的每一个细节！他在看着你火热的乳头被挤压，被迫挤出大量你自己的乳汁..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c55.405": {
+      "target": "在他看着的时候，你忍不住注意到他的手正抓着自己的裤裆。他看着你，竟然兴奋起来了……！看到你因乳头被捏、释放出藏在乳房中的乳汁而哭喊……这让他兴奋到自慰的地步！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c60.405": {
+      "target": "“啊！对、对不起，`name……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c62.405": {
+      "target": "艾林脸红了，注意到你看着他的眼神。他停止了抚摸自己……但只是片刻。不知不觉间，他的手又开始在下面揉搓。被他看着真是尴尬……但知道这让他如此兴奋，也让你感到非常燥热……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c69.405": {
+      "target": "这其中有某种极其屈辱的感觉。那双手像挤奶一样对待你，仿佛你只是一头普通的奶牛……！从某种意义上说，你现在就是如此，一头用体液偿还债务的奶牛。你无法抱怨。毕竟，是你自己想要“另辟蹊径”来偿还……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c81.405": {
+      "target": "你不知道是不是因为诅咒，但你的乳汁流个不停。乳汁一点点上升，甚至溢了出来。尽管已经装满到边缘，你仍感觉有更多的乳汁正在涌来，从你体内某个深不可测的储备中被挤压出来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c113.405": {
+      "target": "终于，被挤奶的感觉停止了。盆子消失了，带走了你那真正惊人的乳汁量。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c117.405": {
+      "target": "你的胸部恢复原状，而你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c121.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c125.405": {
+      "target": "再次感到自己倾斜，回到地面上的直立姿势。终于，你可以再次移动了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c127.405": {
+      "target": "\\c[30]如约，诅咒已解除。你感到一种负担被释放了。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c133.405": {
+      "target": "\"你还好吗，`name？诅咒解除了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c135.405": {
+      "target": "感觉像是解除了。至少你不再感到那种无处不在的羞耻感了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c139.405": {
+      "target": "\"谢天谢地！我刚才真的很担心你！虽然简直无法想象你竟然能填满那个大碗！但你做到了！你的功绩清单越来越长了，哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c146.405": {
+      "target": "顺便问一下……他没事吧？你看到了他看你时的反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c148.405": {
+      "target": "\"啊哈哈……啊……只能说现在没问题了，虽然我回城后可能有些衣服要洗……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "你感到有热乎乎的东西沉入你的睾丸！它们正在充盈……每秒钟都在变得更重..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "你的阴茎也迅速膨胀，变粗勃起，充满热血！你的阴茎变得巨大！根本藏不住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "你的阴茎迅速膨胀，变粗勃起，充满热血！你的阴茎变得巨大！根本藏不住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "一股无形的力量将你向前倾斜，使你面朝下。你的睾丸自由地悬垂着，因流淌的精液而沉重..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.405": {
+      "target": "一个巨大的圆形盆子直接出现在你身下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c41.405": {
+      "target": "\\c[30]直到它满……你才能被释放。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "你震惊地睁大了眼睛。那精液量也太离谱了！你体内根本不可能有那么多精液来填满它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "\\c[30]有的……你会填满它的。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c50.405": {
+      "target": "你倒吸一口气，感受到灵体般的手指在你的阴茎下抚摸。它们绕着你的柱身打转，挑逗着龟头的边缘，让你对即将发生的事充满期待。你的睾丸感觉沉重。如此沉重……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c52.405": {
+      "target": "你感觉到一股挤压感，幽灵般的手开始抽动你的肉棒！一阵兴奋涌遍全身，你的性欲飙升！在持续不断的挤奶压力下，你的阴茎变得坚硬。你像一头奶牛一样被挤奶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c57.405": {
+      "target": "你射了，一股炽热的白色种子喷涌而出，落入盆中！白色的飞溅物在盆内四溅，快感贯穿你的全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c59.405": {
+      "target": "但你并没有软下来。凭借法老魔法的力量，你的阴茎依然坚挺，你的睾丸依然饱满沉重！幽灵之手毫不停歇，继续抽动你，催促你再次射精！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "慢慢地，盆子开始满了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "在被挤奶的过程中，你感觉到艾琳炽热的目光聚焦在你身上。他在看着你……！他的眼睛正捕捉着你阴茎被挤奶的每一个细节！他正看着你炽热的肉棒被挤压，被迫排出大量你自己的精液……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "当他看着时，你忍不住注意到他的手正抓着自己的裤裆。看着你让他兴奋起来……！看到你因睾丸被挤压而释放出隐藏其中的白色种子而哭喊……这让他兴奋到自慰的地步！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c76.405": {
+      "target": "\"啊！对、对不起，`name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c78.405": {
+      "target": "艾琳脸红了，注意到你给他的眼神。他停止了抚摸自己……但只是片刻。不知不觉间，他的手又开始在下面揉搓。被他看着你，真是难为情……但知道这让他多么兴奋，也让你感到非常火热……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c85.405": {
+      "target": "这其中有某种极其屈辱的感觉。那双手挤奶的方式，仿佛你是一头普通的农场奶牛……！从某种意义上说，你现在就是一头农场奶牛，用你的体液来偿还债务。你无法抱怨。毕竟，是你自己想要\"换种方式\"付款的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c97.405": {
+      "target": "在双手机器般的持续刺激下，你一次又一次地射精！由于诅咒，你的精液流没有停止。你数不清自己高潮了多少次。精液一点点上升到盆顶，甚至溢了出来。尽管已经装得满满当当，你仍然感觉到更多的精液正在涌来，从你体内某个深不可测的储备中被挤压出来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c128.405": {
+      "target": "终于，被挤奶的感觉停止了。盆子消失了，带走了你那真正令人印象深刻的大量精液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c139.405": {
+      "target": "你的身体恢复了原状，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c143.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c147.405": {
+      "target": "再次感到自己倾斜，回到地面上的直立位置。终于，你可以再次移动了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c149.405": {
+      "target": "\\c[30]如约，诅咒已解除。你感到一种负担被释放了。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c155.405": {
+      "target": "\"你还好吗，`name？诅咒解除了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c157.405": {
+      "target": "感觉像是解除了。至少你不再感到那种无处不在的羞耻感了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c161.405": {
+      "target": "\"谢天谢地！我刚才很担心你呢！虽然真不敢相信你能填满那个大碗！但你确实做到了！你的功勋名单越来越长了，哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c168.405": {
+      "target": "顺便问一下……他没事吧？你看到了他看着你时对他的影响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c170.405": {
+      "target": "\"啊哈哈……啊……只能说现在不是问题了，虽然我回城后可能有些衣服要洗……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c5.405": {
+      "target": "\\c[30]那么你就用奶来偿还……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "突然，你被一股无形的力量抓住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "你的衣服被从身上剥去，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c14.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "被强行举到空中！你试图反抗，但无能为力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c21.405": {
+      "target": "当你被定在原地时，你感到某种魔法正在控制你。有什么东西……正在流入你的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "“啊！你还好吗，`name？不要屈服！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c30.405": {
+      "target": "等等，阿琳不是也要经历这个吗？为什么他自由了？而且为什么他要看着你这样暴露的窘态！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c35.405": {
+      "target": "\\c[30]他没有偷窃。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c37.405": {
+      "target": "“哦。是因为我没有碰那些财宝吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c41.405": {
+      "target": "“那么我想我也没被诅咒？哈，怎么样，啊哈哈哈！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c45.405": {
+      "target": "我想这说得通，啊哈哈哈！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c49.405": {
+      "target": "不管了！他能不能转过身去，别再看着你了！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c51.405": {
+      "target": "“啊，对不起`name！我这就照做！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c57.405": {
+      "target": "不。他继续看着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c59.405": {
+      "target": "你的抗议立刻被那阴森的声音否决了。阿琳僵住了，被迫看着你，任由那声音摆布你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c61.405": {
+      "target": "“对、对不起`name！我控制不住自己！如果这能让你好受点，你看起来非常……呃，引人注目！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c63.405": {
+      "target": "这根本没用！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

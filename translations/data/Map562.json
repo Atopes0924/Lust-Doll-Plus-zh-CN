@@ -1,0 +1,571 @@
+{
+  "_meta": {
+    "sourceFile": "Map562.json",
+    "entryCount": 80,
+    "translatedCount": 80,
+    "updatedAt": "2026-07-06T18:34:19.778Z",
+    "formattedAt": "2026-07-06T18:35:02.338Z"
+  },
+  "entries": {
+    "e1.p0.c0.108t": {
+      "target": "怪物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e1.p0.c17.405": {
+      "target": "怪物猛地扑上来，再次抓住了贝尔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c21.405": {
+      "target": "怪物追上了你们俩！它缠住贝尔，多条触手紧紧裹住她的身体！它抓住她了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c26.405": {
+      "target": "“哇啊！放开我！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c28.405": {
+      "target": "贝尔与这滑溜溜的生物搏斗，但显然因为看不见而处于劣势！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c41.405": {
+      "target": "那生物直接把贝尔的工装裤扯了下来！看起来正在大嚼特嚼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c43.405": {
+      "target": "“哇！？我的衣服！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c47.405": {
+      "target": "野兽的触手放开了贝尔，专注于眼前的猎物！趁它一时分心，你催促贝尔赶紧撤退！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c49.405": {
+      "target": "“好……好吧！那些就留给你了，怪物先生……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "被挡住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "被挡住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "\\c[1][这个生物对我们的神圣使命很重要。不要欺负它。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "“哇，这把钥匙也太好拿了吧！这次我们甚至不用做什么特别的事！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "偶尔顺顺利利的也不错呢~。希望一直这样下去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "突然，贝尔头顶的天花板打开了一块！一团扭动的紫色触手直接掉落在她身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "“哇啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c26.405": {
+      "target": "贝尔拼命挣扎想要脱身，但还没等她挣脱，那生物就朝她脸上喷出了一些白色液体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c32.405": {
+      "target": "她把那生物从身上扯下来，和你一起退到了远处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "“`m-`name 小姐！我看不见了！这东西紧紧粘在我脸上！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "当她试图拉扯时，触手怪物逼近了！你朝贝尔大喊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "\"啊哈！……我、我不害怕，只要和你在一起！请、请告诉我往哪走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "……贝尔失明了，很难指挥她。你感觉她可能会\\c[1]走得太远\\c[0]，朝着你指的方向……！不知怎的，你必须在这种条件下逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "贝尔冲出了房间的出口，把触手怪甩在后面！你告诉她现在安全了！至少相对安全。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "\"哈啊……我说过我不会害怕，但我承认那有点紧张！你还好吗，`miss `name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "你应该问她这个问题。她现在能把眼睛上的东西弄掉吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c17.405": {
+      "target": "\"呃呃，我试试！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "她开始揉脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c0.108t": {
+      "target": "怪物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e15.p0.c10.405": {
+      "target": "触手怪摊在地上。它不再追你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c12.405": {
+      "target": "\"那就是刚才攻击我们的东西吗？好、好可怕！……呃，就算它再追我们，我现在能看见了，也能带我们逃开！……至少我觉得可以……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c20.102.0": {
+      "target": "向它屈服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c20.102.1": {
+      "target": "让贝尔向它屈服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c20.102.2": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c26.405": {
+      "target": "你让贝尔带你过去，让它攻击你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c28.405": {
+      "target": "\"什么！？你不该这样！它又滑又黏！万一出什么事怎么办？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c30.405": {
+      "target": "大概……没什么好担心的。而且，虽然说不清为什么，但这可能对帮你逃出这艘船很重要。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c32.405": {
+      "target": "\"怎么重要！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c38.405": {
+      "target": "不知怎的，你说服了她这么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c40.405": {
+      "target": "\"请……请小心，`miss `name..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c46.405": {
+      "target": "她把你推向触手生物。它很快注意到了，并抬起触手向你伸来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c55.405": {
+      "target": "它扑了上来！触手缠住你赤裸的身体，缠绕着你的四肢，把自己拉到你身上！你感到它滑溜溜的附肢在你身上滑动，爱抚和抚摸着你，探索你身体的每一寸..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c57.405": {
+      "target": "\"哦！我不敢看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c59.405": {
+      "target": "贝尔哭着，却没有移开视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c63.405": {
+      "target": "触手沿着你的身体爬行……找到了通往你胸部和乳头的方式！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c66.405": {
+      "target": "缠绕着你的乳房，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c70.405": {
+      "target": "在你的身体上挑逗，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c74.405": {
+      "target": "它们将滴着液体的尖端压入并直接插入你的乳头！你感到它们正在穿透！它们充满液体的尖端开始将粘稠的液体直接分泌到你的乳头里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c76.405": {
+      "target": "你深呼吸，努力让自己放松，因为更多的奇怪液体被注入体内。你的胸腔内逐渐产生一种压力感。有什么东西要来了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c84.405": {
+      "target": "乳汁从你的乳头喷出，你开始泌乳！你绷紧身体，感到乳汁大量涌出，滴得到处都是！多么不可思议的感觉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c94.405": {
+      "target": "触手怪物很快结束了，放开了你。它落回地面，不再理会你。贝尔小心翼翼地把你带回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c96.405": {
+      "target": "\"你还好吗？要是你出了什么事就糟了！请别这么傻..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c104.405": {
+      "target": "\"哈！？我、我、我做不到！我、我、我不能！太可怕了！哦，请别让我做..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "起初，白色物质还粘在上面。但慢慢地，它开始脱落，直到她终于能把它全部弄掉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c13.405": {
+      "target": "\"呼！我很高兴它掉下来了！要是没掉的话，动起来可就难了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c15.405": {
+      "target": "从现在开始最好小心点。那到底是什么陷阱？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "它在贝尔的身体上滑行，用许多黏糊糊的触手抚摸她..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c9.405": {
+      "target": "贝尔皱着脸，试图保护自己，尽管她看不见。她几乎无法抵抗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "\"咿！别碰那里！哦，请别在那里揉我..！那里太敏感了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c17.405": {
+      "target": "慢慢地，触手生物制服了贝尔，直到她成为它手中的玩物！它把湿漉漉的触手在她身体的缝隙间上下滑动，用那恶心又愉悦的触感挑逗和折磨着可怜的牛仔女孩！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.405": {
+      "target": "你可以清楚地看到贝尔的身体在回应。尽管她微弱地抗议，她的臀部却颤抖着摇摆，向后顶住缠绕她身体的触手。她抿起嘴唇，轻声呻吟，感受着自己身体的每一寸都被玩弄着..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "\"对-对不起，`miss `name..！我再也忍不住了..！这感觉……太-太好了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c28.405": {
+      "target": "猎物正合它们心意，触手们瞄准了贝尔的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c31.405": {
+      "target": "丰满的胸部！它们缠绕在她双峰周围，挤压着",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c35.405": {
+      "target": "毫无防备的胸部！它们缠绕在她上半身周围，挑逗着",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "并将乳白色的液体涂抹得到处都是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "它们找到了她僵硬、肿胀的乳头……然后开始将尖端钻入其中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "贝尔倒吸一口气，猛地一颤，弓起身体，乳头突然被穿透！触手蠕动着，试图钻进去..！它们到处喷洒着白色粘液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c54.405": {
+      "target": "\"嗯..！有……有什么东西灌进我的乳头里了！感觉好奇怪！救-救命，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c56.405": {
+      "target": "你看着，白色的液体开始从贝尔的乳头渗出！是奶水！她开始泌乳了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c67.405": {
+      "target": "最终，怪物似乎满足了。它把触手从她的乳头中抽出，放开了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c69.405": {
+      "target": "\"什……什么情况？为什么它放我走了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c73.405": {
+      "target": "你不知道，但现在是逃离这里的机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c75.405": {
+      "target": "\"对-对！请告诉我带你去哪里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c85.405": {
+      "target": "之后，你和贝尔成功逃脱了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c87.405": {
+      "target": "\"哈啊……我说过我不会害怕，但我承认刚才有点紧张！你还好吗，`miss `name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c91.405": {
+      "target": "你应该问她这个问题。她现在能把眼睛上的东西弄掉吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c93.405": {
+      "target": "\"呃呃，我试试！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c95.405": {
+      "target": "她开始揉搓自己的脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c1.405": {
+      "target": "触手怪物摊在地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

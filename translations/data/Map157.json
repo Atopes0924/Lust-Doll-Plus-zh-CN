@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map157.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.552Z",
+    "formattedAt": "2026-07-06T18:35:00.243Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "\"你知道吗？特兰西瓦尼亚得名于一个古老吸血鬼传说中的小镇。传说中，一位性感的女吸血鬼诱惑并奴役了全镇居民。但她被一位身穿皮革的战士击败，战士用一条鞭子将她束缚在原地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "等等，故事是这样的吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "门关得很紧。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c0.108t": {
+      "target": "恐怖小店",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

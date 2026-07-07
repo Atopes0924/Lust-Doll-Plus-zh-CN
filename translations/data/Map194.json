@@ -1,0 +1,1765 @@
+{
+  "_meta": {
+    "sourceFile": "Map194.json",
+    "entryCount": 250,
+    "translatedCount": 250,
+    "updatedAt": "2026-07-06T18:34:18.657Z",
+    "formattedAt": "2026-07-06T18:35:00.417Z"
+  },
+  "entries": {
+    "e3.p0.c24.102.0": {
+      "target": "抓住她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.1": {
+      "target": "假装不在意",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.2": {
+      "target": "抚摸她的胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.3": {
+      "target": "抚摸她的胯部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c29.405": {
+      "target": "当魅魔老师看起来沮丧时，你突然扑向她，从背后抱住她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c32.405": {
+      "target": "\"哦！原来不感兴趣只是装出来的吗？你这调皮的`girl~...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c39.122": {
+      "target": "你从后面抱住了魅魔老师！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're holding the succubus teacher from behind!\""
+    },
+    "e3.p0.c46.405": {
+      "target": "你试图抓住魅魔老师！她飘在你够不到的地方，摆出色情的姿势挑逗你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c49.405": {
+      "target": "\"哎呀，你靠过来做什么？是想对我做什么呢？还是想和我一起做点什么~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c63.405": {
+      "target": "你假装对魅魔老师性感的身材不感兴趣！她似乎有些不安！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c65.405": {
+      "target": "\"嘿——别这么冷淡嘛……你这样让我好寂寞。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c70.405": {
+      "target": "你假装对魅魔老师性感的身材不感兴趣！她似乎在闹别扭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c80.405": {
+      "target": "你双手各抓一只魅魔老师的乳房！它们又丰满又沉重！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c83.405": {
+      "target": "\"呀！这么粗暴~……不过我不介意哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c96.405": {
+      "target": "你伸手到魅魔老师的裙下，隔着内裤抚摸她的阴蒂！她在你怀里扭动，深深呻吟！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c99.405": {
+      "target": "\"啊嗯~，那里很敏感！再继续摸的话，我会忍不住的~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c108.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野渐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.320": {
+      "target": "魅魔教师",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c10.405": {
+      "target": "一个相当丰满的魅魔走了过来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "\"你好，小姐！\" 林尼说着，举手打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"你好，林尼。哎呀，好大又漂亮的肚子。要确保为你的孩子吃够东西哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "\"我当然是啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "寒暄过后，她继续忙自己的事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "一个相当丰满的魅魔走了过来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "\"你好，小姐！\" 琳妮举起手打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c26.405": {
+      "target": "\"你好，琳妮。你带来了多么令人愉快的客人啊~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c28.405": {
+      "target": "\"嘻嘻，`aren't they though?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "寒暄过后，她继续忙自己的事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c39.405": {
+      "target": "一个相当丰满的魅魔从你身边经过，然后回头多看了一眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "\"哦天哪，你正合适……要不要跟大姐姐来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了`enemy的魔法！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "\"哎呀，让你逃掉了……这可不好……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "你无法挣脱`enemy的束缚魔法！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "`enemy把你拉过来热情地亲吻！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "`enemy舔了舔嘴唇，像看珍品一样盯着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "`Enemy正在准备一个魔法……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "\"有本事就防住这个试试~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c46.405": {
+      "target": "你的色情攻击分散了`enemy的注意力，使她的魔法失效了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c49.405": {
+      "target": "\"哦天哪，你这个色鬼~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c60.405": {
+      "target": "`enemy施放魔法，束缚了你的行动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.122": {
+      "target": "你被`enemy的束缚咒困住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're caught in `enemy's binding spell!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而犹豫不决。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公、公平竞争！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy 用爪子抓伤了你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "魅魔老师举起双手投降。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "\"哎呀，好一个强壮的`girl。好吧好吧，你赢了。你会对我手下留情的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c25.102.0": {
+      "target": "操她的小穴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c25.102.1": {
+      "target": "让她长出鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c35.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c41.405": {
+      "target": "你看到她的影子向小镇西南方向移动……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c3.405": {
+      "target": "魅魔老师跪在你面前，直视着你的眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "\"那么，让我们释放你的欲望吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "她用一根手指划过你的胸口。一股暖意从接触点蔓延开来，片刻间，淫欲的快感无法控制地涌遍全身，瞬间点燃了你的性欲！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "你在地上扭动，呻吟着陷入狂喜，一阵强烈的性高潮席卷了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c13.405": {
+      "target": "最终，感觉消退，你气喘吁吁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c15.405": {
+      "target": "\"感觉不错吧？想再体验一次吗？我可以给你更多……只要你听我的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "\"现在正好我需要一个标本帮我上课。你会合作的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c30.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c30.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c30.102.2": {
+      "target": "足交",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c38.405": {
+      "target": "\"真的吗？即使我……这样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c40.405": {
+      "target": "突然，她凑过来吻上了你的嘴唇！一股强烈的快感穿过你的舌头和口腔，瞬间点燃了你的欲望！你立刻开始回应，但她却抽身离开，调皮地笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c42.405": {
+      "target": "\"亲吻只留给愿意帮忙的好`girls。你是个好`girl吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c44.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c44.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c51.405": {
+      "target": "\"真可惜……\"她说着，化作一缕烟雾消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "你把她逼到墙边。解开她的衬衫，你抚摸并蹭着她丰满的乳房，沉浸在那柔软的温暖中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "\"你喜欢它们吗？你可以尽情玩弄它们哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "你用牙齿和舌头玩弄着她的大乳头，感受到它在你的刺激下挺立起来。你的手揉捏着她的另一只乳房，抚弄着那个乳头，让它也硬挺起来。它们都如此巨大柔软……却又紧致有弹性，轻柔地抵抗着你的动作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "终于，你再也忍不住了。撕掉她的衣服，你抬起她的一条腿，分开她下面的入口。你挺出肉棒，将龟头抵在她的阴唇之间，滑入她湿透的小穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c13.405": {
+      "target": "\"哦，这么粗暴！但我受得了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "她微笑着，接纳了你。你发出一声原始的咕哝，感觉到她的小穴用温暖湿润的怀抱包裹着你悸动的肉棒。你已经开始感到高潮即将来临的迹象，尤其是当她开始在里面挤压你的时候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "\"没关系，如果你想的话，可以射在里面~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.405": {
+      "target": "这正是你想听到的。你开始在她体内抽插，肉棒在她柔软的褶皱间来回摩擦，快感不断累积。她炽热的呼吸越来越急促，胸部上下起伏，而你则猛冲猛插，让本能主宰一切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "随着一声高喊，你射在了她体内，将你的种子直接射入她的子宫！快感涌遍全身，你把精液全部射进了她里面。当你拔出时，一股浓稠的白色精液滴落下来，溅在地板上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "\"哎呀，真是精力旺盛。要是不小心的话，我可能会怀孕呢，嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c28.405": {
+      "target": "她给了你一个吻，然后抽身离开，消失在粉色的烟雾中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "魅魔低头看着脚下的你。她可爱的脸上浮现出扭曲的笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c6.405": {
+      "target": "\"哦呵呵~，哎呀，我该怎么办呢？我确实需要个标本给我的课用。但是，看着你在我脚下匍匐的样子，我几乎想把你据为己有了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "她似乎犹豫了一会儿。然后，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c10.405": {
+      "target": "\"我决定了。让你当我的宠物一小段时间。你会喜欢的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "听到她不祥的话语，你退缩了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "\"哎呀，你不想吗？即使我……这样做？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "她坐下来，用魔法让自己悬浮在空中。抬起腿，她把高跟鞋挂在脚尖上晃荡着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "你的目光立刻被她穿着丝袜的脚底吸引，部分被晃荡的鞋子遮挡。过了几秒你才意识到她正心知肚明地对你微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "\"哦呵呵，我就知道~。你对女人的脚有特殊癖好，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "你脸红了，移开视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c27.405": {
+      "target": "\"好了好了，别害羞。还是说，需要我把你从壳里哄出来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "她飘近了些，让高跟鞋从脚上滑落。你不由自主地看着她匀称的脚趾靠近，轻轻点在你的胸口，让你浑身一僵。她的脚趾在你皮肤上游走，挑逗地一路向下，滑向你的胯部，那里你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c33.405": {
+      "target": "阴茎已经开始变硬勃起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c35.405": {
+      "target": "\"啊哈~。至少你这里很诚实，嘻嘻。想让我用脚爱抚你吗？你会发现我的脚底又软又舒服哦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "她用脚摩擦着你，当你的肉棒在她脚下搏动时，她咯咯笑了。她更用力地压下去，用脚趾拨弄你的龟头。丝袜的薄透质感让她的脚底在你肉棒上顺滑地摩擦，用甜美的快感诱惑着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "她的另一只脚抬到你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c42.405": {
+      "target": "\"想帮我把丝袜脱掉吗？当然，不许用手哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c46.405": {
+      "target": "你立刻明白了她的意思。你低下头，用牙齿咬住她丝袜的末端，向后一拉，将薄薄的丝袜从她脚上褪下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c48.405": {
+      "target": "\"谢谢~。不过，哎呀，脚这么光着还挺冷的。能帮我暖暖脚吗？记住，不许用手哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c51.405": {
+      "target": "她把脚又抬到你面前，脚趾诱惑地扭动着。你再次前倾，开始舔舐和吮吸她修长的脚趾和纤细的足弓。她满意地笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c53.405": {
+      "target": "\"嗯，感觉又暖又舒服。你很擅长这个嘛，对不对？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c55.405": {
+      "target": "她的另一只脚继续摩擦着你的阴茎，带着节奏的快感挑逗和抚摸着你的皮肤。你感到射精的冲动在体内升腾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c57.405": {
+      "target": "\"哦，想射了吗？尽管射吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c59.405": {
+      "target": "这正是你需要的鼓励。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c63.405": {
+      "target": "你轻声呻吟着，射了，精液溅满她穿着丝袜的脚。她温柔地笑着，继续挤弄着你，直到高潮结束，你的种子染污了她的丝袜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c65.405": {
+      "target": "\"嘻嘻，干得好~。真是个乖`girl。下次再见啦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c67.405": {
+      "target": "她在一阵粉色烟雾中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c72.405": {
+      "target": "小穴已经开始变得湿润。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c74.405": {
+      "target": "\"啊哈~。至少你这里很诚实，嘻嘻。想让我用脚爱抚你吗？你会发现我的脚底又软又舒服哦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c76.405": {
+      "target": "她用脚摩擦你的胯部，当你满足地叹息时，她咯咯笑了。她更用力地压下去，用脚趾拨弄你的阴蒂。丝袜的薄透质感让她的脚底在你身上顺滑地摩擦，用甜美的快感诱惑着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c79.405": {
+      "target": "她的另一只脚朝你的脸抬起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c81.405": {
+      "target": "“你愿意帮我把丝袜脱掉吗？当然，不许用手哦~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c85.405": {
+      "target": "你立刻明白了她的意思。低下头，你用牙齿咬住她丝袜的末端，向后一拉，将薄薄的织物从她的脚上褪下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c87.405": {
+      "target": "“谢谢你~。不过，我的脚现在光着，有点冷呢。你能帮我暖暖吗？记住，不许用手~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c90.405": {
+      "target": "她把脚又抬到你面前，脚趾诱惑地扭动着。你再次向前倾身，开始舔舐和吮吸她修长的脚趾和纤细的足弓。她满意地笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c92.405": {
+      "target": "“嗯，感觉又暖又舒服。你很擅长这个，不是吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c94.405": {
+      "target": "她的另一只脚继续摩擦你的胯部，有节奏地挑逗和抚摸你的皮肤。你感到高潮的冲动在体内升腾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c96.405": {
+      "target": "“哦，你想射吗？尽管射吧~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c98.405": {
+      "target": "这正是你需要的鼓励。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c102.405": {
+      "target": "你轻声呻吟着射了，腹股沟肌肉收缩，快感在身体中荡漾。她温柔地笑着，榨取你余下的高潮，用你的体液弄脏了她的丝袜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c104.405": {
+      "target": "“嘻嘻，干得好~。真是个好`girl。那么下次再见啦。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c106.405": {
+      "target": "她在一阵粉色烟雾中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c2.405": {
+      "target": "让她长出阴茎会很有趣，不是吗？你准备好法术，开始对她施法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.405": {
+      "target": "“哦嚯~，你喜欢这个？有意思……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c16.405": {
+      "target": "你完成了法术，让她长出了一根阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c18.405": {
+      "target": "……什么鬼！？好大！发生了什么？魅魔对你眨了眨眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c20.405": {
+      "target": "“我可能用我自己的魔法放大了你法术的效果。你应该早点告诉我你想要这个。我会很乐意效劳的~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c23.405": {
+      "target": "她甩着巨大的肉棒，朝你扑了过来！她怎么突然变得这么精力充沛！？她……居然压制住了你！你释放了什么变态的魔女！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c25.405": {
+      "target": "你不能让她把那根怪物放进你体内……你必须在为时已晚之前做点什么！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c32.102.0": {
+      "target": "捏住她的阴茎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c32.102.1": {
+      "target": "以狗爬式被干屁眼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c32.102.2": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c36.405": {
+      "target": "你得在她插进去之前把她榨干！这是你唯一的机会！你用双手抓住她巨大的肉棒，开始像拼命一样挤奶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c38.405": {
+      "target": "\"啊嗯~！好用力！但我不讨厌~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c45.405": {
+      "target": "你竭尽全力用手取悦她，使出浑身解数！你的手掌满满握住她肉感的肉棒，快速撸动是件苦差事。但看来你的做法很有效！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c47.405": {
+      "target": "\"哎呀！如果你继续这么用力揉，我可忍不住了~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c49.405": {
+      "target": "好，正合我意！你不停地撸动她的鸡巴，即使她兴奋得跪倒在地！她向后弓起身体，因你的技巧而满足地呻吟。你感觉到她的肉棒在你手掌下颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c54.405": {
+      "target": "然后突然，一大股精液从她的龟头喷涌而出！她向后仰倒，在狂喜中呻吟，精液不断冒出来，顺着她的肉棒滴落，弄脏了你的手指。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c56.405": {
+      "target": "等一切射完后，她躺下，筋疲力尽。危机成功化解，你把她留在那里，悄悄离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c62.405": {
+      "target": "你竭尽全力用手取悦她，使出浑身解数！但是……它实在太大了！徒劳地撸动了几下后，你累得停下来，败下阵来。她把双手放在你的肩膀上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c64.405": {
+      "target": "\"嗯，挺有趣的，但前戏到此为止。我们进入正题吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c3.405": {
+      "target": "`enemy 剥光了你的衣服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c10.405": {
+      "target": "\"你不需要这个~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c33.405": {
+      "target": "`enemy 性感地用掌心摩擦你的鸡巴！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c37.405": {
+      "target": "`enemy 性感地用掌心摩擦你的阴蒂！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c42.405": {
+      "target": "\"嗯哼~，舒服吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c54.405": {
+      "target": "`enemy 亲吻并轻咬你的胯部，挑逗地靠近你的鸡巴，但不碰到它！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c58.405": {
+      "target": "`enemy 亲吻并轻咬你的胯部，挑逗地靠近你的阴蒂，但不碰到它！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c63.405": {
+      "target": "\"哦？你想要什么吗？只要向我投降，我就给你所有你渴望的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c75.405": {
+      "target": "`enemy 用穿着连裤袜的脚底摩擦你的鸡巴！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c79.405": {
+      "target": "`enemy 用穿着连裤袜的脚底摩擦你的胯部！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c84.405": {
+      "target": "\"你喜欢这种癖好玩法，对吧？嘻嘻，别以为能瞒过我~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "\"很好~。那么，跟我来吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "她打了个响指。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c21.405": {
+      "target": "下一秒，你发现自己站在一间坐满魅魔和梦魔的教室前面。而且你还……一丝不挂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c31.405": {
+      "target": "\"同学们下午好，\"你身边传来一个声音。魅魔老师站在那里，对所有人说道。\"今天，我们要对一个标本进行活体研究，当然，还会进行动手实践。希望你们和我一样兴奋~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c33.405": {
+      "target": "你不知道该做什么，站在那里，显得很不自在。只有一个出口，不幸的是，它在房间的最后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c35.405": {
+      "target": "他们都在看着你，好奇地打量你的脸，研究你赤裸的身体特征，让你感到非常难为情。你想找个地方躲起来，也许躲在讲台后面。但不知怎的，你觉得这不会有什么帮助。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c37.405": {
+      "target": "\"众所周知，情欲是一种难以捉摸的东西，每个人对不同刺激的反应也不同。知道在哪里刺激、如何刺激、何时行动，所有这些都只能通过练习和经验来学习。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c41.405": {
+      "target": "这是`name。`Name，你能不能乖一点，为大家张开双腿。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c43.405": {
+      "target": "搞什么……她什么时候知道你的名字了？好吧，你确实说过会配合，但这并不能阻止你因为被这样展示而变得非常慌乱。你张开双腿，让所有人都能看到你的生殖器，完全暴露在外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c46.405": {
+      "target": "令你懊恼的是，你感觉到自己的阴茎慢慢勃起，在众人注视下昂首挺立。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c50.405": {
+      "target": "令你懊恼的是，你感觉到自己的洞穴变得湿润，液体开始从双腿间滴落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c54.405": {
+      "target": "你听到他们对你的反应咯咯笑，一股热流涌遍全身，让你希望自己此刻能在任何地方，就是不要在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c56.405": {
+      "target": "\"正如你所注意到的，即使不触碰他人，也完全有可能唤起他们的性欲。只要在大家面前赤身裸体，这个人就表现出了相当明显的身体反应，你不觉得吗？不过，直接刺激仍然是最有效、最广泛适用的性唤起方法。那么闲话少说，让我们开始研究`their的性解剖结构吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c60.405": {
+      "target": "她站在你身后，双手托起你的乳房，向观众展示。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c62.405": {
+      "target": "\"正如你们所见，`name的乳房",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c65.405": {
+      "target": "很小，但对刺激仍然相当敏感。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c71.405": {
+      "target": "大小适中，但形状非常优美。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c78.405": {
+      "target": "当然不是`their性别的耻辱。又大又美味，不是吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c83.405": {
+      "target": "真是相当令人印象深刻，不是吗？如此尺寸在外界实属罕见。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c87.405": {
+      "target": "她开始按摩你的乳房，揉捏着，手指在你柔软的乳肉上滑动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c89.405": {
+      "target": "\"通过揉捏的手法，你可以对它们施加大量刺激压力，这会引起非常良好的反应。特别是乳头和周围的乳晕是神经的温床，通常非常敏感。我们先从慢慢绕圈按摩边缘开始……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c91.405": {
+      "target": "她说话时，食指开始在你的乳晕外侧游走，分别在你左右乳房上顺时针和逆时针画圈。你忍不住扭动身体，对她的挑逗触碰感到不安，感受到她对你施展了一种完全不同的魔力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c94.405": {
+      "target": "\"没错，只要挑逗外部敏感区域，看看`their的反应越来越强烈。一个特别好的技巧是重复这个动作数小时，让对象既因愉悦的感觉而疯狂，又因期待你何时甚至是否决定触碰`their的乳头而疯狂。仅凭这一技巧，我就让不止一个伴侣达到高潮。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c96.405": {
+      "target": "她突然用拇指和食指捏住你的乳头，让你意外地倒吸一口气。她反复捻动着，继续说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c98.405": {
+      "target": "\"当然，直接刺激乳房本身也同样有效。受到刺激时，你会注意到它们会充血，变得挺立，更加敏感。这真的非常有趣。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c100.405": {
+      "target": "玩弄了一会儿你的乳头后，她松开手，又绕到你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c105.405": {
+      "target": "她向你示意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c107.405": {
+      "target": "\"坐到这张桌子上，张开双腿让大家都看到。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c109.405": {
+      "target": "你的脸更红了，开始对这一切产生犹豫。就在这时，她向你眨了眨眼，噘起了嘴唇。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c111.405": {
+      "target": "……该死。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c118.405": {
+      "target": "你坐到桌子上，张开双腿让全世界都能看到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c121.405": {
+      "target": "你的阴茎立刻抽动起来，因羞耻而变得更加坚硬。她伸手轻轻触碰它，手指刚一抚摸你的阴茎，就让你感到一阵兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c123.405": {
+      "target": "\"对许多人来说，阴茎是身体上最容易通过刺激产生性快感的地方。你几乎可以在任何地方刺激它，并得到令人愉悦的结果。但重要的是尝试不同的区域，看看`they哪里最敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c125.405": {
+      "target": "例如，龟头下方可能特别诱人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c128.405": {
+      "target": "她一只手握住你的阴茎不动，另一只手抚摸你的龟头下方。你猛地挺起身，每次她的手指接触你的皮肤时，你都兴奋得颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c130.405": {
+      "target": "\"像这样挑逗`them一会儿会非常有趣。当你准备好让他们高潮时，就继续开始给他们打手枪，就像这样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c132.405": {
+      "target": "她开始挤压并抽动你的阴茎，迫使前列腺液顺着阴茎涌出龟头。你已经如此兴奋，她轻易地将你带到了高潮的边缘。你开始随着她的动作挺动臀部，头向后仰，大声呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c135.405": {
+      "target": "注意到你的反应，她命令你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c137.405": {
+      "target": "\"不许射。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c139.405": {
+      "target": "你猛地睁开眼睛，她话语的含义渗入你的脑海。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c141.405": {
+      "target": "\"由于这是演示目的，我封印了`name`的高潮能力，这样`they`就能继续为我们表演。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c143.405": {
+      "target": "她继续套弄着你的鸡巴，巨大的快感与无法释放精液的渴望同时淹没你的感官。后排的一些女孩正偷偷地自慰，看着你受苦。虽然你并不确定是否真的想让所有人看到你高潮的样子，但想到她们可以随意高潮而你不能，这仍然令人恼火。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c145.405": {
+      "target": "在继续折磨你的鸡巴一阵后，她松开了手，它仍在兴奋地抽搐着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c149.405": {
+      "target": "她伸手轻轻拨开你的阴唇，露出你抽搐的阴蒂。她的食指悄悄探入，在你的豆豆上挑逗，每次抚摸都带来一阵战栗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c151.405": {
+      "target": "\"对许多人来说，阴蒂是身体上最容易性敏感的部位。你可以将注意力集中在周围区域，而不是只关注阴蒂本身。例如，阴蒂体也可能特别敏感。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c154.405": {
+      "target": "她进一步拨开你的阴唇，抚摸着阴蒂周围的空间。你猛地弓起身，每当她的手指接触到你的皮肤，你都兴奋地颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c156.405": {
+      "target": "\"像这样挑逗`them`很有趣，如你所见。如果你在这里刺激足够久，很容易就能让`them`达到高潮，就像这样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c158.405": {
+      "target": "她开始用拇指和手指揉捏你的阴蒂，让你向后弓起身体，叹息不已。在你已经如此兴奋的情况下，她轻易地将你带到高潮的边缘。你开始随着她的动作挺动臀部，头向后仰，大声呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c161.405": {
+      "target": "注意到你的反应，她命令你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c163.405": {
+      "target": "\"不许高潮。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c165.405": {
+      "target": "你猛地睁开眼睛，她话语的含义渗入你的脑海。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c167.405": {
+      "target": "\"由于这是演示目的，我封印了`name`的高潮能力，这样`they`就能继续为我们表演。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c169.405": {
+      "target": "她继续刺激你的豆豆，快感与无法高潮的渴望同时淹没你的感官。后排的一些女孩正偷偷地自慰，看着你受苦。虽然你并不确定是否真的想让所有人看到你高潮的样子，但想到她们可以随意高潮而你不能，这仍然令人恼火。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c171.405": {
+      "target": "在继续折磨你的阴蒂一阵后，她松开了手，它仍在兴奋地抽搐着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c177.405": {
+      "target": "她伸手托住你的睾丸，一只手揉捏着它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c179.405": {
+      "target": "\"你也不应该忘记睾丸。它们和其他性器官一样敏感。你可以像这样挤压或按摩它们，尤其是在刺激其他区域的时候。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c181.405": {
+      "target": "她开始爱抚并轻轻挤压你的睾丸，同时",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c184.405": {
+      "target": "套弄着你的鸡巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c188.405": {
+      "target": "揉搓着你的阴蒂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c192.405": {
+      "target": "额外的刺激用未满足的需求轰炸着你的感官。你无力抵抗，而她为了学员的知识，无情地挑逗着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c194.405": {
+      "target": "\"既然它们这么敏感，你甚至只用手指逗弄就能获得很多乐趣。看好了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c196.405": {
+      "target": "她轻轻拉动你的睾丸，拉伸松弛的皮肤，然后用手指轻抚其下方。羽毛般的轻触不断给你带来冲击，让你不由自主地扭动和翻滚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c199.405": {
+      "target": "\"有些人甚至喜欢粗暴对待，\"她说着，拍打你被束缚的睾丸，并用力弹击它们。疼痛让你畏缩并收紧，抓住桌边忍受痛苦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c201.405": {
+      "target": "\"不过这也因人而异，所以实施时一定要谨慎。如果他们真的很喜欢，那就尽情享受吧。它们虽然敏感，但能承受相当多的惩罚，尤其是为了取悦对方的时候。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c203.405": {
+      "target": "松开你的睾丸后，她继续处理清单上的下一项。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c210.405": {
+      "target": "她用手指指着你的阴茎，念诵咒语。你的阴茎",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c213.405": {
+      "target": "和睾丸",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c217.405": {
+      "target": "神奇地漂浮起来，让到一边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c221.405": {
+      "target": "\"你们大多数人应该熟悉阴道的运作。当然，复习一下总是好的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c223.405": {
+      "target": "她用手指分开你的阴唇，露出你的通道。她刚打开你，一小股液体就流了出来，顺着你的胯部淌下，在桌面上聚成一滩。你羞愧地捂住脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c225.405": {
+      "target": "\"正如你刚才所见，兴奋时会变得非常湿润。这意味着你做对了。这些液体润滑了`their的通道，为插入做好准备。现在看我触碰这里时会发生什么。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c228.405": {
+      "target": "她将手指按入你的通道内部，沿着内壁环绕。你试图不做出反应，但你已经如此饥渴，只能羞耻地呻吟，无法抑制快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c230.405": {
+      "target": "\"这种刺激通常在入口附近更有效。越往里，敏感度越低。尤其要注意不要伸得太深碰到子宫颈，这对很多女孩来说可能非常痛苦。不过有些人不介意，而且确实有很多人喜欢那里的刺激。一如既往，谨慎行事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c232.405": {
+      "target": "她勾起手指，深深探入你体内，沿着上壁摩擦，直到碰到一块敏感的肉组织突起。找到目标后，她微笑着开始刺激那里，让你明显颤抖起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c235.405": {
+      "target": "\"沿着上壁摸索，你最终会找到她的G点，一个特别能激发快感的地方。它摸起来像一团粗糙的组织，可能很难定位，但相信我，它就在那里，你最好找到它。在攻击其他区域时刺激这里效果很好。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c237.405": {
+      "target": "她向上按压你的G点，同时",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c240.405": {
+      "target": "上下套弄你的阴茎。你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c244.405": {
+      "target": "按压你的阴蒂。两个敏感点受到挤压，让你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c248.405": {
+      "target": "立刻绷紧身体，疯狂的快感涌入你的核心，让你因渴望高潮而发狂。当然，高潮没有到来，你只能欲求不满，倍感沮丧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c253.405": {
+      "target": "显然她的演示结束了，她松开手，从你身边走开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c255.405": {
+      "target": "\"今天，我主要关注了主要性器官，但这并不意味着性就仅限于此。我特别忽略的一个区域是臀部，对许多人来说，它实际上与甚至超过其他性器官，成为最受刺激的第一名。此外，还有脚、腋窝、耳朵和脖子、背部，等等等等。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c257.405": {
+      "target": "别忘了，你还有很多工具可用。手、舌头、玩具、魔法，甚至你自己的尾巴，都可以用来让伴侣达到高潮。发挥创造力，你永远不会缺少让伴侣在狂喜中尖叫的方法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c259.405": {
+      "target": "现在，我邀请大家上前亲自尝试这些技巧。别担心，`name` 已经答应配合，所以请尽情实验。如果你们有任何问题，我在这里回答。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c262.405": {
+      "target": "一种沉沦感在你心中涌起。当感兴趣的人们急切地爬上来，在你那不愿的身体上练习时，你祈祷自己能获得力量，以某种方式忍受所有人的爱抚，绝望地希望自己不会因这无法抗拒的射精欲望而失去理智……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c272.405": {
+      "target": "最终，在所有学员都尽情挑逗了你无助的身体之后，魅魔老师终于解除了法术，允许你射精。那感觉太棒了，你晕了过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c274.405": {
+      "target": "当你醒来时，你回到了外面，独自一人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c5.405": {
+      "target": "她剥光你的衣服，走到你身后，把你推到墙上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "\"别担心，我会先润滑一下。这么大，基本上必须这样~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c9.405": {
+      "target": "她施了一个法术润滑自己。然后，你感觉到她的肉棒在你的臀缝间戳刺。你早就知道它有多大，但用眼睛看和感觉到它压迫你的肛环，两者之间有着非常微妙的区别……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c13.405": {
+      "target": "她抓住你的臀部，插了进去！你的肛门被撑到极限，扩张开来容纳她巨大的尺寸！这太强烈了，你忍不住叫出声来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c15.405": {
+      "target": "\"看，没那么糟吧？别担心，你很快就会习惯这个尺寸的。而且之后，据可靠消息，感觉会非常棒~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c18.405": {
+      "target": "她开始在你体内抽插，反复用她巨大的鸡巴填满你的肛门！被一次次填满的感觉压倒了你的身体感官，让你的眼神呆滞，口水直流！每一次抽插都把你肺里的空气挤出去，让你头晕目眩。你的身体放松下来，屈服于她活塞般的抽插，进进出出，进进出出……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c23.405": {
+      "target": "你感觉到她叫出声来，将浓稠的热液射入你的肛门！这触发了你自己的高潮，你在被肛交时射精，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c26.405": {
+      "target": "将自己的精液射在地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c30.405": {
+      "target": "将自己的液体溅在地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c40.405": {
+      "target": "之后，她慢慢从你体内退出，并逆转法术，让自己恢复正常。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c42.405": {
+      "target": "\"希望你也和我一样享受。如果你想再来一次……你知道该怎么做~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c3.405": {
+      "target": "魅魔老师等待着，观察你的行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "魅魔老师用她的臀部摩擦你的胯部！它如此丰满诱人！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

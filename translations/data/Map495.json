@@ -1,0 +1,699 @@
+{
+  "_meta": {
+    "sourceFile": "Map495.json",
+    "entryCount": 96,
+    "translatedCount": 96,
+    "updatedAt": "2026-07-06T18:34:19.618Z",
+    "formattedAt": "2026-07-06T18:35:02.066Z"
+  },
+  "entries": {
+    "e3.p0.c20.102.0": {
+      "target": "请求交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c20.102.1": {
+      "target": "抓住她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c20.102.2": {
+      "target": "抚摸她的胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c20.102.3": {
+      "target": "揉搓她的胯部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c20.102.4": {
+      "target": "放开她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c37.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c5.405": {
+      "target": "你试图使用`term，但被`enemy的魔法弹开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.405": {
+      "target": "\"休想。如果你以为可以轻易将你那下贱的手放在女王身上，那你就大错特错了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "`enemy拒绝接受你的投降！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.122": {
+      "target": "等待",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"wait\""
+    },
+    "e6.p0.c11.405": {
+      "target": "\"不。站起来，认真打。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "突然，`enemy的魔法失效了。她推开你，用像看垃圾一样的眼神瞪着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "\"你这可耻的……肮脏的……败类..！如果你非要坚持这种……卑鄙的行径..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "……那么我以牙还牙时，你也不得提出任何抗议~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "亚历克斯特里安娜女王的薄纱长袍从身上滑落！一股威胁性的气息笼罩着她……她朝你来了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c39.405": {
+      "target": "亚历克斯特里安娜女王的薄纱长袍从身上滑落！一股威胁性的气息笼罩着她……她朝你来了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c43.122": {
+      "target": "你面对`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e7.p0.c65.405": {
+      "target": "`enemy似乎不受影响！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c67.405": {
+      "target": "\"你以为在我的梦里能把我打服？真是勇敢……又愚蠢至极！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c82.405": {
+      "target": "`enemy的咒语似乎即将释放！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c90.405": {
+      "target": "`enemy的咒语继续蓄力！噼啪作响的能量充满空气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c97.405": {
+      "target": "\"小心，`name！如果她用那个咒语击中我们，那就糟了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c100.405": {
+      "target": "你们两个能怎么办？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c102.405": {
+      "target": "\"呃，我或许能稍微偏转一下？我得准备一下，所以你最好随时准备跳开！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c122.405": {
+      "target": "`enemy 开始蓄力一股强大的魔法能量..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c125.405": {
+      "target": "\"荣幸见证女王的魔法吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c138.405": {
+      "target": "`enemy 注视着你，没有发动攻击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.320": {
+      "target": "亚历克斯特里安娜女王",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了 `enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你无法挣脱 `enemy 的怀抱！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "`enemy 动了动手指。你突然感到它们摩擦着你的 `cock，从远处刺激着你！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c15.405": {
+      "target": "`enemy 做了个抓握的手势。你感到一只无形的手在摸索并挤压你的裤裆！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.405": {
+      "target": "`enemy 用手指比划着。你感到有手指在你的肛门里蠕动，让你不舒服地扭动！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "`enemy 突然出现在你面前！她试图用双臂抱住你，但你躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "`enemy 突然出现在你面前！她用双臂抱住了你！她柔软如枕的乳房压在你的脸上，几乎让你窒息！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c36.405": {
+      "target": "\"来吧！你无法抗拒我女王的拥抱~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.122": {
+      "target": "`enemy正将你拥入怀中！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`enemy is embracing you in her arms!\""
+    },
+    "e13.p0.c0.122": {
+      "target": "交谈",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"talk\""
+    },
+    "e13.p0.c5.405": {
+      "target": "\"你以为还能靠嘴皮子脱身吗？是你挑起的。现在面对后果吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "\"你就要面对我的魔法猛攻了，还想说话？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c14.405": {
+      "target": "...好吧，我听你说。讲吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "阿莱克斯翠安娜女王随时准备用魔法轰击你..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c29.102.0": {
+      "target": "请求玩井字棋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c29.102.1": {
+      "target": "求她放你走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c29.102.2": {
+      "target": "说服她你的价值",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c29.102.3": {
+      "target": "批评她对你的待遇",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c37.405": {
+      "target": "你向女王恳求。你真的很想离开这里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.405": {
+      "target": "\"我本以为你会更聪明，不会来激发我的施虐欲~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c41.405": {
+      "target": "答案是'不。'\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c54.405": {
+      "target": "把你变成一个真正的`term，然后让你逃离这里，对她最有利。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c56.405": {
+      "target": "\"哦，别担心。如果你真想成为那样的人，在这一切结束之前你会如愿的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c62.405": {
+      "target": "她就是这样对待她子民的恩人的吗？把他们关起来，强迫他们做各种下流猥亵的事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c64.405": {
+      "target": "\"你对你的待遇不满意吗？尽管向你的狱卒投诉。不过，这与我们当前的情况无关。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c66.405": {
+      "target": "话虽如此~...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c75.405": {
+      "target": "`Enemy拒绝了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c77.405": {
+      "target": "\"如果你想让我听，就拿出点值得我感兴趣的东西来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c82.405": {
+      "target": "`Enemy无视了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c10.405": {
+      "target": "Rinny可爱地笑了！`enemy回以微笑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c15.405": {
+      "target": "Rinny在附近徘徊，看起来不确定该做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c20.405": {
+      "target": "Rinny试图靠近`enemy，但被她的屏障魔法弹开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.405": {
+      "target": "Rinny正在准备偏转法术！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c6.405": {
+      "target": "你试图抓住`enemy，但她反制了你的企图，反而抓住了你，将你拥入怀中！她柔软如枕的乳房压在你的脸上，几乎让你窒息！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "\"来吧！你无法抗拒女王的拥抱~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c9.122": {
+      "target": "`enemy正将你拥入怀中！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`enemy is embracing you in her arms!\""
+    },
+    "e16.p0.c17.405": {
+      "target": "趁她专注于蓄力魔法时，你靠近Alextriana并抓住了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c21.405": {
+      "target": "\"无礼！你好大的胆子！这可是女王的身体！你竟敢用你的脏爪子玷污我？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "Rinny不安地看着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c28.405": {
+      "target": "\"我...我不知道该怎么说，`name..！那样触碰女王感觉完全不对！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c32.405": {
+      "target": "那就更有理由这么做了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "\"好-好吧！你去做，我继续准备阻止她的冲击波！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c47.122": {
+      "target": "你抓住了`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're grabbing `enemy!\""
+    },
+    "e16.p0.c53.405": {
+      "target": "你试图靠近，但被`enemy的魔法弹开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c56.405": {
+      "target": "\"如果你以为能轻易用你那双贱民的手触碰女王，那你就大错特错了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "你抓住`enemy的乳房，将巨大的乳肉握在掌心！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "\"拿开你的手，杂种！胆敢玷污我高贵的胸部，我要把你关进监狱一千年！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c9.405": {
+      "target": "你伸手向下，手指滑入`enemy的大腿之间！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "\"立刻住手！你那肮脏的爪子不配这样猥亵我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c1.122": {
+      "target": "你面对`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e20.p0.c5.405": {
+      "target": "你松开`enemy，后退一步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c2.122": {
+      "target": "你面对`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e22.p0.c6.405": {
+      "target": "`enemy的咒语爆发而出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c19.405": {
+      "target": "林妮的魔法偏转了部分咒语！你躲到她身后的安全位置，避开了冲击波！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c26.405": {
+      "target": "\"嘿！我觉得跟她做爱起作用了！她的魔法现在乱七八糟的！很容易挡住！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c43.405": {
+      "target": "林妮的魔法偏转了部分咒语！你躲到她身后的安全位置，避开了冲击波！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c49.405": {
+      "target": "\"咿呀！好险！我觉得短时间内没法再来一次了...我们最好快点结束！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c5.405": {
+      "target": "你告诉她，如果她的额头一直这么大，就得交房产税了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "\"作为女王，我收税，而不是交税。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c18.405": {
+      "target": "在她耐心等待你回答时，你快步上前，迅速拍了一下她的额头！手掌与额头皮肤接触，发出令人满意的啪响声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c27.405": {
+      "target": "\"为什么？你想在上面玩什么游戏吗？自己看看就知道了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c35.405": {
+      "target": "\"哦？但我没看到哪里能玩这个游戏。我们怎么玩？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c36.102.0": {
+      "target": "在她的额头上",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c36.102.1": {
+      "target": "显然是在她的额头上",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c45.405": {
+      "target": "\"哈哈哈！真有趣！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c10.405": {
+      "target": "`Enemy把你紧紧压在她巨大的乳房里！你被她压倒性的乳沟闷得喘不过气！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c16.405": {
+      "target": "`enemy 露出诱惑的微笑，拉你进行了一个热情的吻！她丰满的嘴唇让你的下体燃起了欲望！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c22.405": {
+      "target": "`enemy 在你耳边低语着温柔诱人的话语！她悦耳的声音让你的神经因兴奋而颤抖！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

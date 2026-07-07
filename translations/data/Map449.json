@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map449.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.490Z",
+    "formattedAt": "2026-07-06T18:35:01.854Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "门是关着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "门是关着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"每个客户都有自己的偏好。我发现年长的男人更喜欢多聊一会儿，而年轻点的家伙则想尽快进入正题。你得了解顾客想要什么！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

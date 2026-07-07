@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map398.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:19.370Z",
+    "formattedAt": "2026-07-06T18:35:01.647Z"
+  },
+  "entries": {
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野渐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.320": {
+      "target": "阿莉莎",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c29.405": {
+      "target": "你遇到了阿莉莎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "\"呃..！`name！这可不太妙……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "\"等、等一下..！暂停..！我需要休息一下..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c46.405": {
+      "target": "\"啊哈！`name！是时候让你为之前欺负我的行为付出代价了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

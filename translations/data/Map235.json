@@ -1,0 +1,641 @@
+{
+  "_meta": {
+    "sourceFile": "Map235.json",
+    "entryCount": 90,
+    "translatedCount": 90,
+    "updatedAt": "2026-07-06T18:34:18.833Z",
+    "formattedAt": "2026-07-06T18:35:00.679Z"
+  },
+  "entries": {
+    "e3.p0.c43.102.0": {
+      "target": "打翻花瓶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c43.102.1": {
+      "target": "扔出一幅画",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c43.102.2": {
+      "target": "四处涂抹你的体液",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c47.405": {
+      "target": "你反应迅速，推倒了附近一个看起来很昂贵的花瓶，它开始从架子上跌落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c49.405": {
+      "target": "`enemy迅速扑向掉落的花瓶，在千钧一发之际接住了它！趁他们分神，你成功逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c56.405": {
+      "target": "看到附近有一幅价值连城的画，你从墙上取下它，然后扔了出去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c58.405": {
+      "target": "`enemy敏捷地接住了画，确保它毫发无损！你趁他们忙碌时溜走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c65.405": {
+      "target": "非常时期需要非常手段！你伸手抚摸自己，然后用湿漉漉的手指在墙上涂抹！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c67.405": {
+      "target": "`enemy对你恶劣的行为表现出极大的厌恶，急忙拿湿布过来擦掉你的污渍！你抓住这个机会逃走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c72.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.320": {
+      "target": "女仆",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c5.405": {
+      "target": "一名女仆正忙碌地干着家务活。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "一名女仆注意到了你的存在。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"打扰一下，请问您来这里有何贵干？抱歉，但我怀疑您不被允许进入此地。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "她向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了`enemy的魔法！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "\"哎呀，让你逃走了……那可不行……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "你无法挣脱`enemy的束缚魔法！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "`enemy完美地踢出一记高抬腿，掀起了裙摆！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`enemy保持着端庄得体的外表。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.405": {
+      "target": "`enemy用鸡毛掸子戏弄你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而犹豫不决。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公、公平战斗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子向你猛砍！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "你把她逼到墙边。解开她的衬衫，你抚弄并依偎着她丰满的乳房，沉浸在那枕头般的温暖中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "\"你喜欢它们吗？你可以尽情玩弄它们哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "你用牙齿和舌头玩弄着她的大乳头，感受到它因刺激而挺立。你的手揉捏着她的另一只乳房，同样抚弄着那颗乳头使其挺立。它们都如此巨大柔软……却又紧致有弹性，轻柔地抵抗着你的动作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "终于，你再也无法忍耐。撕开她的衣物，你抬起她的一条腿，分开她下面的入口。你挺出肉棒，将龟头抵在她的阴唇之间，插入她湿透的小穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c13.405": {
+      "target": "\"哦，这么粗暴！但我受得了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "她微笑着接纳了你。你发出一声原始的咕哝，感觉到她的小穴用温暖湿润的怀抱包裹住你搏动的肉棒。你已经开始感到即将高潮的迹象，尤其是当她开始在里面夹紧你的时候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "\"没关系，你想射在里面也可以哦~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.405": {
+      "target": "这正是你想听到的。你开始在她体内抽插，肉棒在她柔软的皱褶间来回摩擦，感受快感不断累积。她炽热的呼吸越来越急促，胸部上下起伏，你挺进抽送，让本能主宰一切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "随着一声高喊，你射在她体内，将精液直接注入她的子宫！快感涌遍全身，你把卵蛋里的东西都射进了她体内。当你拔出时，一股浓稠的白色精液滴落下来，溅在地板上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "\"哎呀，这么有活力。要是不小心，我可能会怀孕呢，嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c28.405": {
+      "target": "她给了你一个吻，然后抽身离开，消失在一团粉色的烟雾中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "魅魔低头看着脚下的你。她可爱的脸上浮现出扭曲的笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c6.405": {
+      "target": "\"哦呵呵~，哎呀，我该怎么办呢？我确实需要个标本给我的课用。但看着你在我脚下摇尾乞怜，我几乎想把你据为己有了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "她似乎犹豫了一会儿。然后，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c10.405": {
+      "target": "\"我决定了。让你当我的宠物一小段时间。你愿意的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "听到她不祥的话语，你退缩了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "\"哎呀，你不愿意？就算我……这样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "她坐下来，用魔法让自己悬浮在空中。抬起一条腿，让鞋跟从脚尖上悬垂下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "你的目光立刻被她穿着丝袜的脚底吸引，部分被悬垂的鞋子遮挡。过了几秒你才意识到，她正意味深长地对你微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "\"哦呵呵，我就知道~。你对女人的脚有特殊爱好，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "你脸红了，移开视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c27.405": {
+      "target": "\"好了好了，不用害羞。还是说需要我哄你出来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "她飘近一些，让鞋子从脚上掉落。你忍不住看着，她形状优美的脚趾靠近，落在你的胸口上，让你僵住了。她的脚趾在你皮肤上滑动，戏弄地一路向下朝你的胯部而去，那里你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c33.405": {
+      "target": "鸡巴已经开始变硬勃起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c35.405": {
+      "target": "\"啊哈~。至少你这里很诚实，嘻嘻。你想让我用这里抚摸你吗？你会发现我的脚底非常柔软舒适。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "她用脚摩擦着你，当你的肉棒在她脚下搏动时，她咯咯笑了。更用力地压下去，她的脚趾玩弄着你的龟头。丝袜的质地让她的脚底在你肉棒上顺滑地摩擦，用甜美的快感诱惑着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "她的另一只脚伸向你的脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c42.405": {
+      "target": "\"你愿意帮我脱下丝袜吗？当然，不许用手~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c46.405": {
+      "target": "你立刻明白了她的意思。低下头，你用牙齿咬住她丝袜的末端，向后拉，将薄薄的织物从她脚上褪下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c48.405": {
+      "target": "\"谢谢~。不过，我的脚现在光着好冷。你能帮我暖暖吗？记住，不许用手~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c51.405": {
+      "target": "她把脚又伸回你面前，脚趾诱惑地扭动着。你再次前倾，开始舔舐和吮吸她修长的脚趾和纤细的足弓。她满意地笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c53.405": {
+      "target": "\"嗯，感觉又暖又舒服。你很擅长这个，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c55.405": {
+      "target": "她的另一只脚继续摩擦着你的鸡巴，带着节奏的快感挑逗和抚摸你的皮肤。你感到射精的冲动在体内升起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c57.405": {
+      "target": "\"哦，你想射吗？尽管射吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c59.405": {
+      "target": "这正是你需要的鼓励。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c63.405": {
+      "target": "你发出一声轻柔的呻吟，射了，精液喷在她穿着丝袜的脚上。她温柔地笑着，榨取你高潮的剩余部分，用你的种子弄脏了她的丝袜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c65.405": {
+      "target": "\"嘻嘻，干得好~。真是个好`girl。下次再见啦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c67.405": {
+      "target": "她在一阵粉色烟雾中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c72.405": {
+      "target": "小穴已经开始变得湿润了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c74.405": {
+      "target": "\"啊哈~。至少你这一部分很诚实，嘻嘻。你想让我在这里抚摸你吗？你会发现我的脚底可以非常柔软舒适。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c76.405": {
+      "target": "她用脚摩擦你的胯部，当你满足地叹气时她咯咯笑。更用力地压下，她用脚趾玩弄你的阴蒂。她丝袜的纯粹质地让她的脚底在你身上平滑地摩擦，用甜美的快感诱惑你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c79.405": {
+      "target": "她的另一只脚伸向你的脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c81.405": {
+      "target": "\"你想帮我把丝袜脱下来吗？当然，不许用手哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c85.405": {
+      "target": "你很快明白了她的意思。低下头，你用牙齿咬住她丝袜的末端，然后向后拉，将薄薄的织物从她脚上脱下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c87.405": {
+      "target": "\"谢谢你~。但是天哪，我的脚现在光着好冷。你能帮我暖和一下吗？记住，不许用手哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c90.405": {
+      "target": "她把脚再次伸到你的脸前，脚趾诱惑地扭动着。你再次向前倾身，开始舔舐和吮吸她修长的脚趾和纤细的足弓。她满意地微笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c92.405": {
+      "target": "\"嗯嗯，感觉又暖又舒服。你很擅长这个，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c94.405": {
+      "target": "她的另一只脚继续摩擦你的胯部，带着节奏的快感挑逗和抚摸你的皮肤。你感到高潮的冲动在体内升起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c96.405": {
+      "target": "\"哦，你想射吗？尽管射吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c98.405": {
+      "target": "这就是你需要的全部鼓励。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c102.405": {
+      "target": "随着一声轻柔的呻吟，你高潮了，腹股沟肌肉收缩，快感涟漪般传遍全身。她温柔地微笑着，榨取你余下的高潮，用你的体液弄脏了她的丝袜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c104.405": {
+      "target": "\"嘻嘻，干得好~。真是个好`girl。那么下次再见啦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c106.405": {
+      "target": "她在一阵粉色烟雾中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c4.405": {
+      "target": "`enemy剥光了你的衣服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c9.405": {
+      "target": "`enemy剥光了你下半身的衣物！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c16.405": {
+      "target": "\"你不需要这个啦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c38.405": {
+      "target": "`enemy性感地用掌心摩擦你的鸡巴！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c42.405": {
+      "target": "`enemy 用她的手掌性感地摩擦着你的阴蒂！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c47.405": {
+      "target": "\"嗯哼嗯哼~，感觉舒服吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c59.405": {
+      "target": "`enemy 亲吻并轻咬你的胯部，挑逗地靠近你的鸡巴，但就是不碰它！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c63.405": {
+      "target": "`enemy 亲吻并轻咬你的胯部，挑逗地靠近你的阴蒂，但就是不碰它！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c68.405": {
+      "target": "\"哦？你想要什么吗？只要向我投降，我就给你你想要的一切~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c80.405": {
+      "target": "`enemy 用她穿着连裤袜的脚底研磨你的鸡巴！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c84.405": {
+      "target": "`enemy 用她穿着连裤袜的脚底研磨你的胯部！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c89.405": {
+      "target": "\"你喜欢这种癖好玩法，对吧？嘻嘻，别以为你能瞒过我~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

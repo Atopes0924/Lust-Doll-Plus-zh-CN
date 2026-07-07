@@ -1,0 +1,596 @@
+{
+  "_meta": {
+    "sourceFile": "Map445.json",
+    "entryCount": 83,
+    "translatedCount": 83,
+    "updatedAt": "2026-07-06T18:34:19.479Z",
+    "formattedAt": "2026-07-06T18:35:01.837Z"
+  },
+  "entries": {
+    "e3.p0.c18.102.0": {
+      "target": "抓住她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c18.102.1": {
+      "target": "揉捏她的胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c18.102.2": {
+      "target": "挠她的腋窝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.405": {
+      "target": "当鹰身女妖俯冲而过时，你猛扑过去，抓住她的脚踝，将她拖到地上！你迅速爬到她身上，把她压在身下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.122": {
+      "target": "你正跨坐在鹰身女妖身上，把她压住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're straddling the harpy, holding her down!\""
+    },
+    "e3.p0.c34.405": {
+      "target": "你试图在鹰身女妖俯冲时抓住她，但她躲开了你的手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c43.405": {
+      "target": "你揉捏挤压鹰身女妖的大胸！她抗议地呱呱叫！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "你把手指伸进鹰身女妖脆弱的腋窝，在她身下挣扎时挠她痒痒！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c55.405": {
+      "target": "\"呱哈哈！？住手！把你的手指拿出来！呱！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c64.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.320": {
+      "target": "哈比",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c11.405": {
+      "target": "你注意到一个巨大的阴影笼罩着你，越来越大，越来越暗……！你蹲下身子，刚好躲过一只俯冲的鹰身女妖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "\"呱！鲜肉！别动，让我抓住你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你从鹰身女妖身下溜了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "\"给我回来！呱！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "你无法挣脱鹰身女妖！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "鹰身女妖用锋利的爪子抓你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "鹰身女妖上下扑腾，寻找攻击的机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "鹰身女妖飞向空中……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "鹰身女妖向你俯冲！你在最后一秒闪开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "\"呱！别这么滑溜，让我抓住你，肉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c46.405": {
+      "target": "鹰身女妖向你俯冲，用爪子抓住你的手臂，把你推倒在地！她迅速坐在你身上，把你压住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c47.122": {
+      "target": "你被鹰身女妖压住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're being held down by the harpy!\""
+    },
+    "e13.p0.c5.405": {
+      "target": "西北。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "西南。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "东北。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "东南。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.405": {
+      "target": "东。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c50.405": {
+      "target": "北。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c56.405": {
+      "target": "南。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c62.405": {
+      "target": "向上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "\"嘎！撤退，撤退！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.405": {
+      "target": "鹰身女妖想逃跑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.102.0": {
+      "target": "抓住她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c7.102.1": {
+      "target": "放她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c12.405": {
+      "target": "你追上去，在她起飞逃脱前抓住了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c14.405": {
+      "target": "\"嘎嘎！放开我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.405": {
+      "target": "她在你怀里拼命挣扎！你紧紧抱住，将她按倒在沙地上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c21.102.0": {
+      "target": "猥亵她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c21.102.1": {
+      "target": "打她屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c21.102.2": {
+      "target": "挠她痒痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c25.405": {
+      "target": "你从后面抱住她，双手向上开始抚摸她丰满的乳房，揉捏按摩，摩擦她颤动的乳头。你把脸埋进她的后颈，脸颊蹭着她的头发，呼吸着她汗湿的气味。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.405": {
+      "target": "她继续挣扎着，但你注意到她的声音变得更加性感，动作也变得更弱、更不抵抗。你继续用手指探索她的身体，同时用自己的身体从后面摩擦她，给她相当温柔的对待。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c30.405": {
+      "target": "很快，她瘫倒在地板上，娇羞地脸红着，液体从她的阴部滴落。她用恳求的眼神抬头看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c37.405": {
+      "target": "你按住她，把她放在你的膝盖上，然后对着她那羽毛般的臀部响亮地拍了一巴掌！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c39.405": {
+      "target": "\"呱啊！？我的屁股！你怎么敢！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c41.405": {
+      "target": "她的挣扎加剧了！她疯狂地拍打翅膀，试图逃跑！你用一只手抓住她，另一只手不停地打她的屁股，把那丰满的臀部打得通红！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c45.405": {
+      "target": "过了一会儿，她趴在地上，屁股翘起，看起来被打得很惨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c51.405": {
+      "target": "如果她这么想挣扎，那就给她点挣扎的理由！你抱住她，开始挤压和挠她的肚子和侧腰！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c53.405": {
+      "target": "\"呱啊啊啊啊啊！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c55.405": {
+      "target": "鹰身女妖发出一声惊讶的尖叫，她的挣扎变得更加疯狂，拼命想逃脱你挠她腰部的指尖！你继续压着她，用自己的体重按住她，同时你的手指沿着她纤细的肋骨探查，抚摸她敏感的腋窝！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c58.405": {
+      "target": "没有手臂自卫，她完全任你摆布，一旦你这样按住她，她就无法逃脱。她疯狂地咯咯笑着，扭动着身体，徒劳地拍打着翅膀，完全无法忍受你的挠痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c62.405": {
+      "target": "最终，你停了下来。她躺在那里，大口喘气，累得再也逃不掉了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c66.102.0": {
+      "target": "干她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c66.102.1": {
+      "target": "用手指弄她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c72.405": {
+      "target": "你掏出阴茎，从后面靠近她，把她桃子般的屁股抬到你面前。你向内推进，将阴茎挤入她的阴唇之间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c74.405": {
+      "target": "当她感觉到你进入她时，她的阴道收紧，用带褶皱的肉壁摩擦着你的阴茎。你开始活塞运动，有力地进出，用她紧致的鹰身女妖阴部取悦自己！她的尾羽愉悦地摩擦着你的胯部，她的臀部上下扭动，兴奋地呻吟着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c78.405": {
+      "target": "不一会儿，你射了，将滚烫的精液射入她的鹰身女妖阴道！你继续从后面插入她，用你的白色种子把她填满，直到精液从她大腿间滴落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c80.405": {
+      "target": "你从她体内抽出，她瘫倒在地，深深地喘息着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c86.405": {
+      "target": "你用一只手按住她的头，另一只手伸到她双腿之间，开始用手指插入她的阴道。你的手指碰到湿润的肉，轻松地滑了进去。她呻吟着，在你身下挣扎，臀部因兴奋而扭动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c88.405": {
+      "target": "你的手指在她体内进进出出，挑逗着她，摩擦并按压她的肉壁。你感觉到她收紧身体，为高潮做准备……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c92.405": {
+      "target": "鹰身女妖在你的手指插入时高潮了！她的屁股颤抖着，因快感而战栗，高潮的涟漪传遍全身。你继续用手指弄她，直到她放松下来，然后擦干净手指，站起身来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c95.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c101.405": {
+      "target": "你把她留在那里反思自己的人生选择。最终，她振作起来，展翅飞走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c104.405": {
+      "target": "你发现一根长羽毛。一定是从她翅膀上掉下来的。你捡了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c109.405": {
+      "target": "你决定不追她。她很快展翅飞走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c112.405": {
+      "target": "你发现一根长羽毛。一定是从她翅膀上掉下来的。你捡了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c119.405": {
+      "target": "被打败后，鹰身女妖迅速跑去疗伤，寻找更容易得手的猎物，飞走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c122.405": {
+      "target": "你发现一根长羽毛。一定是从她翅膀上掉下来的。你捡了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c6.405": {
+      "target": "鹰身女妖俯冲下来，用爪子抓住了阿林！他惊恐地喊叫起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "“哇！？放、放开我！别碰我的……其实算了，别放开我啊啊..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c10.405": {
+      "target": "他的声音渐渐远去，鹰身女妖带着新到手的猎物飞走了，朝着",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c13.405": {
+      "target": "它们很快消失在视线中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c29.405": {
+      "target": "你无法击退鹰身女妖！她掠过你的防御，用爪子抓住了你的手臂！她把你吊到空中，带走了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c46.405": {
+      "target": "被打败后，你昏了过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "鹰身女妖又咬又抓你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c21.405": {
+      "target": "鹰身女妖用她的大翅膀羽毛挠你、挑逗你的身体！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c29.405": {
+      "target": "鹰身女妖用她毛茸茸的屁股蹭你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c10.405": {
+      "target": "鹰身女妖拼命挣扎，试图逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c16.405": {
+      "target": "鹰身女妖嘎嘎尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c23.405": {
+      "target": "鹰身女妖挣脱了你，逃到了空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map181.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.632Z",
+    "formattedAt": "2026-07-06T18:35:00.374Z"
+  },
+  "entries": {
+    "e5.p0.c2.405": {
+      "target": "\"谢谢你救了我。他们绑架我是因为我一直在墓地附近闲逛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "...什么？他们不再那样做了，所以我现在待在这里也没关系。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

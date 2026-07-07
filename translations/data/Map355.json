@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "sourceFile": "Map355.json",
+    "entryCount": 14,
+    "translatedCount": 14,
+    "updatedAt": "2026-07-06T18:34:19.195Z",
+    "formattedAt": "2026-07-06T18:35:01.308Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"这里总是又热又干燥。我每天醒来，靴子里都是沙子和蝎子。我为什么住在这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c4.405": {
+      "target": "...哦对了，那些衣着暴露的舞女。这就是原因。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "\"Enjoy your soon to be found pyramid riches, `sir!\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "\"买一张金字塔地图吗？只要100信用点！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.102.0": {
+      "target": "买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c10.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c13.405": {
+      "target": "你买了一张金字塔地图！你把它加入了你的沙漠地图集。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "凉鞋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c2.405": {
+      "target": "\"Some dried scorpions. `sir?\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"你确定要扒窃我吗？如果你这么做，你可能会在这些隐秘的长袍里发现比你预想中更多的东西~，嘿嘿嘿...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.108t": {
+      "target": "衣服",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c2.405": {
+      "target": "\"我想知道哪里能找到小帐篷？我需要一大堆... 原因最好不说为妙。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"我得把这笔钱花在杂货上。我不能花在别的东西上..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "哦哦... 但是... 我怎么能不花呢！我承认！我是时尚的奴隶！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

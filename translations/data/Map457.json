@@ -1,0 +1,263 @@
+{
+  "_meta": {
+    "sourceFile": "Map457.json",
+    "entryCount": 36,
+    "translatedCount": 36,
+    "updatedAt": "2026-07-06T18:34:19.508Z",
+    "formattedAt": "2026-07-06T18:35:01.884Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "\"你可能会以为我们诊所的名字是从楼下那家偷来的。我向你保证，是我们先用的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"谢谢，请进！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c14.405": {
+      "target": "\"欢迎来到'口对口'。你想改变你的嘴部外观吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.102.0": {
+      "target": "改变牙齿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c15.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c19.405": {
+      "target": "\"谢谢，请进！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "\"这里的空间贵得离谱，所以目前我只能租用这一层。但总有一天，我会拥有自己的整栋楼来开诊所。只需要耐心等待……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "……你什么意思，你以前听过这个？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "\"这里的空间贵得离谱，所以目前我只能租用这一层。但总有一天，我会拥有自己的整栋楼来开诊所。只需要耐心等待……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "牙齿",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c9.405": {
+      "target": "你想怎么处理你的牙齿？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.102.0": {
+      "target": "改变嘴型",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c12.102.1": {
+      "target": "改变嘴唇颜色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c24.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c1.405": {
+      "target": "你想要什么样的牙齿？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.102.0": {
+      "target": "正常",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c2.102.1": {
+      "target": "单颗尖牙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c2.102.2": {
+      "target": "双尖牙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c16.102.0": {
+      "target": "龅牙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c16.102.1": {
+      "target": "尖锐",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c16.102.2": {
+      "target": "地包天尖牙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c30.102.0": {
+      "target": "（撤销更改）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c30.102.1": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c1.405": {
+      "target": "你想要什么嘴唇颜色？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.102.0": {
+      "target": "红色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c2.102.1": {
+      "target": "深色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c2.102.2": {
+      "target": "灰色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c2.102.3": {
+      "target": "黄色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c20.102.0": {
+      "target": "绿色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c20.102.1": {
+      "target": "青色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c20.102.2": {
+      "target": "蓝色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c20.102.3": {
+      "target": "紫色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c38.102.0": {
+      "target": "品红",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c38.102.1": {
+      "target": "黑色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c48.102.0": {
+      "target": "（撤销更改）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c48.102.1": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

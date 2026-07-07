@@ -1,0 +1,2291 @@
+{
+  "version": "1.0",
+  "game": "Lust Doll Plus",
+  "extractedAt": "2026-07-06T18:34:17.965Z",
+  "files": {
+    "Actors.json": {
+      "entryCount": 27,
+      "translatedCount": 27
+    },
+    "Armors.json": {
+      "entryCount": 841,
+      "translatedCount": 841
+    },
+    "Classes.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "CommonEvents.json": {
+      "entryCount": 242,
+      "translatedCount": 242
+    },
+    "Enemies.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Items.json": {
+      "entryCount": 176,
+      "translatedCount": 176
+    },
+    "Map001.json": {
+      "entryCount": 176,
+      "translatedCount": 176
+    },
+    "Map002.json": {
+      "entryCount": 29,
+      "translatedCount": 29
+    },
+    "Map003.json": {
+      "entryCount": 114,
+      "translatedCount": 114
+    },
+    "Map004.json": {
+      "entryCount": 538,
+      "translatedCount": 538
+    },
+    "Map005.json": {
+      "entryCount": 535,
+      "translatedCount": 535
+    },
+    "Map006.json": {
+      "entryCount": 49,
+      "translatedCount": 49
+    },
+    "Map007.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map008.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map009.json": {
+      "entryCount": 17,
+      "translatedCount": 17
+    },
+    "Map010.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map011.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map012.json": {
+      "entryCount": 50,
+      "translatedCount": 50
+    },
+    "Map013.json": {
+      "entryCount": 100,
+      "translatedCount": 100
+    },
+    "Map014.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map015.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map016.json": {
+      "entryCount": 46,
+      "translatedCount": 46
+    },
+    "Map017.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map018.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map019.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map020.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map021.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map022.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map023.json": {
+      "entryCount": 15,
+      "translatedCount": 15
+    },
+    "Map024.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map025.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map026.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map027.json": {
+      "entryCount": 862,
+      "translatedCount": 862
+    },
+    "Map028.json": {
+      "entryCount": 1114,
+      "translatedCount": 1114
+    },
+    "Map029.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map030.json": {
+      "entryCount": 79,
+      "translatedCount": 79
+    },
+    "Map031.json": {
+      "entryCount": 65,
+      "translatedCount": 65
+    },
+    "Map032.json": {
+      "entryCount": 353,
+      "translatedCount": 353
+    },
+    "Map033.json": {
+      "entryCount": 96,
+      "translatedCount": 96
+    },
+    "Map034.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map035.json": {
+      "entryCount": 1158,
+      "translatedCount": 1158
+    },
+    "Map036.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map037.json": {
+      "entryCount": 210,
+      "translatedCount": 210
+    },
+    "Map038.json": {
+      "entryCount": 56,
+      "translatedCount": 56
+    },
+    "Map039.json": {
+      "entryCount": 81,
+      "translatedCount": 81
+    },
+    "Map040.json": {
+      "entryCount": 58,
+      "translatedCount": 58
+    },
+    "Map041.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map042.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map043.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map044.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map045.json": {
+      "entryCount": 36,
+      "translatedCount": 36
+    },
+    "Map046.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map047.json": {
+      "entryCount": 113,
+      "translatedCount": 113
+    },
+    "Map048.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map049.json": {
+      "entryCount": 229,
+      "translatedCount": 229
+    },
+    "Map050.json": {
+      "entryCount": 171,
+      "translatedCount": 171
+    },
+    "Map051.json": {
+      "entryCount": 38,
+      "translatedCount": 38
+    },
+    "Map052.json": {
+      "entryCount": 20,
+      "translatedCount": 20
+    },
+    "Map053.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map054.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map055.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map056.json": {
+      "entryCount": 50,
+      "translatedCount": 50
+    },
+    "Map057.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map058.json": {
+      "entryCount": 11,
+      "translatedCount": 11
+    },
+    "Map059.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map060.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map061.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map062.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map063.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map064.json": {
+      "entryCount": 92,
+      "translatedCount": 92
+    },
+    "Map065.json": {
+      "entryCount": 147,
+      "translatedCount": 147
+    },
+    "Map066.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map067.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map068.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map069.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map070.json": {
+      "entryCount": 31,
+      "translatedCount": 31
+    },
+    "Map071.json": {
+      "entryCount": 397,
+      "translatedCount": 397
+    },
+    "Map072.json": {
+      "entryCount": 14,
+      "translatedCount": 14
+    },
+    "Map073.json": {
+      "entryCount": 15,
+      "translatedCount": 15
+    },
+    "Map074.json": {
+      "entryCount": 119,
+      "translatedCount": 119
+    },
+    "Map075.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map076.json": {
+      "entryCount": 71,
+      "translatedCount": 71
+    },
+    "Map077.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map078.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map079.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map080.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map081.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map082.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map083.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map084.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map085.json": {
+      "entryCount": 27,
+      "translatedCount": 27
+    },
+    "Map086.json": {
+      "entryCount": 56,
+      "translatedCount": 56
+    },
+    "Map087.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map088.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map089.json": {
+      "entryCount": 537,
+      "translatedCount": 537
+    },
+    "Map090.json": {
+      "entryCount": 18,
+      "translatedCount": 18
+    },
+    "Map091.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map092.json": {
+      "entryCount": 74,
+      "translatedCount": 74
+    },
+    "Map093.json": {
+      "entryCount": 50,
+      "translatedCount": 50
+    },
+    "Map094.json": {
+      "entryCount": 295,
+      "translatedCount": 295
+    },
+    "Map095.json": {
+      "entryCount": 64,
+      "translatedCount": 64
+    },
+    "Map096.json": {
+      "entryCount": 230,
+      "translatedCount": 230
+    },
+    "Map097.json": {
+      "entryCount": 63,
+      "translatedCount": 63
+    },
+    "Map098.json": {
+      "entryCount": 142,
+      "translatedCount": 142
+    },
+    "Map099.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map100.json": {
+      "entryCount": 104,
+      "translatedCount": 104
+    },
+    "Map101.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map102.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map103.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map104.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map105.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map106.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map107.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map108.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map109.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map110.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map111.json": {
+      "entryCount": 26,
+      "translatedCount": 26
+    },
+    "Map112.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map113.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map114.json": {
+      "entryCount": 894,
+      "translatedCount": 894
+    },
+    "Map115.json": {
+      "entryCount": 11,
+      "translatedCount": 11
+    },
+    "Map116.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map117.json": {
+      "entryCount": 18,
+      "translatedCount": 18
+    },
+    "Map118.json": {
+      "entryCount": 340,
+      "translatedCount": 340
+    },
+    "Map119.json": {
+      "entryCount": 945,
+      "translatedCount": 945
+    },
+    "Map120.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map121.json": {
+      "entryCount": 62,
+      "translatedCount": 62
+    },
+    "Map122.json": {
+      "entryCount": 24,
+      "translatedCount": 24
+    },
+    "Map123.json": {
+      "entryCount": 271,
+      "translatedCount": 271
+    },
+    "Map124.json": {
+      "entryCount": 34,
+      "translatedCount": 34
+    },
+    "Map125.json": {
+      "entryCount": 109,
+      "translatedCount": 109
+    },
+    "Map126.json": {
+      "entryCount": 148,
+      "translatedCount": 148
+    },
+    "Map127.json": {
+      "entryCount": 43,
+      "translatedCount": 43
+    },
+    "Map128.json": {
+      "entryCount": 73,
+      "translatedCount": 73
+    },
+    "Map129.json": {
+      "entryCount": 56,
+      "translatedCount": 56
+    },
+    "Map130.json": {
+      "entryCount": 46,
+      "translatedCount": 46
+    },
+    "Map131.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map132.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map133.json": {
+      "entryCount": 21,
+      "translatedCount": 21
+    },
+    "Map134.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map135.json": {
+      "entryCount": 67,
+      "translatedCount": 67
+    },
+    "Map136.json": {
+      "entryCount": 24,
+      "translatedCount": 24
+    },
+    "Map137.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map138.json": {
+      "entryCount": 32,
+      "translatedCount": 32
+    },
+    "Map139.json": {
+      "entryCount": 64,
+      "translatedCount": 64
+    },
+    "Map140.json": {
+      "entryCount": 149,
+      "translatedCount": 149
+    },
+    "Map141.json": {
+      "entryCount": 336,
+      "translatedCount": 336
+    },
+    "Map142.json": {
+      "entryCount": 19,
+      "translatedCount": 19
+    },
+    "Map143.json": {
+      "entryCount": 125,
+      "translatedCount": 125
+    },
+    "Map144.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map145.json": {
+      "entryCount": 22,
+      "translatedCount": 22
+    },
+    "Map146.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map147.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map148.json": {
+      "entryCount": 98,
+      "translatedCount": 98
+    },
+    "Map149.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map150.json": {
+      "entryCount": 88,
+      "translatedCount": 88
+    },
+    "Map151.json": {
+      "entryCount": 79,
+      "translatedCount": 79
+    },
+    "Map152.json": {
+      "entryCount": 28,
+      "translatedCount": 28
+    },
+    "Map153.json": {
+      "entryCount": 1850,
+      "translatedCount": 1850
+    },
+    "Map154.json": {
+      "entryCount": 101,
+      "translatedCount": 101
+    },
+    "Map155.json": {
+      "entryCount": 68,
+      "translatedCount": 68
+    },
+    "Map156.json": {
+      "entryCount": 19,
+      "translatedCount": 19
+    },
+    "Map157.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map158.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map159.json": {
+      "entryCount": 24,
+      "translatedCount": 24
+    },
+    "Map160.json": {
+      "entryCount": 18,
+      "translatedCount": 18
+    },
+    "Map161.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map162.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map163.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map164.json": {
+      "entryCount": 38,
+      "translatedCount": 38
+    },
+    "Map165.json": {
+      "entryCount": 48,
+      "translatedCount": 48
+    },
+    "Map166.json": {
+      "entryCount": 1026,
+      "translatedCount": 1026
+    },
+    "Map167.json": {
+      "entryCount": 429,
+      "translatedCount": 429
+    },
+    "Map168.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map169.json": {
+      "entryCount": 20,
+      "translatedCount": 20
+    },
+    "Map170.json": {
+      "entryCount": 68,
+      "translatedCount": 68
+    },
+    "Map171.json": {
+      "entryCount": 113,
+      "translatedCount": 113
+    },
+    "Map172.json": {
+      "entryCount": 102,
+      "translatedCount": 102
+    },
+    "Map173.json": {
+      "entryCount": 39,
+      "translatedCount": 39
+    },
+    "Map174.json": {
+      "entryCount": 53,
+      "translatedCount": 53
+    },
+    "Map175.json": {
+      "entryCount": 25,
+      "translatedCount": 25
+    },
+    "Map176.json": {
+      "entryCount": 146,
+      "translatedCount": 146
+    },
+    "Map177.json": {
+      "entryCount": 293,
+      "translatedCount": 293
+    },
+    "Map178.json": {
+      "entryCount": 12,
+      "translatedCount": 12
+    },
+    "Map179.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map180.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map181.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map182.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map183.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map184.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map185.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map186.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map187.json": {
+      "entryCount": 11,
+      "translatedCount": 11
+    },
+    "Map188.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map189.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map190.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map191.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map192.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map193.json": {
+      "entryCount": 46,
+      "translatedCount": 46
+    },
+    "Map194.json": {
+      "entryCount": 250,
+      "translatedCount": 250
+    },
+    "Map195.json": {
+      "entryCount": 169,
+      "translatedCount": 169
+    },
+    "Map196.json": {
+      "entryCount": 122,
+      "translatedCount": 122
+    },
+    "Map197.json": {
+      "entryCount": 202,
+      "translatedCount": 202
+    },
+    "Map198.json": {
+      "entryCount": 164,
+      "translatedCount": 164
+    },
+    "Map199.json": {
+      "entryCount": 57,
+      "translatedCount": 57
+    },
+    "Map200.json": {
+      "entryCount": 72,
+      "translatedCount": 72
+    },
+    "Map201.json": {
+      "entryCount": 150,
+      "translatedCount": 150
+    },
+    "Map202.json": {
+      "entryCount": 92,
+      "translatedCount": 92
+    },
+    "Map203.json": {
+      "entryCount": 89,
+      "translatedCount": 89
+    },
+    "Map204.json": {
+      "entryCount": 36,
+      "translatedCount": 36
+    },
+    "Map205.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map206.json": {
+      "entryCount": 145,
+      "translatedCount": 145
+    },
+    "Map207.json": {
+      "entryCount": 79,
+      "translatedCount": 79
+    },
+    "Map208.json": {
+      "entryCount": 1294,
+      "translatedCount": 1294
+    },
+    "Map209.json": {
+      "entryCount": 199,
+      "translatedCount": 199
+    },
+    "Map210.json": {
+      "entryCount": 481,
+      "translatedCount": 481
+    },
+    "Map211.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map212.json": {
+      "entryCount": 98,
+      "translatedCount": 98
+    },
+    "Map213.json": {
+      "entryCount": 17,
+      "translatedCount": 17
+    },
+    "Map214.json": {
+      "entryCount": 51,
+      "translatedCount": 51
+    },
+    "Map215.json": {
+      "entryCount": 208,
+      "translatedCount": 208
+    },
+    "Map216.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map217.json": {
+      "entryCount": 29,
+      "translatedCount": 29
+    },
+    "Map218.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map219.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map220.json": {
+      "entryCount": 50,
+      "translatedCount": 50
+    },
+    "Map221.json": {
+      "entryCount": 42,
+      "translatedCount": 42
+    },
+    "Map222.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map223.json": {
+      "entryCount": 111,
+      "translatedCount": 111
+    },
+    "Map224.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map225.json": {
+      "entryCount": 45,
+      "translatedCount": 45
+    },
+    "Map226.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map227.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map228.json": {
+      "entryCount": 52,
+      "translatedCount": 52
+    },
+    "Map229.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map230.json": {
+      "entryCount": 1274,
+      "translatedCount": 1274
+    },
+    "Map231.json": {
+      "entryCount": 164,
+      "translatedCount": 164
+    },
+    "Map232.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map233.json": {
+      "entryCount": 362,
+      "translatedCount": 362
+    },
+    "Map234.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map235.json": {
+      "entryCount": 90,
+      "translatedCount": 90
+    },
+    "Map236.json": {
+      "entryCount": 143,
+      "translatedCount": 143
+    },
+    "Map237.json": {
+      "entryCount": 80,
+      "translatedCount": 80
+    },
+    "Map238.json": {
+      "entryCount": 100,
+      "translatedCount": 100
+    },
+    "Map239.json": {
+      "entryCount": 103,
+      "translatedCount": 103
+    },
+    "Map240.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map241.json": {
+      "entryCount": 22,
+      "translatedCount": 22
+    },
+    "Map242.json": {
+      "entryCount": 125,
+      "translatedCount": 125
+    },
+    "Map243.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map244.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map245.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map246.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map247.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map248.json": {
+      "entryCount": 101,
+      "translatedCount": 101
+    },
+    "Map249.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map250.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map251.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map252.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map253.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map254.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map255.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map256.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map257.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map258.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map259.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map260.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map261.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map262.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map263.json": {
+      "entryCount": 82,
+      "translatedCount": 82
+    },
+    "Map264.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map265.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map266.json": {
+      "entryCount": 545,
+      "translatedCount": 545
+    },
+    "Map267.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map268.json": {
+      "entryCount": 30,
+      "translatedCount": 30
+    },
+    "Map269.json": {
+      "entryCount": 201,
+      "translatedCount": 201
+    },
+    "Map270.json": {
+      "entryCount": 22,
+      "translatedCount": 22
+    },
+    "Map271.json": {
+      "entryCount": 32,
+      "translatedCount": 32
+    },
+    "Map272.json": {
+      "entryCount": 803,
+      "translatedCount": 803
+    },
+    "Map273.json": {
+      "entryCount": 925,
+      "translatedCount": 925
+    },
+    "Map274.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map275.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map276.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map277.json": {
+      "entryCount": 361,
+      "translatedCount": 361
+    },
+    "Map278.json": {
+      "entryCount": 13,
+      "translatedCount": 13
+    },
+    "Map279.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map280.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map281.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map282.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map283.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map284.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map285.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map286.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map287.json": {
+      "entryCount": 34,
+      "translatedCount": 34
+    },
+    "Map288.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map289.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map290.json": {
+      "entryCount": 212,
+      "translatedCount": 212
+    },
+    "Map291.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map292.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map293.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map294.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map295.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map296.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map297.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map298.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map299.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map300.json": {
+      "entryCount": 132,
+      "translatedCount": 132
+    },
+    "Map301.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map302.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map303.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map304.json": {
+      "entryCount": 854,
+      "translatedCount": 854
+    },
+    "Map305.json": {
+      "entryCount": 25,
+      "translatedCount": 25
+    },
+    "Map306.json": {
+      "entryCount": 133,
+      "translatedCount": 133
+    },
+    "Map307.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map308.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map309.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map310.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map311.json": {
+      "entryCount": 34,
+      "translatedCount": 34
+    },
+    "Map312.json": {
+      "entryCount": 86,
+      "translatedCount": 86
+    },
+    "Map313.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map314.json": {
+      "entryCount": 208,
+      "translatedCount": 208
+    },
+    "Map315.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map316.json": {
+      "entryCount": 102,
+      "translatedCount": 102
+    },
+    "Map317.json": {
+      "entryCount": 25,
+      "translatedCount": 25
+    },
+    "Map318.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map319.json": {
+      "entryCount": 23,
+      "translatedCount": 23
+    },
+    "Map320.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map321.json": {
+      "entryCount": 93,
+      "translatedCount": 93
+    },
+    "Map322.json": {
+      "entryCount": 85,
+      "translatedCount": 85
+    },
+    "Map323.json": {
+      "entryCount": 31,
+      "translatedCount": 31
+    },
+    "Map324.json": {
+      "entryCount": 191,
+      "translatedCount": 191
+    },
+    "Map325.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map326.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map327.json": {
+      "entryCount": 13,
+      "translatedCount": 13
+    },
+    "Map328.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map329.json": {
+      "entryCount": 784,
+      "translatedCount": 784
+    },
+    "Map330.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map331.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map332.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map333.json": {
+      "entryCount": 933,
+      "translatedCount": 933
+    },
+    "Map334.json": {
+      "entryCount": 48,
+      "translatedCount": 48
+    },
+    "Map335.json": {
+      "entryCount": 17,
+      "translatedCount": 17
+    },
+    "Map336.json": {
+      "entryCount": 460,
+      "translatedCount": 460
+    },
+    "Map337.json": {
+      "entryCount": 145,
+      "translatedCount": 145
+    },
+    "Map338.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map339.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map340.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map341.json": {
+      "entryCount": 255,
+      "translatedCount": 255
+    },
+    "Map342.json": {
+      "entryCount": 98,
+      "translatedCount": 98
+    },
+    "Map343.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map344.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map345.json": {
+      "entryCount": 35,
+      "translatedCount": 35
+    },
+    "Map346.json": {
+      "entryCount": 173,
+      "translatedCount": 173
+    },
+    "Map347.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map348.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map349.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map350.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map351.json": {
+      "entryCount": 89,
+      "translatedCount": 89
+    },
+    "Map352.json": {
+      "entryCount": 38,
+      "translatedCount": 38
+    },
+    "Map353.json": {
+      "entryCount": 212,
+      "translatedCount": 212
+    },
+    "Map354.json": {
+      "entryCount": 15,
+      "translatedCount": 15
+    },
+    "Map355.json": {
+      "entryCount": 14,
+      "translatedCount": 14
+    },
+    "Map356.json": {
+      "entryCount": 26,
+      "translatedCount": 26
+    },
+    "Map357.json": {
+      "entryCount": 16,
+      "translatedCount": 16
+    },
+    "Map358.json": {
+      "entryCount": 212,
+      "translatedCount": 212
+    },
+    "Map359.json": {
+      "entryCount": 25,
+      "translatedCount": 25
+    },
+    "Map360.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map361.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map362.json": {
+      "entryCount": 35,
+      "translatedCount": 35
+    },
+    "Map363.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map364.json": {
+      "entryCount": 80,
+      "translatedCount": 80
+    },
+    "Map365.json": {
+      "entryCount": 403,
+      "translatedCount": 403
+    },
+    "Map366.json": {
+      "entryCount": 134,
+      "translatedCount": 134
+    },
+    "Map367.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map368.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map369.json": {
+      "entryCount": 561,
+      "translatedCount": 561
+    },
+    "Map370.json": {
+      "entryCount": 47,
+      "translatedCount": 47
+    },
+    "Map371.json": {
+      "entryCount": 14,
+      "translatedCount": 14
+    },
+    "Map372.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map373.json": {
+      "entryCount": 27,
+      "translatedCount": 27
+    },
+    "Map374.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map375.json": {
+      "entryCount": 43,
+      "translatedCount": 43
+    },
+    "Map376.json": {
+      "entryCount": 51,
+      "translatedCount": 51
+    },
+    "Map377.json": {
+      "entryCount": 37,
+      "translatedCount": 37
+    },
+    "Map378.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map379.json": {
+      "entryCount": 50,
+      "translatedCount": 50
+    },
+    "Map380.json": {
+      "entryCount": 36,
+      "translatedCount": 36
+    },
+    "Map381.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map382.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map383.json": {
+      "entryCount": 51,
+      "translatedCount": 51
+    },
+    "Map384.json": {
+      "entryCount": 147,
+      "translatedCount": 147
+    },
+    "Map385.json": {
+      "entryCount": 19,
+      "translatedCount": 19
+    },
+    "Map386.json": {
+      "entryCount": 644,
+      "translatedCount": 644
+    },
+    "Map387.json": {
+      "entryCount": 173,
+      "translatedCount": 173
+    },
+    "Map388.json": {
+      "entryCount": 57,
+      "translatedCount": 57
+    },
+    "Map389.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map390.json": {
+      "entryCount": 57,
+      "translatedCount": 57
+    },
+    "Map391.json": {
+      "entryCount": 19,
+      "translatedCount": 19
+    },
+    "Map392.json": {
+      "entryCount": 1173,
+      "translatedCount": 1173
+    },
+    "Map393.json": {
+      "entryCount": 8,
+      "translatedCount": 8
+    },
+    "Map394.json": {
+      "entryCount": 179,
+      "translatedCount": 179
+    },
+    "Map395.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map396.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map397.json": {
+      "entryCount": 853,
+      "translatedCount": 853
+    },
+    "Map398.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map399.json": {
+      "entryCount": 17,
+      "translatedCount": 17
+    },
+    "Map400.json": {
+      "entryCount": 265,
+      "translatedCount": 265
+    },
+    "Map401.json": {
+      "entryCount": 57,
+      "translatedCount": 57
+    },
+    "Map402.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map403.json": {
+      "entryCount": 14,
+      "translatedCount": 14
+    },
+    "Map404.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map405.json": {
+      "entryCount": 17,
+      "translatedCount": 17
+    },
+    "Map406.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map407.json": {
+      "entryCount": 43,
+      "translatedCount": 43
+    },
+    "Map408.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map409.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map410.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map411.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map412.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map413.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map414.json": {
+      "entryCount": 11,
+      "translatedCount": 11
+    },
+    "Map415.json": {
+      "entryCount": 588,
+      "translatedCount": 588
+    },
+    "Map416.json": {
+      "entryCount": 12,
+      "translatedCount": 12
+    },
+    "Map417.json": {
+      "entryCount": 15,
+      "translatedCount": 15
+    },
+    "Map418.json": {
+      "entryCount": 35,
+      "translatedCount": 35
+    },
+    "Map419.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map420.json": {
+      "entryCount": 18,
+      "translatedCount": 18
+    },
+    "Map421.json": {
+      "entryCount": 41,
+      "translatedCount": 41
+    },
+    "Map422.json": {
+      "entryCount": 33,
+      "translatedCount": 33
+    },
+    "Map423.json": {
+      "entryCount": 47,
+      "translatedCount": 47
+    },
+    "Map424.json": {
+      "entryCount": 62,
+      "translatedCount": 62
+    },
+    "Map425.json": {
+      "entryCount": 55,
+      "translatedCount": 55
+    },
+    "Map426.json": {
+      "entryCount": 60,
+      "translatedCount": 60
+    },
+    "Map427.json": {
+      "entryCount": 69,
+      "translatedCount": 69
+    },
+    "Map428.json": {
+      "entryCount": 53,
+      "translatedCount": 53
+    },
+    "Map429.json": {
+      "entryCount": 51,
+      "translatedCount": 51
+    },
+    "Map430.json": {
+      "entryCount": 56,
+      "translatedCount": 56
+    },
+    "Map431.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map432.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map433.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map434.json": {
+      "entryCount": 46,
+      "translatedCount": 46
+    },
+    "Map435.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map436.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map437.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map438.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map439.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map440.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map441.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map442.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map443.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map444.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map445.json": {
+      "entryCount": 83,
+      "translatedCount": 83
+    },
+    "Map446.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map447.json": {
+      "entryCount": 113,
+      "translatedCount": 113
+    },
+    "Map448.json": {
+      "entryCount": 111,
+      "translatedCount": 111
+    },
+    "Map449.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map450.json": {
+      "entryCount": 165,
+      "translatedCount": 165
+    },
+    "Map451.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map452.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map453.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map454.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map455.json": {
+      "entryCount": 33,
+      "translatedCount": 33
+    },
+    "Map456.json": {
+      "entryCount": 105,
+      "translatedCount": 105
+    },
+    "Map457.json": {
+      "entryCount": 36,
+      "translatedCount": 36
+    },
+    "Map458.json": {
+      "entryCount": 18,
+      "translatedCount": 18
+    },
+    "Map459.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map460.json": {
+      "entryCount": 9,
+      "translatedCount": 9
+    },
+    "Map461.json": {
+      "entryCount": 292,
+      "translatedCount": 292
+    },
+    "Map462.json": {
+      "entryCount": 23,
+      "translatedCount": 23
+    },
+    "Map463.json": {
+      "entryCount": 86,
+      "translatedCount": 86
+    },
+    "Map464.json": {
+      "entryCount": 30,
+      "translatedCount": 30
+    },
+    "Map465.json": {
+      "entryCount": 125,
+      "translatedCount": 125
+    },
+    "Map466.json": {
+      "entryCount": 454,
+      "translatedCount": 454
+    },
+    "Map467.json": {
+      "entryCount": 270,
+      "translatedCount": 270
+    },
+    "Map468.json": {
+      "entryCount": 252,
+      "translatedCount": 252
+    },
+    "Map469.json": {
+      "entryCount": 50,
+      "translatedCount": 50
+    },
+    "Map470.json": {
+      "entryCount": 141,
+      "translatedCount": 141
+    },
+    "Map471.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map472.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map473.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map474.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map475.json": {
+      "entryCount": 45,
+      "translatedCount": 45
+    },
+    "Map476.json": {
+      "entryCount": 146,
+      "translatedCount": 146
+    },
+    "Map477.json": {
+      "entryCount": 25,
+      "translatedCount": 25
+    },
+    "Map478.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map479.json": {
+      "entryCount": 16,
+      "translatedCount": 16
+    },
+    "Map480.json": {
+      "entryCount": 114,
+      "translatedCount": 114
+    },
+    "Map481.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map482.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map483.json": {
+      "entryCount": 42,
+      "translatedCount": 42
+    },
+    "Map484.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map485.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map486.json": {
+      "entryCount": 220,
+      "translatedCount": 220
+    },
+    "Map487.json": {
+      "entryCount": 58,
+      "translatedCount": 58
+    },
+    "Map488.json": {
+      "entryCount": 117,
+      "translatedCount": 117
+    },
+    "Map489.json": {
+      "entryCount": 150,
+      "translatedCount": 150
+    },
+    "Map490.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map491.json": {
+      "entryCount": 75,
+      "translatedCount": 75
+    },
+    "Map492.json": {
+      "entryCount": 128,
+      "translatedCount": 128
+    },
+    "Map493.json": {
+      "entryCount": 154,
+      "translatedCount": 154
+    },
+    "Map494.json": {
+      "entryCount": 47,
+      "translatedCount": 47
+    },
+    "Map495.json": {
+      "entryCount": 96,
+      "translatedCount": 96
+    },
+    "Map496.json": {
+      "entryCount": 57,
+      "translatedCount": 57
+    },
+    "Map497.json": {
+      "entryCount": 77,
+      "translatedCount": 77
+    },
+    "Map498.json": {
+      "entryCount": 19,
+      "translatedCount": 19
+    },
+    "Map499.json": {
+      "entryCount": 45,
+      "translatedCount": 45
+    },
+    "Map500.json": {
+      "entryCount": 147,
+      "translatedCount": 147
+    },
+    "Map501.json": {
+      "entryCount": 32,
+      "translatedCount": 32
+    },
+    "Map502.json": {
+      "entryCount": 30,
+      "translatedCount": 30
+    },
+    "Map503.json": {
+      "entryCount": 34,
+      "translatedCount": 34
+    },
+    "Map504.json": {
+      "entryCount": 40,
+      "translatedCount": 40
+    },
+    "Map505.json": {
+      "entryCount": 28,
+      "translatedCount": 28
+    },
+    "Map506.json": {
+      "entryCount": 27,
+      "translatedCount": 27
+    },
+    "Map507.json": {
+      "entryCount": 28,
+      "translatedCount": 28
+    },
+    "Map508.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map509.json": {
+      "entryCount": 141,
+      "translatedCount": 141
+    },
+    "Map510.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map511.json": {
+      "entryCount": 34,
+      "translatedCount": 34
+    },
+    "Map512.json": {
+      "entryCount": 109,
+      "translatedCount": 109
+    },
+    "Map513.json": {
+      "entryCount": 39,
+      "translatedCount": 39
+    },
+    "Map514.json": {
+      "entryCount": 40,
+      "translatedCount": 40
+    },
+    "Map515.json": {
+      "entryCount": 60,
+      "translatedCount": 60
+    },
+    "Map517.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map518.json": {
+      "entryCount": 23,
+      "translatedCount": 23
+    },
+    "Map519.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map520.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map521.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map522.json": {
+      "entryCount": 18,
+      "translatedCount": 18
+    },
+    "Map523.json": {
+      "entryCount": 11,
+      "translatedCount": 11
+    },
+    "Map524.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map525.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map526.json": {
+      "entryCount": 10,
+      "translatedCount": 10
+    },
+    "Map527.json": {
+      "entryCount": 12,
+      "translatedCount": 12
+    },
+    "Map528.json": {
+      "entryCount": 178,
+      "translatedCount": 178
+    },
+    "Map529.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map530.json": {
+      "entryCount": 110,
+      "translatedCount": 110
+    },
+    "Map531.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map532.json": {
+      "entryCount": 30,
+      "translatedCount": 30
+    },
+    "Map533.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map534.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map535.json": {
+      "entryCount": 5,
+      "translatedCount": 5
+    },
+    "Map536.json": {
+      "entryCount": 6,
+      "translatedCount": 6
+    },
+    "Map537.json": {
+      "entryCount": 4,
+      "translatedCount": 4
+    },
+    "Map538.json": {
+      "entryCount": 285,
+      "translatedCount": 285
+    },
+    "Map539.json": {
+      "entryCount": 64,
+      "translatedCount": 64
+    },
+    "Map540.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map541.json": {
+      "entryCount": 312,
+      "translatedCount": 312
+    },
+    "Map548.json": {
+      "entryCount": 43,
+      "translatedCount": 43
+    },
+    "Map549.json": {
+      "entryCount": 101,
+      "translatedCount": 101
+    },
+    "Map550.json": {
+      "entryCount": 2,
+      "translatedCount": 2
+    },
+    "Map551.json": {
+      "entryCount": 139,
+      "translatedCount": 139
+    },
+    "Map552.json": {
+      "entryCount": 99,
+      "translatedCount": 99
+    },
+    "Map553.json": {
+      "entryCount": 139,
+      "translatedCount": 139
+    },
+    "Map554.json": {
+      "entryCount": 1,
+      "translatedCount": 1
+    },
+    "Map555.json": {
+      "entryCount": 203,
+      "translatedCount": 203
+    },
+    "Map556.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map557.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map558.json": {
+      "entryCount": 3,
+      "translatedCount": 3
+    },
+    "Map559.json": {
+      "entryCount": 15,
+      "translatedCount": 15
+    },
+    "Map560.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map561.json": {
+      "entryCount": 18,
+      "translatedCount": 18
+    },
+    "Map562.json": {
+      "entryCount": 80,
+      "translatedCount": 80
+    },
+    "Map563.json": {
+      "entryCount": 145,
+      "translatedCount": 145
+    },
+    "Map564.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Map565.json": {
+      "entryCount": 7,
+      "translatedCount": 7
+    },
+    "Map566.json": {
+      "entryCount": 32,
+      "translatedCount": 32
+    },
+    "MapInfos.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    },
+    "Skills.json": {
+      "entryCount": 26,
+      "translatedCount": 26
+    },
+    "States.json": {
+      "entryCount": 64,
+      "translatedCount": 64
+    },
+    "System.json": {
+      "entryCount": 88,
+      "translatedCount": 88
+    },
+    "Weapons.json": {
+      "entryCount": 0,
+      "translatedCount": 0
+    }
+  },
+  "totals": {
+    "entries": 49361,
+    "translated": 49361
+  }
+}

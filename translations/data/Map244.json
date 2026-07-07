@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map244.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.860Z",
+    "formattedAt": "2026-07-06T18:35:00.725Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "这里有一个被丢弃的布娃娃……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.102.0": {
+      "target": "拿走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c3.102.1": {
+      "target": "留在原地",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

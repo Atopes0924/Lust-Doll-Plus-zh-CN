@@ -1,0 +1,1348 @@
+{
+  "_meta": {
+    "sourceFile": "Map324.json",
+    "entryCount": 191,
+    "translatedCount": 191,
+    "updatedAt": "2026-07-06T18:34:19.088Z",
+    "formattedAt": "2026-07-06T18:35:01.136Z"
+  },
+  "entries": {
+    "e1.p0.c0.108t": {
+      "target": "出发",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c216.405": {
+      "target": "你瘫倒在沙地上，再也无法移动一步……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "传送到哪里？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c58.102.0": {
+      "target": "沙漠边缘",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c58.102.1": {
+      "target": "阳光镇，南门",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c58.102.2": {
+      "target": "奴隶贩子藏身处",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c58.102.3": {
+      "target": "金矿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c58.102.4": {
+      "target": "研究站点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c58.102.5": {
+      "target": "沉没金字塔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c90.102.0": {
+      "target": "（算了）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c0.108t": {
+      "target": "传送",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c1.405": {
+      "target": "几个披着斗篷的男人从马车上跳下来，车内还有更多。门关上之前，你瞥见了车内的景象：钢制镣铐和肮脏、阴沉的面孔。被锁链拴住的人影透过门缝绝望地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "\\c[18]……是奴隶贩子。如果被他们抓住，后果不堪设想。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.102.0": {
+      "target": "与他们战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c7.102.1": {
+      "target": "虚张声势",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c7.102.2": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c7.102.3": {
+      "target": "放弃",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c20.405": {
+      "target": "你没有反抗，举起双手投降。你很快被那些斗篷男包围了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "查看哪张地图？在沙漠中旅行时会自动显示地图方向。收起地图可关闭此功能。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c88.102.0": {
+      "target": "沙漠边缘               >          阳光镇，南门",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c88.102.1": {
+      "target": "阳光镇，北门         >                      金字塔？",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c88.102.2": {
+      "target": "阳光镇，南门         >                  研究站点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c88.102.3": {
+      "target": "阳光城，南门         >                      金字塔？",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c88.102.4": {
+      "target": "阳光城，北门         >                      金字塔？",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c88.102.5": {
+      "target": "阳光城，南门         >                      金字塔？",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c126.102.0": {
+      "target": "阳光城，奴隶屋出口   >                 奴隶贩子藏身处",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c126.102.1": {
+      "target": "阳光城，北门         >                      金字塔？",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c140.102.0": {
+      "target": "（收起地图）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c145.405": {
+      "target": "你不再看地图了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "1. 从沙漠边缘开始 [0,17]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "1. 从沙漠边缘开始",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c17.405": {
+      "target": "1. 从阳光城北入口开始 [0,-2]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "1. 从阳光城北入口开始",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c29.405": {
+      "target": "1. 从阳光城南入口开始 [0,2]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "1. 从阳光城南入口开始",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.405": {
+      "target": "1. 从阳光城奴隶屋出口开始 [2, -2]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c45.405": {
+      "target": "1. 从阳光城奴隶屋出口开始",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c71.405": {
+      "target": "2. 西2，北4 [-2,13]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c72.405": {
+      "target": "3. 东4，北3 [ 2,10]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c73.405": {
+      "target": "4. 西3，北4 [-1, 6]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c74.405": {
+      "target": "5. 东1，北4 [ 0, 2]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c75.405": {
+      "target": "6. 到达阳光城南入口",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c79.405": {
+      "target": "2. 西2，北4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c80.405": {
+      "target": "3. 东4，北3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c81.405": {
+      "target": "4. 西3，北4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c82.405": {
+      "target": "5. 东1，北4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c83.405": {
+      "target": "6. 到达阳光镇，南入口",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c91.405": {
+      "target": "2. 西5          [-5, -2]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c92.405": {
+      "target": "3. 西5，南2 [-10, 0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c93.405": {
+      "target": "4. 西3，北3 [-13,-3]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c97.405": {
+      "target": "2. 西5",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c98.405": {
+      "target": "3. 西5，南2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c99.405": {
+      "target": "4. 西3，北3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c104.405": {
+      "target": "5. 到达稀有装置地点",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c109.405": {
+      "target": "5. 到达???",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c113.405": {
+      "target": "5. 到达金字塔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c123.405": {
+      "target": "2. 东4，南2 [4,4]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c124.405": {
+      "target": "3. 东3，南3 [7,7]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c125.405": {
+      "target": "4. 东5，南2 [12,9]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c126.405": {
+      "target": "5. 到达研究地点",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c130.405": {
+      "target": "2. 东4，南2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c131.405": {
+      "target": "3. 东3，南3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c132.405": {
+      "target": "4. 东5，南2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c133.405": {
+      "target": "5. 到达研究地点",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c141.405": {
+      "target": "2. 西1，南4 [-1, 6]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c142.405": {
+      "target": "3. 东3，南4 [2 ,10]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c143.405": {
+      "target": "4. 东2，南2 [4 ,12]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c147.405": {
+      "target": "2. 西1，南4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c148.405": {
+      "target": "3. 东3，南4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c149.405": {
+      "target": "4. 东2，南2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c154.405": {
+      "target": "5. 到达牛仔女郎洞穴",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c159.405": {
+      "target": "5. 到达 ???",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c163.405": {
+      "target": "5. 到达金字塔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c173.405": {
+      "target": "2. 东2，北1 [2,   -3]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c174.405": {
+      "target": "3. 东6，北1 [8,   -4]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c175.405": {
+      "target": "4. 东3，北3 [11,  -7]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c176.405": {
+      "target": "5. 东4，北1 [15,  -8]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c177.405": {
+      "target": "6. 东1，北2 [16, -10]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c181.405": {
+      "target": "2. 东2，北1",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c182.405": {
+      "target": "3. 东6，北1",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c183.405": {
+      "target": "4. 东3，北3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c184.405": {
+      "target": "5. 东4，北1",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c185.405": {
+      "target": "6. 东1，北2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c190.405": {
+      "target": "7. 到达指南针地点",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c195.405": {
+      "target": "7. 到达？？？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c199.405": {
+      "target": "7. 到达金字塔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c209.405": {
+      "target": "2. 东4，南2 [4,   4]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c210.405": {
+      "target": "3. 东2，北4 [6,   0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c211.405": {
+      "target": "4. 东4，南3 [10,  3]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c212.405": {
+      "target": "5. 东2，北4 [12, -1]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c213.405": {
+      "target": "6. 东3，南1 [15,  0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c217.405": {
+      "target": "2. 东4，南2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c218.405": {
+      "target": "3. 东2，北4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c219.405": {
+      "target": "4. 东4，南3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c220.405": {
+      "target": "5. 东2，北4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c221.405": {
+      "target": "6. 东3，南1",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c226.405": {
+      "target": "7. 到达洞",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c231.405": {
+      "target": "7. 到达？？？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c235.405": {
+      "target": "7. 到达金字塔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c245.405": {
+      "target": "2. 北1         [2, -3]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c246.405": {
+      "target": "3. 东1，北5 [3, -8]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c247.405": {
+      "target": "4. 东4，北2 [7,-10]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c248.405": {
+      "target": "5. 西1，北5 [6,-15]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c249.405": {
+      "target": "6. 西1，北5 [5,-20]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c250.405": {
+      "target": "7. 到达奴隶贩子藏身处",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c254.405": {
+      "target": "2. 北1",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c255.405": {
+      "target": "3. 东1，北5",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c256.405": {
+      "target": "4. 东4，北2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c257.405": {
+      "target": "5. 西1，北5",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c258.405": {
+      "target": "6. 西1，北5",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c259.405": {
+      "target": "7. 到达奴隶贩子藏身处",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c267.405": {
+      "target": "2. 西2，北4 [-2,  -6]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c268.405": {
+      "target": "3. 西4，北3 [-6,  -9]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c269.405": {
+      "target": "4. --st 1, --rt- 5 [-?, -14]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c270.405": {
+      "target": "5. W--t -, No--- 3 [-1?,-?7]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c275.405": {
+      "target": "2. 西2，北4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c276.405": {
+      "target": "3. 西4，北3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c277.405": {
+      "target": "4. --st 1, --rt- 5",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c278.405": {
+      "target": "5. W--t -, No--- 3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c284.405": {
+      "target": "7. 到达沉没金字塔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c288.405": {
+      "target": "7. 到达金字塔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "你回头一看，看到了之前的商队马车！它正在追上你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "你发现远处有东西在移动，越来越近了！你迅速蹲下，躲在沙丘后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "那是一辆篷车，由一个披着斗篷的人驾驶，车顶和两侧还坐着几个人。幸运的是，它并没有直接朝你驶来，而是会从你当前位置不远处经过。如果你保持不动，他们不太可能发现你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.102.0": {
+      "target": "保持隐蔽，让他们过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c23.102.1": {
+      "target": "跟在他们后面",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c23.102.2": {
+      "target": "面对他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c27.405": {
+      "target": "你待在原地观望。篷车继续前行，最终消失在地平线上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "你试图跟上他们。他们没有掩盖踪迹，所以你很容易等他们经过后从后面跟踪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "然后你意识到，在这种酷热中你不可能坚持太久。你很快就会筋疲力尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "你停止跟踪，看着篷车消失在地平线上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.405": {
+      "target": "你离开了藏身之处。篷车很快注意到你，调整了方向，朝与你完全相反的方向驶去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "你离开了藏身之处。篷车很快注意到你，调整了方向，径直朝你驶来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c58.405": {
+      "target": "你正在开阔地带，一辆篷车从远处驶来！等你注意到时，已经来不及躲藏了。他们正直接朝你而来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "驾驶篷车的男人看着你。他似乎正在等你做点什么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.102.0": {
+      "target": "拉下面罩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c12.102.1": {
+      "target": "什么都不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c17.405": {
+      "target": "奴隶贩子点了点头。他问你是否要上车。他们似乎要去",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c21.405": {
+      "target": "城里的奴隶屋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "他们的藏身处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.102.0": {
+      "target": "上车",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c28.102.1": {
+      "target": "留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c31.405": {
+      "target": "你登上了商队。它很快就出发了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c47.405": {
+      "target": "你决定不上车。商队出发了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c53.405": {
+      "target": "奴隶贩子怒视着，敲了敲马车壁..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c60.405": {
+      "target": "奴隶贩子怒视着，敲了敲马车壁..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.405": {
+      "target": "你勃然大怒！当奴隶贩子试图以人数压倒你时，你以惊人的力量反击，将他们一个个击倒在地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.405": {
+      "target": "最终，奴隶贩子决定止损。他们匆忙逃回商队，试图逃离！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c15.102.0": {
+      "target": "抓住其中一个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c15.102.1": {
+      "target": "放他们走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c25.405": {
+      "target": "你伸手去抓一个逃跑的奴隶贩子！你抓住了其中一个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c27.405": {
+      "target": "其他奴隶贩子短暂停顿，或许在考虑是否要救被俘的同伴。但你凌厉的一瞥让他们改变了主意，他们匆忙逃离，抛弃了同伴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c30.405": {
+      "target": "你低头看着被俘的奴隶贩子。你该怎么处置他？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c48.102.0": {
+      "target": "揭开他的面具",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c48.102.1": {
+      "target": "把他剩下的衣服扒光",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c48.102.2": {
+      "target": "审问他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c48.102.3": {
+      "target": "离开他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c53.405": {
+      "target": "你强迫他拉下面具，露出脸颊上一个奇怪的火焰纹身……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c60.405": {
+      "target": "你命令他脱光衣服。他犹豫了一下，直到你开始捏响指关节，才不情愿地服从。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c73.405": {
+      "target": "你问他那支商队要去哪里。他似乎不想回答，但想到同伴刚刚抛弃了他，以及脸上可能挨上一记快拳的威胁，他很快改变了态度。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c75.405": {
+      "target": "你得知他们在沙漠里有一个秘密基地，把俘虏带到那里训练成奴隶，然后送到阳光镇拍卖给出价最高的人。他交给你一张通往基地的地图！你把它加入了你的沙漠地图收藏。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c83.405": {
+      "target": "你告诉他现在可以走了。他迅速爬起，跑向远方。片刻之后，一只鹰身女妖的影子飞过，紧追不舍……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c91.405": {
+      "target": "你试图抓住一个逃跑的奴隶贩子，但他们太擅长逃跑了！他们从你手中溜走，乘着马车逃走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c93.405": {
+      "target": "好吧，至少他们以后会三思要不要攻击你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c100.405": {
+      "target": "你看着他们夹着尾巴逃跑了。他们以后绝对会三思要不要再来找你麻烦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c108.405": {
+      "target": "你试图与他们战斗，但人太多了！你最终被他们的人数压倒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.405": {
+      "target": "你编了一个故事，警告奴隶贩子最好别惹你！你故意把威胁说得含糊其辞，剩下的就靠他们自己想象了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c8.405": {
+      "target": "奴隶贩子们回到马车上离开了，不再打扰你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c15.405": {
+      "target": "你试图虚张声势蒙混过关，但……这实在不太有说服力，对吧？他们很快看穿了你的把戏，当场抓住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "你成功逃脱了！你很快就把马车远远甩在身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c10.405": {
+      "target": "但你的脚印仍然清晰可见，很容易追踪。如果不尽快找个安全的地方躲起来，他们肯定会追上你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "你转身拔腿就跑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c19.405": {
+      "target": "但在沙地上你跑不快，很快就被那些穿斗篷的人包围了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "他们把你扭进马车，剥光你的衣服，把你的手臂反绑在身后，还锁住了你的脖子。一条锁链锁住你的镣铐，把你连在墙上和其他俘虏身上。那些人回到车上，马车又开始移动了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c30.405": {
+      "target": "终于，马车停了下来。一个奴隶贩子把你和其他俘虏的锁链从墙上解开，命令你们下车。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "你在明亮的阳光下眯起眼睛，视力慢慢适应了外面的光线。你面前是一个巨大的洞穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "奴隶贩子没给你多少时间伸展四肢。他们猛拉你的锁链，把你和其他俘虏一起拖进洞穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.320": {
+      "target": "奴隶贩子藏身处",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e17.p0.c44.405": {
+      "target": "你跟着其他人走进洞穴。奴隶贩子带你深入地下，穿过几个房间，其中包括一个看起来像刑讯室的地方……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c46.405": {
+      "target": "你来到一个监狱房间。在那里，你看到几个其他俘虏被关在笼子里。他们看起来很不高兴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c52.405": {
+      "target": "你们都被押进笼子。奴隶贩子解开了连接你们的锁链，然后锁上门，把你们留在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c54.405": {
+      "target": "\\c[18]警告：你很可能无法从这里逃脱。请使用备份存档。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c3.405": {
+      "target": "探水棒会在靠近水源时发出信号。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c5.102.0": {
+      "target": "启用它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c5.102.1": {
+      "target": "禁用它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c9.405": {
+      "target": "探矿棒已启用。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c15.405": {
+      "target": "探矿棒已禁用。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c15.405": {
+      "target": "“嗯？真奇怪。绿洲在哪？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c17.405": {
+      "target": "呃……我们往东走吧！我觉得应该不远了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c39.405": {
+      "target": "“哦靠……我没看到任何绿洲。也许我们该继续往西走？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

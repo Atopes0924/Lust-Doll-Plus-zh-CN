@@ -1,0 +1,249 @@
+{
+  "_meta": {
+    "sourceFile": "Map287.json",
+    "entryCount": 34,
+    "translatedCount": 34,
+    "updatedAt": "2026-07-06T18:34:18.989Z",
+    "formattedAt": "2026-07-06T18:35:00.944Z"
+  },
+  "entries": {
+    "e1.p0.c7.405": {
+      "target": "\"哇啊啊啊啊啊啊啊啊啊啊啊啊啊！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c16.405": {
+      "target": "\"...请别那样从背后吓我。我对惊吓过敏。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"...哼。有什么事吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.405": {
+      "target": "\"谢谢。请尽情欣赏画廊。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "\"欢迎来到画廊。成人通行证100信用点。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c30.102.0": {
+      "target": "购买通行证",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c30.102.1": {
+      "target": "参加下一次派对",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c30.102.2": {
+      "target": "没事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c35.405": {
+      "target": "\"谢谢。请尽情欣赏画廊。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c41.405": {
+      "target": "看来下一场预定派对就在今晚举行……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "门滑开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c9.405": {
+      "target": "这是画廊的出口。你不能从这里通过。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "门滑开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "画廊现已关闭。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "你需要购买通行证才能进入。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "\"那声尖叫差点让我心脏骤停！这么小的女士怎么能发出那么大的声音？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "\"如果有人接受净化程序，进入新上城的过程可能会相当漫长，因为那通常意味着会有更多人跟着做。你觉得他们会采取什么措施，但并没有，显然系统就是这么运作的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "门锁着。附近有块牌子写着'派对厅'。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "门锁着。附近有块牌子写着'派对厅'。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "门锁着。附近有块牌子写着'派对厅'。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p1.c36.405": {
+      "target": "守卫拦住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p1.c38.405": {
+      "target": "\"抱歉，`sir，但参加活动需要穿着正装并佩戴面具。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p1.c45.405": {
+      "target": "\"欢迎，`sir `name。我们一直在等您。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p1.c47.405": {
+      "target": "作为提醒，请小心保管您的派对面具。如果丢失，可能会……有‘后果’。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "\"那声尖叫把我吓得魂飞魄散！结果只是前台又在发神经。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "算了，我还是回去站岗吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "守卫笔直地站着，显得专业而冷静。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "守卫笔直地站着，显得专业而冷静。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c2.405": {
+      "target": "\"哦……我几乎……能看到里面……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "嗯……！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c2.405": {
+      "target": "这里有一对衣着华丽的情侣在亲热。你不该打扰他们。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c2.405": {
+      "target": "这里有一对衣着华丽的情侣在亲热。你不该打扰他们。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c2.405": {
+      "target": "\"你是第一次来吗？要参加派对，必须穿正装。还需要一个派对面具。镇上有家店专门卖这类东西，叫‘孔雀羽’，在镇子西北部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c4.405": {
+      "target": "只不过，那里的女装价格相当昂贵……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

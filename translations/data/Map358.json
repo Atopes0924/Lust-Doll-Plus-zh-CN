@@ -1,0 +1,1495 @@
+{
+  "_meta": {
+    "sourceFile": "Map358.json",
+    "entryCount": 212,
+    "translatedCount": 212,
+    "updatedAt": "2026-07-06T18:34:19.203Z",
+    "formattedAt": "2026-07-06T18:35:01.327Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "幸运之夜",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c7.405": {
+      "target": "这里有一座供奉商人艾琳的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "艾琳应该以什么形态出现？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c32.405": {
+      "target": "你感到整个世界都在共鸣变化。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "艾琳现在变成了毛茸茸的形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c38.405": {
+      "target": "你感到整个世界都在共鸣变化。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c40.405": {
+      "target": "艾琳现在变成了人类形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"有传言说金字塔最伟大的宝藏是一处秘密的生命之泉。据说它的泉水能治愈一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "你觉得它甚至能治好我的丑样和无聊的性格吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p1.c0.108t": {
+      "target": "艾琳",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c15.102.0": {
+      "target": "陪他一起",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c15.102.1": {
+      "target": "把他留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c22.405": {
+      "target": "\"啊，你还有事要办吗？没关系！我会耐心等你回来的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c26.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.405": {
+      "target": "\"哎呀，这不是我高贵的恩人吗！你好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c17.405": {
+      "target": "你认识这个看起来可疑的家伙吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "\"啊，抱歉！咳咳！你可能还不知道我是谁，但我向你保证我不是什么可疑人物！我叫艾琳，那么……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c21.405": {
+      "target": "你告诉了他你的名字。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "\"啊，`sir `name！真是个令人愉快的名字！我的好`name，看来我欠你一个大人情！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c27.405": {
+      "target": "他怎么会这么想？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "\"你促成了索尔国王金矿最近的倒塌，不是吗？别害羞，我有可靠消息称是你领导了这次行动，干掉了无数守卫，解救了无数奴隶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c33.405": {
+      "target": "确实，正如你无疑已经猜到的那样，我是那些不幸被迫在那个该死的矿坑里工作的可怜人之一。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "\"哎呀，这不是我的高贵恩人吗！你好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "你认识这个看起来可疑的家伙吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c46.405": {
+      "target": "\"你在说什么？是我，Alynn！在金矿里把胜利钥匙交给你的人！你肯定记得！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c48.405": {
+      "target": "你觉得自己确实记得一个叫这个名字的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c52.405": {
+      "target": "确实，正如你无疑已经猜到的那样，我是那些不幸被迫在那个该死的矿坑里工作的可怜人之一。\"是的，没错！我当时确实在那里，被困在一个可怕的资本主义纪念碑里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "日复一日，镐头敲击岩石，直到我手上的水泡都起了水泡！哦，恐惧，恐怖！即使现在，我还能回忆起那苦涩呛人的灰尘味，在我哭泣着在矿坑的黑暗中进入不安睡眠时，沾在我干裂的嘴唇上……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "哦，是的，太可怕了。所以，你能理解我从这样一个噩梦般的监狱中被解救出来的喜悦！我理应奖励你，我的恩人，以最珍贵的宝藏！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c62.405": {
+      "target": "一个前奴隶能给你什么呢？虽然现在看着他，他似乎已经过得相当不错了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c64.405": {
+      "target": "\"多么慷慨的赞美！是的，凭借一些精明的头脑和……离开金矿时顺手拿的几块金矿石，我确实成功地实现了惊人的逆袭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c66.405": {
+      "target": "至于我说的这个宝藏……请问，你听说过失落金字塔的传说吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c70.405": {
+      "target": "……这跟市场上卖的那些地图一样吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c72.405": {
+      "target": "\"等一下！把我和那些骗子相提并论将是一个代价高昂的错误！不，你看，我拥有的这张地图是真的，我保证！……也许吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c77.405": {
+      "target": "实际上，你已经找到金字塔了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c79.405": {
+      "target": "\"什么！？太……太棒了！辉煌！不愧是救星！你领先了好几步！既然如此，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c85.405": {
+      "target": "原来如此。好吧，他打算卖多少钱？100信用点？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c87.405": {
+      "target": "\"`Name！你伤到我了！我怎么会向我的救星索要金钱来换取这个获得大量财富的宝贵机会！我绝不会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c89.405": {
+      "target": "相反，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c93.405": {
+      "target": "你可以指望我，你卑微的仆人，陪伴你前往那里，执行这项光荣的任务！是的，我会和你一起去，越过起伏的沙丘，历经艰难险阻，寻找你做梦都想不到的财富！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c97.405": {
+      "target": "他能战斗吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c99.405": {
+      "target": "\"我更认为自己是个情人，而不是战士。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c103.405": {
+      "target": "所以他只是想要个护卫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c105.405": {
+      "target": "\"不不不！别这样，我完全可以用我的狡猾机智来弥补战斗力的不足。相信我，已故的法老不会轻易放弃他的宝藏！等我们到了那里，你需要帮助来应对他强大的挑战，而幸运的是，我，阿林，随时准备提供帮助！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c107.405": {
+      "target": "只要你说一声，我们随时可以出发！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c56.405": {
+      "target": "\"`name！谢天谢地你还活着，而且完好无损！那只恶毒的鹰身女妖把你抓走时，我真是担心最坏的情况发生！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c67.405": {
+      "target": "\"呃……我想你知道，我目前手头并不宽裕。你现在该不会是在找我要抚养费吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c72.405": {
+      "target": "\"恭喜你，`name！……但你这样去冒险真的没问题吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c81.405": {
+      "target": "\"幸会，`name，我的好朋友！你考虑过我提的那个提议了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c88.405": {
+      "target": "\"有什么好消息吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c94.405": {
+      "target": "\"`name！见到你真好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "\"太好了！那么，事不宜迟！我保证为你提供最精明的导航！跟我来！去金字塔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "等等，他要给你指路？直接把地图给你不是更简单吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "\"啊哈哈，但我们现在是团队了！你负责武力，击退我们可能遇到的任何不受欢迎的人。动脑子的事交给我！现在，让我们从北门出发！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "\"太好了！我们上路吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "\"啊，幸运之夜妓院。真是享受女人和美酒带来的世俗快乐的最佳场所。你今天想放纵一下吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c8.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c12.405": {
+      "target": "\"把你辛苦赚来的钱花在应得的享受上当然合理！可惜，最近的遭遇让我的钱包变得相当干瘪，所以这次我恐怕得节制了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c15.102.0": {
+      "target": "请他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c15.102.1": {
+      "target": "自己去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c20.405": {
+      "target": "\"哎呀，我不能这样！拜托，你是我的恩人。不能再多要求了。真的，我没问题！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "你注意到他偷偷瞥向店内正在进行的……“活动”。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.102.0": {
+      "target": "坚持请客",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c24.102.1": {
+      "target": "自己去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c28.405": {
+      "target": "\"嗯……好吧。我承认，一杯酒和一些温馨的陪伴有助于缓解我近来背负的疲惫。而且我们确实需要为前方的旅程积蓄力量！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "很好！那我就欣然接受你的款待了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.405": {
+      "target": "你和艾琳走进妓院，在一张空桌旁坐下。你为两人点了些酒，安顿下来观看舞台上的肚皮舞娘。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "\"啊，真提神！这里的酒还是和我记忆中一样美味。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c47.405": {
+      "target": "他以前来过这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c50.405": {
+      "target": "\"说实话，我以前经常光顾这类场所！对一个商人来说，没有比一个肥胖醉醺醺的男人更好的生意伙伴了——他一手端着满杯，另一手搂着衣着暴露的姑娘的臀部！你一定能想象，这种乐趣对松开他们钱袋的紧绳有多大的效果！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c52.405": {
+      "target": "……当然，我可能玩得太过火太多次，最终导致你发现我时那副悲惨的模样。啊，但如果没有那次不幸，我们就不会有这命中注定的相遇。所以我想你可以称之为因祸得福！哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "\"明智的决定。我本人就无数次亲眼目睹，一个高尚正直的男人在丰满女人的腰肢摇摆下判断失误！我们别在这里耽搁了，免得也沦为诱惑甜言蜜语的牺牲品！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "\"好好享受！等你准备好继续狩猎时，我就在这儿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c5.405": {
+      "target": "艾琳离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c8.405": {
+      "target": "你和艾琳享受着幸运之夜妓院的设施。夜晚即将结束……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c10.405": {
+      "target": "\"真是个愉快的夜晚！但天色已晚。我们今晚就到此为止吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.102.0": {
+      "target": "订房间过夜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c12.102.1": {
+      "target": "出去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c2.405": {
+      "target": "你进入了一个相当诱人的地方。情色音乐在整个场所回荡，衣着暴露的女士们在舞台上扭腰摆臀。周围是顾客们的叫好声，他们坐在矮桌旁的坐垫上，纵情饮酒和享受膝上舞。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "你付了过夜房间的钱。你和艾琳各挽着选中的舞娘上楼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "\"我还以为今晚到此为止了呢！要是继续这样下去，我们明天可能得睡到中午了，哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "你们俩和床伴尽情玩乐。最终，你睡着了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c23.405": {
+      "target": "现在安静了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c25.405": {
+      "target": "...Alynn 似乎睡得很熟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c42.102.0": {
+      "target": "检查他的东西",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c42.102.1": {
+      "target": "使用梦境操控",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c42.102.2": {
+      "target": "和他玩一玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c42.102.3": {
+      "target": "直接睡觉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c49.405": {
+      "target": "小心不吵醒任何人，你偷偷溜过去翻找 Alynn 的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c51.405": {
+      "target": "...你没找到什么特别的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c55.405": {
+      "target": "小心不吵醒任何人，你偷偷溜过去翻找 Alynn 的东西。你找到了金字塔地图！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c59.102.0": {
+      "target": "阅读它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c59.102.1": {
+      "target": "拿走它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c59.102.2": {
+      "target": "留下它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c63.405": {
+      "target": "1. 从阳光镇北入口出发 [0,-2]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c64.405": {
+      "target": "2. 向西 2，向北 4 [-2, -6]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c65.405": {
+      "target": "3. 向西 4，向北 3 [-6, -9]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c66.405": {
+      "target": "4. --西 1，--北- - [-?, -14]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c67.405": {
+      "target": "5. 向-- -，北--- 3 [-1?,-?7]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c69.405": {
+      "target": "7. 到达金字塔？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c73.405": {
+      "target": "1. 从阳光镇北入口出发",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c74.405": {
+      "target": "2. 向西 2，向北 4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c75.405": {
+      "target": "3. 向西 4，向北 3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c76.405": {
+      "target": "4. --st 1, --rt- -",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c77.405": {
+      "target": "5. W--t -, No--- 3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c79.405": {
+      "target": "7. 到达金字塔？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c85.405": {
+      "target": "你默默地将他的地图加入你的收藏。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c124.405": {
+      "target": "\"早——早上好，`name！多么明媚的早晨啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c126.405": {
+      "target": "他为什么这么红？是感冒了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c128.405": {
+      "target": "\"不——不是！我没事。别担心，哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c136.405": {
+      "target": "第二天早晨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c138.405": {
+      "target": "\"啊，休息得真好！那么，今天有什么冒险在等着我们呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "你潜入艾琳的梦境！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "你在妓院里，可以看到艾琳坐在一张桌子旁。他似乎焦急地在等什么人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.405": {
+      "target": "你是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.102.0": {
+      "target": "冒险者",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c22.102.1": {
+      "target": "舞者",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c3.405": {
+      "target": "你潜入艾琳的梦境！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "你发现自己身处阳光城的市场街道，与那个男人一起，照看着一个市场摊位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "\"失落金字塔的古代遗物在此，专为您等待！惊叹于古代法老及其祖先在旧时使用的奇妙工具！把属于阳光城皇室的珍品带回家！价格低到难以置信，您亲眼所见才能相信！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c23.405": {
+      "target": "他充满激情的推销吸引了一大群人。他们敬畏地围拢过来，查看他提供的各种商品：金属壶、铜瓮、小饰品、织物、小帐篷。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "突然，一个竞争对手的商人冲撞了艾琳！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c31.405": {
+      "target": "\"你的这些把戏都是骗人的！你的商品不过是法老宝藏的拙劣仿制品。它们只是你从不可靠来源收集来的毫无价值的垃圾！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c33.405": {
+      "target": "艾琳吃了一惊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c35.405": {
+      "target": "现在，我想从你这里买下它。开个价吧。任何价格都行！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c39.405": {
+      "target": "\"我就是这个意思！或者交换也行。只要能把它弄到手，什么都可以！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c41.405": {
+      "target": "各位，如果你们去看看我摊位的货物，一眼就能看出我那更闪亮的产品才是尊贵的法老真正的宝藏！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c45.405": {
+      "target": "似乎被说服了，艾琳的几个顾客跟着他的竞争对手去看他的摊位。现在只剩下寥寥几人。他咬牙切齿，显然对事态的发展感到恼火。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c47.405": {
+      "target": "\"该死！要说谁在骗人，那就是那个该死的推销员！显然，法老时代的任何正品工具都会随着时间磨损。但我们没法说服任何人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c49.405": {
+      "target": "我们该怎么办，`name？这样下去，我们的顾客都要被他们抢走了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c51.102.0": {
+      "target": "破坏竞争对手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c51.102.1": {
+      "target": "暗中破坏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c51.102.2": {
+      "target": "使用性感魅力",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c12.405": {
+      "target": "一位冒险者……正是艾琳在等的那位！你走进去见他。他迅速起身迎接你，鞠躬并亲切地与你握手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c14.405": {
+      "target": "“啊，`name！能见到你这位谦逊的商人真是太棒了。来！坐！让我们喝酒作乐吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c16.405": {
+      "target": "他引你入座，并向一名工作人员招呼了些点心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c22.405": {
+      "target": "你们两人享受着妓院的服务。最终，艾琳采取了行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "“`name，你无疑已经知道，我今晚有一个相当重要的商业提案。一个千载难逢的机会！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c29.405": {
+      "target": "他掀开长袍的一侧，露出一个隐藏的口袋。从里面掏出一个砂岩制成的小型棱角物体，小心地放在桌上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c31.405": {
+      "target": "“好好看看这个！没错，这就是传说中的失落金字塔！是的，正是你重新发现的那个。多么了不起的成就！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c35.405": {
+      "target": "现在，我想从你这里买下它。开个价吧。随便什么价！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c37.405": {
+      "target": "等等，他想……从你这里‘买’下它？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c39.405": {
+      "target": "“我就是这个意思！或者交换也行。只要能把它弄到手，什么条件都可以！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c43.102.0": {
+      "target": "用它换一个‘恩惠’",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c43.102.1": {
+      "target": "直接给他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c51.405": {
+      "target": "你告诉他这是他的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c53.405": {
+      "target": "“真的吗？你就这么给我了？你怎么能这么圣洁？我永远欠你人情！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c57.405": {
+      "target": "看来这场梦到此为止了。你溜了出去，回到现实世界。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "妓院的一名舞者。最终，艾琳的联系人到了，他点了些茶点。你端着饮料和另一名舞者一起走到他身边，坐了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c14.405": {
+      "target": "某个时候，艾琳开始和他的联系人谈生意。听起来这笔交易可能很重要……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c16.102.0": {
+      "target": "试着分散他的注意力",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c16.102.1": {
+      "target": "让他工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c23.405": {
+      "target": "你调皮地笑了笑，坐到艾琳腿上，开始用身体摩擦他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c25.405": {
+      "target": "“啊，你能不能给我们一点空间，`name？我正在讨论的这个话题非常重要。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c29.405": {
+      "target": "不。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c31.405": {
+      "target": "“不……不行？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c35.405": {
+      "target": "不。但你不必在意。他应该继续像平常一样进行。就假装我不在这里~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c37.405": {
+      "target": "“啊，好……好吧……？咳咳！所以你看，这笔交易对我们双方都有很大好处，因为……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c39.405": {
+      "target": "他似乎被说服了，回去和他的联系人说话。但你能透过衣服感觉到他的勃起，显然你的举动对他产生了影响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c41.102.0": {
+      "target": "继续挑逗他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c41.102.1": {
+      "target": "挑逗不够",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c50.405": {
+      "target": "你打算进一步撩拨他~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c52.405": {
+      "target": "当他向联系人解释事情时，你凑过去，性感地对着他的耳朵吹气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c58.405": {
+      "target": "\"那么我……哇啊！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c60.405": {
+      "target": "当你轻咬阿林的耳朵时，他惊讶而敏感地叫出声来。他的脸颊泛起红晕，迅速试图恢复镇定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c62.405": {
+      "target": "\"抱歉！正如我刚才说的……嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c67.405": {
+      "target": "你把脸深深埋进他的后颈，同时伸手探入他的裤子，抓住了他的整个家伙！它在你掌中硬挺地搏动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c69.405": {
+      "target": "\"等等，`n-名字……如果你现在捏那里，我会..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c74.405": {
+      "target": "他会……怎样？你用力握紧他，同时调皮地抬头对他微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c76.405": {
+      "target": "\"哦..！啊..！交、交易..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c81.405": {
+      "target": "没错~。他最好别让你分散他完成这笔交易的注意力。这真的很重要，不是吗？要忽略你应该没那么难~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c83.405": {
+      "target": "你用手指在他的阴茎下方游走，他结结巴巴地试图回忆要说的话，却徒劳无功。他的阴茎在你面前剧烈搏动。你感到有湿滑的东西碰到了手指。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c85.405": {
+      "target": "\"嗯……所以我……呃……我，你……我们可以……哦……哦天哪..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c91.405": {
+      "target": "突然，阿林射了！他黏稠的汁液溅进裤子里，沾满了你的手指！在他猛烈射精时，你把手送到嘴边，舔了舔。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c93.405": {
+      "target": "……尝起来像阿林~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c97.405": {
+      "target": "事情办完后，你让他继续做剩下的梦，自己回到了现实世界。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c4.405": {
+      "target": "你告诉他，如果他帮你一个忙，你可能会考虑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c6.405": {
+      "target": "\"当然！你说的是什么样的忙？我手头有各种人脉、内幕消息和其他资源。说吧！你需要什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c8.405": {
+      "target": "他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c12.405": {
+      "target": "\"……嗯？你说你需要什么？我不确定我有没有听错。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c14.405": {
+      "target": "你重复了一遍。他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c20.405": {
+      "target": "\"啊……我可不是用来卖的。我已经不是奴隶了，你知道吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c22.405": {
+      "target": "你告诉他你不是那个意思。为了让他更好地理解，你凑到他身边，用手指轻抚他的手臂，狡黠地笑了笑。他很快明白了你的意思。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c26.405": {
+      "target": "\"哦哦..！啊，这、这真是没想到..！我真的很受宠若惊！而且……你确实非常迷人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c28.405": {
+      "target": "不过，这……这不太合适！就算没有金字塔作为报酬，我也很乐意和你上床！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c36.405": {
+      "target": "太好了！那你们就该这么做~。你扑向他，扯掉他的长袍，然后是衬衫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c38.405": {
+      "target": "\"哇！我自己能脱衣服，`name！我是说，我们真的要在这里做吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c40.405": {
+      "target": "不在这里还能在哪？你凑近他，把脸埋进他的胸膛，抚摸着他。他很快放弃了抗议，也照做了，回应着你的爱抚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c48.405": {
+      "target": "你们俩在他的梦里亲热。之后，你'给'了他金字塔。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c50.405": {
+      "target": "然后，你溜出他的梦，回到自己的床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "你试图继续挑逗他，但最终他阻止了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "\"抱歉，`name，这真的很重要。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "看来你最好停下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c3.405": {
+      "target": "你决定让他自己处理。没发生什么别的事，你最终离开了梦境。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c9.405": {
+      "target": "你偷偷钻进阿林的被窝。缩短你们之间的距离后，你依偎着他，手指开始在他的胸膛上游走。没过多久，他动了动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "(\"嗯..？谁在那儿..？是谁..？\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c15.405": {
+      "target": "只是个夜魔，来吃掉他的鸡巴~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c17.405": {
+      "target": "(\"哦……别太大声……会吵醒那边的`name……\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c21.405": {
+      "target": "看来他还半梦半醒。你轻声对他说你会安静的，然后缩回被子下面，来到他胯部的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c23.405": {
+      "target": "当他再次入睡时，你用指尖开始慢慢在他的胯部画着小圈。很快，你感觉到有什么东西开始顶回来，在裤子的布料下鼓起。你集中在那里画圈，一圈圈地挑逗，感觉那鼓包越来越大、越来越硬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c32.405": {
+      "target": "你小心地褪下他的裤子，露出一根完全勃起的鸡巴。它抽动了一下，像是在打招呼，在你眼前看起来像一道美味。被子上面，阿林轻轻呻吟了一声，但没有醒来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c34.405": {
+      "target": "你非常小心地凑过去，用你的新舌头舔了舔他鸡巴的顶端。你慢慢用舌头绕着龟头移动，在他睡觉时挑逗刺激着它。它兴奋地抽动着，对你的舔舐反应非常可爱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c39.405": {
+      "target": "你凑过去，把他的鸡巴整个含进嘴里。他火热的肉棒填满了你的口腔！你用舌头压住它，用嘴唇吮吸。汁液流进你的嘴里，与唾液混合，带来一种奇怪的味道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c41.405": {
+      "target": "(\"嗯……\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c43.405": {
+      "target": "艾琳轻声呻吟，似乎要醒来。你放慢动作，小心地用嘴刺激他的阴茎，既让他兴奋又不吵醒他。与他迟缓的动作相反，他的阴茎急切地搏动着，显示出它的兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c45.405": {
+      "target": "小心……轻点..!",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c51.405": {
+      "target": "你感觉到艾琳在你嘴里射精了！你缓慢的舔舐和性感的嘴唇让他达到了高潮！他在睡梦中大声呻吟，身体绷紧，但很快又放松下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c56.405": {
+      "target": "你吸干净他剩下的精液，然后悄悄溜下他的床，回到自己的床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

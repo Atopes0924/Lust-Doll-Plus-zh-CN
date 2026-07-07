@@ -1,0 +1,886 @@
+{
+  "_meta": {
+    "sourceFile": "Map143.json",
+    "entryCount": 125,
+    "translatedCount": 125,
+    "updatedAt": "2026-07-06T18:34:18.486Z",
+    "formattedAt": "2026-07-06T18:35:00.145Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "\"人们总对我说，‘你太胆小了，当不了警察’。现在他们大多数都进了监狱。我还在追查剩下的几个。最终我会抓到他们的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"你是来自首的吗？请告诉我你是。不是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "我只需要再逮捕一个人，就能打破我搭档的纪录。他怎么总能找到人呢？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"你一定是个非常好的人，才会想来看望当地的警察。我们被公众误解得很厉害。比如，‘小心，条子会抓你！’\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"当警察这些年我吃了太多甜甜圈，老实说已经吃腻了。现在我只吃新鲜水果和蔬菜。感觉健康多了，但不知为何，腰围还是没变。这……太不公平了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"我男朋友就关在这里的一间牢房里。我抓到他跟另一个女人劈腿。不过那其实不算犯罪，所以我给他编了些罪名，把他关了进去。这就是为什么永远别背叛你当警察的前女友。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p1.c0.108t": {
+      "target": "阿琳",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c7.405": {
+      "target": "这里有一座供奉女警阿琳的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "阿琳应该以什么形态出现？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c11.102.1": {
+      "target": "鱼人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c32.405": {
+      "target": "你感到变化在世界各地回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "阿琳现在变成了鱼人。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "你感到变化在世界各地回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "阿琳现在恢复了人类形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "\"我叫阿琳。阿琳警官。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "\"你穿那身变态角色扮演服是什么意思？最好别是想嘲笑我们真正的警察。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "\"你那个恶心的身体在搞什么下流勾当？你最好小心点，不然有你好看的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "\"别带着那东西靠近我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "\"你倒是挺有胆子这么招摇过市。新方舟没有禁止公然猥亵的法律，但这不代表人们不知道不该像你这样到处走。你自己小心点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "\"真的吗？白天就喝得醉醺醺的？你这也太容易抓了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.405": {
+      "target": "\"就算你虚弱无力，法律和我也不会对你手下留情！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c57.405": {
+      "target": "\"嘿嘿嘿……我一直在等这个机会扳倒唐老大！你可别搞砸了，也别挡我的道，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c66.405": {
+      "target": "\"你最好别以为咱们一起干掉了唐老大，就算‘哥俩好’了。要是让我逮到你犯法，我照样会依法严惩！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c74.405": {
+      "target": "\"真合适。那副模样太配你了，我甚至看不出有什么不对劲。肮脏的寄生虫配肮脏的主人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c80.405": {
+      "target": "\"怎么，你有话要对我说？你最好小心点。我已经记住了你那股肮脏的气味，所以你要是敢在不该撸的地方撸，我立马就能知道。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c88.405": {
+      "target": "\"最近我们接到大量关于性行为不端和社会行为不端的举报。有个变态在城里到处乱窜，在所有厕所里打飞机。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c90.405": {
+      "target": "什么样的变态会干这种事……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c96.405": {
+      "target": "\"城下的贫民窟几乎完全归唐老大管辖。我很想用正义的铁靴踩扁他那张自以为是的老脸，但只要他对我们还有用，就永远不可能。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "你让阿琳伸出手来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "\"为什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "你解释说你想握住它。她眯起眼睛，好像你骂了她一样。但出乎意料的是，她真的伸出手让你握。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c14.405": {
+      "target": "你伸出手，怯生生地靠近她的手。她用斜视的、审视的目光看着你的动作，显然确信你不怀好意。越接近接触，你的心跳就越快。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "你们的手碰在一起。你握住她的手，但犹豫着没有完全合拢手指包住她的手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.405": {
+      "target": "然后，事情发生了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.405": {
+      "target": "她的手指猛地扣住你的手，像老虎钳一样紧紧抓住，封死了你的退路！就像捕蝇草一样，她的手掌开始慢慢消化你接触到的皮肉，从你的手臂开始活活吞噬你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.405": {
+      "target": "……不，这只是你的想象。她只是自然地握着，也许稍微有点紧，但没什么异常。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c29.405": {
+      "target": "\"你就想干这个？我应该以妨碍公务罪逮捕你。你以为戏弄警察能逃得掉吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c31.405": {
+      "target": "看来你的运气已经用完了。你感谢她的配合，然后松开了她的手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c33.405": {
+      "target": "然而，她并没有松开你的手。相反，她好奇地盯着它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c35.405": {
+      "target": "\"现在想想，这只手是不是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.405": {
+      "target": "在你眼前，她的表情阴沉扭曲，每过一秒都变得更加险恶。一道可怕的笑容从她的嘴角咧到耳根，她的眼睛向上翻，阴森地盯着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c41.405": {
+      "target": "\"嘻嘻嘻，原来如此。现在我明白了。我明白你为什么想牵我的手了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c43.405": {
+      "target": "她紧紧抓住你，力道大得让你疼痛，你不由得皱起眉头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c45.405": {
+      "target": "\"就是这只手干了那肮脏的勾当，对吧？你用这只脏手自慰你那肮脏的身体，还把肮脏的体液抹得到处都是，让别人碰到！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c47.405": {
+      "target": "你瞥了一眼房间里的其他警官。他们似乎对你们俩视而不见。难道他们已经习惯她这样了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c53.405": {
+      "target": "\"但对你来说这肯定不够，对吧？现在你还想用沾满肮脏体液的手去碰别人的手，把恶心的东西传播出去！肮脏！变态！浑身流脓的猪！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c55.405": {
+      "target": "然而，与她说的话相反，她抓得越来越紧。她为什么不放开你？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c57.405": {
+      "target": "\"嗯？你是不是很兴奋？知道我现在正用赤裸的手吸收你那恶心的液体？你这可怕的畜生，利用我的天真。多么扭曲！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c59.405": {
+      "target": "你试图挣脱她的手。她反而抓得更紧，让你疼得大叫出声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c61.405": {
+      "target": "\"你以为你能逃到哪里去，你这罪犯渣滓！？这就是你想要的！难道你不兴奋吗？先在手淫，然后用那些肮脏的手指去碰触毫无防备的受害者？我敢打赌你还会为此再手淫一次，好让你再用你那变态的方式去害别人！真是个卑鄙的`human being！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c71.405": {
+      "target": "在漫长而痛苦的语言攻击之后，阿琳终于放开了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c73.405": {
+      "target": "\"算你走运，我无法真正证明你那扭曲的意图，否则我早就把你关进监狱了！现在给我滚出去，免得我编个罪名来指控你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c75.405": {
+      "target": "你大概早该料到她会这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "\"你在说什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c6.405": {
+      "target": "你向卡西解释了发生的事情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "\"呵呵呵……我明白了。他当然会干那种事。所以呢，你想让警察把他绳之以法？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.405": {
+      "target": "……据你所知，警察正放任他逍遥法外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.405": {
+      "target": "\"聪明的`girl。没错。只要贫民窟保持安静，我们就不会对他在地下做的那些肮脏勾当动一根手指。这难道不可惜吗？真是。血淋淋的。可惜……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c17.405": {
+      "target": "你注意到她正紧紧握着笔。她说话时手在颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c19.405": {
+      "target": "\"你知道吗，警察本应逮捕和惩罚罪犯。然而，我们却让最大的罪犯为所欲为。仅仅因为这样比我们自己管理贫民区更安全、更省事。这他妈的有多操蛋？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.405": {
+      "target": "现在她正把笔尖戳进桌面。你注意到桌面上有类似的刻痕，也许是过去愤怒时留下的。其他警官都在假装忙碌，不敢朝她这边看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c26.405": {
+      "target": "\"我得说，这真的……让我怒不可遏，有个像他那样扭曲又卑鄙的家伙就蹲在我们眼皮底下，践踏法律，明知道我们对他束手无策！他是人渣中的人渣，以为只要投诉少，就能逍遥法外！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c28.405": {
+      "target": "尽管她说着这些话，脸上却带着疯狂的笑容。她满脸通红，汗流浃背，从她喘气的样子来看，你无法确定她会不会把桌子弄坏，或者直接开始疯狂自慰。也许两者兼有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c37.405": {
+      "target": "……但最终，她冷静了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c39.405": {
+      "target": "\"所以情况就是这样。我们这些条子忙着处理小违规和噪音投诉，根本没空做真正的警察工作。奴隶制可能是非法的，但只要贫民窟保持安静，我们就什么也不会做。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c41.405": {
+      "target": "也就是说，如果贫民窟不保持安静，他们就会行动……？如果你在那里煽动一些骚乱呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c43.405": {
+      "target": "\"呵呵，谁知道呢？也许能擦出点火花。只是要知道，如果我们真的下去恢复秩序，我们不会偏袒任何一方，所以你最好小心行事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "警察局里一片忙碌。你问阿琳发生了什么事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.405": {
+      "target": "\"呵呵，这是你干的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c9.405": {
+      "target": "什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "\"你就装傻吧。贫民窟的流浪汉跑到城里来，给公众制造麻烦。他们还大喊大叫，说唐拥有奴隶，犯下各种滔天罪行，而警察却无所作为。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "因此，大家都闹翻了天。我们手忙脚乱，试图安抚民众。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c15.405": {
+      "target": "既然如此，你应该让她回去工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.405": {
+      "target": "\"等等。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c20.405": {
+      "target": "你停了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c22.405": {
+      "target": "\"你要去找唐？我想加入你的小行动。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c24.405": {
+      "target": "她不是说过警察不能碰他吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.405": {
+      "target": "\"我不需要你来告诉我什么能做什么不能做。我早就等着抓他了。如果在我有机会收拾他那肥屁股之前他就死了，我不知道我会做出什么事来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c29.405": {
+      "target": "你不确定是否想要她的帮助。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c31.405": {
+      "target": "\"呵呵，相信我。你更需要我站在你这边。还有谁知道这件事？你有多少人？说！你不回答我就不让你走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c33.405": {
+      "target": "……她对此真的很执着。也许让她见见福恩也没什么坏处？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c44.405": {
+      "target": "你安排与福恩在她家见面，带着阿琳一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c46.405": {
+      "target": "\"嗨，`name。这就是你提到的那个警察吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c48.405": {
+      "target": "\"阿琳警官。在职的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c51.405": {
+      "target": "\"我是福恩。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c53.405": {
+      "target": "福恩对她微笑。阿琳只是冷冷地凝视。她们在互相打量吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c55.405": {
+      "target": "你建议她们坐下来谈谈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c57.405": {
+      "target": "\"对，当然。请进。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c62.405": {
+      "target": "在里面，你从福恩那里听说了唐的藏身处的情况。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c64.405": {
+      "target": "\"多亏了那些涌入城市散布谣言的流浪汉，警察局长正在向唐施压，让他放了卡西。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c66.405": {
+      "target": "他真的这么做了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c68.405": {
+      "target": "\"不幸的是，没有。要是那么简单就好了。他当然在否认。当他忙着做危机公关时，他把卡西关在地下室里，也许要等到事情平息。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c72.405": {
+      "target": "只要她和他分开，就更容易把她救出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c74.405": {
+      "target": "\"没错。尤其是……如果我们有牢房钥匙的复制品~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c76.405": {
+      "target": "福恩从口袋里掏出一把钥匙递给你！你真想亲她一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c78.405": {
+      "target": "\"嘻嘻，收买唐的一个手下为我们办事是值得的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c82.405": {
+      "target": "\"不过，还有一个问题。把卡西从他身边带走并不意味着他会放过她。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c84.405": {
+      "target": "不，不会。这仍然是你这个宏伟计划中的一个大障碍。难道真的没有办法在不杀死唐或逃离这座城市的情况下解决这个问题吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c89.405": {
+      "target": "一直异常沉默的阿琳突然开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c91.405": {
+      "target": "\"你和贫民窟到底有什么关系？\"她问福恩。\"你怎么知道这些？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c93.405": {
+      "target": "\"我是折磨架俱乐部的兼职女主人。\"她毫不犹豫地回答。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c96.405": {
+      "target": "……阿琳咧嘴一笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c98.405": {
+      "target": "\"是吗？把怒气发泄在活生生的肉袋上，让血液沸腾起来，没什么比这更爽了，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c100.405": {
+      "target": "\"恐怕我没听懂。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c102.405": {
+      "target": "小鹿露出温暖的微笑。是你的错觉，还是那笑容背后藏着什么……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c105.405": {
+      "target": "\"哎呀。长着这么一张天使般的脸，我打赌那些肮脏的小猪们都排着队等你踩呢。你做这份兼职以来，踢爆了多少个蛋蛋？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c107.405": {
+      "target": "\"恐怕我和客户之间有保密协议。而且这与当前情况无关，我们应该讨论其他事情，比如考虑到警方对唐老大有严格的不干涉政策，你打算如何帮助我们？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c109.405": {
+      "target": "\"呵呵，让我和他单独关在一个房间里，我会让你看看我能有多'不干涉'。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c113.405": {
+      "target": "公平地说，如果阿琳真的干掉了唐老大，你和卡西就能全身而退。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c115.405": {
+      "target": "\"不许杀人！连'意外'都不行！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c121.405": {
+      "target": "\"你能证明那个猫娘有危险吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c123.405": {
+      "target": "证据？她显然身处巨大危险之中，被违背意愿地扣押着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c125.405": {
+      "target": "\"那就证明给我看。把她带到我面前，让我看到她正受到唐老大的威胁。如果你能做到，我就把她置于警方保护之下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c128.405": {
+      "target": "她不能直接闯进去救她吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c130.405": {
+      "target": "\"你竟敢要求一名警察违法？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c132.405": {
+      "target": "\"如果有正当理由呢？\"小鹿问道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c135.405": {
+      "target": "\"……我现在就告诉你，别指望警察闯入唐老大的藏身处。以他们的协议，警长绝不会批准。如果你想救她出来，最好能在没有我们帮助的情况下做到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c137.405": {
+      "target": "做到那一点，并让唐老大认罪。剩下的我来处理。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c141.405": {
+      "target": "……警方保护。你不确定这对付唐老大有多大用处。但这是你目前最好的主意了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c30.102.0": {
+      "target": "握住她的手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c30.102.1": {
+      "target": "请她帮忙对付唐老大",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c30.102.2": {
+      "target": "询问会见唐的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c41.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

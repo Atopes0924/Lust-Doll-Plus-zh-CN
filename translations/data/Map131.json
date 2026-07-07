@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map131.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.455Z",
+    "formattedAt": "2026-07-06T18:35:00.085Z"
+  },
+  "entries": {
+    "e5.p0.c2.405": {
+      "target": "\"这地方来了很多城里各处的人。不知道我前面是谁用过这条毛巾？也许是个辣妹？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "...但也可能是个满脸皱纹的老奶奶。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"呀！别靠我这么近。我没穿衣服！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

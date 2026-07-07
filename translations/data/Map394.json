@@ -1,0 +1,1264 @@
+{
+  "_meta": {
+    "sourceFile": "Map394.json",
+    "entryCount": 179,
+    "translatedCount": 179,
+    "updatedAt": "2026-07-06T18:34:19.349Z",
+    "formattedAt": "2026-07-06T18:35:01.614Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c5.405": {
+      "target": "你将魔力注入双眼，试图催眠`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "`eThey似乎没有眼睛可以让你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c1.320": {
+      "target": "猪笼草",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c5.405": {
+      "target": "这里有一株猪笼草，变异成了巨大而怪异的形态，能够捕猎野生动物和人类。它无数长长的触手灵活地摆动着，寻找着可以丢进它那大张的巨口里的东西。空气中飘来一股甜美的芳香，引诱你去寻找它的来源……就在这野兽的腹中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.102.0": {
+      "target": "面对它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c7.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.405": {
+      "target": "当你靠近时，植物的触手向你伸来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "还是算了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你使出浑身解数挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你从那些手的抓握中挣脱出来，迅速爬到了安全的地方！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你使出浑身解数挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "……你无法挣脱它们！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`Enemy挥动触手向你抽来！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "`Enemy散发出甜美的恶臭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "`Enemy的触手猛烈挥舞，开始放电！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而不知所措。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "“喵嗷！公、公平战斗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子向你抓来！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "你击倒了这株强大的植物！它的叶子张开，滴落着闪闪发光的甜味残留物。如果你有瓶子，可以收集它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.102.0": {
+      "target": "用瓶子收集",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c4.102.1": {
+      "target": "不管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c34.102.0": {
+      "target": "仙女痒痒臀",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c34.102.1": {
+      "target": "仙女挠脚心",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c34.102.2": {
+      "target": "电触手肛交",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c48.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c4.405": {
+      "target": "猪笼草把你举到空中！它",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "剥光你的衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "把你深深推入它的嘴里，一直没到脚踝！你感到它的嘴唇在你脚踝周围合拢，很快光线就被挡住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "你现在头朝下困在这株怪异的植物里，双脚露在外面，背部紧贴着植物黏滑的胃壁！你拼命摸索，想找办法挣脱。周围又滑又湿，你的手指根本无处着力！踢腿也没用，你的腿被牢牢固定住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "怪物本身已经变得被动，成功捕获了下一顿美餐。无论你怎么挣扎，它都不动也不反应。甜面包的香味充满你的鼻腔，让你陶醉晕眩。这味道让你想放弃抵抗，昏睡过去，尽管理智告诉你不能这样……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c30.405": {
+      "target": "然后你听到了声音。从植物外面传来压抑的咯咯笑声，音调很高。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "“嘿，里面的人！你还活着吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "那些声音……是仙女？你强迫自己清醒过来，回应着，恳求帮助。更多的咯咯笑声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c36.405": {
+      "target": "“女王有令，如果你遇到麻烦，我们应该帮你。如果我们好好跟这株植物说，大概能让它放你走。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "你正要松一口气，那个声音又继续说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c41.405": {
+      "target": "“不过，她可没说过我们能不能先跟你玩一会儿~……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "突然，你感到一些温暖的小东西落在了你暴露的脚底上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "“嘻嘻，看看这双又大又滑稽的脚。你现在动不了它们多少，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c47.405": {
+      "target": "你咽了口唾沫。遇到这样淘气的仙女，事情只会往一个方向发展，而你一点都不喜欢。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c49.405": {
+      "target": "“挠痒痒，挠痒痒~。你这双敏感的大脚，该不会怕痒吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c54.405": {
+      "target": "当第一个仙女的手指挠过你的足弓时，一股电流窜过你的身体！另一个仙女加入后，你无法阻止脚趾蜷缩，随着越来越多的仙女用她们的小手在你的脚底上下挠痒，你很快就彻底沦陷了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c56.405": {
+      "target": "你使劲摇晃双脚，持续的瘙痒感像电击一样窜遍全身！你在猪笼草里又喊又叫，拼命挣扎，想尽办法把脚抽出来，逃离那折磨人的搔痒！有点不对劲……不应该这么痒的！但不知为何，这种感觉简直无法忍受！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c58.405": {
+      "target": "“嘻嘻，在里面玩得开心吗？我们的仙尘让你变得更敏感了~。我敢打赌，这感觉肯定糟透了，对吧？挠挠挠~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c60.405": {
+      "target": "经她这么一提，你确实注意到脚上有种奇怪的刺痛感！这不公平……太不公平了！你紧闭双眼，忍住泪水，无助地笑着，却无法逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c64.405": {
+      "target": "大概只有几分钟，但你感觉像过了几个小时，她们才终于停下来，让你喘口气。你大口喘着气，在这个植物监狱里艰难地呼吸。羞耻的红晕爬上脸颊，你意识到自己正在被只有你身体几分之一大小的小仙子们玩弄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c66.405": {
+      "target": "但这还没完。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c69.405": {
+      "target": "你感觉到细绳被绑在你的大脚趾上，把它们捆在一起，让你无法用一只脚盖住另一只！脚趾间的皮肤刺痛起来，因为仙子们把讨厌的粉末撒在了趾缝里。好像那里本来就不够敏感似的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c71.405": {
+      "target": "\"我们来玩个游戏吧~。你喜欢游戏，对吧？别担心，这是个非常简单的游戏。你只需要说：‘我是一个怕痒的小`girl，喜欢被挠我那双大大的怕痒脚！’\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c73.405": {
+      "target": "你打死也不会说那句话！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c75.405": {
+      "target": "“嘻嘻，不说？太害羞了不敢承认？别担心，我们仙子会帮你……‘说服’你改变主意的~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c80.405": {
+      "target": "你感觉到羽毛在你的脚趾间来回锯动！突然间，你不确定在这里固执下去会有什么好结果……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c82.405": {
+      "target": "\"说呀~。说‘我是一个怕痒的小`girl，超~喜欢被挠我那双大~大的怕痒脚！’\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c85.102.0": {
+      "target": "不说",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c85.102.1": {
+      "target": "说出来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c4.405": {
+      "target": "怪物用触手抓住你，以惊人的力量把你举了起来。你挣扎着，尖叫着，它",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c7.405": {
+      "target": "剥光了你的衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "把你推进了它的嘴里！它的嘴唇合拢在你的臀部周围，挡住了光线！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c24.405": {
+      "target": "你在植物的掌控中挣扎，却无法挣脱！你一半在植物里，一半在外面，被它厚实有力的嘴唇固定住！你的手在植物内壁上找不到任何着力点……它们太光滑太黏了！你的脚也够不到地面，无论怎么尝试，都无法抵住植物的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c26.405": {
+      "target": "就这样，你被困住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "但这并不意味着你有时间琢磨怎么脱身。你突然感觉到触手在戳你的屁股！不过，它们像是在试探，像是在探索……这有点粗鲁和烦人，但你还能应付。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c31.405": {
+      "target": "也就是说，直到你听到空气中 unmistakable 的电流声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c33.405": {
+      "target": "哦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c39.405": {
+      "target": "下一根触手戳你时，一股电流穿过你的屁股！你绷紧身体，随着电流的冲击倒吸一口凉气！又一根触手戳来，你的臀部肌肉因电流而痉挛！触手们仍然像之前一样好奇。但现在它们浑身带电，每次有一根触手推挤你裸露的臀瓣时，电流就会涌入你的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c41.405": {
+      "target": "触手只是轻轻戳你，却每次都能让你抽搐，这实在很羞辱。就像它在玩弄你，让你随着它的意愿抽动和反应。你满脸通红，踢着腿，用手掌拍打植物。当然，毫无效果。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c44.405": {
+      "target": "更糟的是，你发现自己因此兴奋了。被困在植物里，裸露的屁股暴露在外，被带电的触手反复电击……太丢人了..！正因为如此丢人，才让你如此兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c46.405": {
+      "target": "显然，猪笼草注意到了这一点！你不知道一株植物怎么会懂羞耻或兴奋。但当你感觉到那些该死的触手分开你的臀瓣时，你明白有些事情真的不需要解释，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c52.405": {
+      "target": "触手插入你屁眼的那一刻，你猛地弓起身体，感觉它深深刺入你的体内！它又黏又粗，还有奇怪的突起摩擦你的内壁……而且它在你体内如此激烈地进出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c54.405": {
+      "target": "幸运的是，它还没带电。但你知道那很快就会改变……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c62.405": {
+      "target": "就这样，猪笼草开始从内部电击你的屁股！电流射过你肛腔的每一处，让那里的所有肌肉都收缩起来，紧紧夹住触手！它在你的体内进出，电奸你的屁股，仿佛永远不够！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c65.405": {
+      "target": "另一根触手蜿蜒而下，击中你的小穴，也插了进去！你两个洞同时被形状怪异的植物触手贯穿，被电击，肌肉一次又一次地痉挛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c68.405": {
+      "target": "你无法自控，在电击双插中高潮了！你的体液飞溅",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c72.405": {
+      "target": "当它钻入你体内时，它反复摩擦你的前列腺，电击它，让你想要射精！你无法抵抗……你的肌肉完全失控！你只能承受着它抽插，一次又一次刺激你的前列腺，然后..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c75.405": {
+      "target": "你无法自控，在电击肛交中高潮了！你的精液飞溅",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c79.405": {
+      "target": "到植物上，顺着它的侧面滴落，你因快感而颤抖摇晃，悬挂在植物巨大的嘴中！多么高潮的方式……你无法想象外人看来是什么样子。不可能有人看着……对吧..？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c3.405": {
+      "target": "你受不了了！你想坚持，但羽毛不断搔你的脚趾缝，实在超出你的承受能力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c5.405": {
+      "target": "\"‘我是一个怕痒的小`girl，喜欢被挠我那双大大的怕痒脚！’说~出来呀。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.405": {
+      "target": "够了..！只要能结束这一切，什么都行！你咕哝出那些该死的词，感到一阵强烈的羞辱感涌上心头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c11.405": {
+      "target": "\"你说什么？我们听不太清楚，你得大声点！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c13.405": {
+      "target": "你感觉羽毛继续在你的脚趾间来回锯动！你赶紧大声说出来。这次他们一定听到了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c15.405": {
+      "target": "\"还是……听……不……见~！如果你不说，我们就只好加大……'说服'力度了，你懂的~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c17.405": {
+      "target": "不！你大声喊出你是一个怕痒的小`girl，喜欢被挠你那双大大的怕痒脚！你一遍又一遍地喊，这样她们就不能说没听见了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c20.405": {
+      "target": "你听到外面传来咯咯的笑声。幸运的是，脚趾间的羽毛搔痒停止了，让你得以喘息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c22.405": {
+      "target": "\"好！现在我们进入游戏的下一部分。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "你呻吟一声。现在又是什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c27.405": {
+      "target": "\"既然你这么喜欢，不如跟我们说说你有多爱它？说得越详细越好，好~吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c29.405": {
+      "target": "...起初，你保持沉默，不确定他们在找什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c34.405": {
+      "target": "然后羽毛又开始在你的脚趾间来回搔弄！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c36.405": {
+      "target": "\"我们在等~着~哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c38.405": {
+      "target": "这种情况下谁还要面子！？你立刻开始胡言乱语，说你有多爱被挠脚心，说你永远都嫌不够，说你想要更多更多直到笑死为止，还有其他你恨不得马上忘掉的话！脸颊上的灼热感越来越强烈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c41.405": {
+      "target": "搔痒停止了。又安静下来。有那么一刻，你怀疑这样是否足够，也许他们现在会放你走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c46.405": {
+      "target": "\"...好吧，既然你这么说，我们就好好挠你的脚！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c48.405": {
+      "target": "等等，不是这样——！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c50.405": {
+      "target": "之后你说什么都不重要了。妖精们立刻对你被困的双脚发起了新一轮搔痒攻击，比之前更猛烈！妖精们恶魔般地咯咯笑着，用羽毛快速搔弄你的脚趾间，而下面的妖精则搔弄你脚底的所有弱点，有些甚至用它们的小牙齿啃咬你脚掌的肉垫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c52.405": {
+      "target": "你皱起脸，双手捂住脸颊，感觉笑声不断从体内涌出！太痒了！你在猪笼草里扭动身体，像个傻瓜一样咯咯大笑，而你的可怜的脚正被小妖精们挠痒折磨！太丢人了，你甚至想还不如没被那些妖精发现，直接在这植物里碰碰运气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`Enemy用带电的触手电击你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c13.405": {
+      "target": "`Enemy散发出烤焦的恶臭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "怪物用触手抓住你，以惊人的力量把你举起来。你挣扎着叫喊，它",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c6.405": {
+      "target": "剥掉你的衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c21.405": {
+      "target": "把你推进它的嘴里！它的嘴唇合拢在你的臀部周围，挡住了光线！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c24.405": {
+      "target": "...看来它只满足于把你吞下一半。你倒挂着，躯干悬在猪笼草内，其余部分露在外面。显然，你赤裸的下体和屁股完全暴露在空中，任人观看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c26.405": {
+      "target": "你绝望地四处摸索，寻找挣脱的方法。周围到处是滑腻、光滑和潮湿；你的手指根本找不到任何着力点..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c29.405": {
+      "target": "怪物本身已经变得被动，成功捕获了它的下一顿美餐。无论你怎么挣扎，它都不动也不反应。用胳膊和腿打这植物也没用，就你所见。看来你被困住了。更糟的是，甜面包的香气充满你的鼻子，让你陶醉又头晕。它让你想放弃，然后睡过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c32.405": {
+      "target": "然后你听到了它们。从植物外面传来闷声的咯咯尖笑声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c34.405": {
+      "target": "“喂，里面的人！你还活着吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c36.405": {
+      "target": "那些是……妖精吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c38.405": {
+      "target": "你强迫自己清醒过来，回应着，恳求帮助。更多的咯咯笑声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c40.405": {
+      "target": "“女王说如果你遇到麻烦，我们要救你。如果我们好好跟这植物说，大概能让它放你走。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c43.405": {
+      "target": "正当你准备松一口气时，那个声音继续说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c45.405": {
+      "target": "“不过，她确实没说要立刻救你，只是说救你这件事。既然你处于这么美妙的暴露姿势，你不介意我们找点乐子吧，对吧~？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c48.405": {
+      "target": "你感觉到几只小妖精落在你裸露的屁股上！它们开始在你的柔软皮肤上上下弹跳，这里捏捏那里掐掐，用它们扑腾的翅膀在你的臀缝里挑逗搔痒，总之就是拿你寻开心。有些甚至把你的屁股蛋当成了临时的邦戈鼓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c50.405": {
+      "target": "这极其羞辱，但你根本阻止不了它们。无论你怎么踢蹬扭动，真的甩不掉它们。事实上，从它们兴奋的尖叫声来看，你只是在让它们玩得更开心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c53.405": {
+      "target": "它们掰开你的臀瓣，探向你的屁眼。当它们开始试图伸进去时，你紧紧夹住，决心不让它们得逞！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c55.405": {
+      "target": "“啊！咚咚咚！里面的人开门呀！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c57.405": {
+      "target": "你听到妖精们在嘲弄你，戳弄着你紧闭的肛环。你当然拒绝。谁知道给它们机会的话，它们会往里面塞什么乱七八糟的东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c60.405": {
+      "target": "“这是拒绝吗？好吧，随你便~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c62.405": {
+      "target": "你感觉到它们扇动翅膀，在你的臀缝上撒了某种……粉末？接触皮肤时有点刺痒，感觉有点奇怪，但并非完全不舒服。做完这些后，妖精们从你的屁股飞走了，但你感觉到它们还在附近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c65.405": {
+      "target": "然后开始痒了。起初是轻微的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c68.405": {
+      "target": "然后更糟了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c71.405": {
+      "target": "然后更糟了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c74.405": {
+      "target": "然后更糟了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c78.405": {
+      "target": "很快你陷入了可怕的痛苦中，持续的瘙痒感从你的臀缝顶端一直爆发到会阴底部！你用脚后跟很难够到那里，用力夹紧和放松也只能缓解一点点。但尽管效果甚微，总比没有好……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c80.405": {
+      "target": "当你哭喊时，小妖精们咯咯笑着，嘲笑你丢人的表现。她们在你的屁股蛋上蹦跳，戏弄地把手凑近你瘙痒的股沟，轻轻挠着你的皮肤，让瘙痒更加难耐！这些看似天真无邪的小东西，居然能如此残忍！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c82.405": {
+      "target": "\"啊~，我们被困住的小`girl'可爱的屁股是不是很痒啊？想不想让人帮你挠挠痒屁股呀？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c85.102.0": {
+      "target": "不求饶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c85.102.1": {
+      "target": "求饶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c2.405": {
+      "target": "……不。你不会说的。你绝对绝对不说！你挣扎着躲避那可怕的羽毛触须在你每个脚趾间上下蠕动，竭尽全力抵抗瘙痒的感觉。几声轻笑从你嘴里漏出，但除此之外你忍住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c4.405": {
+      "target": "\"最后机会……说出来~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c6.405": {
+      "target": "你紧闭双唇。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c8.405": {
+      "target": "\"嚯嚯~，这儿有个倔强的家伙。好吧，既然你想这么玩。大家上，抓住`them！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "闸门一开，你陷入痛苦的狂笑中，被困的双脚立刻遭到无数搔痒小妖精的攻击！羽毛在你所有紧绷伸开的脚趾间来回穿梭！几十根妖精手指在你的脚底、脚跟以及所有能触及的地方上下搔痒！最糟糕的是，不断撒下的妖精粉尘让你始终无法对搔痒折磨产生麻木感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c14.405": {
+      "target": "这足以让你失去理智。你只能狂笑挣扎，被困在猪笼草的肚子里。你疯狂地咯咯笑着，无助地用拳头捶打植物内壁，完全无法忍受！想到是那些小妖精对你做这些，尤其感到屈辱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c16.405": {
+      "target": "不过，至少你没说出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c2.405": {
+      "target": "你再也受不了这发痒的屁股了！实在太难忍了！你需要立刻被挠那里！你强忍着不对她们破口大骂，羞耻地乞求她们让你解脱……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c4.405": {
+      "target": "\"哦，受不了了吧~？痒得太厉害了吧~？你想让谁来给你挠啊？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c6.405": {
+      "target": "你们……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c9.405": {
+      "target": "\"我们是谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "小妖精？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c14.405": {
+      "target": "\"就~只是小妖精？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c16.405": {
+      "target": "……全能神圣的小妖精，你们的心胸宽广得装不下胸膛，当然也大得不能让这个可怜卑微的灵魂再忍受这可怕的瘙痒了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c18.405": {
+      "target": "（……别管她们本来就是罪魁祸首……）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c21.405": {
+      "target": "\"嗯，我觉得最后好像听到了一些多余的话，不过……好吧！我们来帮你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c23.405": {
+      "target": "你没太听清她们接下来说了什么。不过，她们似乎不再是对你说话了。她们在用一种你听不懂的语言说着什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c25.405": {
+      "target": "突然，你感到身体猛地一歪。猪笼草又开始移动了，之前一直静止不动。也许它要放你走？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c30.405": {
+      "target": "突然，你的臀部感到一阵尖锐的刺痛！你惊叫出声，完全措手不及。紧接着，又一击落在你的屁股上，把你打得眼泪直流！毫无疑问，植物正在用它的触手打你的屁股！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c32.405": {
+      "target": "\"怎么样，感觉如何？我们只是告诉植物你屁股痒，需要帮忙缓解一下。这样是不是好多啦~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c34.405": {
+      "target": "她们绝对不止说了这些！不过，至少疼痛让你暂时忘记了屁股里的瘙痒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c37.405": {
+      "target": "至少你一开始是这么想的。但植物打得越狠，刺痛就越严重……你的屁股被植物粗壮的触手打了无数次，肯定又红又肿……虽然每次挨打都能稍微缓解瘙痒，但实际上瘙痒并没有减轻；你的屁股还是和刚开始被打时一样痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c40.405": {
+      "target": "仿佛过了一个世纪，但实际上可能只有几分钟，打屁股停止了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c42.405": {
+      "target": "\"哎呀，你的屁股现在又红又肿！比以前更大更肥了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c44.405": {
+      "target": "你感到一双非常小的手在揉搓你娇嫩的屁股。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c46.405": {
+      "target": "\"那~么，姑娘们觉得怎么样？`Have他们受够了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c49.405": {
+      "target": "你听到植物外传来窃窃私语的声音。再也没有打击落下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c51.405": {
+      "target": "\"好吧，我们放你走。但有一个条件。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c53.405": {
+      "target": "什么都行。现在什么都行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c55.405": {
+      "target": "\"张开你的屁眼，乞求被触手植物操。好吗？你会做的，对吧~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c58.405": {
+      "target": "一股热流涌上你的脸颊。谁会想要那个？为什么你非得听这些恶毒的小妖精的话？你发誓，如果你能摆脱这个困境……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c60.405": {
+      "target": "\"如果不的话，也许再来点痒痒粉就能奏效……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c63.405": {
+      "target": "你感到她们急切地跳到你又肿又痒的屁股上，你立刻把仅剩的自尊抛到九霄云外，乞求被操屁眼！你再也受不了了。说实话，仔细想想，被操屁眼比现在的情况要好得多。你还在犹豫什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c65.405": {
+      "target": "\"嘻嘻，好了，冷静点。我们会让你好好享受被操屁眼的，你想怎么操就怎么操~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c68.405": {
+      "target": "触手插入你屁眼的那一刻，你发出了狂喜的叫声！在屁股遭受了那么多惩罚之后，感受到它滑入体内，摩擦着你发痒的肉壁，简直是难以置信的解脱！你绝望地扭动挣扎，欲望占据了上风，触手在你体内蜿蜒前行，更多滑溜溜的触手在你股缝间戳刺，发出湿漉漉的声响！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c70.405": {
+      "target": "当它在你的体内活塞运动时，你猛烈地挺动，一种变态的快感涌上心头！你甚至再也听不到妖精们的嘲弄和笑声。唯一重要的是即将到来的高潮，它冲上来，把你的身体变成一团烂泥，把你的大脑变成一团浆糊。像潮水一样，它淹没你，把你远远地冲离这里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c2.405": {
+      "target": "你才不会让她们得意地把你击垮！尽管你非常渴望有人能挠挠你发痒的屁股缝，但你保持沉默，忍受着剧烈的瘙痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c4.405": {
+      "target": "\"哦？意志力真强~！明明痒得要命，却表现得若无其事！难怪女王会看上你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c6.405": {
+      "target": "...既然如此，就看看你还能撑多久~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c8.405": {
+      "target": "...什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c11.405": {
+      "target": "你又感觉到了那种刺痒感，只不过这次，你的整个屁股蛋都遭了殃！小妖精们正在你圆润的肌肤上到处撒着痒粉！这太不公平了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c15.405": {
+      "target": "你毫无办法。瘙痒感慢慢蔓延到整个臀部，每一秒都在加剧..！很快，你满脑子想的都是屁股有多痒，多想挠一挠，汗流浃背，植物内部的潮湿也无济于事，天啊，屁股怎么可能痒成这样，痒痒痒！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c17.405": {
+      "target": "眼泪和口水顺着你的脸流下来，你失去了对面部感官的控制。实在太……痒了！你快要疯了！你甚至感觉不到植物内部的热度，也感觉不到汗水和其它体液不断顺着身体滴落。你听不到小妖精们看着你在极度痛苦中扭动挣扎时发出的咯咯笑声。你所有的感官都100%集中在你的屁股蛋上，此刻它们像被百万只蚂蚁爬遍全身一样灼烧着！好痒，好痒，好痒啊啊啊！！！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c20.405": {
+      "target": "\"很糟糕，对吧？你很痛苦，是不是……是不是！？光是看着我就湿透了！而且不止我一个哦~。你喜欢这样吗？知道你那个又大又肥的屁股正处在如此美妙的痛苦中，让我们兴奋不已？嘻嘻嘻！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c22.405": {
+      "target": "你沮丧地呻吟着，几乎没听清她在说什么。老实说，你才不在乎这植物本身是不是也为此兴奋。你现在最想要的就是能挠挠你发痒的屁股！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c25.405": {
+      "target": "\"总之，我们真的很想继续享受下去，但再这样下去你可能会真的疯掉。我们的女王可不喜欢那样，所以我想我们现在真的该帮你了。你应该感到幸运，她喜欢你！或者说不幸，谁知道呢，嚯嚯嚯~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c27.405": {
+      "target": "现在咬紧牙关准备好，因为接下来会很舒服哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c31.405": {
+      "target": "小妖精们落在你的屁股上，然后……开始挠你发痒的皮肤！解脱和狂喜的浪潮瞬间涌遍全身！它们虽然小，挠得可能不如你自己那么舒服，但此时此刻，任何接触都绝对美妙！你在植物体内弓起身体，翻着白眼，强烈的解脱感让你热泪盈眶！说真的，这种感觉简直像高潮一样爽，你可能会因此射出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c33.405": {
+      "target": "事实上，你就要射了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c35.405": {
+      "target": "事实上，你现在就射了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c38.405": {
+      "target": "你因为极度瘙痒的屁股被挠而高潮了！挠屁股带来的难以置信的解脱感，加上高潮的快感，在经历了瘙痒极限的折磨后，这一切结合在一起，让你直冲云霄！多么不可思议的感觉，足以让你连自己的名字都忘记..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c12.405": {
+      "target": "不知什么时候，你一定是昏过去了。你在外面醒来，躺在离之前位置不远的地上。回想起刚才发生的事，你脸一红，爬起来赶紧上路，一点也不希望再遇到同样的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

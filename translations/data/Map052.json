@@ -1,0 +1,151 @@
+{
+  "_meta": {
+    "sourceFile": "Map052.json",
+    "entryCount": 20,
+    "translatedCount": 20,
+    "updatedAt": "2026-07-06T18:34:18.234Z",
+    "formattedAt": "2026-07-06T18:34:59.656Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "大门紧闭着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "林妮",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c12.405": {
+      "target": "\"诶嘿嘿~，这可是个秘密哦！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c17.405": {
+      "target": "\"哦，来得正好！快`name，拿着这个！别问我是从哪弄来的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "守卫隔着窗户向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "\"请出示证件。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.102.0": {
+      "target": "说没有",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c5.102.1": {
+      "target": "说弄丢了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c5.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c9.405": {
+      "target": "\"通行证需要500信用点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.102.0": {
+      "target": "支付",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c10.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c13.405": {
+      "target": "\"进去吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "大门打开，允许你进入城市。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "\"那你最好去把它捡起来。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c4.320": {
+      "target": "荒野",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e12.p0.c8.405": {
+      "target": "你站在城市边缘的高墙外。高大的建筑隐约可见，令人安心地表明文明仍存在于世界的这一角落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "头顶的标牌上写着：'欢迎来到新方舟城！'``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"妈的……我真的把通行证弄丢了。怎么办？我买不起新的了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "……我听说有办法从墙外进入贫民区。也许我该试着找找？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

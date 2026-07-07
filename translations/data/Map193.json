@@ -1,0 +1,333 @@
+{
+  "_meta": {
+    "sourceFile": "Map193.json",
+    "entryCount": 46,
+    "translatedCount": 46,
+    "updatedAt": "2026-07-06T18:34:18.651Z",
+    "formattedAt": "2026-07-06T18:35:00.410Z"
+  },
+  "entries": {
+    "e2.p0.c3.405": {
+      "target": "这里有一座坟墓。你要打开它吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c10.405": {
+      "target": "当你撬开墓盖时，它猛地弹开了！阴影之手从墓穴深处向你伸来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c12.102.0": {
+      "target": "闪避",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c12.102.1": {
+      "target": "保持不动",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c19.405": {
+      "target": "凭借闪电般的反应，你闪身躲开，退到安全距离！那些手在坟墓周围摸索。当它们什么也没找到时，便缩回墓穴，将盖子重新合上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c24.405": {
+      "target": "\"好险……看来有些坟墓里藏的不只是财宝，是吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "那些手缠住了你，把你拽离地面，拖进坟墓！它们把你按在地上，你感到周围渐渐变暗。你抬头，正好看到盖子在你头顶合拢，遮住了光线。你惊恐地叫喊，挣脱那些手，试图推开盖子。但它太重了，而且你这样跪着，根本使不上力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "你越来越恐惧地意识到：你被困在这里了。这是一个狭小的盒子空间，长度足够躺下，但高度不够坐起，宽度只比肩膀宽一点。你和把你拉进来的东西一起被困在这个空间里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.405": {
+      "target": "当无数只令人毛骨悚然的手爬遍你的身体时，你的心提到了嗓子眼。你试图拍打和驱赶它们，但手太多了，无论你怎么拍打踢蹬，都无法摆脱全身被抚摸的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c15.405": {
+      "target": "突然，光线照进了坟墓！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c17.405": {
+      "target": "\"抓住我的手，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c19.405": {
+      "target": "林尼把手伸进来。你迅速抓住她的手，然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.102.0": {
+      "target": "爬出去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c21.102.1": {
+      "target": "把她拉进来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c27.405": {
+      "target": "在林尼的帮助下，你挣脱了阴影之手，爬出了坟墓！你们俩向后摔倒在地板上，然后连滚带爬地逃开。那些手追了过来，在坟墓周围摸索！当它们什么也没找到时，便缩回墓穴，将盖子重新合上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c29.405": {
+      "target": "\"哇，你没事吧？看来有些坟墓里藏的不只是财宝。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "你决定把她也拉下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.405": {
+      "target": "\"`Name！？\"她惊恐而困惑地喊道，立刻反抗你的抓握。这正好给了阴影之手足够的时间抓住她，把她也拖了进来。她尖叫着倒在你身上，你搂住她的腰，阻止她站起来，盖子再次开始合拢。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "\"你在干什么，`name！？你被附身了吗？我们得逃出去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "她的眼中充满了对你的恐惧和担忧。这是你看到的最后景象，随后盖子完全关闭，所有光线都被隔绝了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "\"哦天哪，这下糟了……！放手，`name……咿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c18.405": {
+      "target": "你再次感觉到有手在身上游走，从林妮的挣扎来看，她也一样。尽管害怕，你还是和她亲热起来，双腿与她交缠，手伸进她衣服里抚摸她的肌肤，并轻轻啃咬她的锁骨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "\"不，别这样，`name！现在不是时候！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "她试图挣脱你，但很快她就意识到，你们两个一时半会儿都动不了。你只能想象她脸上此刻的恐惧和困惑，而你也正经历着同样的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c27.405": {
+      "target": "然后轮到你惊讶了——她开始反过来咬你、抚摸你。她伸下一只手揉捏你的胯部，你努力不做出太强烈的反应，生怕她发现你其实没有被附身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c29.405": {
+      "target": "\"好吧，这也许很糟，但我想既然这样了，不如好好享受，对吧？你不会怪我吧，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c31.405": {
+      "target": "然后她开始在你身上磨蹭，把脸埋进你的衣领，肆无忌惮地揉捏你的胯部。你立刻回应她的爱抚，同时感受着那些阴影之手在你们两人身上到处抚摸。这是一种奇异的感受，但你越投入，就越觉得享受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c36.405": {
+      "target": "突然，你感到林妮的双腿紧紧夹住了你。她剧烈颤抖着达到高潮，然后平静下来，在你腿上留下一片湿痕。你也差不多到了，当她开始快速连续地用力揉捏你的胯部时，你很快也射了，紧紧收缩着回报她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c38.405": {
+      "target": "假装已经没事了，你从她身上解开，开始向上推棺材盖。她察觉到你的意图，也做了同样的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "你们两人合力，终于掀开盖子，逃离了阴影之手的抓握。阴影之手把盖子放回原位，看起来就像从未移动过一样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.405": {
+      "target": "\"你现在没事了吧？刚才真的好吓人……不过，我想也有点好玩。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "你无能为力，只能忍受。你能感觉到它们爬满全身，几十只蜘蛛般的手指逗弄着你的侧腰、胸口、耳朵、后颈、大腿、脚、屁股和胯部。它们轻柔地抚过你全身的弱点，让你不停地扭动挣扎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "你感觉到它们反复揉捏抚摸你的乳房，捻动拉扯你的乳头，让它们变硬并向外凸起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "尽管此刻恐惧蔓延全身，你还是忍不住在狂喜中叹息，被它们的刺激动作撩拨得极度兴奋。它们碰你越多，你的身体对触碰的反应就越强烈，性欲就越高涨，直到它盖过理智，让你渴望更多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "它们抓住你的阴茎，沿着长度抚摸，向不同方向揉搓拉扯，把它压向你的胯部，然后又抬起来，从根部到龟头紧紧挤压。尽管你剧烈地扭动臀部，它们还是轻松跟上你的动作，把你越撸越接近高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "你感觉到它们伸进了你的甬道。它们是阴影之手，没有实质重量，但轻易就让你感受到阴道内部被摩擦的压力。当其中几根开始抠弄你的G点时，你大声喘息，感觉异常敏感和刺激。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c23.405": {
+      "target": "你正在失去对自己的控制。一切感觉都如此美妙。你感到背部弓起，`toes蜷缩，臀部不断扭动，手指抓挠着地板。轻柔的呻吟声一遍又一遍地从你口中溢出。你腹股沟的肿胀感加剧，随着你的情欲不断累积。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c27.405": {
+      "target": "高潮席卷了你的身体，让你喘不过气！你被快感冲昏了头，眼前白点闪烁，在漆黑的背景下清晰可见。快感的冲击加上之前肾上腺素激发的恐惧，让你感到晕眩。片刻之后，你失去了意识。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c45.405": {
+      "target": "你醒来时发现自己身处险境。你被某种黑暗魔法吊在空中，手腕和脚踝被固定住。你在一间阴暗沉闷的密室中央。周围架子和桌子上摆满了神秘物品，比如装着奇怪标本的烧瓶和瓶子、古老的卷轴和典籍，以及其他无法辨认的怪异小物件。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c47.405": {
+      "target": "你正下方是一个扭曲的法阵，涂成血红色。它给你一种不祥的预感，仿佛随时会有什么东西从中出现，在你无助地悬吊时攻击你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c52.405": {
+      "target": "这里不止你一个人。一个面色苍白的女孩坐在附近，穿着破烂的黑色斗篷和奇怪的体外骨骼附件，正在阅读一本古籍。当她看到你醒了，便放下书朝你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c60.405": {
+      "target": "你醒来发现小精灵正好奇地打量着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c62.405": {
+      "target": "\"你喜欢……玩我的手吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c64.405": {
+      "target": "你没有回答。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

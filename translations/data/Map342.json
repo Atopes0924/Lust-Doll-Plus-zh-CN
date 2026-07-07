@@ -1,0 +1,697 @@
+{
+  "_meta": {
+    "sourceFile": "Map342.json",
+    "entryCount": 98,
+    "translatedCount": 98,
+    "updatedAt": "2026-07-06T18:34:19.165Z",
+    "formattedAt": "2026-07-06T18:35:01.250Z"
+  },
+  "entries": {
+    "e3.p0.c1.405": {
+      "target": "你面前横亘着一道巨大的开阔裂谷，向下坠入漆黑的深渊。黑暗中螺旋伸出无数粗如树干的巨大肉触手。有些继续向上，与天花板相连，形成巨大的肉柱。另一些则缓缓蠕动，原地扭动，如同无意识的肉傀儡。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "这里有一个奇怪的发光肉球。它能激活什么东西吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.102.0": {
+      "target": "触摸它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c3.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c8.405": {
+      "target": "你强忍厌恶，抓住那黏糊糊的肉球，集中精神！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "……什么也没发生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.405": {
+      "target": "“看来有人没有魔法触觉呢~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c17.405": {
+      "target": "米斯蒂拉把你推到一边。她毫不犹豫地抓住了那黏糊糊的东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "肉球闪烁了一下！你听到远处有什么东西打开的声音……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c2.405": {
+      "target": "这个肉球已经被激活了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "琳达",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c5.405": {
+      "target": "你看见琳达正凝视着深渊。一股极其强烈的气味从深处涌上来，让你不禁后退并屏住呼吸。从深处传来声响，像是湿肉拍打湿肉的声音……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.405": {
+      "target": "琳达危险地靠近边缘，仿佛要跳下去……！你催促她从边缘后退。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "“你怕我掉下去？别担心，我会小心的。再说，你不觉得这个地方很迷人吗？这些肉洞到底有多深？这些肉寄生虫一定在这里很久了，才能长到这种规模。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "这确实是个非常有趣的问题。但更奇怪的是，她不是一心要尽快离开这里吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "“嗯，我想我之前是那样。很奇怪，不是吗？为什么我这么害怕这个地方？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "你大概能想出几个好理由。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c22.405": {
+      "target": "“喂，你觉得下面有什么？太黑了。我什么也看不见。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c24.405": {
+      "target": "你不敢肯定，但你觉得跟肉有关。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.405": {
+      "target": "“哦？那是什么？你能看见吗，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c28.405": {
+      "target": "她指向下方的深渊。你顺着她的手指看去，但下面只有一片漆黑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c30.405": {
+      "target": "“我想我好像看到了什么东西……过来看看。也许你比我看得更清楚。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c32.102.0": {
+      "target": "走过去看看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c32.102.1": {
+      "target": "待在原地",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c4.405": {
+      "target": "你走到她身边，试着看向她指的方向。但下面仍然什么都看不清。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "“看到了吗？就在……这里！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.405": {
+      "target": "突然，她猛地推了你一把！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.102.0": {
+      "target": "抵抗！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c13.102.1": {
+      "target": "摔下去！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c23.405": {
+      "target": "你抵挡住了琳达的推搡，稳住了脚步！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c25.405": {
+      "target": "“嗯？哦……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c31.405": {
+      "target": "你们两人站在那里，尴尬地互相看着对方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c39.405": {
+      "target": "“战、战术撤退！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c45.405": {
+      "target": "琳达脚下的地板裂开了！她掉了下去，消失在视野中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c47.405": {
+      "target": "……这可不太妙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "你被推下了悬崖，坠入深渊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "你下落得太快了！触须从你的指间滑落！你拼命想抓住什么，但最后一根触须也从你手中滑脱，你坠入了黑暗之中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "你保持着安全距离，不太相信她身上发生的这种变化。她看着你，脸上露出困惑的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "“怎么了，`name？你看起来心神不宁。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "你再次催促她远离悬崖边缘。她现在真的很不对劲。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "“……好吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.405": {
+      "target": "她走开几步，然后又朝你走来。你胃里那股不安的感觉并未消失。她肯定出了什么问题。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "\"嘿，`name。只是好奇，你为什么要来救我？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c17.102.0": {
+      "target": "做正确的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c17.102.1": {
+      "target": "因为她可爱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c17.102.2": {
+      "target": "没有理由",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c22.405": {
+      "target": "你不能把她丢在这里自生自灭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "\"我明白了。你只是个好人，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c26.405": {
+      "target": "她温暖地笑了。这几乎足以骗过你，让你以为她现在没事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c32.405": {
+      "target": "显然，因为她是个小可爱~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "\"你这是什么意思？你救我是因为我可爱？老实说，如果这就是你的理由，我会很生你的气……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "她用严厉的目光盯着你。这几乎足以骗过你，让你以为她现在没事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c42.405": {
+      "target": "……你并没有什么特别的理由。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "\"我明白了。你只是个好人，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c46.405": {
+      "target": "她温暖地笑了。这几乎足以骗过你，让你以为她现在没事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c55.405": {
+      "target": "她朝你挥了挥手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c57.405": {
+      "target": "突然，你脚下的地板塌陷了！你感到自己坠入深渊，心跳都漏了一拍！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c62.405": {
+      "target": "下落过程中，你发现岩架下方悬着几根肉触手！没时间多想，你伸手去抓它们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c64.102.0": {
+      "target": "抓住！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c64.102.1": {
+      "target": "坠落",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c76.405": {
+      "target": "你的双手抓住了触手，猛地止住了下落。你迅速用胳膊和腿缠住它们，拼命抓住不放！感觉很不舒服，但你忍了。很可能，下面等着你的东西要糟糕得多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c85.405": {
+      "target": "你等了一会儿，然后爬回岩架上。琳达已经不见了。你在附近任何地方都看不到她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "某种柔软的东西接住了你，让你免于摔伤。它仍然让你喘不过气来，但地面明显有弹性，大大缓冲了冲击力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "这里很暗，很难看清下面的东西。但即使光线如此昏暗，你也很快意识到下面有什么东西和你在一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.405": {
+      "target": "触手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "细小、球根状、黏糊糊的肉触手。它们到处都是，从每一寸可用的空间里长出来。数量之多，覆盖了地面，让地面看起来更像一张蠕虫床。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "你感到有什么东西在抚摸你的手掌，猛地抽开。有什么东西在你的屁股下面戳来戳去，你挪动身体试图站起来。又有东西缠住了你的腿，你踢开了它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c26.405": {
+      "target": "你试图冷静下来，但它们无处不在，就你所见，而且它们不给你任何喘息的时间。随着越来越多的触手意识到你的存在，它们开始向你聚拢，在你所能触及的任何地方抓、拉、缠。它们不如你之前遇到的那些触手强壮，但数量太多了，你很快就只能挣扎着保持站立！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "你甚至没有时间思考。你所能做的就是笨拙地向前走，当整个地面都在与你作对时，这变得非常困难。你不能停下。单独一根触手不足以把你按住。但如果好几根同时缠住你，那你就完了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c32.405": {
+      "target": "没过多久，你全身就沾满了一层油膜。换作别处，你可能会觉得恶心，但现在你庆幸这层油膜让触手蠕虫更难缠住你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c34.405": {
+      "target": "你盲目地挣扎向前，无视触手在你全身猥亵的感觉。触手滑过你的身体，挑逗你的乳头，擦过你的手臂和大腿，抚摸你的脸颊，滑入你的`toes之间。没关系。只要你继续前进。只要你不停下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c36.102.0": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c43.405": {
+      "target": "你开始失去希望。下面除了无尽的肉触手海洋，什么都没有。但这不可能。一定有出路，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c45.405": {
+      "target": "一个并非不可能的想法让你脊背发凉：你很可能被困在这里，必须不断击退这些触手蠕虫，直到你的力量最终耗尽，然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "你咽下焦虑，继续前进。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.102.0": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c56.405": {
+      "target": "地面开始向上倾斜。这是个好兆头。这意味着你在往上走，回到地面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c58.405": {
+      "target": "但现在要对抗重力向上爬，难度也大了很多。你已经在抵抗无处不在的触手中筋疲力尽，肾上腺素带来的兴奋感也开始消退。但你必须继续前进。如果你停下，就不会再有逃脱的机会。触手只有在你踩到它们之后才会意识到你的存在。如果你停下，它们会缠住你，你就再也逃不掉了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c60.405": {
+      "target": "尽管很艰难，你仍然必须保持当前的速度。你不能停下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c62.102.0": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c62.102.1": {
+      "target": "屈服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c84.405": {
+      "target": "地面倾斜得很厉害。现在就像一堵墙。你别无选择，只能把整个身体压在触手堆上，让它们在你向上攀爬时擦过并挑逗你的皮肤。你累了。非常累。而身体上持续的摩擦刺激正在以你拼命不去想的方式影响着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c86.405": {
+      "target": "如果你滑倒摔下去，就再也爬不起来了。你会一路滚回底部，那就完了。带着这些想法，你继续前进，为了自己的生命而战。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c88.102.0": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c88.102.1": {
+      "target": "屈服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c99.405": {
+      "target": "已经没有触手了。现在只剩下肉壁。上面有沟槽和凹陷可以让你攀爬，但依然很艰难。不过，你意识到了。你正在接近目标。你几乎就要回到安全地带了。只需要再坚持一会儿……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c101.102.0": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c101.102.1": {
+      "target": "屈服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c127.405": {
+      "target": "……到了！地面！你调动最后一丝力气，挣扎着爬完剩下的路，终于把自己拉了上去，翻过边缘，回到了相对安全的区域。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c129.405": {
+      "target": "琳达已经不在了。你附近看不到她。喘了口气后，你站起身来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "你的手滑了！你拼命想抓住什么东西，任何东西。但没用；你已经没有力气了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你滑倒了，然后翻滚着坠入深渊。你刚一停下，触手就缠满了你的全身，把你按住，让你再也无法站起来。结束了。你再也没有机会逃离这里了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "意识到这一点，你屈服于疲惫，将身体和生命交给了触手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "你慢了下来，越来越累。触手有更多时间对你的存在做出反应。它们更频繁地缠住你，让你速度更慢。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "这很糟。非常糟。你筋疲力尽，而且这里没有你知道的安全地方。你试图调动体内最后一点力气，但完全不知道该往哪去，这点力气很快就耗尽了，连同活着离开这里的希望一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "你踉跄了一下，绊倒了，然后摔倒在地。你试图再次向前移动，但……你做不到。你已经什么力气都没有了。越来越多的触手缠住你，把你按住，你闭上眼睛，将自己交给它们永恒的怀抱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c14.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

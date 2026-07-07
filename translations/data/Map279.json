@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map279.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.976Z",
+    "formattedAt": "2026-07-06T18:35:00.900Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "政府大楼",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c3.405": {
+      "target": "一名UNA守卫悬浮在此，监视着任何违反城市法律的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

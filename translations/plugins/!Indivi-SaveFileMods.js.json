@@ -1,0 +1,132 @@
+{
+  "_meta": {
+    "sourceFile": "!Indivi-SaveFileMods.js",
+    "entryCount": 11,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:19.832Z"
+  },
+  "entries": {
+    "L62#0": {
+      "source": " (Autosave)",
+      "target": "（自动存档）",
+      "line": 62,
+      "col": 26,
+      "quote": "\"",
+      "kind": "text",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L277#0": {
+      "source": "delete",
+      "target": "",
+      "line": 277,
+      "col": 11,
+      "quote": "'",
+      "kind": "return",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L311#0": {
+      "source": "Delete which file?",
+      "target": "删除哪个存档？",
+      "line": 311,
+      "col": 11,
+      "quote": "\"",
+      "kind": "return",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L367#0": {
+      "source": "Save to which file? (Browsing local files. Quit to title to\n",
+      "target": "保存到哪个存档？（正在浏览本地文件。返回标题可\n",
+      "line": 367,
+      "col": 12,
+      "quote": "\"",
+      "kind": "text",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L368#0": {
+      "source": "reset.) You can apply a custom label to your savefile by:\n\n",
+      "target": "重置。）你可以为存档设置自定义标签：\n\n",
+      "line": 368,
+      "col": 9,
+      "quote": "\"",
+      "kind": "text",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L371#0": {
+      "source": "Save to which file? You can apply a custom label to your\n",
+      "target": "",
+      "line": 371,
+      "col": 12,
+      "quote": "\"",
+      "kind": "text",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L372#0": {
+      "source": "savefile by:\n\n",
+      "target": "",
+      "line": 372,
+      "col": 9,
+      "quote": "\"",
+      "kind": "text",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L375#0": {
+      "source": "Keyboard/ Controller: Hold [←] or [→], then select slot.\n",
+      "target": "键盘/手柄：按住 [←] 或 [→] 后选择槽位。\n",
+      "line": 375,
+      "col": 8,
+      "quote": "\"",
+      "kind": "text",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L376#0": {
+      "source": "Mouse/ Android: Click and hold on slot.",
+      "target": "鼠标/Android：点击并按住槽位。",
+      "line": 376,
+      "col": 8,
+      "quote": "\"",
+      "kind": "text",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString",
+      "previousSource": "鼠标/Android：点击并按住槽位。"
+    },
+    "L384#0": {
+      "source": "Load which file? (Browsing local files. Quit to title to\nreset.)",
+      "target": "读取哪个存档？（正在浏览本地文件。返回标题可重置。）",
+      "line": 384,
+      "col": 9,
+      "quote": "\"",
+      "kind": "return",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L387#0": {
+      "source": "Load which file?",
+      "target": "读取哪个存档？",
+      "line": 387,
+      "col": 9,
+      "quote": "\"",
+      "kind": "return",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    }
+  }
+}

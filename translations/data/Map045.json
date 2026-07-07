@@ -1,0 +1,263 @@
+{
+  "_meta": {
+    "sourceFile": "Map045.json",
+    "entryCount": 36,
+    "translatedCount": 36,
+    "updatedAt": "2026-07-06T18:34:18.211Z",
+    "formattedAt": "2026-07-06T18:34:59.626Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p1.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c2.405": {
+      "target": "嗯？后面有什么东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c2.405": {
+      "target": "嗯？后面有什么东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.320": {
+      "target": "森林公园",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c0.108t": {
+      "target": "前往入口",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c3.405": {
+      "target": "进入这片森林时，你注意到气氛发生了变化。树叶沙沙作响的频率更高了。树木在你头顶合拢，遮住了大部分光线，让你感觉像是走在昏暗的洞穴里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "这里有一个又大又软的植物球茎。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.102.0": {
+      "target": "揉它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c5.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.405": {
+      "target": "你抓住球茎，开始上下揉搓！它在你掌中微微颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "在那边，你看到那株巨大的植物绷紧了！然后它静止不动了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.405": {
+      "target": "\"看，看，它平静下来了！当它这样的时候，你可以从它旁边经过，它不会打扰你！当然，它过一会儿就会恢复正常，所以别耽搁太久！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "就是这样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c32.405": {
+      "target": "你继续揉搓植物球茎！它的颤抖加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "\"呃，嘿，你只需要揉一小会儿！看，那株巨大的植物完全没辙了！现在是你冲过去的好机会！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c46.405": {
+      "target": "你继续揉搓植物球茎！它的颤抖加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c50.405": {
+      "target": "\"哦……哦天哪……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c60.405": {
+      "target": "你不停地抚摸球茎，看着它在掌中颤抖扭动，感到愉悦。你的手指在它柔软丝滑的表面上下挑逗，一遍又一遍地轻松滑过，无休止地刺激着它的每一处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "小仙子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c8.405": {
+      "target": "\"哎呀……你不觉得自己有点得意忘形了吗？我看着都有点燥热了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "\"顺便说一句，随时欢迎你来分散我们女王的注意力！因为她无聊的时候就会拿我们出气，哈哈~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "\"去试试看吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "\"哎呀，我们的女王是不是很让人头疼？但她是我们的女王，所以我们只能服从，哈哈~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "现在，这株挡路的巨大植物看起来也很让人头疼，对吧？但有一种方法可以完全搞定它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c26.405": {
+      "target": "我现在就教你！看这里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c29.405": {
+      "target": "你看到地上有一个显眼的大球茎。事实上，它太显眼了，你都不知道自己之前怎么没注意到！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "它看起来软软的，附着在一根钻入地面的藤蔓卷须上。你注意到它的颜色和纹理与附近那棵巨型植物的身体相同。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "“铛铛！这就是巨型植物的弱点。如果你彻底揉搓它，植物就无法抵抗了！快去试试吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "这是什么怪物大小的植物？它巨大无比，比你还要大，而且粗壮又恶心。你能看到某种橙色花粉云从它的中心喷出。它散发着甜美的花蜜味，引诱你靠近，吸入更多它的香气……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.102.0": {
+      "target": "攻击它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c6.102.1": {
+      "target": "不管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c10.405": {
+      "target": "察觉到你的存在，植物变得具有攻击性！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c65.405": {
+      "target": "巨型植物似乎很温顺。它对你的存在略有反应，但没有阻止你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c70.405": {
+      "target": "巨型植物似乎被安抚了。你可以毫无阻碍地经过它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c75.405": {
+      "target": "巨型植物看起来极度满足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

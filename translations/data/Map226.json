@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map226.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.782Z",
+    "formattedAt": "2026-07-06T18:35:00.612Z"
+  },
+  "entries": {
+    "e3.p0.c13.405": {
+      "target": "林尼从楼上蹦跳着下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c15.405": {
+      "target": "\"嘿，别那么快！你肯定以为能甩掉我吧！哼，想得美，小子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.320": {
+      "target": "庄园",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c0.108t": {
+      "target": "前往地下室",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

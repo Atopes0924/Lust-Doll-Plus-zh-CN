@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "sourceFile": "Map416.json",
+    "entryCount": 12,
+    "translatedCount": 12,
+    "updatedAt": "2026-07-06T18:34:19.419Z",
+    "formattedAt": "2026-07-06T18:35:01.743Z"
+  },
+  "entries": {
+    "e1.p0.c6.405": {
+      "target": "一只狐妖向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c8.405": {
+      "target": "\"亲爱的顾客，请不要走太远！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c3.405": {
+      "target": "\"你回来做什么？抱歉，我可不是商品！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "\"欢迎光临礼品店！带一份旅行纪念品回家怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"你好。我从村子来。在试着……学……说话。和妈妈一样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "……好难。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"……这些不是真的血迹吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c5.405": {
+      "target": "你不该把贝尔一个人留在这里。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c0.108t": {
+      "target": "和服",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e17.p0.c3.405": {
+      "target": "\"我们还在布置店铺，马上就会开门！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c0.108t": {
+      "target": "杂货",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

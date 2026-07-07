@@ -1,0 +1,403 @@
+{
+  "_meta": {
+    "sourceFile": "Map086.json",
+    "entryCount": 56,
+    "translatedCount": 56,
+    "updatedAt": "2026-07-06T18:34:18.304Z",
+    "formattedAt": "2026-07-06T18:34:59.821Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"顺便说一句，当你完成日常训练后，请将用过的自由重量器械放回架子上。如果管理有困难，我们的姑娘们很乐意帮你。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"欢迎来到‘24小时健身’！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.102.0": {
+      "target": "购买单次通行证",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c7.102.1": {
+      "target": "购买终身通行证",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c12.405": {
+      "target": "谢谢！享受你的训练吧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "非常感谢！享受你的终身会员资格吧！我们的健身房随时为你开放！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.405": {
+      "target": "前台的女店员向你喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "\"不好意思，请购买通行证后再使用设施！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"我以前从来不想锻炼。但最近我下载了一个应用，把它变成游戏，记录你的运动作为经验值，攒够点数就能升级。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "现在我的医生担心我运动过度。简直像上瘾了一样。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"该死，你知道谁看起来很棒吗？我。就是我自己。看看这雕刻般的腹肌。这不可思议的肌肉二头肌。还有这屁股？嗯哼~。绝对棒极了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "*呼哧* *哼*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "\"现在别跟我说话。我快打破《糖果蘑菇》的最高分了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.108t": {
+      "target": "举重",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c4.405": {
+      "target": "要举重吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.102.0": {
+      "target": "举重",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c8.102.1": {
+      "target": "举到筋疲力尽",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c8.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c12.405": {
+      "target": "你太累了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "你用尽全力举起那些杠铃！哈！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c28.405": {
+      "target": "你太累了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "你一遍又一遍地举起重物，直到再也举不动了！好耶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "垫上运动",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c5.405": {
+      "target": "做点垫上运动？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.102.0": {
+      "target": "做瑜伽拉伸",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.102.1": {
+      "target": "拉伸到力竭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.102.2": {
+      "target": "做仰卧起坐",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.102.3": {
+      "target": "做到力竭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.102.4": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c15.405": {
+      "target": "你太累了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "你拉伸身体，摆出有力的姿势！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "你太累了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "你一遍又一遍地拉伸身体，直到四肢像太妃糖一样软！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c55.405": {
+      "target": "你太累了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c62.405": {
+      "target": "你不停地做仰卧起坐，直到腹肌因疲劳而灼烧！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c71.405": {
+      "target": "你太累了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c87.405": {
+      "target": "你像上班一样不停地做仰卧起坐！即使腹肌尖叫求饶也不停下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.108t": {
+      "target": "公牛",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c4.405": {
+      "target": "\"呼……呼……怎么了，兄弟？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.102.0": {
+      "target": "邀请他去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c10.102.1": {
+      "target": "告诉他你不是'兄弟'",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c10.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c14.405": {
+      "target": "\"去休息吧。充足的睡眠对增肌至关重要。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "看来他今天不会再让你挑战他了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "\"哼，好吧。但前提是你能跟上我的次数！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c23.405": {
+      "target": "接受他的挑战？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c25.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c25.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c33.405": {
+      "target": "你向公牛发起举重挑战！你轻松跟上他的节奏，一磅一磅地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "\"厉害！很好，我承认你的实力。我的举重伙伴，既然你说这个农场需要我，那我就去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c37.405": {
+      "target": "公牛离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c47.405": {
+      "target": "你向公牛发起举重挑战！不幸的是，他比你更强，毕竟他练了更久。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.405": {
+      "target": "\"不错，兄弟。改进你的姿势，也许有一天你能在举重上超越我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "他回到他的杠铃旁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c65.405": {
+      "target": "\"没事的，兄弟。这是性别中立的兄弟，就像哥们儿或伙计。我们都是为了增肌而努力的兄弟。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c67.405": {
+      "target": "看来他执意要继续叫你'兄弟'……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

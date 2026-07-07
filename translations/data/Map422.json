@@ -1,0 +1,242 @@
+{
+  "_meta": {
+    "sourceFile": "Map422.json",
+    "entryCount": 33,
+    "translatedCount": 33,
+    "updatedAt": "2026-07-06T18:34:19.432Z",
+    "formattedAt": "2026-07-06T18:35:01.767Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "一位戴面具的女士站在这里。她用欢迎的语气向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "\"欢迎，旅人们。如果你们愿意，可以在这里休息一会儿。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "尼莫萨面对她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "\"你是谁？为什么在这里？神殿应该是空的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "\"……啊，你们一定是在我们之前使用这座神殿的人。嗯，这有点尴尬。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "尼莫萨怒目而视。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "\"你什么意思？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "\"是的，嗯，你看，我们以为这里被废弃了。所以我们把它变成了自己的地方。这里现在是我们的家，我们狐族和猫族的家。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "\"……什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "\"而且，我们实际上已经快在这里安顿好了。我们要开一家澡堂水疗馆。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "\"……什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c35.320": {
+      "target": "澡堂神殿",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c40.405": {
+      "target": "看来你清理了通往这里的路，真是时候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "\"好了好了，冷静一下。我们并没有把神殿改变那么多。也许我们可以商量一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "现在，不如你们三个先来试试我们的服务？作为善意的表示，我们甚至不收费。怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c48.405": {
+      "target": "尼莫萨看起来真的很想说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c50.405": {
+      "target": "\"……好吧，可以看看神殿在我不在时变成了什么样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c54.405": {
+      "target": "\"太好了！那就先让你在我们的温泉里放松一下！我们对自己的秘密泉水配方非常自豪。我们的魔法泉水具有强大的清洁功效，一定能洗去你所有的烦恼！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.405": {
+      "target": "\"请试试我们的泉水浴吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.405": {
+      "target": "\"你的餐点正在餐厅等着你。请接下来前往那里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "\"请前往后面楼上，那里有你的私人按摩。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c75.405": {
+      "target": "\"希望你住得愉快！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c77.405": {
+      "target": "你的朋友们往这边来了吗？恐怕我没看到他们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c82.405": {
+      "target": "\"你的朋友？我想我注意到她朝浴室走去了。她看起来有点不对劲？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c86.405": {
+      "target": "\"欢迎来到浴场神殿。让我们来满足你的需求~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "它打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "它打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "它打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "它打不开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

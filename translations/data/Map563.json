@@ -1,0 +1,1026 @@
+{
+  "_meta": {
+    "sourceFile": "Map563.json",
+    "entryCount": 145,
+    "translatedCount": 145,
+    "updatedAt": "2026-07-06T18:34:19.783Z",
+    "formattedAt": "2026-07-06T18:35:02.344Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "正当你疑惑时，你的平台猛地一颠！它自行移动，向中心靠拢，正好是你被探查时所在的位置……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "“啊！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.405": {
+      "target": "贝尔试图阻止你移动，但力量太强了！你的平台咔嗒一声锁住，尽管她竭尽全力，却纹丝不动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c14.405": {
+      "target": "“哦不！它动不了了！我该怎么办，`miss `name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c16.405": {
+      "target": "你看着机器。上面有一个控制面板，带有一些按钮。你可以让贝尔按下其中一些，也许能释放你。但无法判断哪个按钮能起作用，哪个又会……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c18.405": {
+      "target": "不过，这是让你脱身的唯一办法，而且你必须在外星人回来之前脱身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.102.0": {
+      "target": "按下按钮1",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c44.102.1": {
+      "target": "按下按钮2",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c44.102.2": {
+      "target": "按下按钮3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c44.102.3": {
+      "target": "按下按钮4",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c44.102.4": {
+      "target": "试着回忆",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c76.405": {
+      "target": "你听到咔嗒一声，你的平台从机器上松脱了！贝尔迅速将你移到安全距离之外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c78.405": {
+      "target": "“呼……真是太吓人了，对吧，`miss `name？我以为我的心都要跳出胸膛了……而且被锁住的还不是我呢！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c83.405": {
+      "target": "之后，你让贝尔试验机器的按钮，了解每个按钮的功能。这应该有助于避免任何进一步的意外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "这是外星人给囚犯用的跑步机。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c16.102.0": {
+      "target": "自己去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c16.102.1": {
+      "target": "让贝尔去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c16.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c33.405": {
+      "target": "你面前似乎是一条外星跑道。跑道内外可以看到奇特的机械装置。有一个控制面板，和之前用过的类似。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c35.405": {
+      "target": "“这是什么，`miss `name？有点像挤奶机，但又不一样。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c37.405": {
+      "target": "它可能运行着类似的技术。只有外星人知道它的用途，除非你想自己摸索出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c39.102.0": {
+      "target": "试试控制面板",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c39.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c46.405": {
+      "target": "\"好的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c48.405": {
+      "target": "贝尔在面板上按了几个按钮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "机器发出了一些哔哔声和噪音。跑道上有一个点亮了起来。它的外观和你第一次在机器里时所在的位置相似。也许需要有人站在那里才能运作？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c53.102.0": {
+      "target": "你自己去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c53.102.1": {
+      "target": "让贝尔去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c53.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c4.405": {
+      "target": "你让贝尔把你放在跑道上指定的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "\"好、好的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c16.405": {
+      "target": "机器发出哔哔声和嗡嗡声，开始运转！瞬间，灵活的机械臂伸出来，抓住了你的镣铐！它们把你连镣铐一起从平台上拉了下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.405": {
+      "target": "机械臂抓住你，把你的手臂拉到背后，而你的腿相对自由。你的平台被移开，让你站在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c23.405": {
+      "target": "你脚下的地板开始移动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c25.405": {
+      "target": "\"我现在该按哪个按钮，`miss，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "她把你推到位。你的平台锁定了！贝尔急忙退回到控制面板。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "\"无、无论发生什么，我都会在这里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c42.405": {
+      "target": "机器发出哔哔声和嗡嗡声，开始运转！瞬间，灵活的机械臂伸出来，抓住了你的镣铐！它们把你连镣铐一起从平台上拉了下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c44.405": {
+      "target": "但是……虽然你又站起来了，但你仍然被束缚着。机械臂抓住你，把你的手臂拉到背后，而你的腿相对自由。你很快注意到，试图走下跑道会导致机械臂抵抗你，把你拉回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c46.405": {
+      "target": "你的平台被移开，让你站在那里。这样，准备工作似乎完成了，机器进入了下一步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c50.405": {
+      "target": "你脚下的地板开始移动！它开始向后流动，带着你一起移动。当你被带着向贝尔移动时，电探针臂从机器中伸出，然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c55.405": {
+      "target": "*啪！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c57.405": {
+      "target": "你的两边臀部同时被狠狠地电了一下！你赶紧向前跳开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c62.405": {
+      "target": "\"哦不！`miss `name，你还好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c64.405": {
+      "target": "你没事，只是有点丢脸，屁股蛋稍微有点烧焦。电探针没有跟着你，但威胁性地潜伏在你身后，就等着皮带再次把你拉近，而它正在一点一点地这么做！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c68.405": {
+      "target": "这样一来，这台机器的功能很快就清楚了。这是一台跑步机，用来强迫俘虏在上面跑步锻炼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c70.405": {
+      "target": "你迅速开始行走，保持远离探针！现在速度不算太快，让你能在中间保持步调。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c74.405": {
+      "target": "没过多久，你就测试出了自由的极限。如果你跑得更快试图到达皮带的尽头，它会跟着你加速，只有当你回到中间时才会恢复常规速度。而如果你太慢，一旦进入范围，电探针就会电击你的屁股，迫使你加快速度。目前速度还可以应付，但谁知道你得这样坚持多久？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c76.405": {
+      "target": "\"等...等一下，`miss `name！我试着把它关掉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c78.405": {
+      "target": "贝尔在控制台结结巴巴地说着，疯狂地寻找关闭它的方法！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c108.102.0": {
+      "target": "电探针",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c108.102.1": {
+      "target": "加速",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c108.102.2": {
+      "target": "减速",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c108.102.3": {
+      "target": "胸部挤奶器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c108.102.4": {
+      "target": "阴茎挤奶器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c108.102.5": {
+      "target": "胯部绳索",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c147.405": {
+      "target": "传送带开始减速！最终，它完全停了下来！看起来机器正在关闭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c156.405": {
+      "target": "但在那之前，你的平台从后面跟了上来。你被移回平台上，镣铐再次锁紧。该死。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c158.405": {
+      "target": "你被妥善固定后，跑步机放你走了。贝尔把你带回她身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c160.405": {
+      "target": "\"一个让你走步数的机器...他们接下来还能想出什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "突然，皮带从中间裂开。皮带两端的两根杆子向上弹起，带起一根细长的绳索！它正好压在你的胯部，宣告着它的存在！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "...绳索上伸出许多可疑的旋钮和凸起。当你仔细打量时，绳索开始移动！它朝你滑来，正好从你的会阴下方穿过！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "\"哦不！小心，`name！我会试着修好这个！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "你很快就开始感觉到绳子上的凸起在你身体下摩擦！它们正顶入并撞击着一个非常敏感的地方！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "此刻你无法在意这些，即使你想。跑步机仍在将你送回等待的探针处！你继续迈步，绳子在你双腿间滑动。这样走路确实别扭，绳子在身下摩擦。但你能应付。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "然而，绳子上的凸起不断撞击你的……‘区域’，让你无法忽视它们的存在……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "撞击。撞击。撞击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c28.405": {
+      "target": "一个接一个地拍打着你。起初只是烦人。但不断撞击‘那个地方’，‘某种东西’开始因此产生……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "你试图不去想，只管继续走。你不能停下，否则探针会电你！如果你太在意双腿间发生的事，就会慢下来，探针就会电你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "但无论你多么努力不去想，凸起仍在撞击你的私密处。它们不断宣告着在你身下的存在。而且……它们变得太明显，无法忽视……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c36.405": {
+      "target": "你的膝盖发软。你挣扎着保持移动。正常情况下这个速度根本不是问题！要不是这条胯绳和它扭曲的凸起不断撞击……摩擦……在你的……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c41.405": {
+      "target": "你被胯绳的刺激弄高潮了！你的双腿停下，因快感而绷紧，再也无法忽视这种感觉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "跑步机无情地将你带回探针处！一股强烈的电流穿过你的身体！就连这也给你带来扭曲的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "“啊！`miss `name！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c63.405": {
+      "target": "最终，贝尔弄清楚了如何降低胯绳。它降下来，回到了机器内部原来的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.405": {
+      "target": "你慢慢恢复意识，迅速重新开始移动。那太疼了……最好别再重演，否则你的屁股可能会被烤焦……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c67.405": {
+      "target": "“对不起！我会尽力救你的，`miss `name！坚持住！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c73.405": {
+      "target": "走路时感觉到凸起压着你有点不舒服，更不用说还得让绳子夹在大腿间。但除此之外，保持速度并不比以前更困难。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c84.405": {
+      "target": "最终，贝尔弄清楚了如何降低胯绳。它降下来，回到了机器内部原来的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c86.405": {
+      "target": "“幸好那对你没用，对吧？如果我在你的位置，我可能很难抵抗那个！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "机器嗡嗡作响，又有几个电探针从机器里伸出来！它们正朝你移动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "你被探针电击了！它们瞄准你的屁股，给你足够的理由跑得更快！但即使你正处于传送带中间，它们仍在电你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "“哇！？哦不！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c23.405": {
+      "target": "贝尔急忙试图停下机器，但她显然不知道该怎么操作！如果不小心，她只会让情况变得更糟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c33.405": {
+      "target": "探头瞄准了你的胸部……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c35.405": {
+      "target": "\"对不起对不起对不起！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c54.405": {
+      "target": "在乳头和臀部又挨了好几次电击后，探头缩了回去，机器恢复了正常运转。你继续慢跑，某些敏感部位传来阵阵刺痛的余波……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c56.405": {
+      "target": "\"呜……请别生我的气……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "传送带开始加速！你加快步伐，努力跟上！……它还在加速！你现在已经全速奔跑！这到底要持续多久？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.102.0": {
+      "target": "跟上",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c7.102.1": {
+      "target": "跟不上",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c16.405": {
+      "target": "你双腿发力，尽管传送带在加速，仍保持住了位置！肺部和大腿肌肉灼烧般疼痛，你拼命跑在电击探头前面！你几乎能感觉到它们散发出的能量……它们快要碰到你的屁股了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c23.405": {
+      "target": "突然，传送带减速，你向前冲了出去！你迅速调整速度，庆幸能喘口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "\"哎呀，好险啊，`miss `name！你跑得真快，太厉害了！我现在就试着找到正确的按钮！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "你试着跟上，但这个速度你的腿实在承受不住！一阵剧痛的电击打在你的屁股上，你被拖进了探头的范围！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "你被自己的`feet绊倒，摔在地上！传送带把你拖进电击区，让你待在那里，探头则对着你的屁股狂轰滥炸！一下又一下痛苦的电击穿透你的屁股，催促你站起来继续跑！但你根本跟不上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c20.405": {
+      "target": "在探头的折磨下度过了一段极其痛苦的时间后，速度恢复了正常。你迅速回到平时的节奏，保持在探头前面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "\"非常抱歉，`miss `name……！我会尽力找到正确的按钮！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "一对吸杯伸了出来。它们直接吸住了你的胸部，即使你在移动中！你感觉到它们吸住你的皮肤，紧贴在你的乳头上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "\"原来这台机器还有胸部挤奶器！这些外星人对我们的奶水还真是感兴趣啊？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "不出所料，你感觉到它们开始挤压并抽吸你的乳头，试图挤出你的奶水。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c20.405": {
+      "target": "在吸杯的压力下，你的奶水开始流出。奶水从你的胸部挤出，呈细小的喷雾状被吸入机器的收集器中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c22.405": {
+      "target": "你默默地走着，感觉充满奶水的胸部正在逐渐排空。这很放松。你有点想睡着。要是能一边走路一边睡觉就好了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "不久，你的乳房释放出最后一点乳汁。你彻底被榨干了。挤奶器从你的胸部松开，回到机器里原来的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "\"都弄完了？那咱们继续想办法把你弄出来吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.405": {
+      "target": "一把外星钥匙从机器里冒出来。贝尔把它捡了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c43.405": {
+      "target": "你尽量不去想它，只专注于跟上跑步机的节奏。尽管快感侵袭着你的鸡巴，你也必须跟上，否则屁股就会被电！想到这里，你唯一的选择就是继续前进，希望贝尔能及时想出办法停下它……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c57.405": {
+      "target": "不过你眼下没有奶可以给。过了一会儿，挤奶器从你的胸部松开，回到机器里原来的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "机器里伸出了什么东西……一根吸管，它停在一个非常冒昧的位置……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "\"哇！？那、那不是我的本意！哦，但我想你没有那个东西，所以它不会起作用的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "没有什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "\"呃！嗯……一……一……一、一根鸡巴！因为，从它要去的方向看，我猜它是在你身上找这个？啊……哇哇哇……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c28.405": {
+      "target": "过了一会儿，吸管自动缩了回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "机器里伸出了什么东西……一根吸管，它立刻紧紧吸住了你的鸡巴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c36.405": {
+      "target": "\"哇！？那、那不是我的本意！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "你立刻感觉到它开始吸你的鸡巴！它正在给你挤奶，而你却被困在这里，还要努力躲开电探针！尽管现在根本不是让你的鸡巴被挤奶的时候！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "你尽量不去想它，专心跟上跑步机的节奏。你必须坚持下去，尽管快感正侵袭着你的鸡巴，否则你的屁股就会被电到！想到这里，你唯一的选择就是继续前进，并希望贝尔能及时想出办法停下这一切……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "\"请、请不要对我抱有任何期望！……就当我会失败好了！虽然我绝对绝对在努力不失败！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c50.405": {
+      "target": "当贝尔尽力挽回她对你造成的局面时（你听到她在背景中结结巴巴地道歉），你的鸡巴勃起了……回应着那持续而有节奏的挤奶动作……！当然这只是时间问题。即使你不想，光是感受着这持续而愉悦的吸吮，你的硬挺肉棒也只能导致一个不可避免的结果。射精，然后被电击，电在屁股上……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c54.405": {
+      "target": "除了走路和忍耐，别无他法。你在心里数数，盯着墙壁，轻声哼唱。都没用。你开始兴奋了。这个装置的明确功能就是给你的鸡巴挤奶。即使你忽略它，你的身体也会做出反应！而现在，你的身体毫不含糊地告诉你。你。就。要。射。了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "你射进了挤奶器里！你的精液流入吸管，排进了机器里！射进管子里感觉太棒了！以至于你忍不住停下脚步，僵在原地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "令人惊讶且庆幸的是，跑步机停了足够长的时间让你恢复！看来你的屁股这次逃过了被电的命运。过了一会儿，它又动了起来，迫使你继续走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c73.405": {
+      "target": "\"哇！刚才那个有点让人担心，当那个……呃……总之，我很高兴没发生什么坏事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c79.405": {
+      "target": "一把外星钥匙从机器里冒了出来。贝尔捡起了它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c81.405": {
+      "target": "\"啊！原来不只是牛奶。那……那种产品也行！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c87.405": {
+      "target": "哪种产品？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c89.405": {
+      "target": "\"啊啊……精……精液..！哇哇……请别让我说出来……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c5.405": {
+      "target": "\"Ei！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "贝尔按下了按钮，这次没那么急切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "\"Ei！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "贝尔急切地按下了按钮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c3.405": {
+      "target": "\"好……好吧..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c5.405": {
+      "target": "贝尔走到传送带上指定的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.405": {
+      "target": "似乎什么也没发生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "\"嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "贝尔举起双臂，张开双腿，模仿你在平台上的样子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c27.405": {
+      "target": "似乎什么也没发生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c35.405": {
+      "target": "最后，她走下传送带，回到控制面板前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c37.405": {
+      "target": "\"对不起，`miss `name。我真的尽力了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c39.405": {
+      "target": "没人责怪她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "这是外星人的跑步机。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.102.0": {
+      "target": "使用",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c6.102.1": {
+      "target": "不使用",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c4.405": {
+      "target": "\\c[1][这台机器是用来锻炼奶牛的。锻炼的奶牛产奶更多。但过度锻炼会让奶牛不开心。这是一个微妙的平衡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c6.405": {
+      "target": "有些奶牛甚至喜欢用锻炼来惩罚。理解奶牛的幸福很难。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

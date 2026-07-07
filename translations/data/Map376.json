@@ -1,0 +1,370 @@
+{
+  "_meta": {
+    "sourceFile": "Map376.json",
+    "entryCount": 51,
+    "translatedCount": 51,
+    "updatedAt": "2026-07-06T18:34:19.257Z",
+    "formattedAt": "2026-07-06T18:35:01.478Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c13.405": {
+      "target": "你将魔力注入双眼，试图催眠`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c15.405": {
+      "target": "`eThey似乎没有眼睛可以让你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.320": {
+      "target": "肉触手",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c6.405": {
+      "target": "当你向前迈出一步时，你周围的地面猛然爆裂，伸出数条肉触手！你被四面八方包围了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你使出浑身解数挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你从肉触手中挣脱出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你使出浑身解数挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "……你无法挣脱！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`Enemy向你猛扑过来！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "`Enemy蜿蜒爬行，搜寻着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "`Enemy向后仰起……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "`Enemy猛地向前抽打，试图缠住你的身体！你迅速躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "`Enemy猛地向前抽打，缠住了你的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.122": {
+      "target": "你被肉触手缠住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're entangled by meat tentacles!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱不安。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "“喵嗷！公、公平对决！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子抓伤了你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "肉触手缩回地面，放过了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.102.0": {
+      "target": "触手猥亵",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c16.102.1": {
+      "target": "肛门受孕",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c26.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c9.405": {
+      "target": "触手用它们柔软的身体把你吊起来，让你弯下腰！你感觉到它们在你身上爬来爬去，探索你身体的每一个角落。它们表面布满了各种凸起和棱纹，每次滑过你的皮肤都带来一种既恶心又刺激的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "它们……太多了！而且它们根本没有放你走的意思……它们把你囚禁起来，上下其手，仿佛以猥亵你的每一寸肌肤为乐，扭曲地享受着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c13.405": {
+      "target": "这肯定是故意的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "然后，你感觉到它们把你撑开。不是你的腿，而是一个更令人惊恐的地方……！你挣扎叫喊，试图把它们从你的屁眼赶走！但无济于事。它们用黏滑的尖端挑逗着那里，似乎很享受你徒劳的反抗。黏液堆积在你的股沟里，顺着会阴滴到大腿上，让你的屁股发痒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "你知道接下来会发生什么，但这并不能让你做好更充分的准备。一根肉质的触手抵住你的屁眼，挤过皱褶的皮肤，钻进了你的体内！你感觉到它在你的身体里深深抽插，像虫子一样蠕动着，仿佛要从另一头钻出来！无论你怎么收缩，它都继续扭动着往里钻！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "然后，你注意到有什么东西顺着体内的触手向上移动。某种……很大的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "你脑子里警铃大作。有一个巨大的凸起越来越近。一个巨大的凸起，再过几秒钟，就会通过你屁股里的触手进入你的身体！你挣扎叫喊，尽管肛门肌肉已经疲惫，却还是更用力地收缩！不会吧，它们难道想……！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "那个凸起紧紧抵住你的屁眼！你无法阻止它进入你！它挤了进来，把你的肛腔撑得大大的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c29.405": {
+      "target": "当凸起进入你的身体时，它紧紧地压在你的前列腺上！你屏住呼吸，感觉到高潮的冲动在积聚！你根本无法阻止！你……你要射了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c33.405": {
+      "target": "你的精液从阴茎中狂喷而出，你高潮了！被黏滑的肉质触手缠绕着上下摩擦，同时一根触手压着你的前列腺，将它的精液灌入你的屁眼，你一次又一次地高潮，无法自控！感觉太爽了，你觉得自己会因快感而发疯！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c37.405": {
+      "target": "当凸起进入你的身体时，你忍不住感到一种扭曲的快感！你屏住呼吸，感觉到高潮的冲动在积聚！你根本无法阻止！你……你要去了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c41.405": {
+      "target": "你的体液从阴道中狂喷而出，你高潮了！被黏滑的肉质触手缠绕着上下摩擦，同时一根触手压着你的肛腔，将它的精液灌入你的屁眼，你一次又一次地高潮，无法自控！感觉太爽了，你觉得自己会因快感而发疯！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c50.405": {
+      "target": "当那个……“东西”被深深植入你体内后，触手缩了回去，滑出你的屁眼，它带棱纹的身体在离开时刺激着你敏感的括约肌。其他触手也放开了你，缩回地面。那根触手……在你体内留下了什么东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`Enemy收紧你的身体，紧紧挤压！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "`Enemy在你的腿和躯干上滑动，感觉黏糊糊的！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "肉质触手缠住你的腰，把你举到空中。触手从四面八方涌来，缠绕着你的躯干和四肢。你很快被拉直并紧紧固定住，而它们在你全身滑动，感觉又恶心又滑腻……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c10.405": {
+      "target": "它们有着令人不安的类肤纹理，以及坚实的肉质和温暖。数量如此之多，它们轻易就压制了你，让你暴露无遗、脆弱不堪，同时探索着你每一寸肌肤，不停地取悦你，你扭动挣扎，努力压抑住声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "这么多触手缠绕着你的身体，挤压着你敏感的部位，你无法不做出反应。你的肌肉紧绷收缩，嘴巴反复张开合拢，它们的刺激在你体内深处燃起欲火！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c16.405": {
+      "target": "一根触手以螺旋方式缠绕在你勃起的阴茎上，从根部到顶端。这是一种极其愉悦的感觉，它绕着你的阴茎上下扭转，交替做圆周运动。你咬紧牙关，试图抵抗，但它的动作正 steadily 消磨你的意志力……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c21.405": {
+      "target": "一根触手挤开你的阴唇，将粗大的部分深深埋入你体内。你感觉到它的棱纹和凸起压在你的阴道壁上，无论你怎么扭动，它都在取悦你。你向后弓起身体，臀部朝它们挺去，一种颤抖的感觉传遍全身……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c25.405": {
+      "target": "一根触手瞄准你张开的嘴，在你意识到之前就插了进去。它有种橡胶般的质感，分泌的汁液又咸又难闻。咬它也没用；它的皮太厚，你的牙齿刺不穿，只会让嘴里充满更多汁液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c27.405": {
+      "target": "就在这一切发生的同时，你感觉到一根触手正擦过你的屁股。它轻抚着你的臀瓣，戳来探去，直到挤进它们之间，找到了目标：你的后庭。你的双眼圆睁，它猛地插入，滑腻的分泌物帮助它更深地钻进你的直肠！它在你体内扭动，让你的下半身充满淫靡的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c32.405": {
+      "target": "那团扭动的触手覆盖了你，在你的皮肤上蠕动，钻入它们能找到的任何孔洞。这么多触手抚弄着你的肉棒，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c35.405": {
+      "target": "阴部，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c39.405": {
+      "target": "和屁股，爱抚着你所有的敏感点，你忍不住射了出来，将精液喷洒在它们肉感的身体上！触手急切地榨取着你的一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c43.405": {
+      "target": "……即使在那之后，也没有停下的迹象……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c47.405": {
+      "target": "那团扭动的触手覆盖了你，在你的皮肤上蠕动，钻入它们能找到的任何孔洞。这么多触手抚弄着你的小穴和屁股，爱抚着你所有的敏感点，你忍不住高潮了，将爱液喷洒在它们肉感的身体上！触手急切地榨取着你的一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c51.405": {
+      "target": "……即使在那之后，也没有停下的迹象……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

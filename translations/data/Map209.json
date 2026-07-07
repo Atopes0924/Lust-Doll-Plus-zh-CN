@@ -1,0 +1,1404 @@
+{
+  "_meta": {
+    "sourceFile": "Map209.json",
+    "entryCount": 199,
+    "translatedCount": 199,
+    "updatedAt": "2026-07-06T18:34:18.730Z",
+    "formattedAt": "2026-07-06T18:35:00.523Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "如果你走这条路，外面的男人会看到你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.102.0": {
+      "target": "从藏身处出来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c4.102.1": {
+      "target": "继续躲藏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c4.102.2": {
+      "target": "离开这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c8.405": {
+      "target": "你走到开阔处，暴露了自己。那男人吓了一跳，然后开始朝谷仓里的同伙大喊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c10.405": {
+      "target": "大约五个人出来了。他们看起来穿得很匆忙。被打断让他们很不高兴……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c13.405": {
+      "target": "\"又是你！？你会后悔回到这里的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c17.405": {
+      "target": "\"你是谁？你从哪里来的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c21.405": {
+      "target": "他们开始向你逼近……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c24.102.0": {
+      "target": "虚张声势",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c24.102.1": {
+      "target": "和他们战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c24.102.2": {
+      "target": "投降",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c34.405": {
+      "target": "你没有反抗，任由他们抓住你，把你带了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c45.405": {
+      "target": "离开并返回新方舟城？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c46.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c46.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c49.405": {
+      "target": "这终究不是个好主意。你决定趁还能走的时候离开这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "你从马车后面偷看。外面的男人似乎注意力分散在道路和谷仓里发生的事情之间，但主要是后者。你注意到他的手相当专注地抓着自己的裤裆。他脸上带着沮丧的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.102.0": {
+      "target": "偷偷接近他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c11.102.1": {
+      "target": "勾引他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c11.102.2": {
+      "target": "继续躲藏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c2.320": {
+      "target": "隐秘农场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c5.320": {
+      "target": "牛奶农场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c17.405": {
+      "target": "你来到一个偏僻的农场。马车停在外面，有一个人在来回踱步。其他人可能都在谷仓里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c19.405": {
+      "target": "你把自己藏在栅栏后面，考虑着你的选择……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c19.405": {
+      "target": "他们把你剥光，带到后面，然后开始讨论怎么处置你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.405": {
+      "target": "他们把你扒光，带进了谷仓。里面是一排排的奶牛女，手腕被铐住，乳房绑在挤奶机上！机器不停地挤着奶，整个房间回荡着轻柔的呻吟声，她们得不到丝毫喘息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c30.405": {
+      "target": "男人们押着你穿过她们，来到后面，那里还有几个奶牛女躺在干草堆上，同样被铐着。他们开始讨论怎么处置你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c34.405": {
+      "target": "一个看起来是头目的家伙开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "\"你们两个，出去看看外面还有没有人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c38.405": {
+      "target": "他转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c40.405": {
+      "target": "\"你是谁？还有别人跟你一起吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c42.102.0": {
+      "target": "老实回答",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c42.102.1": {
+      "target": "撒谎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c42.102.2": {
+      "target": "不回答",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c45.405": {
+      "target": "你告诉他们你跟着他们来的，没有别人。希望你的诚实能换来一些宽大处理……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c47.405": {
+      "target": "\"一个人跑到这种地方，还决定跟踪我们？你要么是勇敢，要么是愚蠢到不计后果。我们很快就会知道你的话有几分真。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c57.405": {
+      "target": "你撒谎说如果他们伤害你，会有严重后果。你说得那么逼真，连自己都差点信了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c59.405": {
+      "target": "\"...我们很快就会知道这是不是真的。看好`them，确保`they不做任何可疑的事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c61.405": {
+      "target": "看来他们暂时不会动你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c66.405": {
+      "target": "你试图编个谎话解释你为什么在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c68.405": {
+      "target": "……连你自己都看得出来，没人会上当。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c70.405": {
+      "target": "\"想得美。看来我们只能来硬的了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c78.405": {
+      "target": "你闭口不言。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c80.405": {
+      "target": "\"不说话？行，那就来硬的吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "你再次警告他们别靠近。这次，他们似乎没那么害怕了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "\"真的吗？就是不肯离开，是吧？你知道吗，多亏了上次，我们现在谨慎多了，以防再发生那种事……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c9.405": {
+      "target": "你听到身后传来窸窣声。两个男人站在那里，挡住了你的退路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.405": {
+      "target": "\"`They是独自一人，老大。这附近除了我们没有别人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "\"`嘿嘿，那就让我们见识见识。要是你有什么能让我们后悔没听你的，最好赶紧掏出来……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c16.405": {
+      "target": "当然，你根本没有这种东西。当他们发现你只是在虚张声势时，迅速围上来把你绑了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c26.405": {
+      "target": "你警告他们别再靠近，除非他们准备好送命……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c28.405": {
+      "target": "这似乎让他们停了下来。他们犹豫着，不确定是否该上前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "\"`They在虚张声势！周围没有其他人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "\"`白痴，这当然是陷阱！哪个傻子会就这么暴露在开阔地上？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "他们互相争吵了一会儿。最后一个人问道：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c36.405": {
+      "target": "\"`你想干什么？为什么来这里？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c42.102.0": {
+      "target": "质问他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c42.102.1": {
+      "target": "勒索他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c42.102.2": {
+      "target": "说你想加入",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c45.405": {
+      "target": "你问他们在这荒郊野外做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c47.405": {
+      "target": "\"`怎么，你不知道？那就不关你的事了吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c49.405": {
+      "target": "他们现在更加怀疑地盯着你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c54.405": {
+      "target": "你告诉他们，如果想继续他们的勾当，就得给你点封口费。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c56.405": {
+      "target": "他们面面相觑，犹豫着是否要听你的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c60.405": {
+      "target": "\"`你知道我怎么想吗？一个连我们在这干什么都不知道的人，恐怕也没什么本事来兑现威胁……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c62.405": {
+      "target": "糟了，也许先问他们不是最聪明的做法。你的失误让他们壮了胆，他们迅速围上来把你绑了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c69.405": {
+      "target": "\"好吧……你想要钱？拿去，拿了就滚。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c71.405": {
+      "target": "其中一个男人把一叠信用点扔到你脚边。你收好钱离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c87.405": {
+      "target": "你请求加入他们的行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c89.405": {
+      "target": "\"你在说什么？这里可不是什么随便加入的俱乐部。你最好现在就滚出去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c91.405": {
+      "target": "你的虚张声势似乎撑不住了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c93.102.0": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c93.102.1": {
+      "target": "和他们打",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c96.405": {
+      "target": "还是别得寸进尺了。你从那里退开，不再招惹他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c120.405": {
+      "target": "你试图警告他们别再靠近。但你声音里的结巴让这话听起来更像是恳求而非威胁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c122.405": {
+      "target": "男人们嘲笑你的愚蠢，迅速制服了你，把你绑了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "你以一敌六！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "……不知怎么地，你竟然奇迹般地打败了他们所有人！你真是个不容小觑的对手，不是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "他们全都倒在你脚边，你现在可以自由地进入谷仓调查了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "你以一敌六！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c21.405": {
+      "target": "……可惜，这种胜算只存在于动作英雄电影里。尽管你竭尽全力，还是很快被蜂拥而上的人抓住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "趁他分神，你轻松地悄悄靠近了他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.102.0": {
+      "target": "勒晕他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.102.1": {
+      "target": "重新考虑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c21.405": {
+      "target": "你用胳膊勒住他的脖子，把他勒晕了！他在你怀里挣扎了几下，最终瘫软下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c23.405": {
+      "target": "你把他拖走，藏到看不见的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c30.405": {
+      "target": "你用胳膊勒住他的脖子，把他勒晕了！他在你怀里挣扎了几下，突然挣脱了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c32.405": {
+      "target": "\"嘿！你在干什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "你听到谷仓里传来喊叫声和动静！最好快点行动，听声音人不少！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c41.405": {
+      "target": "实际上，也许你应该再考虑一下。你退回到马车后面。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "你试图偷偷靠近他，但被一块石头绊倒了！他猛地转身，发现了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "“嘿！你在干什么！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c60.405": {
+      "target": "你听到谷仓里传来喊叫声和动静！最好快点行动，听声音人不少！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "脱光衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "向守卫喊话，引起他的注意。不幸的是，他还记得你上次的事，迅速呼叫他的同伴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "你听到谷仓里传来喊叫声和动静！最好快点行动，听声音人不少！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c34.405": {
+      "target": "脱光衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c39.405": {
+      "target": "向守卫喊话，引起他的注意。他惊慌失措，开始向里面的同伴发信号，但又犹豫了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "最好一击必中。你撅起屁股，嘟起嘴唇。双手滑过赤裸的胸膛和腹肌，触碰你的私处。你挑逗地眨了眨眼，招手让他靠近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "看来他的色心占了上风。他开始走过来，脸上挂着诡异的笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "“嘿，你这个小甜心来这儿干嘛？在找什么吗，甜心宝贝？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c51.405": {
+      "target": "你强忍住作呕的冲动，将他拥入怀中。你告诉他你只想要一样东西，就在他的裤子里……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c53.405": {
+      "target": "这让他兴奋起来。他迅速开始脱裤子，急于和你亲热。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c62.102.0": {
+      "target": "亲热一番",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c62.102.1": {
+      "target": "勒晕他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c62.102.2": {
+      "target": "吸魂之吻",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c72.405": {
+      "target": "趁他分神，你绕到他身后，温柔地搂住他的脖子……然后开始勒他！他在你怀里挣扎，最终裤子褪到脚踝，瘫软下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c74.405": {
+      "target": "你把他拖走，藏到看不见的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c81.405": {
+      "target": "趁他分心，你绕到他身后，温柔地搂住他的脖子……然后开始勒他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c83.405": {
+      "target": "可惜你没抓牢！他在你手中挣扎，突然挣脱了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c85.405": {
+      "target": "“嘿！你干什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c87.405": {
+      "target": "你听到谷仓里传来喊叫声和动静！最好快点行动，听声音来了不少人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c102.405": {
+      "target": "……糟了，他没上当。他考虑片刻后，开始向其他人发信号。你最好快点想别的办法！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.102.0": {
+      "target": "正面迎战",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.102.1": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.102.2": {
+      "target": "投降",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c8.405": {
+      "target": "你站稳脚跟，打算迎战所有从谷仓里出来的人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "你竟然一个人干掉了他们六个！你真的很厉害，不是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "他们全都被你打倒在地，你现在可以自由进入谷仓调查了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c30.405": {
+      "target": "……情况不妙。他们人比你多得多。你很快就被压制并抓住了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.405": {
+      "target": "你拔腿就跑！身后传来追兵的喊声！幸运的是，你成功逃脱了。你回到了新方舟市……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c60.405": {
+      "target": "你想逃跑！守卫抓住了你，阻止你逃脱！你还没来得及跑，他的同伙就扑上来把你压住！他们迅速把你绑了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c68.405": {
+      "target": "你没有反抗，任由他们抓住你并把你带进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "当他正脱裤子时，你转过身，用赤裸的屁股蹭着他的胯部，让他兴奋得发抖！他的双手环抱住你的身体，开始揉捏你的胸部，摩擦你的私处。看样子，他几乎控制不住自己了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "他把脸埋在你的颈间，用粗糙的胡茬蹭着你的皮肤，呼吸粗重。他身上的汗臭味钻进你的鼻子；你怀疑他上次洗澡是什么时候。连他的呼吸都带着大蒜味。真恶心……但又有点刺激。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "不过，你必须在其他人发现他不见了之前速战速决。你用力把屁股压在他的阴茎上。回头狡黠一笑，告诉他可以插进来了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "他不需要更多挑逗。很快你就感觉到他掰开你的臀瓣，将坚硬油腻的肉棒抵在中间。他一次又一次地抽插，在你紧致的肛门里自娱自乐！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c14.405": {
+      "target": "突然，他闷哼一声，猛地一顶！一股湿热的液体射入你的直肠。你感觉到他把剩下的精液都喷了出来。然后他拔了出来，暂时缓解了欲望。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "这意味着你最好趁他放松警惕时立刻行动……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.102.0": {
+      "target": "勒晕他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c25.405": {
+      "target": "你转过身，双臂环抱住他。然后一个迅捷的动作，你绕到他身后，开始勒住他的脖子！他刚射完精，本就头晕目眩，很快就倒下了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.405": {
+      "target": "你把他拖到一边，别人不容易看到的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "你转过身，双臂环抱住他。然后一个迅捷的动作，你绕到他身后，开始勒住他的脖子！他刚射完精，本就头晕目眩，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "还不够！他挣脱出来，开始呼叫他的同伴！你听到他们从谷仓里冲出来的声音！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "你凑近他，吻上他的嘴唇。他起初很惊讶，但很快就回应了你的热情。他沉醉其中，完全没有注意到你正通过嘴唇吸取他的能量！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c5.405": {
+      "target": "你性感地笑了笑，轻轻推了他一下。你用的力气连个孩子都推不倒……然而，他却像个醉汉一样跌倒在地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "“什……？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "你跪在他身边，将一根手指放在他唇上，示意他安静。然后你开始用嘴攻击他，亲吻他的脸颊、脖颈、胸膛，一路向下。同时，你从他全身吸取能量。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.405": {
+      "target": "“等……等等……停下……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.405": {
+      "target": "看来他至少明白发生了什么。但他没有意志力反抗你。他当然不能。你从经验中知道，这些吸取能量的吻是多么令人陶醉和愉悦……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c16.405": {
+      "target": "你一路向下，来到他的胯部。此时，他已经筋疲力尽，几乎睁不开眼。但与此相反，他的阴茎却完全勃起，因欲望而剧烈跳动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c18.405": {
+      "target": "如果这里还这么有活力，那就意味着他还有能量供你吸取~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "你含住他的阴茎，一直吞到根部，吸取他的能量。尽管他已经很累了，但他还是剧烈颤抖！他的阴茎喷射而出，无法抵挡你那吸取之吻带来的强烈快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c25.405": {
+      "target": "最后，他瘫软下来，就在地板上睡着了。他一时半会儿醒不过来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c27.405": {
+      "target": "你把他移到别人不容易看到的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c0.108t": {
+      "target": "出发",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e15.p0.c3.405": {
+      "target": "你确定要离开吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.102.0": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c4.102.1": {
+      "target": "留下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p1.c0.108t": {
+      "target": "出发",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e18.p0.c12.405": {
+      "target": "他们把你带到一个空的挤奶机前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "他们把你弯下腰，解开你的手铐，然后重新锁在你头顶水平延伸的一根管子上。吸盘罩在你的乳头上，连接到你面前机器的管子。橡胶尖端在你的乳房周围形成一个大的圆形密封，压力使它们略微挤压。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c20.405": {
+      "target": "奴隶贩子用一支装满未知白色液体的小注射器刺了你的乳头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c22.405": {
+      "target": "“这会让奶水流出来，”他说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.102.0": {
+      "target": "鞭打",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c40.102.1": {
+      "target": "被干屁眼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c57.405": {
+      "target": "之后，他们把你从机器上释放下来。看来他们暂时不会管你了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c61.405": {
+      "target": "他们把你和其他人一起推到后面。看来他们暂时不会管你了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c2.405": {
+      "target": "然后事情发生了。就在第一小股白色液体开始从你的乳头渗出时，机器停了。你困惑地抬起头，而且有点沮丧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c6.405": {
+      "target": "“我们不会让你那么容易得到解脱的，”你身后一个声音说。你试图转头看看是谁在说话，这时你听到一阵呼啸声，接着屁股上一阵剧痛。你叫出声来，试图躲开，但枷锁把你固定住了。你又听到呼啸声，本能地绷紧身体，背部再次被刺痛的疼痛袭击。你认出了那呼啸声。是鞭子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c8.405": {
+      "target": "“你知道吗，女人的身体如何被对待，也会影响她的奶水？像我这样抽打你的屁股，会让你的身体产生某些激素，赋予它更独特的味道。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "鞭子在空中飞舞，第三次抽打你的臀部。你痛得叫出声来，感觉泪水模糊了眼睛。太疼了，但不知怎的，又有点舒服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c14.405": {
+      "target": "“事实上，这就是我们生产专利天使奶和恶魔奶的方法。前者是通过在女人产奶时宠爱她们制成的。至于后者？嗯，你大概能猜到是怎么做的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c20.405": {
+      "target": "泵又启动了，同时鞭子第四次抽打你。你的乳房立刻开始流奶。每次泵的挤压都让大股白色液体从你的奶子里喷出。这真是巨大的解脱，你仰起头大声呻吟。你喘着气，感觉汗水顺着身体流下，胸中的压力开始缓解。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c22.405": {
+      "target": "过了一段时间，你的乳房被清空了奶液。你感到疲惫和酸痛，但胸口有一种难以置信的解脱感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c2.405": {
+      "target": "奴隶贩子走到你身后。你警觉地扭过头去看他。但保持这个姿势太不舒服了，所以你停下来。再说了，根据你对这个地方的了解，他出现在那里只有一个原因。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c6.405": {
+      "target": "他的手指一碰到你的臀部，你就退缩，试图挪开。但手铐没让你走多远，很快又把你荡回他面前。他嘲笑你徒劳的挣扎，随心所欲地拍打和抚摸你的屁股，而你则不安地扭动和挣扎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c8.405": {
+      "target": "被锁住、无助，屁股被猥亵，乳房快要涨奶，你忍不住觉得……真的被这一切挑逗起来了！你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c11.405": {
+      "target": "鸡巴完全勃起，不断滴着前精液到谷仓地板上。它",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c15.405": {
+      "target": "小穴不断流淌，你的汁液弄脏了大腿。你的阴蒂",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c19.405": {
+      "target": "持续有力地跳动，对你身体受到的关注感到高兴。你不想以如此屈辱的方式高潮……但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c22.405": {
+      "target": "“该死，这么紧、这么淫荡的屁股……再也忍不住了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c24.405": {
+      "target": "你听到他拉开拉链的声音。一根灼热粗大的肉棒挤进你的臀缝，戳着你紧缩的屁眼。他要操你了。他要操你的屁股，你的双臂被铐在头顶上方，乳房被这台机器挤奶。而你只能承受，就像这里所有被困的奶牛女孩一样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c29.405": {
+      "target": "你感到一股油滑湿漉的东西滴进你的股沟。然后，他插了进来。一个坚硬、温热、湿润的东西直探你的后穴，然后穿了过去。你本能地夹紧了他，让他随着进一步深入而愉悦地低吼。他现在在你体内了。你感到他坚硬的肉棒填满了你的肛门，从内部搅动着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c31.405": {
+      "target": "你受不了了。感觉……好爽..！你大声呻吟，温柔地叹息着，乳汁开始直接流入吸奶器。当他抽插你时，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c34.405": {
+      "target": "他的阴茎一次又一次地压迫着你的前列腺，让你快感难耐地扭动摇头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c36.405": {
+      "target": "“哦？下面感觉挺爽的，是吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c38.405": {
+      "target": "他伸手到你两腿之间，手指握住了你抽动的肉棒！这已经几乎足以让你射精，所以当他立刻开始给你手淫，同时还在抽插你时，你知道你撑不了多久了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c42.405": {
+      "target": "他的阴茎在你的肠壁上上下摩擦，让你快感难耐地扭动摇头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c44.405": {
+      "target": "“哦？下面感觉挺爽的，是吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c46.405": {
+      "target": "他伸手到你两腿之间，手指捏住了你抽动的阴蒂！这已经几乎足以让你高潮，所以当他立刻开始反复揉搓它，同时还在抽插你时，你知道你撑不了多久了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c53.405": {
+      "target": "你直接射在了谷仓地板上，在奴隶贩子用滚烫的精液灌满你屁股的同时，你狂喜地扭动着。你的乳汁大股大股地喷涌而出，从被快感冲昏的乳房中源源不断地流出。即使他拔出来后，感觉仍然……如此美妙……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "真奇怪。有一串蹄印从谷仓延伸出来，却突然在这里消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "进一步检查，你注意到不远处有类似的蹄印。诡异的是，它们都是从谷仓出来一段路，然后突然消失。就像被神秘地带走了一样……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c3.405": {
+      "target": "随着低沉的嗡嗡声，机器启动了。当吸奶器开始挤压你的乳房时，你倒吸一口气，乳房周围的压力升高了。它松开，然后挤压，松开，再挤压，形成了节奏。刺激对你的乳头产生了立竿见影的效果。它们开始变硬充血，与此同时，你发现自己那里越来越敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c6.405": {
+      "target": "然后，你开始感觉到乳房肿胀起来，仿佛从内部被填满。随着时间的推移，酸痛和压迫感越来越强。很快，你喘息呻吟着，胸口剧烈起伏，乳房的重量开始把你往前拉。还没流出什么东西，但一旦流出来，那将是极大的解脱，因为你已经快要胀爆了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c0.108t": {
+      "target": "前往U.F.O.",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e25.p0.c0.108t": {
+      "target": "跳过路线",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e25.p0.c3.405": {
+      "target": "跳过贝尔的路线？将跳过直到可以约会贝尔的部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c5.405": {
+      "target": "注意：如果卡西、瑞妮和芙恩的路线尚未完成，这也将跳过它们，以及金字塔和寻找前8个奶牛女孩的部分。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c6.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c6.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c9.405": {
+      "target": "你确定要跳过吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c10.102.0": {
+      "target": "跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c10.102.1": {
+      "target": "不跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c157.405": {
+      "target": "你感到整个世界都在共鸣变化……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

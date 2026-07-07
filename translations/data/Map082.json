@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map082.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.296Z",
+    "formattedAt": "2026-07-06T18:34:59.797Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "淘气小猫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "热辣小跑",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

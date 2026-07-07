@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "sourceFile": "Map187.json",
+    "entryCount": 11,
+    "translatedCount": 11,
+    "updatedAt": "2026-07-06T18:34:18.640Z",
+    "formattedAt": "2026-07-06T18:35:00.384Z"
+  },
+  "entries": {
+    "e3.p0.c0.320": {
+      "target": "墓地",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c2.405": {
+      "target": "这里的墓碑松动了……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.102.0": {
+      "target": "撬开它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c3.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c11.405": {
+      "target": "石头滑开，露出一架向下的梯子！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p1.c2.405": {
+      "target": "这里的墓碑松动了……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p1.c3.102.0": {
+      "target": "撬开它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p1.c3.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p1.c11.405": {
+      "target": "石头滑开，露出一架向下的梯子！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p2.c4.405": {
+      "target": "你走进一个阴暗、幽暗的房间。四周的架子和桌子上摆满了神秘物品，比如装有奇怪标本的烧瓶和瓶子、古老的卷轴和典籍，以及其他难以辨认的怪异小饰品。房间中央是一个扭曲的魔法阵，涂着血红色。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c3.405": {
+      "target": "“你在干什么？你不该乱动别人的坟墓，`name！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

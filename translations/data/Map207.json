@@ -1,0 +1,564 @@
+{
+  "_meta": {
+    "sourceFile": "Map207.json",
+    "entryCount": 79,
+    "translatedCount": 79,
+    "updatedAt": "2026-07-06T18:34:18.703Z",
+    "formattedAt": "2026-07-06T18:35:00.492Z"
+  },
+  "entries": {
+    "e2.p0.c4.405": {
+      "target": "“什么！？先知原来只是一群披着斗篷的老鼠！它们迅速四散，留下了那件衣服。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c9.405": {
+      "target": "“……那岂不是很有趣的发展？现在，如果你打探完了，我希望你回到桌子你那一边去。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "“你好，迷途的羔羊。想再来一次占卜吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c8.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c21.405": {
+      "target": "“啊，疲惫的羔羊……你感到迷茫吗？也许你需要一盏指路明灯？只需一点费用，我可以为你占卜。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c23.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c30.405": {
+      "target": "先知微微一笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c32.405": {
+      "target": "“躺在这里。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c36.405": {
+      "target": "“脱掉衣服，躺在这里。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c40.405": {
+      "target": "你有些不安，问她为什么需要这样。她不是只看手相之类的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c42.405": {
+      "target": "“你的手掌只是决定你命运的复杂谜题的一部分。为了看清一切，我必须阅读你的全身，没有任何隐藏。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.102.0": {
+      "target": "照做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c44.102.1": {
+      "target": "不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c51.405": {
+      "target": "你告诉她你不会这么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c53.405": {
+      "target": "“……啧，好吧好吧。如果你坚持，我就只看你的手掌。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c64.405": {
+      "target": "“你的命运非常特别，我从未见过。你正在寻找自我，不是吗？我看到你会遇到许多需要你帮助的人，也会有许多人以他们特有的方式帮助你……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "你走进一个小房间。一进去，外界的所有声音似乎都消失了，只剩下摇曳的火焰照亮四周。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "你面前是一个兜帽身影，裹在斗篷里，凝视着长桌上的一个水晶球。看到你进来，她微微一笑。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "她把水晶球放到一边。在她的指示下，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "脱光衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "躺在她的桌子上。她站起身，开始绕着你转，审视你的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "“啊，是的。我看到了……非常有趣……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "你感到有些难为情，这样完全暴露地躺着，而她盯着你，看着你每一处隐秘的地方。你的脸颊微微泛红。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "现在你仔细想想，她的长袍勾勒出她的曲线，展现出成熟女性的身姿。她的脸被兜帽半遮着，实际上相当优雅美丽。这样一位绝色佳人正在注视着你赤裸的身体……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c23.405": {
+      "target": "令你懊恼的是，你感到自己的阴茎在她的注视下勃起、跳动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c27.405": {
+      "target": "令你懊恼的是，你感到自己下身在她的注视下湿润了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c31.405": {
+      "target": "“哦，你喜欢被人盯着看，是吗？”她咯咯笑道。你恳求她别在意，继续读下去。是你的错觉，还是她真的相当专注地盯着你的胯部……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c34.405": {
+      "target": "突然，你感到她轻轻抚摸你的大腿！你被这触感惊得跳了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "“好了好了，冷静下来……放松，”她说着，把手放在你胸口，轻轻把你按回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c39.405": {
+      "target": "感觉心脏怦怦直跳，你努力让自己冷静下来。她的手指继续在你身上游走，掠过你的臀部和腰侧，绕着你的胸口和乳头打转，向上到锁骨，再向下返回。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c41.405": {
+      "target": "你尽力无视它，不去反应，但这……很难。非常难。她触碰过的每一处都开始因性兴奋而刺痛。尽管你极力克制，还是无法完全保持不动……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c44.405": {
+      "target": "接着，她的手指拂过你的私处！你倒吸一口气，弓起背，挺出臀部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c46.405": {
+      "target": "“哎呀，真是精力充沛呢~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c48.405": {
+      "target": "你慌乱地试图控制自己。你注意到她的手还没有移开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c50.405": {
+      "target": "“你能为我保持不动，对吧？毕竟这里有好几处读数需要采集呢~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c52.405": {
+      "target": "你分不清她是认真的，还是在戏弄你。这都不重要了。她再次触碰你的那一刻，你就知道这次不可能体面地脱身了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c56.405": {
+      "target": "“嗯，有趣……非常有趣~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c58.405": {
+      "target": "她评论道，指尖在你勃起的阴茎上下挑逗，让你绷紧身体，扭动不已。它们轻轻搔过你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c61.405": {
+      "target": "蛋蛋，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c65.405": {
+      "target": "会阴，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c69.405": {
+      "target": "然后在你的龟头下方舞动……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c71.405": {
+      "target": "……够了，你再也忍不住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c76.405": {
+      "target": "你大声喊叫，挺起臀部射精了！你肮脏的白色精液喷涌而出，让她愉悦地倒吸一口气。它们沾满了她的手和你的臀部，滴落在她的桌子上，一片狼藉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c80.405": {
+      "target": "“嗯，有趣……非常有趣~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c82.405": {
+      "target": "她评论道，指尖在你的阴唇上下挑逗，并探入你的小穴，让你绷紧身体，扭动不已。它们轻轻搔过你挺立的阴蒂，把你一步步推向高潮……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c84.405": {
+      "target": "……就这样，你再也忍不住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c89.405": {
+      "target": "你大声喊叫着，挺起臀部射了出来！肮脏的液体喷涌而出，让她愉悦地倒吸一口气。液体沾满了她的双手和你的大腿，滴落在她的桌子上，弄得一片狼藉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c98.405": {
+      "target": "她舔了舔指尖，对你微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c100.405": {
+      "target": "“这样就好了。我已经从你的身体里读到了我需要的信息。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c102.405": {
+      "target": "她坐回原位。你匆忙从桌子上下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "她把水晶球推到一边。在她的指示下，你把一只手放在桌上。她握住你的手，开始沿着你手掌的纹路和褶皱描画。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "“嗯嗯，是的，我看到了……有趣。非常有趣~……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "过了一会儿，她松开你的手，示意她已经读完了所有能读到的信息。你收回了手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "“在一片森林里，一个粉色头发的女孩正坐在一面岩壁前。她想站起来，但有什么东西把她困在了那里……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "“你正躺在一张按摩床上，一个说话方式很特别的矮个子女人在给你按摩……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "“你正站在一个柜台前，和经营它的白皮肤女士说话。背景里能听到流水声和人们的聊天声……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "“一名女警官正在一间昏暗的房间里审问你，指控你犯了公共猥亵罪……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c28.405": {
+      "target": "“在一个黑暗的地下墓穴里，有一个裹着黑色斗篷的苍白女人。她站在一个巨大的红色魔法阵前，吟唱着诡异的咒语……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "“在一栋公寓楼里，一个女孩正和你一起在沙发上放松。她有一头漂亮的长棕发……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "“我看到你潜入一个满是奶牛女孩的农场，想要解放她们……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c46.405": {
+      "target": "“你在某种……由肉构成的洞穴里。你拼命寻找出路，而有什么东西在黑暗中跟踪你……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c52.405": {
+      "target": "“你在一个实验室里，希望他们能移除一些附着在你身上的奇怪肉生物……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "“你在一个维多利亚风格小镇的神秘商店里，店主是紫色皮肤的……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c64.405": {
+      "target": "“有一位英俊的大学教授需要你帮忙获取某种有毒物质……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "“你在一个茂密的森林里追踪一名年轻的部落猎人。他似乎对你很警惕。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c76.405": {
+      "target": "\"一个穿着破烂衣服、神色惊恐的男人在黑暗的洞穴里……一个矿坑。他背靠着墙，无处可躲，也无路可逃。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c82.405": {
+      "target": "\"一滩黏糊糊的绿色液体中有什么东西在蠕动。它……不是人类？看起来也不像动物。这到底是什么生物……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c88.405": {
+      "target": "\"一只晒得黝黑、肌肉结实的虎女正在拼命对抗某个……奇怪、快速移动的生物。她强装勇敢，但是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c95.405": {
+      "target": "\"我看见一个兴奋的女孩，系着头巾，被绑在黑暗的房间里，面前是一个小猫娘……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c101.405": {
+      "target": "\"有一个女仆在向你挑战某项任务。她似乎对你的能力评价不高……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c107.405": {
+      "target": "\"你一动不动地躺在病床上，有两个护士在照顾你。她们似乎正在利用这一点……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c116.405": {
+      "target": "\"森林里，一只年轻的猫男孩正望着你，希望你能指导他如何克服自己的弱点……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c125.405": {
+      "target": "\"在一个灯光闪烁、音乐喧闹的地方，一个看起来年轻的女孩向你走来……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c134.405": {
+      "target": "\"你在干旱的沙漠中，与一位穿着户外服装的女士讨论一个棘手的话题。她似乎对这个话题感到不适……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c143.405": {
+      "target": "\"……抱歉。看来笼罩你命运的迷雾太浓，我无法看透。我无法辨别迷雾之外的任何东西。我会退款给你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c145.405": {
+      "target": "预言者归还了你的5个信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c150.405": {
+      "target": "\"……这就是我能看到的一切。希望对你有所帮助~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

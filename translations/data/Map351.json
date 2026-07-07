@@ -1,0 +1,634 @@
+{
+  "_meta": {
+    "sourceFile": "Map351.json",
+    "entryCount": 89,
+    "translatedCount": 89,
+    "updatedAt": "2026-07-06T18:34:19.185Z",
+    "formattedAt": "2026-07-06T18:35:01.286Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "琳达",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c9.405": {
+      "target": "你找到了琳达！她……被几根肉触手缠住了！看来她靠自己逃不出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.405": {
+      "target": "\"`N-名字？谢-谢天谢地...救救我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c16.102.0": {
+      "target": "帮助她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c16.102.1": {
+      "target": "观望",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c28.405": {
+      "target": "琳达很快注意到了你的被动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c30.405": {
+      "target": "\"嘿-嘿！你站在那儿干嘛！？救救我！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c36.405": {
+      "target": "\"该死的，`name！我是认真的！别把我丢在这儿！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c42.405": {
+      "target": "\"好了好了，我道歉，之前在科学实验室塔里我太没用了！只是……我不是战士，行了吧！？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c50.405": {
+      "target": "琳达快撑不住了。如果你要救她，最好快点行动。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c75.405": {
+      "target": "她穿好衣服，转身看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c79.405": {
+      "target": "她转身看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c86.405": {
+      "target": "\"……话说回来，你怎么光着身子？你的衣服呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c88.405": {
+      "target": "它们……在某个地方。希望离开这里后能捡回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c90.405": {
+      "target": "\"什么意思？……算了，我不确定自己真想知道。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c93.405": {
+      "target": "总之，她最初是怎么到这里的？电梯坠毁后，在科学实验室塔发生了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c95.405": {
+      "target": "\"……我不知道。我晕了过去，醒来就在这里了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c97.405": {
+      "target": "她不记得被米丝蒂拉带走了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c100.405": {
+      "target": "\"米丝蒂拉……你带到塔里的那个肉寄生虫女人？不，自从她独自上去后我就没见过她了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c102.405": {
+      "target": "嗯……米丝蒂拉在想什么？把琳达一个人留在这里……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c104.405": {
+      "target": "\"总之，你不介意稍后再考虑这件事吧？虽然这个地方不错，但我真的很想尽快回家。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c106.405": {
+      "target": "对。最好找个出口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c2.405": {
+      "target": "这个肉球已经被激活了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "你决定顺其自然。你退后旁观，看着她与攻击的触手搏斗，直到她的力量减弱，最终耗尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "当触手似乎疲倦时，你冲进去把琳达（和她的衣服）从它们的魔爪中拖出来。这可能不是救她的最合适方式，但她得救了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "你决定顺其自然。正如她所说，琳达不是战士。她无法抵抗，被它们剥光衣服，完全赤裸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c25.405": {
+      "target": "它们挤压并猥亵她的全身，扭动着钻入它们能找到的每一个角落和缝隙。缠绕着她的脖子和手臂，它们把她举起来，同时戳弄和挑逗她身体的弱点，让她无助地跳动和扭动。它们滑过她隆起的乳头，用黏滑的附肢挑逗着初露的尖端。每次摩擦它们，她都呻吟着摇头，对抗着那种敏感的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "在猥亵过程中，她瞪着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "\"你...非得...看着吗..!?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "然后一根触手伸进她的嘴里，用它的粗大有效地堵住了她的嘴。许多触手汇聚在她迅速湿润的胯部。她因侵入而倒吸一口气，迅速合拢双腿，调动最后的力气抵抗折磨者。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "但即使这样也很快失效，她的双腿被迫张开，让它们进入。一根触手在她的阴唇间挑逗，挤进去然后深深钻入她体内！另一根迅速找到她的后门，也挤了进去。两根触手开始进出抽插，在她体内推挤蠕动，紧压着她的快感神经！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c39.405": {
+      "target": "在这波触手的猛攻下，琳达很快高潮了，无法抗拒袭击她身体的快感而屈服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c41.405": {
+      "target": "但这还没完。触手继续猥亵她的身体，在性高潮后的状态下，她的身体变得更加敏感。你看到她因新的快感冲击而睁大眼睛，咬住嘴里的触手以忍受它们再次带她高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c43.405": {
+      "target": "又一次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c45.405": {
+      "target": "又一次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c47.405": {
+      "target": "然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c53.405": {
+      "target": "最终，触手确实疲倦了。那时，冲进去把琳达（和她的衣服）从它们的魔爪中拖出来是相对简单的任务。这可能不是救她的最合适方式，但她得救了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c61.405": {
+      "target": "过了一会儿，琳达醒了过来。想起发生的事，她对你爆发了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c63.405": {
+      "target": "\"你可真是帮了大忙啊，`name！你怎么能就站在那儿，让那些……那东西那样对我！？别告诉我你没看见它们做了什么！就凭你他妈看得那么起劲！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.102.0": {
+      "target": "说对不起",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c65.102.1": {
+      "target": "说这看起来很有趣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c65.102.2": {
+      "target": "说你要把她留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c70.405": {
+      "target": "“你最好感到抱歉！说真的，我真不敢相信你！别跟我说什么你不够自信之类的借口。我见过你的本事！说实话，真是胆大包天！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "……不过算了，我承认你至少最后把我从他们手里救出来了。这样吧，你带我离开这里剩下的路，我就原谅你。成交？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c74.405": {
+      "target": "……你算是这么觉得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c80.405": {
+      "target": "“有趣？有趣！？你觉得那看起来有趣！？我告诉你……嗯……就、就算我可能叫了一两声，也不代表你什么都不做就没事！下次，帮我！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c82.405": {
+      "target": "……不过算了，我承认你至少最后把我从他们手里救出来了。这样吧，你带我离开这里剩下的路，我就原谅你。成交？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c84.405": {
+      "target": "……你算是这么觉得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c90.405": {
+      "target": "“什么？嘿、嘿！你怎么能这么狠心！？你真的要把一个像我这样无助的少女丢在这个可怕的地方自生自灭吗！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c92.405": {
+      "target": "……好了好了，等等！就让我跟着你，直到我们离开这里！……求你了？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c94.405": {
+      "target": "……好吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "你赶紧去救她！触手察觉到新的猎物，猛地转身朝你袭来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c27.405": {
+      "target": "抓住机会，你把琳达从触手群中拉了出来！你们俩迅速后退。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c29.405": {
+      "target": "“谢谢你，`name。真是太险了..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c31.405": {
+      "target": "幸好你在这儿~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "不知何时，你晕了过去。过了一会儿你醒来，发现已经脱离了触手的魔爪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c50.405": {
+      "target": "“你没事吧，`name？别担心，我们现在安全了，至少在这种地方算是安全了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c55.405": {
+      "target": "一定是琳达救了你。你本是来救她的，结果反被救，不禁脸红。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c57.405": {
+      "target": "“哎呀，至少你吸引了它们的注意力，让我有机会逃脱。所以就算你救我的样子不太帅，我还是很感激的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "触手缠住了你和琳达，撕碎了你们的衣服！你们俩被吊离地面，紧紧绑在一起，把你压在她身上！你能感觉到她小巧的乳房摩擦着你，这种感觉在你们挣扎逃脱时变得越来越让人分心！触手缠绕着你们的腰、臀和屁股，紧紧勒住，确保你们无法挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.405": {
+      "target": "\"靠，你怎么也被抓了！？唉，你要是有什么好主意能摆脱这烂摊子，我洗耳恭听！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "琳达的脸涨得通红。她拼命避免与你眼神接触，同时挣扎着想挣脱束缚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c17.102.0": {
+      "target": "尝试逃脱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c17.102.1": {
+      "target": "和她亲热",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c22.405": {
+      "target": "你也拼命挣扎！结果只是让你和琳达贴得更紧。这根本没法让你不去想某些事情……比如她的皮肤贴着你时有多柔软温暖，或者她那翘起的粉红乳头正顶在你胸口，又或者你们身体间的汗水让彼此更容易滑动摩擦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "\"停、停下，`name……这没用……我们需要……啊……！……另一个计划……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c26.405": {
+      "target": "你在喘息呻吟中向她保证，如果她有什么好主意，尽管试试看！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c35.405": {
+      "target": "触手继续骚扰着你们俩，她沉思了片刻，呼吸变得越来越急促而不规律。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c37.405": {
+      "target": "\"我打算试试……不知道有没有用，但是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c39.405": {
+      "target": "她把双手放在束缚着你们俩的触手上，脸上露出极度专注的神情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "……触手暂时松开了！刚好够你们俩挣脱出来！你们毫不耽搁，迅速退到触手的范围之外，然后瘫倒在地，喘着粗气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c54.405": {
+      "target": "你问她做了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "\"……我……请它放开……大概吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "大概？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c60.405": {
+      "target": "\"我不知道为什么，但我好像能……把我的想法‘传达’给它们。如果这说得通的话。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c63.405": {
+      "target": "她一直都能做到吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c65.405": {
+      "target": "\"我是说，我又不是在这些东西身边长大的。那是我第一次尝试那种事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c67.405": {
+      "target": "好吧，先不管那令人不安的心灵感应能力，重要的是你们俩都自由了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c69.405": {
+      "target": "\"没错，但只是摆脱了那些恶心的触手。你会帮我离开这里的其他地方，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "好吧，事已至此。不如好好享受。抓住机会，你伸出双臂抱住她，将她拉向自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "\"`n-name!? 你以为你在干什么？呀！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "你挑逗地笑着，把她搂紧，手指在她敏感的后背上下抚摸。这让她在你怀里又跳又扭。当她抓住你的手臂想阻止你时，你把头凑过去蹭她，在她的锁骨上种满了吻痕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "\"现在不是做这个的时候！你能不能认真一点！？……啊嗯~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "看来你找到了她的弱点~。你不停地在那里轻咬，感觉她渐渐失去了反抗的力气。周围的触手只会助长你的情欲，它们摩擦挤压着你们俩，阻止琳达逃脱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.405": {
+      "target": "她还想继续抗议，直到你用嘴唇封住了她的嘴。只需几秒钟的热吻和后背的爱抚，她就放松下来，依偎在你怀里，向你投降。你利用有限的活动空间，将",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "你的阴茎根部抵在她的阴唇之间，紧贴她的阴蒂。然后你开始在她身上磨蹭，将你的欲望压向她的，直到快感达到顶峰，你射了，将精液喷洒在你们汗湿的身体之间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "你们的阴蒂相互摩擦。然后你开始在她身上磨蹭，将你的欲望压向她的，直到快感达到顶峰，你高潮了，将你的液体喷向她的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c32.405": {
+      "target": "事后，琳达气喘吁吁地盯着你，满足的表情慢慢变成了恼怒和难以置信。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c34.405": {
+      "target": "\"如果你完事了……我们能回去想办法逃走了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

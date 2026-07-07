@@ -1,0 +1,165 @@
+{
+  "_meta": {
+    "sourceFile": "Map270.json",
+    "entryCount": 22,
+    "translatedCount": 22,
+    "updatedAt": "2026-07-06T18:34:18.923Z",
+    "formattedAt": "2026-07-06T18:35:00.827Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "这是一个用来冷藏牛奶的冰箱，可以让牛奶保鲜更久。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "\"一切都安顿好了，太好了。现在我可以毫无愧疚地去玩 Pixie 的宠物了~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "\"现在离开谷仓真不是时候。或者也许是好时机？我的意思是，我可不想被鬼怪抓走……那听起来太可怕了！但我还是觉得把 Bell 和其他人留在这里很过意不去……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.405": {
+      "target": "\"嘿嘿……也许我今天会溜出去再玩 Pixie 的宠物……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "\"这地方怎么回事？到处都没有游泳池！就是个普通农场！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "好吧，我想我可以凑合着把脸埋在水龙头下面。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p2.c3.405": {
+      "target": "\"我很高兴能回来，但我们什么时候能解决这里的水问题？具体来说就是缺少一个足够大的游泳池来游泳的问题。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p2.c5.405": {
+      "target": "……还有这个跟着我的小外星人是怎么回事？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "\"谁知道这么小的东西会这么吓人！我再也不会瞧不起妖精了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p2.c4.405": {
+      "target": "\"谁知道这么小的东西会这么吓人！我再也不会瞧不起妖精了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p2.c8.405": {
+      "target": "\"嘿，是你老兄，好欺负先生。你知道吗，我本以为我会为此沮丧，但接受它反而让事情变得更容易忍受。好像这没什么大不了的，是吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p2.c10.405": {
+      "target": "……或者我只是在自我安慰？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c0.108t": {
+      "target": "精炼厂",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e14.p0.c8.405": {
+      "target": "你的产品已经精炼完成！你从机器中取出它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "精炼厂里已经有产品在处理中。稍后再来取吧！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c28.405": {
+      "target": "你要使用精炼厂吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c29.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c29.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c42.405": {
+      "target": "你要精炼多少？你有 `term。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c57.405": {
+      "target": "你把 `term 装入精炼厂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c0.108t": {
+      "target": "外星人",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e16.p0.c5.405": {
+      "target": "\\c[1][奶牛有很多品种。这是一头海牛。我将对此进行记录。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

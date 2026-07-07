@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "sourceFile": "Map391.json",
+    "entryCount": 19,
+    "translatedCount": 19,
+    "updatedAt": "2026-07-06T18:34:19.316Z",
+    "formattedAt": "2026-07-06T18:35:01.580Z"
+  },
+  "entries": {
+    "e5.p0.c6.405": {
+      "target": "这里有一座神龛，描绘着一位部落猎人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "他应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c10.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c10.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c31.405": {
+      "target": "你感到变化在全世界回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c33.405": {
+      "target": "部落猎人现在变成毛茸茸的了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c37.405": {
+      "target": "你感到变化在全世界回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c39.405": {
+      "target": "部落猎人现在变成人类了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.405": {
+      "target": "那边有人！那是……一个部落猎人？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c19.405": {
+      "target": "看到你靠近，他向西逃跑了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "跳过路线",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "跳过宁芙和尼莫莎的路线？将跳过直到从地下神殿返回的部分。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c7.405": {
+      "target": "你确定要跳过吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.102.0": {
+      "target": "跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c8.102.1": {
+      "target": "不跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c38.405": {
+      "target": "你感到变化在全世界回响……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

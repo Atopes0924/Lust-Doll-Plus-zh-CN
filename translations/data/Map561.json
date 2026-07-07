@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "sourceFile": "Map561.json",
+    "entryCount": 18,
+    "translatedCount": 18,
+    "updatedAt": "2026-07-06T18:34:19.774Z",
+    "formattedAt": "2026-07-06T18:35:02.333Z"
+  },
+  "entries": {
+    "e5.p0.c0.108t": {
+      "target": "史莱姆球",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c9.405": {
+      "target": "你看到了你的史莱姆球！它在房间尽头，被锁链（？）拴在一个浮空平台上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "史莱姆球旁边有外星人。它们正用探针戳它，而它无助地（？）颤动着！你必须救它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.405": {
+      "target": "你看到了你的史莱姆球！它在房间尽头，被锁链（？）拴在一个浮空平台上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "史莱姆球旁边有外星人。它们正用探针戳它，而它无助地（？）颤动着！你必须救它！……准确地说，是贝尔去救！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "\"哦不！我、我会尽力的..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c5.405": {
+      "target": "外星人仍在探查史莱姆球！它原地颤动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "\\c[1][……它颤动着。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "\\c[1][……它颤动着。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "\\c[1][……它颤动着。……太棒了。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.405": {
+      "target": "你不满地瞪着那三个家伙。注意到你的目光后，它们羞愧地低下头，慢慢挪出了房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.405": {
+      "target": "\"请……请不要欺负可怜的史莱姆！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c29.405": {
+      "target": "贝尔跑过去推开外星人！她比它们更高大强壮，轻松把它们撞飞了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "看到你到来，史莱姆球开始扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c42.405": {
+      "target": "它从锁链中挣脱出来，掉到地上！它摇摇晃晃地走过来，仰头看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c49.405": {
+      "target": "看起来它毫发无伤。你把它捞起来带走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c58.405": {
+      "target": "\"谢天谢地它没事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c60.405": {
+      "target": "贝尔捡起史莱姆球，放在你头上。看来暂时放那里也挺好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

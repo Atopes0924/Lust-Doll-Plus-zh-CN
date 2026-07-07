@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map519.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.679Z",
+    "formattedAt": "2026-07-06T18:35:02.180Z"
+  },
+  "entries": {
+    "e4.p0.c3.405": {
+      "target": "\"这个私密洞需求较低，因为它没那么小。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "...啊！我是说，没那么——么——么——小——！嘶嘶嘶嘶~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "\"嘶嘶嘶~！把我们的嘶嘶声拉长是件时髦的事！你也嘶嘶嘶应该试试！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

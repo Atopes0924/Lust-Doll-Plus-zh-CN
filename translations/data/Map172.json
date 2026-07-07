@@ -1,0 +1,725 @@
+{
+  "_meta": {
+    "sourceFile": "Map172.json",
+    "entryCount": 102,
+    "translatedCount": 102,
+    "updatedAt": "2026-07-06T18:34:18.609Z",
+    "formattedAt": "2026-07-06T18:35:00.330Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"什么？不，我没做错任何事。我只是被绑在这里放松一下。你是说人们通常不会这样找乐子吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.405": {
+      "target": "\"如你所见，我既不是魅魔也不是梦魔。我只是个普通人，总是忍不住想溜进来。我来这儿太多次了，连守卫的名字都叫得上来。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "*咕嘟咕嘟*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "\"...这水尝起来...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.405": {
+      "target": "...很性感？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "\"啊——，这样好多了...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c9.405": {
+      "target": "\"啊——，这简直是折-折磨..！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c13.405": {
+      "target": "这里的女孩被困在枷锁里；她的双手和头部卡在两块锁在一起的木板之间的洞里，迫使她弯腰。她绝望地向你招手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c15.405": {
+      "target": "\"请，等等！请过来，我求你了！我...我需要你的帮助..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c17.405": {
+      "target": "能...能帮我挠挠鼻子吗？我的手够不到，而且痒得要命！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.102.0": {
+      "target": "帮她挠鼻子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c18.102.1": {
+      "target": "更使劲地挠她鼻子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c21.405": {
+      "target": "你决定对她仁慈一点。在她的指引下，你挠了她的鼻子，让她大大松了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c23.405": {
+      "target": "\"哦谢谢！太感谢了！刚才难受极了，我差点要哭了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c28.405": {
+      "target": "\"哦，你出人意料地好心呢，`name！\"林尼说。\"大家一定很喜欢你吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "你从附近的桌子上拿起一根看起来柔软的羽毛，一只手按住她的头，然后用羽毛轻轻拂过她的鼻尖...一下...又一下...又一下...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c38.405": {
+      "target": "\"不——要！求求你了，停下！为什么？哦天哪，停——下..！太难受了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c44.405": {
+      "target": "\"哈哈哇，你有点虐待狂啊，是吧，`name？\"林尼说。\"也许我该小心点，别让你把我绑起来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"如果你想和囚犯玩，那就玩吧，但别做得太过分。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "这里的魅魔被绑着，头上套着皮头套。她看起来经历了很多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "\"唔… 唔唔..！❤️\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"你是想告诉我你把我的按摩棒藏哪儿了，还是非要我用痒痒粉？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "进入地牢时，你听到了一些熟悉的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "\"嘻嘻，你试图反抗的样子真可爱……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "\"不、不要，求你了！你不能..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "那些声音……不是瑞妮，还有……艾莉莎吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.102.0": {
+      "target": "偷看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c15.102.1": {
+      "target": "稍后再来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c25.405": {
+      "target": "你向房间里偷看。是艾莉莎！她全身赤裸，手腕被绑在身后！她似乎被逼到了一张束缚长椅前！而且她……脖子上还戴着狗项圈？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c29.405": {
+      "target": "在她面前，逼她后退的自然是同样赤裸的瑞妮。瑞妮凑近艾莉莎，眼神充满掠夺性，而艾莉莎则一脸猎物般的恐惧表情！你还注意到瑞妮的老师在不远处冷静地观察着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "\"你真棒，艾莉莎~。催眠你太容易了！连我这样的实习生都能轻松做到~。我可以催眠你很多次，而且还有这么多魔力剩余！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "\"停、停下，等等……暂停！这不对！我真的觉得这样很奇怪..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c37.405": {
+      "target": "艾莉莎结结巴巴地说着，身体不断后仰，直到摔倒在长椅上！瑞妮迅速跟上，紧贴着她的臀部，居高临下地压住她，让她动弹不得！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c39.405": {
+      "target": "\"好了好了，你答应过要用身体偿还的。现在反悔已经太迟了~。再说了，你难道不知道自己在做什么吗？别告诉我你不知道~。我可不会让你装无辜！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "\"啊，可是可是..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c43.405": {
+      "target": "艾莉莎颤抖的嘴唇还在结结巴巴地抗议，瑞妮俯下身，开始在她上半身印上无数亲吻！每一次亲吻都让这个可怜的女强盗畏缩并因强烈的兴奋而喘息！她无力反抗，只能在小魅魔性感的嘴唇下呻吟扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "戏弄了艾莉莎的身体一会儿后，瑞妮抬头看着她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "\"拜托，你不是总说工作压力很大吗？现在正是你放松自己的好机会！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c51.405": {
+      "target": "\"我、我……猜是吧？但是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c53.405": {
+      "target": "\"你不想舒服一下吗？我可不会催眠你说同意哦~。我想亲耳听你自己说出来~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c58.405": {
+      "target": "犹豫片刻后，艾莉莎让步了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c60.405": {
+      "target": "\"是——是的……我，呃，我确实……！我想要舒服！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c62.405": {
+      "target": "\"嘻嘻，没错！这才像话！让我们找点乐子吧~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c67.405": {
+      "target": "Rinny凝视着Alissa的眼睛，催眠了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c69.405": {
+      "target": "\"你要成为我的宠物了，Alissa~。当我的宠物让你感觉非常棒！每当你听从我的命令，你就会感到一阵兴奋！好吗？我现在要倒计时了。3……2……1！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c71.405": {
+      "target": "*啪！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c77.405": {
+      "target": "Alissa的瞳孔放大，催眠术生效了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c79.405": {
+      "target": "\"现在，对我叫一声~。你能对我叫吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c83.405": {
+      "target": "\"汪——汪汪！汪汪！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c85.405": {
+      "target": "Alissa顺从地叫了几声，然后开始喘气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c87.405": {
+      "target": "\"嘻嘻，好女孩！你真是个好女孩，Alissa！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c89.405": {
+      "target": "Rinny揉了揉Alissa的头发，大加赞赏！Alissa则兴奋地摇着尾巴，完全扮演着Rinny心爱的宠物狗的角色。她在干什么，她应该是Cassie的宠物啊！虽然Cassie本人似乎并不这么认为。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c93.405": {
+      "target": "和Alissa玩了一会儿后，Rinny让她重新坐在长椅上，再次催眠了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c95.405": {
+      "target": "\"嗯，刚才真有趣，但现在我想让你当我的奶牛。我的产奶奶牛，就是~。你能为我做到，对吧？你一定会为我做到的。你会为我产奶。而且你会渴望被挤奶，因为你产得那么多~。多到把奶挤出来会感觉非常棒~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c97.405": {
+      "target": "准备好了吗？3……2……1！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c99.405": {
+      "target": "*啪！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c116.102.0": {
+      "target": "挤奶（乳房）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c116.102.1": {
+      "target": "挤奶（阴茎）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c138.405": {
+      "target": "之后，Rinny解开了Alissa，并解除了她的法术。她们清理了Alissa弄出的一大片狼藉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c140.405": {
+      "target": "\"哈啊……你比`name还能折腾我……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c142.405": {
+      "target": "\"哈哈，得了吧，我知道你也享受其中！我打赌你放出那么多奶后一定饿了~。我请你吃点好东西怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c145.405": {
+      "target": "看起来他们在里面完事了。你迅速躲起来，看着他们离开。你隐约觉得自己看到了不该看的东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c150.405": {
+      "target": "你决定不去窥探，去别处待了一会儿。等你回来时，他们已经不在了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "艾丽莎停止了摇尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "\"什……有什么东西在我体内翻涌！感觉好烫..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "琳妮飘到空中，落在艾丽莎身后！她双臂环抱艾丽莎的身体，从后面搂住她！手指在艾丽莎的胸下缘挑逗，艾丽莎一颤，看起来那里非常敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "\"我知道。因为我催眠你，让你成为我的挤奶牛~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c13.405": {
+      "target": "\"挤、挤奶牛？你是说从我的乳房里？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "\"嘻嘻，奶水不从你这对性感的大奶子里流，还能从哪流呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "琳妮的手继续抚摸着艾丽莎坚挺的乳房，让她坐立不安。艾丽莎的呼吸变得深沉，她摇了摇头，仿佛想理清思绪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "\"我的胸口..！好烫！热、热奶正在把它们填满！填得好满！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c23.405": {
+      "target": "琳妮咯咯笑着，轻轻扭动艾丽莎颤抖的乳头，让她在原地扭动！她的指尖挑逗着敏感的暗色肌肤，继续撩拨艾丽莎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "\"嘻嘻，听起来很不舒服！要不要我帮你把那些热奶挤出来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "\"求、求你了！挤我的奶！我受不了了！我的胸要爆炸了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c32.405": {
+      "target": "\"嗯，好吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c34.405": {
+      "target": "琳妮满脸笑容，双手握住艾丽莎的乳房，尽可能多地抓住，然后……挤压！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.405": {
+      "target": "随着一声大叫，艾丽莎的奶子喷出乳白色的液体！她的头向后仰靠在琳妮的肩膀上，背部弓起，高潮时热奶喷进琳妮的手掌！她进一步向后弓进琳妮怀里，两人一起倒在软垫长椅上！琳妮继续揉捏着艾丽莎颤抖的乳房，不断挤压，迫使无尽的奶水顺着她赤裸的身体淫荡地流下！还有那么多奶水在涌出！琳妮的催眠真的对她这么有效吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "艾丽莎停止了摇尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "\"什……有什么东西在我体内翻涌！感觉好烫..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "琳妮飘到空中，落在艾丽莎身后！她伸手环住艾丽莎的身体，向下探去，轻抚她的胯部。艾丽莎一颤，看起来那里非常敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "\"我知道。因为我催眠你，让你成为我的挤奶牛~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "\"挤……挤奶？你是说从我的乳房里？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c15.405": {
+      "target": "林妮的另一只手伸上来，抚摸着艾丽莎挺立的乳房。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "\"嗯哼，感觉你这对可爱的小奶子会流出奶来吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "\"啊！……不……不会？要说的话，感觉胯下有什么东西在积聚……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "\"嘻嘻，你比我想象的要狡猾得多呢，从我的挤奶命令里得到了……‘那个’。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "林妮将手掌直接按在艾丽莎的胯下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "\"没错，因为我想要的奶……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c31.405": {
+      "target": "……是你两腿之间的奶！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "林妮念动咒语，手指在艾丽莎的胯下移动，仿佛在引诱什么东西出来！从她的两腿之间……有什么东西开始冒出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c42.405": {
+      "target": "随着艾丽莎一声淫叫，一根完全勃起的阴茎从她两腿间迸出，还有一对跳动的大睾丸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.405": {
+      "target": "\"呃啊！阴……阴茎！呜……它跳得好厉害！这对睾丸好紧……！我能感觉到里面有东西在蠕动！它们……它们想出来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c46.405": {
+      "target": "艾丽莎大声叫喊，臀部向前挺起！她新长出的阴茎如此精力充沛地跳动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.405": {
+      "target": "林妮迅速抓住艾丽莎的阳具，手指缠绕在阴茎上，另一只手抚弄着她颤抖的睾丸！艾丽莎在她的触碰下绷紧了身体，呼吸也哽住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c58.405": {
+      "target": "随着艾丽莎一声淫叫，一根完全勃起的阴茎从她两腿间迸出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c60.405": {
+      "target": "\"呃啊！阴……阴茎！呜……它跳得好厉害！我的胯下好紧……！我能感觉到里面有东西在蠕动！它们……它们想出来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c62.405": {
+      "target": "艾丽莎大声叫喊，臀部向前挺起！她新长出的阴茎如此精力充沛地跳动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "林妮迅速抓住艾丽莎的阳具，手指缠绕在阴茎上！艾丽莎在她的触碰下绷紧了身体，呼吸也哽住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "\"看来你下面产了不少奶呢，果然如此~。现在，把你美味的阴茎奶给我吧，你这只发情的小母狗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c73.405": {
+      "target": "她开始抽动艾丽莎那跳动的勃起阴茎！手指上下移动，榨取她的一切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "\"啊……！啊……！好舒服！等等，不要！它……它要出来了！要出来了——！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c82.405": {
+      "target": "阿莉莎在狂喜中尖叫，她的肉棒喷出大团浓稠多汁的奶精！你着迷地看着，大量热气腾腾的白色精液像喷泉一样从阿莉莎的肉棒中喷涌而出！量太大了！看来催眠对她真的这么有效！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

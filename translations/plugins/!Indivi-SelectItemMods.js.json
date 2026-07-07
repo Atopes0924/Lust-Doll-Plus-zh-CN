@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "!Indivi-SelectItemMods.js",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:19.827Z"
+  },
+  "entries": {
+    "L523#0": {
+      "source": "(No usable skills)",
+      "target": "（无可用技能）",
+      "line": 523,
+      "col": 17,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L526#0": {
+      "source": "(No usable items)",
+      "target": "（无可用物品）",
+      "line": 526,
+      "col": 17,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    }
+  }
+}

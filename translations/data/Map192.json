@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map192.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.649Z",
+    "formattedAt": "2026-07-06T18:35:00.406Z"
+  },
+  "entries": {
+    "e1.p0.c3.405": {
+      "target": "\"皮克西说你的四肢应该还在庄园里。在找回它们之前，我们最好别去别的地方。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c3.405": {
+      "target": "一座高耸的黑暗庄园矗立在你面前，位于特兰西瓦尼亚上方的深山中。你听到里面传来微弱的活动声响。不时有人的影子在窗户上闪过。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.320": {
+      "target": "庄园外",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c0.108t": {
+      "target": "前往墓地",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

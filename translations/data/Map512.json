@@ -1,0 +1,774 @@
+{
+  "_meta": {
+    "sourceFile": "Map512.json",
+    "entryCount": 109,
+    "translatedCount": 109,
+    "updatedAt": "2026-07-06T18:34:19.663Z",
+    "formattedAt": "2026-07-06T18:35:02.150Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "沙虫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c8.405": {
+      "target": "沙虫缠绕着一个守卫，将他紧紧勒住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c13.405": {
+      "target": "沙虫缠绕着一个奴隶，将他紧紧勒住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c15.102.0": {
+      "target": "与它战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c15.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c5.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "守卫昏过去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p2.c2.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p2.c2.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "一名武装守卫在这里，把一个奴隶推到他面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "“快点进去！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "“不——不要！我不去！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "就在不远处，你能看到一只巨大的沙虫！它看起来非常暴躁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "沙虫附近有一个倒下的守卫。他似乎一动不动。还有两个奴隶在墙后观望。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.102.0": {
+      "target": "把守卫推进沙虫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c19.102.1": {
+      "target": "面对守卫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c19.102.2": {
+      "target": "退后旁观",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c19.102.3": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c26.405": {
+      "target": "你拍了拍守卫的肩膀。他转过身来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c28.405": {
+      "target": "“搞什么……！你是谁？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "他把剑指向了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "你制服了守卫，把他打晕了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c23.405": {
+      "target": "你和卡西逃跑了！你们躲起来，直到守卫跟丢你们的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "你躲在一旁，观察事态发展。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "守卫把奴隶推到蠕虫面前！蠕虫迅速缠住不情愿的奴隶，紧紧勒住他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "“啊——啊！救命！它要吃我了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "趁它忙着，守卫跑向倒下的同伴。他开始把他拖到安全的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c15.405": {
+      "target": "“嘿，你们几个！帮我搬他！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "他向躲在附近的奴隶们喊道。然而，他们一动不动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.405": {
+      "target": "“你们要是不帮忙，下一个就把你们俩喂给这条蠕虫！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "这话似乎激励了他们。他们犹豫着走过去帮忙搬守卫。如果你想偷袭守卫，现在正是机会。否则，他肯定会在出去的路上看见你……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.102.0": {
+      "target": "偷袭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c30.102.1": {
+      "target": "等待",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c40.405": {
+      "target": "你从背后袭击守卫，把他勒晕了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "奴隶们吓了一跳，但很快镇定下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "“你是谁？是来帮我们的吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c47.405": {
+      "target": "“里面还有一个人。你应该告诉他可以出来了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c57.405": {
+      "target": "你试图偷偷靠近守卫，但是……他注意到你了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c59.405": {
+      "target": "“嗯？你是谁？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "他把剑指向你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "奴隶们迅速逃到你所在的这一侧房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "\"我不知道你是谁，但非常感谢你救了我们！我们真的很感激！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "\"里面还有一个人。你应该告诉他可以出来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c78.405": {
+      "target": "你站在那里等待。终于，守卫注意到了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c80.405": {
+      "target": "\"嗯？你是谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c82.405": {
+      "target": "他把剑指向了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c88.405": {
+      "target": "奴隶们迅速逃到了你所在的这一侧房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c90.405": {
+      "target": "\"我不知道你是谁，但非常感谢你救了我们！我们真的很感激！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c92.405": {
+      "target": "\"里面还有一个人。你应该告诉他可以出来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "你偷偷跟在守卫后面。趁其不备，你把他推向了蠕虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "\"啊！搞什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "它立刻缠住了他，把他紧紧包裹起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "趁蠕虫忙着对付守卫，奴隶们迅速逃到了你所在的这一侧房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c17.405": {
+      "target": "\"我不知道你是谁，但非常感谢你救了我们！我们真的很感激！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "\"里面还有一个人。你应该告诉他可以出来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "你试图偷偷靠近守卫，但是……他注意到了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "\"嗯？你是谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c38.405": {
+      "target": "他把剑指向了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c5.405": {
+      "target": "\"好……好吧！我们会试着说服他们。这是我们至少能做的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "\"我们先在这里坚持住。等你的朋友们来了，我们可以趁守卫在其他地方忙的时候上去救其他人。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.405": {
+      "target": "\"那真是太吓人了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c15.405": {
+      "target": "请他们帮忙说服奴隶们？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c17.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c17.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c20.405": {
+      "target": "\"好……好吧！我们会尽力说服他们。这是我们至少能做的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "\"我们先在这里守着。等你的朋友们来了，我们就趁守卫在其他地方忙的时候上去救其他人。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c32.405": {
+      "target": "\"刚才好吓人……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "\"所以后面那个家伙会一直躲在那里？我懂了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c8.405": {
+      "target": "\"里面还有一个人。希望他没事。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c4.405": {
+      "target": "\"这可能有点过分，但你能也帮帮那个被抓的奴隶吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "\"太感谢你救了我们！我们真的很感激！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c4.405": {
+      "target": "\"呃？你是谁？你是来帮我们的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.405": {
+      "target": "小心，那条沙虫在攻击任何试图通过这里的人……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.102.0": {
+      "target": "研究沙虫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c16.102.1": {
+      "target": "与沙虫战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c16.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c26.405": {
+      "target": "你仔细观察沙虫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c28.405": {
+      "target": "……它似乎对自己所在的区域有保护欲。那是它的巢穴吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c31.405": {
+      "target": "你小心翼翼地进入房间，尽量与沙虫保持距离。它威胁性地摇晃着，但似乎没有靠近你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c33.405": {
+      "target": "只要你慢慢移动并贴着墙壁，它似乎会让你通过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c36.405": {
+      "target": "看到这一幕，另一边的奴隶们开始穿过。他们也慢慢走，以免激怒沙虫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c38.405": {
+      "target": "……他们成功到达了你这边！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c41.405": {
+      "target": "过了一会儿，沙虫钻入地下，从洞穴中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "\"我不知道你是谁，但非常感谢你救了我们！我们真的很感激！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "\"里面还有一个人。你应该告诉他可以出来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c59.405": {
+      "target": "你仔细观察沙虫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c61.405": {
+      "target": "……它看起来非常愤怒，但除此之外，你似乎无法从观察中看出什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c71.405": {
+      "target": "你上前挑战沙虫！它向你后退！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c77.405": {
+      "target": "你击败了沙虫！它钻入地下，以最快的速度逃走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c80.405": {
+      "target": "沙虫消失后，奴隶们逃到了你所在的这一侧房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c82.405": {
+      "target": "\"我不知道你是谁，但非常感谢你救了我们！我们真的很感激！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c84.405": {
+      "target": "\"里面还有一个人。你应该告诉他可以出来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c101.405": {
+      "target": "沙虫太强了！你无法继续战斗！你眼前一黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c113.405": {
+      "target": "你醒来了！看起来你还在沙虫洞穴里。卡西正在照看你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c115.405": {
+      "target": "\"你还好吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c119.405": {
+      "target": "沙虫去哪儿了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c121.405": {
+      "target": "\"它钻到地下逃走了。别担心，你只昏迷了几分钟。奴隶们也没事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c123.405": {
+      "target": "那就好。你从地上爬起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c140.405": {
+      "target": "你和卡西逃走了！沙虫没有追来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c2.405": {
+      "target": "你上前挑战沙虫！它丢下奴隶，向你后退！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c10.405": {
+      "target": "你击败了沙虫！它钻入地下，以最快的速度逃走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "沙虫太强了！你无法继续战斗！你眼前一黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c31.405": {
+      "target": "你醒来了！看起来你还在沙虫洞穴里。卡西正在照看你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c33.405": {
+      "target": "\"你还好吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "沙虫在哪？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c39.405": {
+      "target": "\"它钻到地下逃走了。别担心，你只昏迷了几分钟。奴隶们也没事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c41.405": {
+      "target": "那就好。你从地上爬起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c50.405": {
+      "target": "你和卡西逃跑了！沙虫没有追来。过了一会儿，它钻入地下离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

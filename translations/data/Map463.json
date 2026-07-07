@@ -1,0 +1,613 @@
+{
+  "_meta": {
+    "sourceFile": "Map463.json",
+    "entryCount": 86,
+    "translatedCount": 86,
+    "updatedAt": "2026-07-06T18:34:19.525Z",
+    "formattedAt": "2026-07-06T18:35:01.914Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"我们是魅魔！让人舒服就是我们的本行！你可别忘了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c5.405": {
+      "target": "\"……哼。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "\"祝你好运，我支持你哦~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c15.405": {
+      "target": "\"我现在正在休息！如果你需要屁股被干，去找别人帮你！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c17.102.0": {
+      "target": "询问如何成为真正的魅魔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c17.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c20.405": {
+      "target": "\"等等，什么？你认真的吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c22.405": {
+      "target": "（注意：这将推进剧情。）``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c23.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c29.405": {
+      "target": "魅魔狱警转向你，全神贯注地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c31.405": {
+      "target": "\"嗯……有意思。谁想知道？你？还是说……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c33.405": {
+      "target": "她瞥了一眼你身后的林妮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c35.102.0": {
+      "target": "说是你自己",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c35.102.1": {
+      "target": "说是林妮",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c39.405": {
+      "target": "\"真可爱~。你以为知道了就能变成魅魔然后从这里逃出去吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c41.405": {
+      "target": "\"但是……这很奇怪。如果你想知道，你那边那个管理员应该能告诉你吧？为什么她让你来问我？我能想到的唯一理由是……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c43.405": {
+      "target": "\"难道说，她也不知道？也就是说……她其实不是真正的魅魔？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c48.405": {
+      "target": "\"哦？那我倒奇怪她为什么不自己来问我？不用害羞，我们都是魅魔嘛~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c50.405": {
+      "target": "\"但是……这有点奇怪。我以为这里的每个狱警都应该是真正的魅魔或梦魔。为什么她明明应该知道答案，却让你来问我？我能想到的唯一理由是……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "\"难道说，她其实不知道？也就是说……她不是真正的魅魔？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c57.405": {
+      "target": "魅魔狱警的眼睛闪着光，像一只刚找到肥美猎物的潜伏老虎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c59.405": {
+      "target": "\"嗯？嗯？这是什么情况？怎么回事？为什么我们这里有个不是真正魅魔的人，穿着我们的制服，装得像个狱警？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c61.405": {
+      "target": "林妮的脸色变得苍白。听到那些挑衅的话语，房间里的其他魅魔和男魅魔都来了精神，停下交谈侧耳倾听。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c67.405": {
+      "target": "\"呃，我是得到女王特别许可才来这里的……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c69.405": {
+      "target": "\"真~的吗？哇，那你一定是个特别的人物！因为，实习生什么时候能当狱卒了？就连我们这些真正的魅魔都觉得这是莫大的荣誉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c71.405": {
+      "target": "那么，是什么让你如此特别，可以跳过排队直接进来？我很想听听！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c73.405": {
+      "target": "狱卒逼近林妮，居高临下地俯视着她。她脸上挂着恶毒的笑容，把林妮逼到附近的桌子边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c75.102.0": {
+      "target": "介入",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c75.102.1": {
+      "target": "旁观",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c82.405": {
+      "target": "你退后旁观，让林妮自己应付。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"看看今天的日程……等等，‘会阴训练’？这什么鬼……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"虽然用烙印强制唤起很容易，但感觉太廉价了。我想知道我的囚犯们是怎么想的，什么能让他们兴奋，让他们高潮迭起！而不是用魔法作弊来达到高潮。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"女王是不是从不判无期徒刑？比如，我们有没有真的把某人搞得性功能紊乱，然后放回社会？我们没有……对吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"看到这里的囚犯遭遇，我可能都想辞职当囚犯了。我认真在考虑。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "你插到林妮和狱卒之间，挡在她面前保护她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c5.405": {
+      "target": "\"`N-name..!\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "\"打扰一下，我们正在谈话呢。囚犯要懂规矩！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "她用手指指着你，激活了你的淫纹！立刻，欲望和兴奋在你体内翻涌，几乎要淹没你的理智！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.102.0": {
+      "target": "反抗！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c19.102.1": {
+      "target": "屈服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c29.405": {
+      "target": "哦糟了……你感觉……异常兴奋！思绪混乱……几乎站不稳！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c34.405": {
+      "target": "但是……不知怎的，你凝聚起精神力量，强行压制住侵袭大脑的狂乱欲望！你咬紧牙关，站稳脚跟，保护着林妮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c36.405": {
+      "target": "\"嗯？真没想到……你能抵抗烙印？意志力不错嘛~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c46.405": {
+      "target": "“……嘎啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "突然，魅魔狱卒跳了起来，捂着自己的屁股！琳妮就在她身后，抓着狱卒的尾巴，狠狠地捏了一把她那丰满的屁股！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c53.405": {
+      "target": "“住手！不许你伤害`name！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c55.405": {
+      "target": "狱卒试图挣脱，但琳妮抓着她的尾巴，她根本逃不掉！琳妮又狠狠地捏了一把，让狱卒痛叫出声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c61.405": {
+      "target": "“哎哟！好了好了，我认输！我投降！快放开我！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c63.405": {
+      "target": "琳妮最后捏了她一下，然后松开了手！狱卒转过身来，愤愤地揉着屁股，旁观者们都开怀大笑，看她出丑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c66.405": {
+      "target": "“呃……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c68.405": {
+      "target": "有那么一瞬间，狱卒似乎想再找茬。但看到现在所有人都在看着你们三个，她很快就打消了念头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c71.405": {
+      "target": "“哼，我只是好奇而已。好吧，你想知道怎么成为真正的魅魔？很简单。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c73.405": {
+      "target": "你只需要去问女王就行了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c79.405": {
+      "target": "“等等，真的吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c81.405": {
+      "target": "“我看起来像是在开玩笑吗？现在赶紧给我滚！我宝贵的午休时间居然浪费在这上面……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c83.405": {
+      "target": "狱卒回到座位上，舔舐着自己受伤的自尊。戏看完了，旁观者也很快散去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c90.405": {
+      "target": "好吧，这就是她的答案。现在怎么办？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c92.405": {
+      "target": "“呃……好问题。看来这给我们的计划添了点麻烦？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c103.405": {
+      "target": "何止是麻烦，简直是釜底抽薪。你到底要怎么说服女王把你变成真正的`term？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c105.405": {
+      "target": "“嗯，我们可以在路上想办法。现在，我们先去请求再次觐见她。我们可以在法庭外面做这件事。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c107.405": {
+      "target": "希望这次能比上次顺利些。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c114.405": {
+      "target": "“……顺便说一句，谢谢你刚才帮我，`name。我知道我最近对你态度不太好。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c116.405": {
+      "target": "琳妮对你笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "\"我、我是说，我没什么特别的……只是因为我认识 `name 才进来的……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "Rinny 低下头，为自己看似不配的职位被当众揭穿而感到羞愧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "\"你是说你靠关系进来的？啊，真让人失望！我还以为我们的新狱卒会有什么特别之处呢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "真是的，我真不敢相信女王会让普通学员当狱卒！她难道不知道这会让我们其他人显得很糟糕吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c16.405": {
+      "target": "Rinny 低下头，不敢直视她的目光。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.405": {
+      "target": "\"听好了，实习生。在这里，我们叫囚犯的编号，而不是名字。你骗进来的时候他们没教过你吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "而且，说真的？利用你的监管对象来问怎么成为真正的魅魔？你怎么能这么无耻？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "还有——……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c28.405": {
+      "target": "你听够了，突然插话。总之，只要她成了真正的魅魔，不就行了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c30.405": {
+      "target": "\"哇，幸好我现在心情很好，否则你这么无礼地打断我，我非得打你一个小时的屁股不可。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "不过，没错，我想如果你能证明自己，那也没什么好抱怨的。所以如果你想成为真正的魅魔，很简单。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "你所要做的就是，去问女王。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c42.405": {
+      "target": "之后，那个魅魔狱卒回去休息了，人群也散开了。Rinny 仍然垂头丧气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c47.405": {
+      "target": "她还好吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c49.405": {
+      "target": "\"嗯、嗯。抱歉 `name，刚才看起来很逊吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c51.405": {
+      "target": "她不必道歉。就像刚才说的，只要她成了真正的魅魔，就没人能批评她了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c55.405": {
+      "target": "不过，必须去问女王这件事确实让你成为魅魔的机会变得不确定……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c57.405": {
+      "target": "\"好吧，我们路上再想办法。现在，我们先请求再次觐见她。我们可以在法庭外提出请求。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c59.405": {
+      "target": "希望这次比上次顺利一些。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "你受不了了！所有保护 Rinny 的念头都从你脑海中消失了！你瘫倒在地板上，喘着气，渴望被触碰！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "然后，它停下了！你瘫倒在地板上，喘着粗气。魅魔狱卒优雅地从你身上跨过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "“现在，正如我所说的。你凭什么这么特别，明明不是真正的魅魔却能当狱卒？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

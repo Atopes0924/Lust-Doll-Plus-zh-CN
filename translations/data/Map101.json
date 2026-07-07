@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "sourceFile": "Map101.json",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:18.354Z",
+    "formattedAt": "2026-07-06T18:34:59.908Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"欢迎来到'劳森服装品牌'。我们销售日常穿着的休闲服装。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"就算我喜欢大帽子、宽松夹克配短裤和凉鞋，那又怎样？也许我一直很冷，但腿却热得要命。你考虑过这种可能吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"有时候，我会买超大号的T恤，直接当裙子穿。这样看起来挺利落的，而且还有个好处——人们会猜你到底有没有穿内裤~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "牛仔布",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "内衣",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c0.108t": {
+      "target": "卫衣袜子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c0.108t": {
+      "target": "宽领",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c0.108t": {
+      "target": "卷袖",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e13.p0.c0.108t": {
+      "target": "高领",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e14.p0.c0.108t": {
+      "target": "裤子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

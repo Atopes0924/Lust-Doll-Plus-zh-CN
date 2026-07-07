@@ -1,0 +1,410 @@
+{
+  "_meta": {
+    "sourceFile": "Map496.json",
+    "entryCount": 57,
+    "translatedCount": 57,
+    "updatedAt": "2026-07-06T18:34:19.621Z",
+    "formattedAt": "2026-07-06T18:35:02.071Z"
+  },
+  "entries": {
+    "e6.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p1.c2.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p1.c2.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p1.c2.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "这里有守卫。他们在警戒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "这里有个守卫。他在警戒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.102.0": {
+      "target": "偷袭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.102.1": {
+      "target": "正面迎战",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.102.2": {
+      "target": "悄悄溜过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.102.3": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c17.405": {
+      "target": "你和卡西设法悄悄溜过了守卫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c30.405": {
+      "target": "你和卡西试图悄悄溜过守卫，但……他们发现了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c32.405": {
+      "target": "“站住！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c34.102.0": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c34.102.1": {
+      "target": "被抓",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c44.405": {
+      "target": "你和卡西逃跑了！你们躲起来直到守卫失去你们的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "你和卡西试图逃跑，但守卫抓住了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.102.0": {
+      "target": "偷袭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c2.102.1": {
+      "target": "正面迎战",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c2.102.2": {
+      "target": "悄悄溜过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c2.102.3": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c12.405": {
+      "target": "你和卡西各自悄悄靠近一名守卫。你抓住并勒晕了你的目标，而卡西则缠住了另一名守卫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c14.405": {
+      "target": "等他倒下后，你加入她一起对付剩下的那名守卫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "你和卡西试图悄悄靠近一名守卫，但……有人发现了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "“嘿！你们在那儿干什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c25.405": {
+      "target": "卡西冲向其中一名守卫，而你则对付另一名！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "你们与守卫正面对峙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "“嘿！你们在那儿干什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.405": {
+      "target": "你对付一个，卡西对付另一个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "你和卡西不知怎么成功从守卫身边溜了过去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c66.405": {
+      "target": "你和卡西试图从守卫身边溜过去，但……他们发现了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c68.405": {
+      "target": "“站住！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c70.102.0": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c70.102.1": {
+      "target": "被抓住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c80.405": {
+      "target": "你和卡西逃跑了！你们躲起来直到守卫失去你们的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c87.405": {
+      "target": "你和卡西试图逃跑，但守卫抓住了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.102.0": {
+      "target": "偷袭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c2.102.1": {
+      "target": "正面迎战",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c2.102.2": {
+      "target": "悄悄溜过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c2.102.3": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c12.405": {
+      "target": "你和卡西悄悄靠近守卫。你们俩抓住并缴了他的械！你把他勒晕了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.405": {
+      "target": "你和卡西试图悄悄靠近守卫，但……他发现了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "“嘿！你们在那儿干什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "他挥舞着剑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "你与守卫对峙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c38.405": {
+      "target": "\"嘿！你在那里干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c40.405": {
+      "target": "他挥舞着剑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c52.405": {
+      "target": "你和卡西设法偷偷溜了过去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c65.405": {
+      "target": "你和卡西试图偷偷溜过守卫，但……他注意到了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c67.405": {
+      "target": "\"站住！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c69.102.0": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c69.102.1": {
+      "target": "被抓住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c79.405": {
+      "target": "你和卡西逃跑了！你们躲起来直到守卫失去你们的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c86.405": {
+      "target": "你和卡西试图逃跑，但守卫抓住了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c6.405": {
+      "target": "你制服了守卫并把他打晕了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

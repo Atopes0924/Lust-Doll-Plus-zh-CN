@@ -1,0 +1,886 @@
+{
+  "_meta": {
+    "sourceFile": "Map242.json",
+    "entryCount": 125,
+    "translatedCount": 125,
+    "updatedAt": "2026-07-06T18:34:18.856Z",
+    "formattedAt": "2026-07-06T18:35:00.717Z"
+  },
+  "entries": {
+    "e2.p1.c0.108t": {
+      "target": "达尔维",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p1.c5.405": {
+      "target": "\"你回到这里是想挖出什么？你这个调皮的`girl~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.102.0": {
+      "target": "商店",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.1": {
+      "target": "交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.2": {
+      "target": "请求帮助吹笛子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c37.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c2.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.102.0": {
+      "target": "询问商店",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c0.102.1": {
+      "target": "询问锁着的门",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c0.102.2": {
+      "target": "询问性别",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c7.405": {
+      "target": "\"我们卖……怎么说呢，'稀奇古怪的东西'？我相信你很快就会明白的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "\"嘻嘻，真是可爱的问题。甜心，我们可以是你想要的任何样子~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c15.102.0": {
+      "target": "黑色内裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c15.102.1": {
+      "target": "贞操带",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c23.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c6.405": {
+      "target": "\"啊，你的内裤觉醒了~！吓到了吗？别担心，用音乐就能让它们停下来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c25.405": {
+      "target": "店主拿出一支笛子，吹奏了一曲！你的内裤恢复了正常！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "\"那么`ma'am，如果您喜欢这款产品的试用期，只需1000积分就能拥有它们和这根方便的长笛！当然，还会附上如何镇静您的内衣，甚至让它们兴奋起来享受欢乐时光的说明~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.102.0": {
+      "target": "买下它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c29.102.1": {
+      "target": "不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c35.405": {
+      "target": "\"很好！希望您喜欢您的新玩具~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c47.405": {
+      "target": "\"啊，太可惜了。那么如果您改变主意，请告诉我们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "\"您喜欢您的新内裤吗？您还不必把它们带回来~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "\"啊，您改变主意了吗？我们的活内裤仍然有售，只需1000信用点！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c5.102.0": {
+      "target": "买下它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c5.102.1": {
+      "target": "不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c10.405": {
+      "target": "\"很好！希望你喜欢你的新玩具~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c30.405": {
+      "target": "你注意到一套展示中的黑色女性内衣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c32.405": {
+      "target": "\"你对这件商品感兴趣吗？如果你愿意，可以试穿一下。我们不收费……'暂时'不收费。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "……嗯，不过也许你该稍后再试。如果你现在就这样穿上，可能会……怎么说呢，'效果太强'？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.405": {
+      "target": "你注意到一套展示中的黑色女性内衣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c41.405": {
+      "target": "\"你对这件商品感兴趣吗？如果你愿意，可以试穿一下。我们不收费……'暂时'不收费。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c42.102.0": {
+      "target": "拿走它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c42.102.1": {
+      "target": "不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c46.405": {
+      "target": "\"给你。还有，你只是试穿，所以别穿着它们走太远，好吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "你把长笛递给达尔维，问`him `he能不能帮你化解眼前的……状况。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c6.405": {
+      "target": "\"在这么敏感的时候吹奏很棘手，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c8.405": {
+      "target": "……嗯，但我该这么做吗？如果让我猜的话……我会说你其实暗自享受目前的困境。事实上，我甚至倾向于认为你是故意让自己陷入这种状态，需要别人帮你摆脱束缚。我说得对吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.102.0": {
+      "target": "承认",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c13.102.1": {
+      "target": "否认",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c13.102.2": {
+      "target": "'否认'",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c18.405": {
+      "target": "达尔维笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "\"哈哈！诚实是好事。那好吧。那支笛子本来就是这家店的物品。我可以为你吹奏。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c26.405": {
+      "target": "达尔维对你微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c28.405": {
+      "target": "\"所以只是个无心之失？我为如此鲁莽的假设道歉。那好吧。那支笛子本来就是这家店的物品。我可以为你吹奏。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "Dalvie眯起眼睛，`he",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c36.405": {
+      "target": "\"...是这样吗？我觉得有人在否认呢~。你确定要我解除你的囚禁吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c38.405": {
+      "target": "你否认自己被困，说你只是……需要一点帮助来完成这个有点麻烦的任务……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c42.405": {
+      "target": "\"你的四肢也许没有被束缚，但你无法随心所欲地移动。你的私密部位持续受到刺激。最糟糕的是，你无法控制或阻止这种刺激。你只能忍受，同时向他人求助。这不是囚禁是什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c44.405": {
+      "target": "而且……你不仅被囚禁。而且……你享受被囚禁。在内心深处，你喜欢任人摆布的刺激感，不是吗？别想否认……你知道你骗不了任何人……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c49.405": {
+      "target": "`His`He",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c51.405": {
+      "target": "想到那种情况……让你感到非常兴奋..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c60.405": {
+      "target": "突然，Dalvie轻巧地跳过柜台来到你身边！`he`his`He`his`his",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c62.405": {
+      "target": "\"那么……你是真的想让我吹奏你的笛子，让你自由？还是想再当一会儿囚犯，让我玩玩……别的东西..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c64.405": {
+      "target": "你感觉到`his`His",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c69.405": {
+      "target": "`He`His`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c74.405": {
+      "target": "你高潮了，在Dalvie的怀里因狂喜而抽搐！`He",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c76.405": {
+      "target": "\"嘻嘻，感觉不错吧？抱歉，我知道自己很会挑逗。但我向你保证，这一切都是为了满足我亲爱的顾客们~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c78.405": {
+      "target": "那么，我想是时候把你从监狱里释放出来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c90.405": {
+      "target": "`He",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c92.405": {
+      "target": "\"好了，这样好多了，不是吗？小心点，别再发生什么不幸的意外了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.405": {
+      "target": "\"你想做什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c10.405": {
+      "target": "你注意到房间中央有一个魔法阵。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c12.405": {
+      "target": "\"啊，那是用来……做各种事情的。不过现在，它可以用来改变你的身体外观。只要500信用点~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c14.405": {
+      "target": "这和魅魔塔里的身体工坊有什么不同？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.405": {
+      "target": "\"问得好！魅魔只处理你的生殖器，而我们做的改变更……怎么说呢……'动物性'？如果你感兴趣，不妨试试！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c21.102.0": {
+      "target": "改变身体",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c32.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c6.405": {
+      "target": "\"现在现在，你还不想进去呢~。但将来……谁知道呢？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.405": {
+      "target": "\"啊，你想进来，是吗？嘻嘻，谁不想呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.405": {
+      "target": "嗯……不如你先试试我的商品，然后再回来？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c20.405": {
+      "target": "什么？你没看到这里在卖东西？嘻嘻，那是因为你需要买的……不在这里，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c22.405": {
+      "target": "哦抱歉，这说不通吗？我确实不太擅长这种事。不过，我觉得我已经说得很清楚了。在你试过我的商品之前，我不会考虑让你进去的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "\"啊，你想进来，是吗？嘻嘻，谁不想呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c28.405": {
+      "target": "嗯……不如你先试试我的商品，然后再回来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c37.405": {
+      "target": "\"啊，你想进来，是吗？嘻嘻，谁不想呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c39.405": {
+      "target": "不过，不是谁都能进去的！首先，你必须完成一项任务。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c42.405": {
+      "target": "你问`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c44.405": {
+      "target": "\"只要告诉我关于你的事~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c46.405": {
+      "target": "……听起来很简单？你告诉`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c48.405": {
+      "target": "\"`Name？很高兴认识你。我叫达尔维。现在，我想听听你肩上背负着怎样的人生故事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c55.405": {
+      "target": "你简短地谈论了你的来历，避开了一些难以解释的细节，比如你是在一个巨大的试管中醒来的。`He",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c57.405": {
+      "target": "\"我明白了……真是个有趣的故事！你过的可不是简单的生活，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c61.405": {
+      "target": "然后，`his",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c63.405": {
+      "target": "\"不过，我觉得那还不是全部。你在隐瞒什么，对吧？某种劲爆的小秘密……或者也许是个大秘密……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c65.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c65.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c69.405": {
+      "target": "\"很好！当然，这很自然~。神秘是生活的调味剂！如果你在我们第一次真正交谈时就全盘托出，我会很失望的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c71.405": {
+      "target": "无论如何，你确实完成了我的要求。因此，我会允许你进入内部区域。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c76.405": {
+      "target": "\"嚯嚯嚯，当然，如果你不想让别人发现，那自然是这样的反应！真是非常'成人'的做法呢~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c78.405": {
+      "target": "无论如何，你已经完成了我的要求。因此，我会允许你进入内部区域。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c84.405": {
+      "target": "`He",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c86.405": {
+      "target": "\"我很期待进一步了解你，`name。也许如果你运气好，你也会了解到我的秘密，尽管它们可能又肮脏又微不足道~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "当你走到柜台前时，店主向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c4.405": {
+      "target": "\"欢迎来到恐怖小店。有什么能帮你的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "\"嗯……？我用我的小眼睛发现……有人可能需要帮助？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "当你走到柜台前时，达尔维向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "\"欢迎回来，`name，来到恐怖小店。有什么能帮你的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "\"哦哦，好敏锐的眼光！这件东西可不是普通的贞操带……不，这是一条魔法贞操带，能够改变形状以适应佩戴者的性别。而且相信我，没有钥匙的话，它绝对无法取下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "只需500信用点就是你的了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c7.102.0": {
+      "target": "购买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c7.102.1": {
+      "target": "不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.405": {
+      "target": "\"太棒了！给你，锁和钥匙！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c2.405": {
+      "target": "\"啊，太可惜了。那么如果你改变主意，请告诉我们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c4.405": {
+      "target": "你没有佩戴贞操带！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c10.405": {
+      "target": "用钥匙解锁你的贞操带？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c11.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c18.405": {
+      "target": "你插入钥匙，解锁了贞操带，将其从你的胯部取下！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c4.405": {
+      "target": "架子上放着一颗看起来很奇怪的红宝石。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c6.405": {
+      "target": "\"小心。那颗宝石能让你的性欲变得无法满足。你可以随时停止它，但这并不意味着那些淫欲的感觉会自行消失~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c8.102.0": {
+      "target": "购买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c8.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c8.405": {
+      "target": "你将红宝石握在掌心……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c10.102.0": {
+      "target": "始终处于兴奋状态",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c10.102.1": {
+      "target": "始终处于高度兴奋状态",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c10.102.2": {
+      "target": "始终处于极度兴奋状态",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c10.102.3": {
+      "target": "恢复正常",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c16.405": {
+      "target": "你感到下体一阵刺痛……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c23.405": {
+      "target": "你感到强烈的欲望涌上心头..！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c30.405": {
+      "target": "你感到全身涌起强烈的冲动！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c36.405": {
+      "target": "你感到某种解脱，仿佛有什么东西从你身上卸下了……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c39.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

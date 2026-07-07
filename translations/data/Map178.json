@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "sourceFile": "Map178.json",
+    "entryCount": 12,
+    "translatedCount": 12,
+    "updatedAt": "2026-07-06T18:34:18.628Z",
+    "formattedAt": "2026-07-06T18:35:00.364Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"我们魅魔想去哪儿就飞到哪儿，所以塔里到处都是大开口，我们可以直接飞进来。不过我们还是留了一座陆桥给访客，至少给我们允许进来的人用。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "当然还有给那些有趣的囚犯用的，哦呵呵呵~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "束缚衣",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "杂项",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.108t": {
+      "target": "项圈",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "服装套装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c2.405": {
+      "target": "\"休闲装、可爱装、性感装，我全都要！也许我该去做做兼职脱衣舞赚点外快。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"哦~，这个看起来不错。我们能拿这些来角色扮演吗？可以吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"嘿，欢迎光临，随便试穿你喜欢的任何东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "更衣室？你在说什么？随便哪里都能换。不用害羞！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "处女杀手",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c2.405": {
+      "target": "\"我们的女王是深不可测的远古存在！她可以在醒着的时候睡觉做梦！如果这听起来不厉害，那我也想看看你试试！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

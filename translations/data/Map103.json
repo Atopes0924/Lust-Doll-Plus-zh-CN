@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map103.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.357Z",
+    "formattedAt": "2026-07-06T18:34:59.917Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"如果你问我小时候长大后想成为什么，你觉得我会回答‘当铺老板’吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "如果你觉得答案是‘不’，那你就大错特错了！天啊，我太喜欢讨价还价了。这让我心里暖洋洋、乐滋滋的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "出售",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c2.405": {
+      "target": "\"如果你卖掉了什么东西，后来才意识到自己更想留着它，嗯，年轻的`woman，别难过。去商店里找找看有没有人在卖你想要的东西吧。总会有人拿出来卖的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "随身卖家",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "随身卖家可以让你在世界任何地方出售物品！要买吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.102.0": {
+      "target": "买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c5.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

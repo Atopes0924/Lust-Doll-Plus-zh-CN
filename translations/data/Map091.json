@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map091.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:18.322Z",
+    "formattedAt": "2026-07-06T18:34:59.854Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"今天有什么能帮您的吗，`sir？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "男装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c2.405": {
+      "target": "\"说到正装，男士的话，就是燕尾服加裤子的组合，再配上漂亮的皮鞋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "女士的选择更多，不过大部分都相当暴露。更别提价格了……有钱人显然真的想让所有人都知道。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "她焦虑地在裙子和价格标签之间来回看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "\"哦……要是我能超级有钱就好了……而不是仅仅普通有钱……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"裙子我理解，但那些派对面具是怎么回事？现在这算时髦吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "女装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c0.108t": {
+      "target": "派对面具",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

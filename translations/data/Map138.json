@@ -1,0 +1,235 @@
+{
+  "_meta": {
+    "sourceFile": "Map138.json",
+    "entryCount": 32,
+    "translatedCount": 32,
+    "updatedAt": "2026-07-06T18:34:18.467Z",
+    "formattedAt": "2026-07-06T18:35:00.116Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "公牛",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c4.405": {
+      "target": "\"他走了吗？哦，谢天谢地！他不听他那无聊的讲座就不让我走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "总之，你刚才说有个农场？好，我去看看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.405": {
+      "target": "你道谢后，公牛离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "\"求、求求你，救救我！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.405": {
+      "target": "我只是想上个厕所。但有个疯子一直喋喋不休地说什么水啊水的。我跟他说等我方便完再听。现在他就在隔间外面等着我出去……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.102.0": {
+      "target": "邀请他去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c27.405": {
+      "target": "\"好啊！你想让我去哪我就去哪！只要帮我赶走他，求你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"哦！现在请别靠近我。我尿裤子了，所以在等厕所里的人出来，好换条内裤。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"哦！现在请别靠近我。我尿裤子了，所以在等厕所里的人出来，好换条内裤。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"哦！现在请别靠近我。我尿裤子了，所以在等厕所里的人出来，好换条内裤。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "门锁着。没人应答，但你能听到里面传来压抑的咯咯笑声和某种湿漉漉的声音。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "\"这个城市的水是经过精心测试的方法特别净化的，甚至比天然雨水更安全。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "至少，政府想让我们这么认为。谁知道他们会不会在城市的水里掺了什么阴险的毒品。他们可以为所欲为，等我们普通人发现时已经太晚了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "所以我才只喝汽水。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.102.0": {
+      "target": "让他离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c10.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c15.405": {
+      "target": "\"你说什么？我为什么要离开？我完全有权利在这里向人们揭露真相。睁开你的眼睛吧！醒醒吧，愚民们！水里有毒！你说我是傻瓜，但实际上，你才是相信他们的傻瓜！这是高层控制人口、把所有人变成麻木奴隶的阴谋！他们会做到的，一滴一滴地来！而且……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "看来你激怒了他。接下来你对他说话要小心了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.102.0": {
+      "target": "问他是不是傻",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c19.102.1": {
+      "target": "问他是不是蠢",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c19.102.2": {
+      "target": "问他是不是个白痴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c29.405": {
+      "target": "\"什么！？你竟敢！我没疯，你才疯了！你，居然以为政府会保护你的利益！让我告诉你，有天晚上，我亲眼所见！奇怪的面具人，往供水系统里倒东西！我不知道那是什么，但我知道，他们是政府的傀儡。被收买来协助那些剥夺我们自由意志的人！他们无处不在，敌人的特工！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c31.405": {
+      "target": "他现在说个不停，情绪越来越激动。有什么办法能让他冷静下来吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c33.102.0": {
+      "target": "说他很蠢",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c33.102.1": {
+      "target": "说他很笨",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c33.102.2": {
+      "target": "说他是个白痴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c43.405": {
+      "target": "\"你！你一直想压制我的论点……但我的声音会被听到！只要我还有力气，我就会努力揭露真相！滚开，政府间谍！你的空洞威胁吓不倒我！真相必须被知晓！我们，公民有权！我们要求正义！我们要求自由！在得到应得的东西之前，我们不会停止！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c45.405": {
+      "target": "你意识到他可能有什么传染病。也许你不该靠太近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c47.102.0": {
+      "target": "放弃这头公牛，逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c54.405": {
+      "target": "突然，保安冲进卫生间！他抓住那个阴谋论者，拖着他尖叫着往外走！看来他从入口就能听到他的声音，终于受够了他的胡言乱语和骚扰其他俱乐部顾客。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

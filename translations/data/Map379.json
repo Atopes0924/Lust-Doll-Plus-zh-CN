@@ -1,0 +1,363 @@
+{
+  "_meta": {
+    "sourceFile": "Map379.json",
+    "entryCount": 50,
+    "translatedCount": 50,
+    "updatedAt": "2026-07-06T18:34:19.263Z",
+    "formattedAt": "2026-07-06T18:35:01.493Z"
+  },
+  "entries": {
+    "e1.p0.c0.320": {
+      "target": "琳达",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c10.102.0": {
+      "target": "抚摸她的胯部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c10.102.1": {
+      "target": "抚摸她的胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c10.102.2": {
+      "target": "戳她的肚子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c17.405": {
+      "target": "你用手掌抵住琳达赤裸的胯部，一边抚弄她的阴部，一边坏笑！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c25.405": {
+      "target": "你抚摸琳达的胸部，指尖挑逗地拨弄她淫荡的乳头！她遮住自己，一脸愤慨！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c28.405": {
+      "target": "\"住手！就算我光着身子，你也不能随便碰我！就算我们在打架也不行！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c40.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c12.405": {
+      "target": "你抓住`enemy并电击她！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "\"哇啊啊！好痛，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣扎着想要挣脱触手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你成功把它们扯了下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "你挣扎着想要挣脱触手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c17.405": {
+      "target": "……你无法挣脱它们！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`enemy用一根肉触手击中了你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.405": {
+      "target": "`Enemy推了推眼镜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "`Enemy想推推眼镜，然后想起自己现在没戴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "`enemy用手比划着……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "肉触手从地面射出，试图缠住你！你跳开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c47.405": {
+      "target": "肉触手从地面射出，缠住了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.122": {
+      "target": "你被琳达的肉触手缠住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're ensnared by Linda's meat tentacles!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy显得慌乱而不知所措。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公-公平对决！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy 用爪子猛击你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.405": {
+      "target": "你凑近琳达，开始快速戳她的肚子！她尖叫着拍开你的手，对你发怒了！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c8.405": {
+      "target": "\"咿！这算什么招式？认真跟我打，你个呆子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.405": {
+      "target": "你又凑近开始戳琳达的肚子！它又软又有点肉肉的，你根本停不下来！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "\"啊！住手，你个混蛋！我真不敢相信你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "你忍不住一直戳琳达的肚子！它在召唤你的手指，乞求被戳！她越来越生气了。这可不太妙。 `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "\"住手住手住手！你再戳我肚子一次，我真的会杀了你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c42.405": {
+      "target": "尽管她警告了你，但你知道你必须这么做。你闪转腾挪，躲过她的肉触手，拉近你们之间的距离！琳达惊恐地睁大眼睛，意识到她的防御都无法阻止你！无论她用什么挡在你面前都没用！你就是要戳那个肚子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c44.405": {
+      "target": "\"不，不要！停——下——来——！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c51.405": {
+      "target": "*砰*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c53.405": {
+      "target": "一个巨大沉重的东西砸在你身上，把你压倒在地板上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c62.405": {
+      "target": "接下来你意识到，你的手臂、头和腿都被肉裹住了！无论你怎么挣扎，都无法挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c64.405": {
+      "target": "这下糟了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c69.405": {
+      "target": "\"看吧，所以我警告你停下来。如果你一直做同样的事，我当然会设个陷阱等你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c71.405": {
+      "target": "现在，我想是时候小小报复一下了~。让你戳我可怜的肚子戳那么多次！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "琳达趁你被困无助时戳你的肚子！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c16.405": {
+      "target": "琳达的手指一次又一次地戳进你的肚子，让你尖叫着试图躲开！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "琳达毫不留情地戳你的肚子！你逃不掉！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c33.405": {
+      "target": "你无法理解琳达攻击的真实形态。……不，等等，你能理解！是快速戳肚子！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.405": {
+      "target": "`Enemy 用手指挑逗你的`cock，爱抚着它。 `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "`Enemy 用手指挑逗你的`clit，爱抚着它。 `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c27.405": {
+      "target": "`Enemy 折磨你的`breasts，掐你的乳头直到你叫出声来！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c31.405": {
+      "target": "`Enemy 折磨你的乳头，掐它们直到你叫出声来！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c37.405": {
+      "target": "`Enemy 在你被束缚无助时攻击你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c45.405": {
+      "target": "`enemy 看着你在束缚中扭动，微笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c49.405": {
+      "target": "\"你无处可逃了，`name。投降吧，这样对你我都轻松！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

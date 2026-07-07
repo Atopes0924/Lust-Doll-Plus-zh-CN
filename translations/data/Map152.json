@@ -1,0 +1,207 @@
+{
+  "_meta": {
+    "sourceFile": "Map152.json",
+    "entryCount": 28,
+    "translatedCount": 28,
+    "updatedAt": "2026-07-06T18:34:18.506Z",
+    "formattedAt": "2026-07-06T18:35:00.189Z"
+  },
+  "entries": {
+    "e3.p0.c3.405": {
+      "target": "当你走近破碎的玻璃罩时，琳达脸色苍白。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c5.405": {
+      "target": "“不……它们也进到这里了？该死，这下糟了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "你问她这里面原来有什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "“那是……我不能说。保持警惕就好！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "这个“池塘”里似乎再也捞不出什么东西了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.405": {
+      "target": "有一池黏糊糊的绿色液体，看起来很深邃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c28.102.0": {
+      "target": "不用饵钓鱼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c41.102.0": {
+      "target": "用虫饵钓鱼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c55.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.405": {
+      "target": "你向水中抛下一根钓线……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "你钓到了什么东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "这是什么？一个球体？上面滴着某种蓝色黏液，而且似乎在脉动？你该不该拿着这东西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "……嗯，为什么不呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "你什么也没钓到……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "“呃，你在干什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "当然是钓鱼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c18.405": {
+      "target": "“我看得出来！我是说，你为什么要在这个标本缸里钓鱼！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "……为什么不行？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c23.405": {
+      "target": "“唉……好吧，我不质疑你的理由，但你能不能至少先专注于我们该做的事？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c25.405": {
+      "target": "那等会儿再说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "电梯的外门不见了。你用手电筒照进去，看到下方远处坠毁的电梯残骸。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "电梯外门不见了。你用手电筒照向里面，看到电梯井底部远远在上方。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "电梯外门不见了。电梯井内一片漆黑。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "感觉那个球体好像在回看你。但这不可能吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "……它一直这么浑浊吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "感觉那个球体好像在回看你。但这不可能吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.102.0": {
+      "target": "沉思",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c20.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

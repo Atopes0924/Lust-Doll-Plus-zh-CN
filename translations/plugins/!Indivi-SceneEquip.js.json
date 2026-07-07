@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "sourceFile": "!Indivi-SceneEquip.js",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:19.816Z"
+  },
+  "entries": {
+    "L181#0": {
+      "source": "(Don't wear anything)",
+      "target": "（不穿戴任何物品）",
+      "line": 181,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L326#0": {
+      "source": "Wear",
+      "target": "穿戴",
+      "line": 326,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L327#0": {
+      "source": "Remove",
+      "target": "卸下",
+      "line": 327,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L328#0": {
+      "source": "Remove All",
+      "target": "全部卸下",
+      "line": 328,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L329#0": {
+      "source": "Wear Any",
+      "target": "自动穿戴",
+      "line": 329,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L330#0": {
+      "source": "Save Set",
+      "target": "保存套装",
+      "line": 330,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L331#0": {
+      "source": "Load Set",
+      "target": "加载套装",
+      "line": 331,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L332#0": {
+      "source": "Rename Set",
+      "target": "重命名套装",
+      "line": 332,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L333#0": {
+      "source": "Clear Set",
+      "target": "清空套装",
+      "line": 333,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    }
+  }
+}

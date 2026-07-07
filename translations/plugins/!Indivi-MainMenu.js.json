@@ -1,0 +1,153 @@
+{
+  "_meta": {
+    "sourceFile": "!Indivi-MainMenu.js",
+    "entryCount": 13,
+    "translatedCount": 13,
+    "updatedAt": "2026-07-06T18:34:19.813Z"
+  },
+  "entries": {
+    "L158#0": {
+      "source": "Items",
+      "target": "物品",
+      "line": 158,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L159#0": {
+      "source": "Wear",
+      "target": "穿戴",
+      "line": 159,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L160#0": {
+      "source": "Skills",
+      "target": "技能",
+      "line": 160,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L161#0": {
+      "source": "Options",
+      "target": "选项",
+      "line": 161,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L162#0": {
+      "source": "Save",
+      "target": "保存",
+      "line": 162,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L163#0": {
+      "source": "Load",
+      "target": "读取",
+      "line": 163,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L164#0": {
+      "source": "Sanctum",
+      "target": "圣所",
+      "line": 164,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L165#0": {
+      "source": "Quit",
+      "target": "退出",
+      "line": 165,
+      "col": 17,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L314#0": {
+      "source": "Current States",
+      "target": "当前状态",
+      "line": 314,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L319#0": {
+      "source": "    Str    Nim    Spe    Sen    Mys    Res    Ins    Ero",
+      "target": "    力      敏      速      感      魔      抗      意      色",
+      "line": 319,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L386#0": {
+      "source": "To Title",
+      "target": "返回标题",
+      "line": 386,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L387#0": {
+      "source": "Quit Game",
+      "target": "退出游戏",
+      "line": 387,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L388#0": {
+      "source": "Return to Game",
+      "target": "返回游戏",
+      "line": 388,
+      "col": 20,
+      "quote": "\"",
+      "kind": "addCommand",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    }
+  }
+}

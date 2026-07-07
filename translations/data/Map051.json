@@ -1,0 +1,277 @@
+{
+  "_meta": {
+    "sourceFile": "Map051.json",
+    "entryCount": 38,
+    "translatedCount": 38,
+    "updatedAt": "2026-07-06T18:34:18.232Z",
+    "formattedAt": "2026-07-06T18:34:59.651Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "出发",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.320": {
+      "target": "荒野",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c3.405": {
+      "target": "旅途中，你发现远处有东西在移动……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.102.0": {
+      "target": "去看看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c4.102.1": {
+      "target": "无视它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c7.405": {
+      "target": "你决定前去调查……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "靠近后，你认出了那是什么。那是一辆马车，由几匹马拉着，旁边有几个男人护卫。他们从头到脚穿着单调的衣服，既是为了防晒，还是……为了隐藏身份？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "你可以跟踪他们，看看他们要去哪里，但这可能有危险……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.102.0": {
+      "target": "跟踪他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c16.102.1": {
+      "target": "不跟踪",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c24.405": {
+      "target": "你远远地跟着，小心不被发现……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c37.405": {
+      "target": "……糟了，你跟丢了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c39.405": {
+      "target": "你原路返回，继续前往最初的目的地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c46.405": {
+      "target": "你决定不跟踪他们，转身返回最初的目的地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "旅途中，你偶然发现一片异常可疑的空地。这里会不会有什么东西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.102.0": {
+      "target": "搜索空地",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c5.102.1": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c12.405": {
+      "target": "你的直觉果然没错！搜索该区域后，你发现了一块埋在泥土下的金属板！它因年久和沙砾而变得顽固，但经过努力，你成功撬开了它，露出一段向下延伸至黑暗中的楼梯……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "你发现了一个似乎是隐藏军事基地的地方。大量灰尘和沙砾散落各处，使得地形难以通行。这个基地似乎已经很久没有运作过了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "你环顾四周，但没发现任何异常。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "你原路返回，继续前往最初的目的地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "\"我就送你到这里了。再见，如果你能活够久的话~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "米丝蒂拉不再跟随你，返回了基地深处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c23.405": {
+      "target": "\"我们要分道扬镳了吗？那我期待下次相遇！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "艾琳离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c39.405": {
+      "target": "\"你现在要出发了吗？随时欢迎回来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c41.405": {
+      "target": "林妮离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "前往...``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c77.102.0": {
+      "target": "新方舟城",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c90.102.0": {
+      "target": "废弃小镇",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c103.102.0": {
+      "target": "特兰西瓦尼亚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c115.102.0": {
+      "target": "牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c137.102.0": {
+      "target": "废弃基地",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c149.102.0": {
+      "target": "沙漠",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c157.405": {
+      "target": "荒野在此结束，取而代之的是一望无际的沙漠景观。你周围到处都是沙子和岩石。天气炎热，沙子很难行走；这两者正在不断消耗你的体力。如果你漫无目的地继续前进，可能会筋疲力尽，无法继续...``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c163.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.405": {
+      "target": "你在这里的泥土中发现了一些蹄印。看起来很眼熟...``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你在这里的泥土中发现了一些脚印。看起来很眼熟...``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "_meta": {
+    "sourceFile": "Map427.json",
+    "entryCount": 69,
+    "translatedCount": 69,
+    "updatedAt": "2026-07-06T18:34:19.445Z",
+    "formattedAt": "2026-07-06T18:35:01.794Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "\"喵！过了这里就是猫族领地！如果你是来捣乱的，就得先过我这一关！而且你过不去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.405": {
+      "target": "\"除非……嘿，你认识那个在寺庙那边看守的狐妖吗？我把我的洛丽塔猫帽借给了她，因为她觉得可爱，但现在她不还了！帮我要回来，也许我就能让你进去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.405": {
+      "target": "给她一顶洛丽塔猫帽？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c12.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c15.405": {
+      "target": "\"喵！猫帽！我好想你！好了，你可以上去了！……还有，如果你再见到那只狐妖，我好像拿了她的口红套装。也许你可以帮我还给她。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "\\c[18]不安的感觉依然存在。\\c[0]你确定要靠近吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c7.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.405": {
+      "target": "你鼓起勇气，慢慢靠近角落里的那个身影……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c18.405": {
+      "target": "\"喵！？你吓到我了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "她在这里做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "\"没、没什么！你觉得我一个人关着门在角落里能干什么？真是的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c25.405": {
+      "target": "好吧，不管怎样，她知道怎么打开寺庙另一边卡住的门吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c27.405": {
+      "target": "\"哦，又卡住了？好吧好吧，我来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c35.405": {
+      "target": "猫娘和你一起走到另一边的门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c37.405": {
+      "target": "\"看，你得这样抚摸把手……然后，砰！门开了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "门一开，贝尔就四肢着地冲了出来！看到你，她钻到你两腿之间，紧紧抱住你的腿寻求安全！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.405": {
+      "target": "\"哇！我好害怕！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "她看到的那个人在哪？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c52.405": {
+      "target": "\"在、在那里！角落里！我不敢看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c54.405": {
+      "target": "……你没看到里面还有别人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c58.405": {
+      "target": "\"那里有人！我发誓！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c60.405": {
+      "target": "……好吧，不管了。总之，既然她出来了，你们俩可以回去做你们来这里的事了：好好泡个澡，放松一下，治愈诅咒~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c62.405": {
+      "target": "*抽泣*……\"好……好吧……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c75.405": {
+      "target": "你和贝尔一起泡进浴池！立刻感到无比放松~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c77.405": {
+      "target": "\"哦……我现在不那么害怕了。这真是太棒了，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c86.405": {
+      "target": "然后，你注意到贝尔身上发生了某种变化。她的胸部！正在变大！绝对在变大！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c88.405": {
+      "target": "\"哦哦！你说得对，`miss `name！它们真的在变大！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c94.405": {
+      "target": "像魔法一样，贝尔的胸部开始变大！她随着它们的成长轻声呻吟……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c99.405": {
+      "target": "……继续变大……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c105.405": {
+      "target": "……继续变大..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c114.405": {
+      "target": "终于，它们似乎停止了。贝尔松了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c116.405": {
+      "target": "\"呼..！有那么一瞬间，我以为它们会一直变大下去。那可就太麻烦了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c118.405": {
+      "target": "你仔细观察。上次，它们很快就缩回了她的身体。今天也会这样吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c122.405": {
+      "target": "……显然不会！贝尔的胸部依然丰满硕大，仿佛一直如此！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c124.405": {
+      "target": "\"哇，它们没有像上次那样消失！看，快看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c126.405": {
+      "target": "你正在看~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c130.405": {
+      "target": "贝尔开心地泼水，享受着发育后的乳房带来的感觉。看来这趟旅行非常值得~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c132.405": {
+      "target": "你们一起在浴池中放松。终于，到了离开的时候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c135.405": {
+      "target": "就在这时，事情发生了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c139.405": {
+      "target": "贝尔走出浴池，开始擦干身体。你也开始这样做，然后注意到了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c141.405": {
+      "target": "……贝尔的胸部在缩小吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c147.405": {
+      "target": "你揉了揉眼睛，再看一次。你没有看错。她的胸部正在失去体积！缓慢地，但毫无疑问。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c149.405": {
+      "target": "“……诶？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c156.405": {
+      "target": "贝尔也注意到了。她呆呆地盯着自己的胸口，看着它在眼前缩小。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c158.405": {
+      "target": "“啊……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c166.405": {
+      "target": "然后贝尔转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c168.405": {
+      "target": "“`Miss `name……我的胸部不见了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c170.405": {
+      "target": "是啊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c174.405": {
+      "target": "她沮丧地丢下毛巾，沉回浴池中，在水里吹着忧愁的泡泡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c182.405": {
+      "target": "但就在这时，她的胸部又开始重新长出来了！难道只有泡在这水里才会生长吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c189.405": {
+      "target": "你向浴池服务员询问此事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c191.405": {
+      "target": "“嗯……抱歉。我们的浴水确实能解除大多数诅咒。但你朋友的情况……似乎诅咒在她体内扎根特别深。我们的水只能暂时压制症状，无法根治。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c193.405": {
+      "target": "有什么办法可以解决吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c196.405": {
+      "target": "“一辈子待在这水里？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c198.405": {
+      "target": "“我做不到！我又不是海牛！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c200.405": {
+      "target": "你想也是。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c203.405": {
+      "target": "“……我还听说过一个传闻，沙漠国王拥有一口古泉。据说那泉水能治愈一切！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c205.405": {
+      "target": "当然，这只是传闻，但如果你能找到类似的东西，也许能解除她的诅咒？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c209.405": {
+      "target": "嗯……沙漠国王的古泉……总之，你感谢她的建议。在神殿浴场享受一番后，你和贝尔一起回去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c219.320": {
+      "target": "牛奶农场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c5.405": {
+      "target": "“嗯？你想知道怎么打开狐族那边卡住的门？呃……是谁知道怎么开来着？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "……哦，我想起来了！她大概在那边的房间里休息。别担心，直接进去吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "“我再也不会离开你了，猫帽子！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "你踏进房间的那一刻，一股不祥的预感笼罩了你。有什么东西在这里。你不知道是什么，但让人不安……让你脖子后面的汗毛都竖起来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "你看到有人站在角落里，面朝墙壁。他们一动不动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "有人占了。或者至少……你是这么想的？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "有人占了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

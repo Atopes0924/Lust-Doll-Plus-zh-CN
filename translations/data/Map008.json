@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map008.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:18.069Z",
+    "formattedAt": "2026-07-06T18:34:59.420Z"
+  },
+  "entries": {
+    "e3.p0.c9.405": {
+      "target": "这里似乎有危险的生物。小心点。如果你耗尽所有体力，你将被送回上次的休息点（或者在某些情况下，达到一个坏结局。）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.405": {
+      "target": "\\c[4]注意：你可以点击右上角的“搜索”按钮来立即触发一次随机遭遇。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c15.405": {
+      "target": "这里似乎有危险的生物。小心点。如果你耗尽所有体力，你将被送回上次的休息点（或者在某些情况下，达到一个坏结局。）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c17.405": {
+      "target": "\\c[4]注意：你可以按下“搜索”键，或者如果你启用了移动按钮，点击右上角的按钮，来立即触发一次随机遭遇。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "这里有几排较小的玻璃管。其中许多已经破碎。每根管子的表面都覆盖着一层灰尘，表明这些管子已经很久没有被使用了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "这里有一个冲洗站。你要冲洗一下自己吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c3.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c9.405": {
+      "target": "水冷得惊人，但很清澈。你把自己清洗干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

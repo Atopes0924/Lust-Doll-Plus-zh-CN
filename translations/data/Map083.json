@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map083.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.298Z",
+    "formattedAt": "2026-07-06T18:34:59.805Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "安眠睡眠舱",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c3.405": {
+      "target": "这是一家胶囊旅馆。沿墙排列着各种隔间，供人躺下过夜。虽然可能不适合幽闭恐惧症患者，但对其他人来说，它为“在哪里能睡个好觉”这个问题提供了一个经济实惠的答案。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "活力羊羊",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

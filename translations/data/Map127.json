@@ -1,0 +1,316 @@
+{
+  "_meta": {
+    "sourceFile": "Map127.json",
+    "entryCount": 43,
+    "translatedCount": 43,
+    "updatedAt": "2026-07-06T18:34:18.446Z",
+    "formattedAt": "2026-07-06T18:35:00.066Z"
+  },
+  "entries": {
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.320": {
+      "target": "拦路强盗",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了`enemy的抓握！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你无法挣脱`enemy的抓握！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`enemy朝你猛挥一拳！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "`enemy捏着指关节，怒视着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "`enemy伸手抓向你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "`enemy试图抓住你，但你在最后一刻躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "`enemy用熊抱紧紧抓住了你！他强得离谱，汗臭的呼吸让你头晕目眩！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.122": {
+      "target": "你被`enemy的熊抱抓住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're caught in `enemy's bear hug!\""
+    },
+    "e13.p0.c9.405": {
+      "target": "`enemy发出湿漉漉的吸溜声。它似乎很兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c17.405": {
+      "target": "`enemy朝你甩出一块身体组织。它滑进你的衣服，沿着你的身体挑逗地游走！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.405": {
+      "target": "`enemy开始快速向你冲来！要撞上了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c31.405": {
+      "target": "`enemy试图扑倒你，但你在最后一刻躲开了！它从地上爬起来，转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "`enemy倒在你身上！它黏糊糊的躯体迅速包裹住你的身体，用重量把你压住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.122": {
+      "target": "你被`enemy的史莱姆包裹住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're enveloped in `enemy's slime!\""
+    },
+    "e17.p0.c3.405": {
+      "target": "你走到他面前。既然他不怎么爱说话，那就让他用嘴干点有用的事吧。你低吼着，指向自己两腿之间。他起初犹豫不决，直到你伸手绕到他脑后，直接把他的脸按在你的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "看来这就是他需要的全部鼓励。他凑过来，开始舔弄取悦你的小穴。双手绕到你身后，一手一边托住你的屁股，让你保持不动，继续动作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "他的舌头温暖湿润，炽热的呼吸愉悦地拂过你的肌肤。你满足地叹了口气，一只手抬起揉搓自己的乳头，另一只手玩弄着他的头发。他的技巧有点粗糙，胡茬在你腿间有点痒，但你很享受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "很快，你感到高潮的征兆来临。你双手向下，伸到身后，覆在他放在你屁股上的手上。你的臀部前倾，更贴近他的脸。随着骨盆肌肉收紧，你大声喊叫，高潮在体内爆发，充满快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c13.405": {
+      "target": "心满意足后，你清理干净，把他留在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "你走到他面前。既然他不怎么爱说话，那就让他用嘴干点有用的事吧。你低吼着，指向自己两腿之间。他起初犹豫不决，直到你伸手绕到他脑后，直接把他的脸按在你的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "看来这就是他需要的全部鼓励。他凑过来，开始舔弄取悦你的肉棒。双手绕到你身后，一手一边托住你的屁股，让你保持不动，继续动作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c7.405": {
+      "target": "他的舌头温暖湿润，热气舒适地拂过你的皮肤。你满足地叹了口气，一只手抬起揉捏自己的乳头，另一只手玩弄着他的头发。他的技巧有点粗糙，胡茬在你双腿间有点痒，但你很享受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.405": {
+      "target": "很快，你感到高潮的征兆来临。你双手放下，伸到身后，覆在他放在你屁股上的手上。你的臀部向前顶，贴近他的脸。当你的骨盆肌肉收紧时，你大声叫喊，你的肉棒射进他的嘴里，让他呛住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c13.405": {
+      "target": "满足之后，你清理干净自己，把他留在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c8.405": {
+      "target": "你听到人群对着你的裸体吹口哨和起哄！你感到难为情！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c13.405": {
+      "target": "你感到许多眼睛注视着你，审视着你暴露的每一寸肌肤..！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c18.405": {
+      "target": "你试图专注于战斗。然而，你忍不住感觉到大部分观众都在看着你... `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`enemy把你抱得更紧了！你喘不过气来！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "`enemy疯狂地喘着气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c2.405": {
+      "target": "像野兽一样咆哮着，拦路强盗把你推倒在地，让你四肢着地。他趴到你身上，开始从背后粗暴地抚摸揉捏你的`breasts。他的手顺着你的腹部滑到你的胯部，到处抓捏。你感到他粗重的呼吸喷在你的后颈上。他确实散发着强烈的麝香和烟味。这让你头晕目眩...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c4.405": {
+      "target": "你感到他的勃起顶在你的臀缝间。它很热，而且跳动得如此剧烈。有点调皮地，你扭动屁股蹭着他的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c10.405": {
+      "target": "哎呀，看来这把他惹火了。他的手离开你的身体，开始摸索他的裤子，拉下拉链，露出他粗壮的勃起！靠，那...要进到你里面了，是吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c13.405": {
+      "target": "他的手环住你的腰。然后你感到他的肉棒紧紧挤进你湿润的小穴！他接着用后入式干你，从后面抽插，每次挺进都把你向前顶。你的手握成拳头，随着每次抽插呻吟，他的肉棒摩擦你的阴道壁，感觉越来越爽。它太粗了，你觉得他要把你劈成两半！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c17.405": {
+      "target": "很快，你的骨盆肌肉开始收紧，预示着高潮来临。你做好准备，感到高潮席卷而来，就在此时他在你体内释放了滚烫的精液。他大声咕哝着，又抽插了几下，直到最后一滴精液进入你的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c19.405": {
+      "target": "完事之后，拦路强盗离开了，把你留在地板上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c2.405": {
+      "target": "像野兽一样咆哮着，拦路强盗把你推倒在地，让你四肢着地。他趴到你身上，开始从背后粗暴地抚摸揉捏你的`breasts。他的手顺着你的腹部滑到你的胯部，到处抓捏。你感到他粗重的呼吸喷在你的后颈上。他确实散发着强烈的麝香和烟味。这让你头晕目眩...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c4.405": {
+      "target": "你感到他的勃起顶在你的臀缝间。它很热，而且跳动得如此剧烈。有点调皮地，你扭动屁股蹭着他的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c10.405": {
+      "target": "哎呀，看来这把他惹火了。他的手离开你的身体，开始摸索他的裤子，拉下拉链，露出他粗壮的勃起！靠，那...要进到你里面了，是吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c13.405": {
+      "target": "他的手环住你的腰。然后你感到他的肉棒紧紧挤进你的屁眼！他接着用后入式干你，从后面抽插，每次挺进都把你向前顶。你的手握成拳头，随着每次抽插呻吟，他的肉棒摩擦你的肛壁，感觉越来越爽。它太粗了，你觉得他要把你劈成两半！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c17.405": {
+      "target": "很快，你的骨盆肌肉开始收紧，预示着高潮来临。你做好准备，感到高潮席卷而来，就在此时他在你体内释放了滚烫的精液。他大声咕哝着，又抽插了几下，直到最后一滴精液进入你的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c19.405": {
+      "target": "完事之后，拦路强盗离开了，把你留在地板上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

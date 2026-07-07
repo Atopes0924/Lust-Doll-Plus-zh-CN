@@ -1,0 +1,2076 @@
+{
+  "_meta": {
+    "sourceFile": "Map094.json",
+    "entryCount": 295,
+    "translatedCount": 295,
+    "updatedAt": "2026-07-06T18:34:18.332Z",
+    "formattedAt": "2026-07-06T18:34:59.872Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"这里的大多数工人，包括我，其实都能说一口流利的英语。但如果我用正常方式跟他们说话，就会失去顾客。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "我猜过去很多按摩院都是由英语不好的人经营的，这已经成了行业惯例。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "\"非常感谢！请进！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "\"你好你好，欢迎！要按摩吗？很便宜，对身体和灵魂都好！你不会后悔的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.102.0": {
+      "target": "按摩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c10.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c14.405": {
+      "target": "\"非常感谢！请进！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"这就是你想要的？你不报复了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "好吧，痒痒粉来了……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p1.c0.108t": {
+      "target": "琳琳",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c2.405": {
+      "target": "\"哦不，别用锤头锁！除了那个什么都行！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "*咔嚓——！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "\"……天哪，我想我爱上你了……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "\"你好，叫我琳琳！请脱衣服躺下！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "\"哦，老板！准备好按摩了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.102.0": {
+      "target": "普通按摩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c32.102.1": {
+      "target": "快乐结局（鸡巴）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c32.102.2": {
+      "target": "快乐结局（小穴）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c32.102.3": {
+      "target": "还没",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c39.405": {
+      "target": "你躺在软垫桌上。她开始用专业的手法揉捏你紧绷的肌肉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c46.405": {
+      "target": "按摩结束后，你感到无比放松！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "\"谢谢，欢迎下次光临！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"你好！要按摩吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"你好！要按摩吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "\"你好！要按摩吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"你好！要按摩吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "这里有一座供奉按摩师琳琳的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "琳琳应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c32.405": {
+      "target": "你感到变化在全世界引起共鸣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "琳琳现在变成毛茸茸的了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c38.405": {
+      "target": "你感到变化在全世界引起共鸣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c40.405": {
+      "target": "琳琳现在变成人类了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "你躺在软垫桌上，让她开始工作，舒缓你的酸痛和疲惫。随着疗程进行，你开始暗示希望她处理别的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.405": {
+      "target": "\"好的，老板！\"她用热情的语气说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c10.405": {
+      "target": "在揉捏掉你身体的僵硬后，她让你面朝上躺在桌上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c12.405": {
+      "target": "她将灵巧的双手移到你的胯部，突然用手指戳向你的髋部，手指绕过髋骨用力按压！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.405": {
+      "target": "你的阴茎瞬间勃起，硬得像石头一样！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.405": {
+      "target": "\"这是兴奋穴道！\"她自豪地宣称，显然以前做过很多次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c20.405": {
+      "target": "她按得更用力了，你大声喘息，背部弓起离开桌面。你几乎无法自持，左右摇头，紧握的指节抓住桌边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c22.405": {
+      "target": "她用一只手按住你的髋部，另一只手轻轻握住你的阴茎，轻得几乎感觉不到。她狡黠地笑着，手轻轻向下抚摸你的阴茎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c26.405": {
+      "target": "你瞬间猛烈地射精。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c28.405": {
+      "target": "这是你一生中经历过的最棒的高潮之一，如果不是最棒的话！你花了好几分钟才平静下来。有那么一瞬间，你忘了自己叫什么名字。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c30.405": {
+      "target": "等你恢复过来，她对你露出灿烂的笑容，睁大眼睛，满怀期待。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c32.405": {
+      "target": "\"全部搞定！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c34.405": {
+      "target": "她那招可真危险。让你好奇她那双手里还藏着什么别的本事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c38.102.0": {
+      "target": "给她小费",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c38.102.1": {
+      "target": "不给小费直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c46.405": {
+      "target": "你起身准备离开，但她用身体挡住了去路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c48.405": {
+      "target": "她依然期待地微笑着，但眼中闪过一丝危险的光芒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c50.102.0": {
+      "target": "给她小费",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c50.102.1": {
+      "target": "不给小费直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c66.405": {
+      "target": "结束按摩后，你感觉自己精力充沛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c68.405": {
+      "target": "\"谢谢，欢迎再来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "你躺在软垫桌上，让她开始工作，缓解你的酸痛和疲劳。随着按摩的进行，你开始暗示她希望她按摩其他部位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "\"好的，老板！\"她用热情的语气说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c10.405": {
+      "target": "揉捏完你身体的僵硬部位后，她让你仰面躺在桌上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c12.405": {
+      "target": "她将灵巧的双手移到你的胯部，突然将手指戳进你的髋部，绕过髋骨用力按压！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.405": {
+      "target": "你感觉自己的小穴明显湿润了！简直……泛滥了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.405": {
+      "target": "\"这是兴奋穴道！\"她自豪地宣称，显然已经做过很多次了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c20.405": {
+      "target": "她按得更用力了，你倒吸一口气，背部弓起离开桌面。你几乎无法自持，左右摇晃着头，紧握的指节抓住桌边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c22.405": {
+      "target": "她用一只手按住你的髋部，另一只手越过你的入口上方，轻轻拨开你的阴唇，露出滴着水、准备就绪的小穴。她狡黠地一笑，偷偷伸进一根手指，极其轻柔地用指尖扫过你小穴的顶部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "你立刻猛烈地高潮了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c28.405": {
+      "target": "这是你人生中最棒的高潮之一，甚至可能就是最棒的！你花了好几分钟才平静下来。有那么一瞬间，你连自己的名字都忘了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c30.405": {
+      "target": "等你恢复过来，她对你露出灿烂的笑容，睁大眼睛期待地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c32.405": {
+      "target": "\"全部搞定！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "她这招可真危险。让你不禁好奇她那双手里还藏着什么别的本事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c38.102.0": {
+      "target": "给她小费",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c38.102.1": {
+      "target": "不给小费直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c46.405": {
+      "target": "你起身准备离开，但她用身体挡住了去路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c48.405": {
+      "target": "她仍然期待地笑着，但眼中闪过一丝危险的光芒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c50.102.0": {
+      "target": "给她小费",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c50.102.1": {
+      "target": "不给小费直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c66.405": {
+      "target": "结束疗程后，你感觉自己精力充沛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c68.405": {
+      "target": "\"谢谢，下次再来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "你试图推开她，从桌子上下来。就在这时，事情发生了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "琳琳以闪电般的速度，用训练有素的手指戳向你的身体，快速按压了几个穴位。你的力气完全消失，瘫倒在软垫桌上，动弹不得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "\"这是让你不能动的穴位！老板，你麻烦大了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c9.405": {
+      "target": "看来她很不喜欢没礼貌的人。也许你当初还是该给她小费。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "\"太晚了！是时候给老板上一课了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "她抬起你的手臂，分开你的双腿。你挣扎着反抗，但此刻你虚弱得像只喵喵叫的小猫。她毫不费力地把你的四肢绑在桌腿上，让你四肢大张，暴露弱点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.405": {
+      "target": "把你绑好后，她开始抚摸你的身体，沿着各处又戳又按。这相当痒，你忍不住想躲开她的触碰，至少尽你所能。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.405": {
+      "target": "\"呵呵，老板很敏感嘛……这下你可麻烦大了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "她迅速将手指戳进你脖子和头部的穴位。然后转身走向旁边的桌子，从桌上拿起一根羽毛，在手心试了试。接着来回挥舞着羽毛，带着威胁的笑容向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "\"嘻嘻，说不定老板还挺享受？琳琳应该加钱才对。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c30.405": {
+      "target": "无视你的抗议，她开始用羽毛在你的肚子上舞动，用尖端勾勒着轮廓。其实感觉还不错。羽毛轻轻搔痒，但远不到折磨的程度。事实上，几乎让人感到愉悦和放松。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "她将羽毛沿着你的身侧向上移动，然后在你腋窝里旋转尖端，挑逗那里的敏感点。接着又移到锁骨，在耳边撩拨，让你因为痒感而摇头傻笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "你开始怀疑她是不是就打算这样对你。如果仅此而已，那也许没那么糟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c37.405": {
+      "target": "几分钟后你才注意到。起初你以为只是错觉。但随着时间的推移，你感觉对羽毛的触碰越来越敏感。一开始只是轻微的痒，现在却让你不由自主地扭动挣扎。你立刻想起她之前按过的穴位。毫无疑问，那就是罪魁祸首。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "意识到这一点也帮不了你。你无法反抗，只能任由她",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c42.405": {
+      "target": "一只手捏起你的乳房，用羽毛绕着轮廓画圈。你的身体变得如此敏感，以至于你必须绷紧身体，感受每一缕羽毛轻拂过皮肤表面。当她开始用羽毛摩擦你挺立的乳头时，你忍不住发出无助的尖叫和傻笑，拼命挣扎着想摆脱这种痒感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c46.405": {
+      "target": "她用羽毛拂过你的胸膛，懒洋洋地从一个乳头扫到另一个，来回往复。这种感觉令人抓狂，你用力摇头，试图分散注意力。但毫无喘息之机。她只需继续来回拨动羽毛，来回，来回，来回……不久，你就成了一个傻笑的烂摊子，不停地眨眼忍住泪水，徒劳地应对着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c52.405": {
+      "target": "然后你注意到羽毛正旋转着向下朝你的胯部移动。你咽了口唾沫，第一次注意到",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c55.405": {
+      "target": "你的鸡巴有多硬。像一条慢慢逼近的蛇，羽毛一寸一寸地靠近目标。它轻轻拂过你阴茎的根部，然后沿着下侧向上，直到龟头下方敏感的皮肤，再向下返回。然后上，下。上，下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c57.405": {
+      "target": "你的神经末梢疯狂了。每一缕羽毛的缓慢触碰都让你濒临极限，随时可能爆发。只要她再加一点压力，或者再快一点……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c59.405": {
+      "target": "她知道。你能从她眼中看出来。就在你即将射精的瞬间，她退开了，让你沮丧地停留在边缘。她用羽毛扫过你的大腿内侧，嘲弄着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c61.405": {
+      "target": "\"老板想要吗？很想要？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c63.405": {
+      "target": "你沮丧地呻吟着，用力点头。她邪恶地笑了笑，抓住你的`balls，把皮肤拉紧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c65.405": {
+      "target": "\"老板下次记得给小费哦？不然的话……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c67.405": {
+      "target": "她用羽毛在你的`balls上来回摩擦，让你跳起来扭动不已。你绝望地点头，同意下次一定记得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c69.405": {
+      "target": "\"好啦！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c73.405": {
+      "target": "她再次开始对付你的鸡巴，一只手握住它，另一只手用羽毛快速上下拨弄龟头，然后挑逗龟头下方。在额外的刺激下，你很快就再次射精，和第一次一样头晕目眩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c77.405": {
+      "target": "你的小穴有多湿。羽毛像一条慢慢逼近的蛇，一寸一寸地向下移动，靠近目标。它轻柔地在你裂缝的底部周围拂过，然后沿着你褶皱内敏感的皮肤向上轻抚，再向下回去。接着向上，再向下。向上，向下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c79.405": {
+      "target": "你的神经末梢疯狂了。羽毛触须的每一次缓慢触碰都让你濒临高潮，随时准备喷发。如果她再多用一点力，或者再快一点摩擦……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c81.405": {
+      "target": "她知道。你能从她眼中看出来。就在你即将高潮的那一刻，她退开了，让你在令人沮丧的边缘徘徊。她用羽毛摩擦你的大腿内侧，嘲弄着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c83.405": {
+      "target": "“老板想要吗？很想要吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c85.405": {
+      "target": "你沮丧地呻吟着，用力点头。她邪恶地笑着，抓住你的`balls，把皮肤拉伸开来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c87.405": {
+      "target": "“老板下次记得给小费？否则……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c89.405": {
+      "target": "她用羽毛在你的`balls上来回锯动，让你跳起来扭动不已。你绝望地点头，同意下次一定记得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c91.405": {
+      "target": "“好吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c95.405": {
+      "target": "她再次开始对付你的小穴，一只手抚摸着上壁，另一只手用羽毛在你的阴蒂上快速上下拨动，挑逗着它的尖端。有了额外的刺激，没过多久你就再次高潮，和第一次一样头晕目眩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c1.405": {
+      "target": "“哎呀，是强壮的老板！你来按摩吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "你有点警惕，想知道她是否可能因为你在擂台上打败了她而想报复。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "“老板赢了是因为老板强壮，琳琳不强！没有怨恨！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.102.0": {
+      "target": "普通按摩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c8.102.1": {
+      "target": "快乐结局（鸡巴）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c8.102.2": {
+      "target": "快乐结局（小穴）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c8.102.3": {
+      "target": "还没决定",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c8.405": {
+      "target": "你脱掉衣服，爬上按摩床躺下。就在你放松警惕的那一刻，她突然一击打中你的脖子，让你的动作变得迟钝！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c10.405": {
+      "target": "你真的应该更小心一点的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "“没有怨恨……但不代表没有报复！琳琳要惩罚老板，毫不留情！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c18.405": {
+      "target": "她迅速把你的四肢绑在床上，让你动弹不得。她击中的穴位又松开了，让你从麻痹中解脱出来，但那时已经来不及挣脱了。不过，这并不妨碍你尝试。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c39.102.0": {
+      "target": "内射过量",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c39.102.1": {
+      "target": "拒绝震动",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c49.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c3.405": {
+      "target": "琳琳无视你的挣扎，走到一个架子前，倒了一杯某种液体。她端着杯子回到你身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c5.405": {
+      "target": "\"特制茶。老板喝~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c8.405": {
+      "target": "正当你准备把茶喷回她脸上时，她猛地戳了一下你的脖子侧面！你的喉咙张开了！她按住你的嘴，把药水倒了进去。药水溅入你的食道，留下苦涩的草药味。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c10.405": {
+      "target": "你咳嗽着，问她那茶里到底有什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "\"惊喜~。琳琳亲自泡的茶，用了远方来的特殊根茎。老板很快就会明白。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "然后你感觉到了……一股灼热感从你的胯下升起。起初很微弱，但很快加剧，变得越来越热！你感到裤裆里的肉在移位，不禁叫出声来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c21.405": {
+      "target": "一大块肉从你的胯下猛地突出！强烈的冲击波传遍全身，让你弓起背离开床面！你疯狂地喘息着，低头看着双腿间这个新长出的突起。它有着非常熟悉的、阴茎的形状……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c24.405": {
+      "target": "\"琳琳的新玩具来了！现在来测试！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c26.405": {
+      "target": "她跳起来抓住你的新鸡巴，用力捏紧！你倒吸一口气，在一个非常陌生的地方感受到强烈的挤压感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c28.405": {
+      "target": "\"嗯~……硬、热，而且非常敏感！琳琳会非常享受这个！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c34.405": {
+      "target": "她跳到你身上，跨坐在你的腰上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c36.405": {
+      "target": "\"老板也许能在擂台上打败琳琳，但老板能在纯粹的性较量中赢过琳琳吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c38.405": {
+      "target": "她撩起裙摆，露出她一直没穿内裤的事实！她光裸的阴部温暖皮肤在你鸡巴的下面摩擦着，同时她在你身上移动重心！她得意地笑着，感受到你的阴茎在她身下不受控制地充血搏动，向上顶起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c40.405": {
+      "target": "\"琳琳每天都练习凯格尔收缩！永远不会在性较量中输！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c47.405": {
+      "target": "她把剩下的裙子脱掉，扔到一边。她将你搏动的肉棒对准自己下方，然后滑坐上去，让你唇间逸出一声轻柔的呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c49.405": {
+      "target": "\"现在，开始~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c51.405": {
+      "target": "她开始骑你，让你的鸡巴在她温暖柔软的阴道壁里上下抽动！她很紧……非常紧。每当你的鸡巴消失在她体内时，她就会用她所有凯格尔训练出的力量夹紧你，让你因强烈的快感而倒吸一口气！她一遍又一遍地重复这个动作，不给你任何恢复的时间，紧接着就是下一次强烈的阴道挤压！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c56.405": {
+      "target": "面对如此压倒性的攻势，你很快就被迫高潮了！你用力挺出，将精液射入琳琳体内！她强烈的技巧以不可思议的力量榨取着你鸡巴里的精液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c58.405": {
+      "target": "\"老大已经输了吗？没关系，没人能逃过琳琳的绝技！但老大的惩罚还没结束！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c61.405": {
+      "target": "她将手指戳进你的臀部！力道直冲你的胯下！你那根已经开始变软的肉棒……迅速恢复生机，搏动着准备迎接更多！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c63.405": {
+      "target": "\"老大现在像公牛一样威猛……永远不会软！现在，第二轮！我们一直干到琳琳认输！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c65.405": {
+      "target": "她狡黠地轻笑，眯着眼睛俯视着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c67.405": {
+      "target": "\"但老大已经知道，琳琳永远不会输~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c70.405": {
+      "target": "她再次跨坐在你身上。你那因高潮而变得敏感的肉棒，承受着更强烈的挤压，让你哭喊着弓起身体撞向她！她毫不留情，脸上挂着得意的笑容，不断将你抽插进出。她那湿润的小穴像第二张嘴，吞下你美味的肉棒，在里面咀嚼。快感痛苦得难以承受，你感觉自己随时会崩溃！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c74.405": {
+      "target": "你第二次射精，将更多白色种子射入她体内。每当她放松阴部肌肉时，白色粘稠的精液就会滴落，溅在你身上。她急促地喘息着，满脸通红，汗流浃背。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c76.405": {
+      "target": "\"老大又输了……但也许琳琳也快输了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c78.405": {
+      "target": "为了你可怜的、被咀嚼过的肉棒，你真心希望如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c82.405": {
+      "target": "然后，她猛戳自己的臀部！她因自己手指的力道而畏缩了一下。然后她看着你，眼中闪烁着狂野的光芒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c84.405": {
+      "target": "\"现在琳琳不会输了。琳琳不会输，直到老大输很多很多次！老大准备好了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c87.405": {
+      "target": "不等你回答，她再次在你身上挤压。当愉悦的压力再次包裹住你的肉棒时，你的眼睛翻白，被迫回到她的性爱地狱中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c89.405": {
+      "target": "她一遍又一遍地榨取你，直到你最终昏过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c105.405": {
+      "target": "你终于醒来，身上的束缚已经解开，但下身感到极度酸痛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c107.405": {
+      "target": "\"老大在琳琳面前输了7次。琳琳非常强！随时接受挑战！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c3.405": {
+      "target": "琳琳无视你的挣扎，走到架子前，拿回一些相当令人担忧的物品：一根巨大的黑色假阳具、一个同样黑色的肛塞、一条内裤、一瓶某种粉红色粘液，以及一个束缚头套。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c5.405": {
+      "target": "\"老大想要爽一把？琳琳会满足你~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c7.405": {
+      "target": "她打开瓶子，将粘液涂抹在假阳具和肛塞上，让它们在昏暗的光线下闪着粉色的光泽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c9.405": {
+      "target": "\"春药果冻，\"她解释道，\"让你感觉很热……很爽！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c15.405": {
+      "target": "她走到你的胯部，将假阳具猛地插入你体内！粘滑的橡胶粗度填满了你的内部！当你还在适应这种感觉时，你感觉到她也将肛塞推了进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c21.405": {
+      "target": "然后她把内裤系在你身上，将两个性玩具固定在你体内，防止它们掉出来。你感觉到她在下面摆弄，好奇她在做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c23.405": {
+      "target": "然后你明白了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c25.405": {
+      "target": "它们是震动玩具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c28.405": {
+      "target": "肛塞和假阳具的嗡嗡震动感很快开始在你的肛门和阴道内挑逗。同时，催情果冻的效果也开始显现。你感到胯部变得越来越热、越来越敏感，每一秒都在加剧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c30.405": {
+      "target": "结果，快感也以惊人的速度迅速增加！没过多久，你就在束缚中喘息扭动，被震动刺激着格外敏感的肛门和阴道，越来越接近高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c33.405": {
+      "target": "不过，琳琳还没完。看到你扭动得这么厉害，她顺着你的髋部摸索，然后用力将手指戳了进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c35.405": {
+      "target": "\"这是阻止高潮的穴位。但还能感受快感。持续一小时！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c37.405": {
+      "target": "你因这突如其来的发展瞪大了眼睛。你结结巴巴地向她抗议，当然，她充耳不闻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c46.405": {
+      "target": "然后，她把头罩套在你脸上，剥夺了你说话和视物的能力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c48.405": {
+      "target": "\"现在琳琳去办事。拜拜~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c50.405": {
+      "target": "你挣扎着束缚，大喊让她回来！头罩阻碍了你的声音，只发出闷闷的呻吟，任何听者都无法理解。公平地说，你知道她无论如何也不会听。随着时间的推移，你确信了：她完全打算让你这样待上整整一小时。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c53.405": {
+      "target": "到现在，催情果冻已经完全渗入你的身体。你的胯部并没有对体内的震动感到麻木。相反，它们变得越来越明显，以持续强烈的刺激愉悦着你最敏感的部位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c55.405": {
+      "target": "更糟的是，缺乏其他刺激导致你所有思绪都集中在那一点上。你完全无法抵抗假阳具和肛塞在你敏感肉体上的震动，它们一遍又一遍地刺激着你，带来愉悦感，既无法挣脱，也无法高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c59.405": {
+      "target": "随着时间一分一秒过去，你感到即将高潮的冲动在胯部积聚。你的臀部从床上抬起，扭动挣扎，抓住绳索，愉悦的震动诱使你发出一声声闷闷的、沮丧的呻吟。你想高潮。非常想。你部分希望琳琳犯了错；她没有准确击中穴位，你很快就会高潮..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c61.405": {
+      "target": "...但并没有发生。你很快意识到。如果你能高潮，早就高潮了。没有犯错。你完全被困在快感地狱中，生殖器被持续刺激震动，看不到释放的尽头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c63.405": {
+      "target": "你受不了了。你身体的每一寸都燃烧着高潮的欲望！你不停地挣扎，拉扯绳索直到肌肉酸痛。你甚至不知道如果挣脱了会做什么...自己摸会有用吗？无所谓。你无法清醒思考。你脑海中的每一个念头都只专注于你如何被这强烈的高潮冲动慢慢逼疯。然而，你别无选择，只能坚持...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c68.405": {
+      "target": "\"琳琳回来了！老板玩得开心吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c70.405": {
+      "target": "你从未如此高兴听到琳琳的声音。你上下拍打臀部，向头罩里发出恳求的呻吟，清楚地表明你巨大的需求！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c72.405": {
+      "target": "\"哎呀哎呀！看来老板玩得很开心！现在老板想要快乐结局，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c81.405": {
+      "target": "头罩被从你头上取下，让你能再次看见和说话。你大口呼吸新鲜空气，用力点头，尽管喉咙干渴还是恳求着。当她看到你咳嗽时，拿来一杯水帮你喝下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c83.405": {
+      "target": "\"嗯嗯，老板非常想要好结局。也许琳琳应该给？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c85.405": {
+      "target": "她调皮地用手指在你的臀部周围挑逗。即使这样，此刻也让你兴奋不已。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c88.405": {
+      "target": "\"但是琳琳太沮丧了，找不到缓解压力的穴位。琳琳就是个没用的弱鸡女孩！呜呜呜！除非老板能让琳琳开心起来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c90.405": {
+      "target": "她盯着你，不知怎么地既得意又期待地咧嘴笑着。你赶紧告诉她，她不是失败者，她这么年轻就这么强壮和熟练。你还补充说，她非常可爱和时尚，甚至她的口音也很可爱，而且她工作这么努力，真的比你强太多了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c92.405": {
+      "target": "\"嗯嗯，真的吗？老板不是为了让琳琳开心才撒谎的吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c94.405": {
+      "target": "当然，绝对，肯定不是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c96.405": {
+      "target": "\"...好吧！那琳琳开心了，老板也可以开心！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c98.405": {
+      "target": "她将手指戳进你的臀部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c102.405": {
+      "target": "你立刻高潮了。一次又一次。仿佛你之前经历的所有性快感都一层层叠加在一起，现在一下子全部倾泻而下！你的后背剧烈弓起，臀部挺出，眼睛上翻，嘴巴大张，在束缚中挣扎，无尽的快感和解脱席卷你疲惫身体的每一寸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c116.405": {
+      "target": "过了几分钟，最后一次高潮才结束。琳琳解开了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c118.405": {
+      "target": "\"现在老板感觉很放松，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "\"老板的胸好大！难怪老板来找琳琳~。琳琳给非常深的按摩，对背痛有好处，好吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "\"哦呀？老板在做特殊训练？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c21.405": {
+      "target": "\"哇，老板一定训练有素，才能不需要感官！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c30.405": {
+      "target": "\"咦！老板让琳琳看到了什么？嘻嘻~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c37.405": {
+      "target": "\"哎呀，老板喝酒了！如果按摩时老板尿出来，琳琳会很生气的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c44.405": {
+      "target": "\"啊，老板宿醉了。如果老板想要，琳琳提供特殊解酒药？...其实不特殊。只是香蕉，哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c52.405": {
+      "target": "\"啊，老板还活着~。潜入成功了吧？琳琳佩服老板的胆量！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c60.405": {
+      "target": "\"老板你好！今晚要按摩吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c66.405": {
+      "target": "\"你好！我是琳琳！要按摩吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "你靠近琳琳，偷偷伸手去够她的手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c11.405": {
+      "target": "“嗯？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c13.405": {
+      "target": "哇，好险！她差点发现你在抓她的手。这已经够尴尬的了……你假装在专心看墙上的什么东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c20.405": {
+      "target": "你慢慢地把手伸向她的手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c22.405": {
+      "target": "冷静地……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c24.405": {
+      "target": "轻柔地……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c32.405": {
+      "target": "成功了！你的手包住了她的手！她的手指带着一种坚韧，诉说着多年磨练技艺的故事。你品味着她掌心的温暖，小巧却蕴藏着强大的力量。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c41.405": {
+      "target": "她什么也没对你说。你们目光相遇。她脸红了。你也感到自己的脸在发烫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c43.405": {
+      "target": "她的眼睛眯了起来。空气中弥漫着紧张的沉默。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c45.405": {
+      "target": "你屏住了呼吸……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c48.405": {
+      "target": "“老板也想牵另一只手吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c50.405": {
+      "target": "这个念头让你不知所措。你决定在太过冲动、做出可能后悔的事之前，松开她的手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c6.405": {
+      "target": "“老板在玩危险的游戏。希望老板知道自己在做什么！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c8.405": {
+      "target": "如果她要隐藏身份，她可能只能帮忙对付门口的守卫……问题在于，是让她帮忙偷门钥匙，还是干掉守卫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c14.405": {
+      "target": "你向琳琳问起唐。一提到他的名字，她就沉下脸来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c16.405": {
+      "target": "“琳琳有种感觉，老板要问非常麻烦的事。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c18.405": {
+      "target": "她说得对。你简单解释了卡西发生的事，以及你想救她。但你需要她的帮助。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c21.405": {
+      "target": "“老板心肠好。太好了。给别人惹麻烦。按摩店付钱给唐才能在贫民窟做生意。如果唐发现琳琳帮老板，整个店都会受罚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c23.405": {
+      "target": "……不过，琳琳还是能帮忙。但有条件。琳琳不能做暴露脸的任务。而且老板得让琳琳觉得值得，好吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c25.102.0": {
+      "target": "寻求她的帮助",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c25.102.1": {
+      "target": "重新考虑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c30.405": {
+      "target": "你付钱请琳琳帮忙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c32.405": {
+      "target": "\"老板在玩危险的游戏。希望老板知道自己在做什么！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c34.405": {
+      "target": "如果她要隐藏身份，可能只能帮忙对付门口的守卫……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c52.102.0": {
+      "target": "请她偷守卫的钥匙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c52.102.1": {
+      "target": "请她打倒守卫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c52.102.2": {
+      "target": "打听唐的手下的日程",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c56.405": {
+      "target": "你问她能否帮忙从守卫那里偷到唐藏身处的钥匙，比如你为她分散注意力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c58.405": {
+      "target": "\"哼，老板把琳琳当小偷了！……琳琳只是碰巧手指灵活。不过，琳琳能做到。老板最好擅长分散注意力！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c60.405": {
+      "target": "商量好细节后，你计划在准备好攻击唐的藏身处时来找她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c66.405": {
+      "target": "你问她能否帮你打倒门口的守卫。如果你解决一个，她可以从另一个背后偷袭，在他反应过来之前打晕他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c68.405": {
+      "target": "\"嗯，老板对琳琳的一击必杀技术很有信心。……好吧，琳琳能做到。老板想攻击唐的藏身处时，来找琳琳，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c70.405": {
+      "target": "商量好细节后，你计划在准备好攻击唐的藏身处时来找她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c76.405": {
+      "target": "你问她是否有唐的手下经常来这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c78.405": {
+      "target": "\"唐的手下常来店里。但小费给得少，所以不太受欢迎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c80.405": {
+      "target": "你了解了唐的手下的日程！这应该能帮你计划何时潜入，以便少对付一些人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c8.405": {
+      "target": "当你收拾行李时，你的假通行证掉到了地上。琳琳捡了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c10.405": {
+      "target": "\"哦呀？老板，这是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c13.405": {
+      "target": "这是希望能让你进入上纽瓦克的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c15.405": {
+      "target": "\"哎呀呀……老板一定觉得自己是命星下凡，才敢用这么差的通行证上去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c17.405": {
+      "target": "这可不是好兆头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c20.405": {
+      "target": "\"嘻嘻，老大没胆子了？老大该谢谢琳琳救了老大免于被逮捕的尴尬！琳琳还知道让老大顺利上去的办法哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c22.405": {
+      "target": "真的？什么办法？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c24.405": {
+      "target": "\"什么办法呢？琳琳想想？嗯哼~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c26.405": {
+      "target": "……看来她想要点小报酬才肯透露这个消息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c28.102.0": {
+      "target": "给她20信用点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c28.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c34.405": {
+      "target": "\"老大改变主意的话，琳琳就在这儿哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c2.405": {
+      "target": "\"好，琳琳给你看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c4.405": {
+      "target": "她离开房间，示意你跟上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c13.405": {
+      "target": "你们没走远。实际上，只是下楼到了纹身店。她招呼纹身师。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c15.405": {
+      "target": "\"哦，是你啊，琳琳。什么事？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c17.405": {
+      "target": "\"嗨嗨！老大想去上城，但老大只有假通行证。也许看看？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c20.405": {
+      "target": "你把通行证递过去。纹身师看了看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c22.405": {
+      "target": "\"嗯，怎么说呢……要是你真能用这张薄如蝉翼的厕纸混进去，那检查站的工作人员真该去查查眼睛了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c24.405": {
+      "target": "换句话说，你用它蒙混过关的可能性微乎其微。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c26.405": {
+      "target": "\"不。但琳琳带你来就是为了这个。500信用点，我帮你把通行证修好，保证你能顺利通过检查站。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c30.405": {
+      "target": "你实际上已经没有通行证了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c32.405": {
+      "target": "\"哎呀，老大试过通行证了？老大很勇敢~，还是说很蠢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c34.405": {
+      "target": "嗯……重点是，现在没了。纹身师点点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c36.405": {
+      "target": "\"没关系。下次你想上去的时候，把假通行证带到这里来。500信用点，我帮你修好，保证你能顺利通过检查站。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c40.405": {
+      "target": "\"现在老大知道了！琳琳回楼上去了。再来看琳琳哦，好吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c42.405": {
+      "target": "看来你可以来这里提升假通行证的质量。不过那个价格可不便宜……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c18.102.0": {
+      "target": "握住她的手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c18.102.1": {
+      "target": "请她帮忙对付唐",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c18.102.2": {
+      "target": "询问关于去U.N.A.的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c18.102.3": {
+      "target": "给她看黏液球",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c28.405": {
+      "target": "你向琳琳询问如何进入上纽瓦克。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c30.405": {
+      "target": "“怎么进去呢？琳琳在想？嗯哼~？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c32.405": {
+      "target": "……看来她期待用这条信息换点小东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c34.102.0": {
+      "target": "给她20信用点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c34.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c42.405": {
+      "target": "“老板要是改变主意了，琳琳就在这儿~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c50.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c10.405": {
+      "target": "你拿出黏液球给琳琳看。它原地颤动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c12.405": {
+      "target": "“哦！好可爱的客人！琳琳给做个非常彻底的按摩！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c16.405": {
+      "target": "她从你手中接过球，放在按摩床上。黏液球好奇地吱吱叫着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c18.405": {
+      "target": "“因为史莱姆滑溜溜的，就不用按摩油了，好吗~？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c20.405": {
+      "target": "她用双手开始揉捏黏液球滑溜溜的身体！凝胶状的物质在她的指尖间上下挤压。当她按压那球状的红色核心时，它像一条滑溜的鳗鱼在胶状身体里四处流动，怎么也抓不住！黏液球剧烈地颤抖着！你分不清它是真的享受按摩，还是只是想玩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c27.405": {
+      "target": "几分钟后，琳琳的手停了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c29.405": {
+      "target": "“现在是琳琳的‘特别’按摩时间~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c39.405": {
+      "target": "然后她脱下裙子，褪下内裤，爬上按摩床！她跪在黏液球上方，把阴部对着它。它期待地颤动着……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c41.405": {
+      "target": "琳琳把臀部压到黏液球上！她的阴部紧贴着黏滑的凝胶皮肤，把它压进床垫，开始用有力的臀部摩擦和按摩球体。球剧烈摇晃起来！它开始回舔琳琳的阴部，决心让她高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c43.405": {
+      "target": "“哎呀~！可爱的客人在舔琳琳！琳琳本该取悦可爱的史莱姆，不是史莱姆取悦可爱的琳琳~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c47.405": {
+      "target": "琳琳在黏滑球体上来回磨蹭，而它则舔舐吸吮着她。尽管她尽力而为，但很明显她在这场较量中撑不过这个黏滑球体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c49.405": {
+      "target": "\"嗯嗯~……可爱的客人真棒……明明应该是琳琳来按摩……琳琳别无选择，只能……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c54.405": {
+      "target": "琳琳弓起背，跨坐在黏滑球体上高潮了！当她的体液喷涌而出时，球体将它们吸食干净，融入自己黏滑的身体中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c60.405": {
+      "target": "满足的琳琳从黏滑球体上下来。你问她，为什么你没有得到这种按摩待遇？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c62.405": {
+      "target": "\"嘻嘻，老板想要？那老板得和可爱的史莱姆一样招人喜欢才行~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c64.405": {
+      "target": "她把它舀起来，在怀里抱了一会儿，然后还给了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

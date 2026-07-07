@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map293.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:19.003Z",
+    "formattedAt": "2026-07-06T18:35:00.966Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"虽然我和其他人一样都是科学家，但他们总是让我在这里做秘书的工作，因为我们一直把分配的经费花在别处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "这不公平！看在上帝的份上，雇个真正的秘书吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

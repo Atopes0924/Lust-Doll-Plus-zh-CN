@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map517.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.676Z",
+    "formattedAt": "2026-07-06T18:35:02.172Z"
+  },
+  "entries": {
+    "e3.p0.c3.405": {
+      "target": "\"嘿！我在私人洞里的时候你打扰到我了！等着轮到你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"为什么我们还在保护法老的宝藏，即使他已经去世很久了？有时候我也问自己同样的问题……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "\"你要担心的不只是我们拉米亚。已故法老的魔法在这些大厅里无处不在！如果你选择深入探索，你可能会发现超出你预期的东西！嘶嘶~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,1425 @@
+{
+  "_meta": {
+    "sourceFile": "Map197.json",
+    "entryCount": 202,
+    "translatedCount": 202,
+    "updatedAt": "2026-07-06T18:34:18.672Z",
+    "formattedAt": "2026-07-06T18:35:00.436Z"
+  },
+  "entries": {
+    "e1.p0.c1.320": {
+      "target": "皮克西的巢穴",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e1.p0.c17.405": {
+      "target": "你走进一间黑暗阴森的房间。四周的架子和桌子上摆满了神秘物品，比如装有奇怪标本的烧瓶和瓶子、古老的卷轴和典籍，以及其他无法辨认的怪异小物件。房间中央是一个用血红色绘制的扭曲魔法阵。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c23.405": {
+      "target": "这里还有别人：一个脸色苍白的女孩，身穿破烂的黑色斗篷，身上附着奇怪的外骨骼装置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c25.405": {
+      "target": "“你是怎么找到这个地方的..？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c28.405": {
+      "target": "你告诉她你是如何偶然发现这里的。她眯起了眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c30.405": {
+      "target": "“这个地方是……秘密。既然你知道了，你必须……消失。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c32.405": {
+      "target": "她做了个手势。入口突然在你身后关闭了！斗篷女孩朝你走来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c38.102.0": {
+      "target": "与她战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c38.102.1": {
+      "target": "解释你的情况",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c45.405": {
+      "target": "你请她等一下。你们俩不必战斗。也许你们可以互相帮助。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c47.405": {
+      "target": "“……解释。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c49.405": {
+      "target": "你告诉她你是如何和瑞妮一起来到这里，以及她如何被困在镜子陷阱里的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c51.405": {
+      "target": "“你是魅魔的盟友？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c53.405": {
+      "target": "……算是吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c0.108t": {
+      "target": "小精灵",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c4.405": {
+      "target": "牢房里关着一个牛仔女孩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.405": {
+      "target": "“救命！请不要拿我献祭！我、我不是处女，我发誓！如果我不是处女，那就没用了吧！？”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "斗篷女孩放松了警惕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "“你……不是主人的仆人。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "你甚至不知道这个主人是谁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c9.405": {
+      "target": "\"主人住在墓地尽头的一座庄园里。他们……对……特兰西瓦尼亚的现状负有责任。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "你的朋友现在很可能也在那里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "\"……我们有一个共同的敌人。也许我们可以成为……盟友。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "她做了个手势，打开了离开这里的路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "\"我会打开通往城镇的大门。等你准备好了……在庄园入口处见我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c23.405": {
+      "target": "你告诉她你的名字，并询问她的名字。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c25.405": {
+      "target": "她脸红了，移开了视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c27.405": {
+      "target": "\"……皮克西。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.405": {
+      "target": "你醒来时发现自己身处险境。你被某种黑暗魔法悬在空中，手腕和脚踝被固定着。正下方是之前那个扭曲的魔法阵。它给你一种不祥的预感，仿佛随时可能有什么东西从中冒出来，在你无助地悬吊时攻击你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "那个穿斗篷的女孩坐在附近，读着一本古代典籍。当她看到你醒了，便放下书朝你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "你等她开口，但她只是沉默地盯着你。你问她为什么抓你，或者打算对你做什么。她完全无视你，反而走到书架前，取下一本又大又重的典籍。她施了个法术，让它漂浮起来，然后把它带回到你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "她翻开书，用一种阴森、非人的声音开始吟唱。房间暗了下来，一股黑暗的风开始吹起。你身下的魔法阵发出光芒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "最终，那些阴影般的恐怖存在缩回了传送门。你被关进房间角落的一个笼子里，躺在那里，精疲力竭。房间里现在一片寂静，只有那个女孩在安静地读着她的典籍。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c35.405": {
+      "target": "虽然你只想休息，但你不应该错过这个和她交谈的机会，看看能不能找到摆脱困境的办法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c37.405": {
+      "target": "你朝她喊话。她没有回应，但这也在意料之中。于是你不停地喊叫，制造噪音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "终于，她起身走过来，怒视着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "\"安静。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c46.405": {
+      "target": "你告诉她你想和她谈谈。不出所料，她无视了你，转身回去看她的典籍……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c48.102.0": {
+      "target": "继续大喊",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c48.102.1": {
+      "target": "恳求注意",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c48.102.2": {
+      "target": "唱俗气的情歌",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c51.405": {
+      "target": "她停顿了一下，轻蔑地看着你。最后，她让步了，等着你开口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c55.405": {
+      "target": "你抓住栏杆，可怜巴巴地恳求她跟你说话，尽量挤出泪眼汪汪的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c57.405": {
+      "target": "……她用鄙夷的眼神看着你。但就在你以为该换个方法时，她点了点头，表示你引起了她的注意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c61.405": {
+      "target": "你刚唱了两句最喜欢的情歌，她就猛地推开笼门，用手捂住你的嘴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c63.405": {
+      "target": "“不许。唱。情歌。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.405": {
+      "target": "她退出了笼子，一脸不悦地等着你说话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "你问她为什么抓你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c74.405": {
+      "target": "嗯，也许你可以从你的角度解释一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c77.405": {
+      "target": "你告诉她你是和琳妮一起来的，以及她是怎么被困在镜子陷阱里的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c79.405": {
+      "target": "“你是魅魔的盟友？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c81.405": {
+      "target": "……算是吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c83.405": {
+      "target": "她似乎想了一会儿，然后打开了你的笼子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "一张桌子在你下方凭空出现，中间附近有个大洞。你感觉自己被放低到桌上。这时你才意识到，那个洞的位置正好让你的阴茎穿过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "你有一种不祥的预感……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c12.405": {
+      "target": "当你落到桌上时，你的阴茎滑到桌面以下，从你的视线中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c14.405": {
+      "target": "一团阴影般的黑色雾气开始从桌子下方升起。你看不到下面有什么，但你能听到：低沉的哀嚎……奇怪的秘法低语……无法辨认的超凡声响。有什么温暖湿润的东西擦过你的阴茎！你惊恐地跳起来，试图抬起臀部，尽你所能把自己从那个洞里弄出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "女孩低语道：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c18.405": {
+      "target": "“喂食。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "你瞥见了它。一个闪闪发光的黑色、可怕的肉块形状从洞里伸出来，抓住你的阴茎，把它拉向自己！你叫喊起来，感觉到你的阴茎被一种坚实的研磨感全面侵袭，像是某种温暖湿润的东西在持续摩擦你。这是一种难以置信的感觉，但同时，一种巨大的恐惧笼罩了你，不知道桌子下面是什么，也不知道它在对你的鸡巴做什么才带来这些感觉。你试图再次拔出，但它的抓握太紧了！你实际上被压在桌面上，动弹不得！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c25.405": {
+      "target": "与此同时，兜帽女孩在你旁边的桌子上坐下。无视你请求放开你或告诉你下面有什么的恳求，她随意地翘起腿，开始阅读她的书。她的手落在你的屁股上，开始抚摸它，她的触碰让你感到一阵微小的电流穿过全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c27.405": {
+      "target": "你紧闭双眼，意识到别无选择，只能任由这一切发生。你不知道该专注于什么：是那被某个未知的恐怖存在研磨着阴茎的可怕快感，还是屁股上轻柔的抚摸。想到要以这种扭曲、堕落的的方式被弄到高潮，你脸上浮现出羞耻的红晕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c29.405": {
+      "target": "然后她把手指伸进了你体内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c33.405": {
+      "target": "你倒吸一口气，立刻收紧，试图把她挤出去。一股微小的电流流过你全身，迫使你的括约肌放松，令你沮丧不已。你扭动着身体，对她的手指在你体内蠕动的感觉感到极度不适，甚至比此刻对你阴茎所做的还要难受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c35.405": {
+      "target": "你很快意识到她的目标是什么：你的前列腺。一找到它，她就开始用指尖反复按压。效果立竿见影。一股汹涌的感觉在你体内涌起，你被迫向身下的恐怖存在射精。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c38.405": {
+      "target": "你疯狂地喘着气，挣扎着想要抽出来，以为结束了。但你仍然被紧紧抓住。女孩注意到你射了，轻声说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c40.405": {
+      "target": "\"...再来一次。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c42.405": {
+      "target": "一股能量火花通过她的手指穿透你。令你惊恐的是，你感觉阴茎再次变硬。桌子底下的生物察觉到这一点，重新开始吸吮你的器官，渴望更多的'食物'。你再次感觉到她的手指在你的屁股里，反复按压你的前列腺。一声低沉的呻吟从你唇间逸出，你做好准备，无论她打算这样对你多久，你都要忍受下去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c46.405": {
+      "target": "与此同时，兜帽女孩在你旁边的桌子上坐下。无视你请求放开你或告诉你下面有什么的恳求，她随意地翘起腿，开始阅读她的书。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "你紧闭双眼，意识到别无选择，只能任由这一切发生。想到要以这种扭曲、堕落的方式被弄到高潮——被某个未知的恐怖存在研磨着阴茎——你脸上浮现出羞耻的红晕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c50.405": {
+      "target": "然后你感觉到一条触手顺着你的臀缝爬上来，插进了你体内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c54.405": {
+      "target": "你倒吸一口气，立刻收紧，试图把它挤出去。一股微小的电流流过你全身，迫使你的括约肌放松，令你沮丧不已。你扭动着身体，对这东西在你体内蠕动的感觉感到极度不适，甚至比此刻对你阴茎所做的还要难受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c56.405": {
+      "target": "你很快意识到它的目标是什么：你的前列腺。一找到它，它就开始反复按压。效果立竿见影。一股汹涌的感觉在你体内涌起，你被迫向身下的恐怖存在射精。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c59.405": {
+      "target": "你疯狂地喘着气，挣扎着想要抽出来，以为结束了。但你仍然被紧紧抓住。女孩注意到你射了，轻声说道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c61.405": {
+      "target": "\"...再来一次。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c63.405": {
+      "target": "一股能量火花通过你的肛门穿透你。令你惊恐的是，你感觉阴茎再次变硬。桌子底下的生物察觉到这一点，重新开始吸吮你的器官，渴望更多的'食物'。你再次感觉到触手在你的屁股里，反复按压你的前列腺。一声低沉的呻吟从你唇间逸出，你做好准备，无论这要持续多久，你都要忍受下去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "你下方打开了一个传送门，数百条黑暗黏滑的触手蠕虫伸了出来，在它们附近疯狂挥舞！它们很细，每条大约手指粗细，但数量众多，而且它们扭动蠕动的样子，就像一大群鳗鱼……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "当你感觉到自己正朝着那黏滑的一团下降时，你病态的好奇心迅速变成了病态的沮丧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.405": {
+      "target": "你睁大眼睛，在束缚中恐惧地挪动身体。你怀孕的肚子危险地靠近它们。其中一条擦过你的肚子，让你倒吸一口气，跳了起来！突然，它们全都向你伸来！你立刻尽可能地向后缩回臀部，但你现在实在太大了……试图保持臀部抬高很快就让你疲惫不堪。你真的无能为力了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c17.405": {
+      "target": "你睁大眼睛，在束缚中恐惧地挪动身体，清楚地意识到你现在离它们并不远。其中一条擦过你的肚子，让你倒吸一口气，跳了起来！突然，它们全都向你伸来！你立刻尽可能地向后缩回臀部，勉强保持在它们的活动范围之外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "那些蠕虫在附近徘徊，试图抓住你。你吸紧肚子，让自己微微抬高。到目前为止，你还能避开它们，但保持臀部抬高所需的力气开始让你疲惫。你不知道自己还能坚持多久。你已经开始失去力量，慢慢下降，越来越近。你必须想办法撑住……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "兜帽女孩飞向空中。她悬浮着向你靠近，然后……戳了戳你的侧腰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "你惊叫一声失去控制，直接跌入那团向你伸来的细触手蠕虫中。你立刻感到它们擦过你的腹部和胸口，戳刺你的臀部，并将你缠绕起来！它们滑入你的腹股沟，在你的皮肤上蠕动，感觉又恶心又扭动，所到之处留下一道道黏滑的痕迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c26.405": {
+      "target": "你迅速把自己拉回够不到的地方，以免被它们缠住。但兜帽女孩似乎连这点微弱的抵抗也不允许。她将一根手指直接按在你后腰正中，慢慢施加压力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c35.405": {
+      "target": "你无助地一寸寸沉入蠕虫群中，它们急切地拥抱猎物。蠕虫触手滑过你的皮肤，戳刺你的腹部，感觉又恶心又敏感！它们一路摸索到你的腹股沟，轻易滑入你的缝隙。小触手蠕虫持续滑动的感觉让你忍不住扭动",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "环绕你的阴茎，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c42.405": {
+      "target": "在你的阴蒂轴两侧，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c46.405": {
+      "target": "在那里的敏感皮肤上感觉极其撩人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c48.405": {
+      "target": "当它们开始钻入你的入口时，你知道自己完了。数十根小指大小的蠕虫触手，全部挤进你的小穴进出，还有一根大胆的刺激着你的肛门顶端。再加上其他在你身上摩擦的触手，这足以让你达到高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c52.405": {
+      "target": "你握紧拳头和脚趾，感到高潮席卷全身，在触手蠕虫群的蹂躏中精疲力竭。当它们继续猥亵你，带你走向下一次高潮时，你咬紧牙关，准备忍受这不知会持续多久的折磨……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "“哇啊啊，别吃我啊！我真的很胖，吃了会不健康的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "……也许你应该先去看看那个奶牛女孩怎么了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "“你……想喂我的宠物？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c27.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c27.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c27.102.2": {
+      "target": "也让琳妮这么做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c32.405": {
+      "target": "她施了一个法术，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "剥去你的衣服，并",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c45.405": {
+      "target": "将你悬浮在魔法阵上方的空中。她取出之前的书册，翻开，开始用一种不祥而超凡的声音吟唱。房间暗了下来，一阵黑暗的风开始吹起。你下方的魔法阵发出光芒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c59.405": {
+      "target": "最终，那些阴影般的恐怖存在缩回传送门，你被释放了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "“……有时候，我更喜欢这里。这里很平静。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "“当你准备好时……在庄园入口处见我。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "“那是什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.102.0": {
+      "target": "需要另一套庄园服装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c18.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c26.405": {
+      "target": "“……这些可不容易弄到。小心使用。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.102.0": {
+      "target": "交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c45.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c11.102.0": {
+      "target": "异界欢愉洞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c11.102.1": {
+      "target": "触手蠕虫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c11.102.2": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c5.405": {
+      "target": "“嗯？你想让我和你一起做？好啊~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "你们俩脱光衣服，走到房间中央，直接站在魔法阵上。小精灵没有评论你们的安排。话说回来，有更多人供她的‘宠物’吸食，可能对她也有好处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.405": {
+      "target": "她翻开魔法书，用一种不祥的、非人般的声音开始吟唱。房间暗了下来，一阵黑暗的风开始吹起。你们脚下的魔法阵发出光芒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "你们脚下打开了一个传送门，成百上千条黑暗黏滑的触手蠕虫伸了出来！它们迅速找到你和琳妮的脚，开始缠绕在你们俩身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c30.405": {
+      "target": "“哇！好滑呀！呀！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "琳妮兴奋地尖叫着，在它们上面跳来跳去，然后……跳到了你的背上！你突然背着一个非常兴奋的魅魔，而触手蠕虫在你脚下蜿蜒爬行！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c38.405": {
+      "target": "“哈哈，对不起`name！只是太敏感了！我受不了了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c43.102.0": {
+      "target": "把她扔进去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c43.102.1": {
+      "target": "用它们逗她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c43.102.2": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c48.405": {
+      "target": "如果琳妮以为她可以靠抓住你来逃脱，那她就大错特错了！你把她放在你和蠕虫之间。她很快注意到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c50.405": {
+      "target": "“嘿——嘿`name，你不会是想……！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c61.405": {
+      "target": "她还没来得及逃走，你就倒在她身上，把她直接压进了她背上那堆触手蠕虫里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c63.405": {
+      "target": "“哇啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c65.405": {
+      "target": "蠕虫迅速缠住了她的四肢和身体！不过它们的力量不足以完全控制住她，所以你坐在她身上，让她夹在你和蠕虫之间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c67.405": {
+      "target": "“啊！不公平，坐在我身上！呀！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c70.405": {
+      "target": "蠕虫迅速将你们俩包裹起来，缠绕在手臂、腿、脖子以及它们能到达的任何地方！多亏你在上面，你受到的冲击较小。但你仍然能感觉到蠕虫在你小腿上滑行。所以你只能想象琳妮的处境有多糟，她的整个后背都被黏滑的蠕虫袭击了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c72.405": {
+      "target": "\"啊不！我的屁股很敏感！别揉那里！……啊！我的尾巴！别围攻我的尾巴！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c77.405": {
+      "target": "看来琳妮光是和触手蠕虫搏斗就忙不过来了。这意味着她现在无法抵抗你玩弄她那诱人而多汁的魅魔身体，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c79.405": {
+      "target": "\"啊，连你也来！\"琳妮在你揉捏她的乳房、挑逗她的乳头和腋下时哭喊道。\"真不敢相信我竟然被`name和一帮触手前后夹击！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c81.405": {
+      "target": "她显然是最惨的那个，既要忍受触手在她赤裸的身体上滑行，又要承受你的爱抚。说实话，看着她扭动呻吟的样子……真的让你兴奋起来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c84.102.0": {
+      "target": "用鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c84.102.1": {
+      "target": "用屄",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c89.405": {
+      "target": "你的鸡巴勃起挺出，跳动着！你忍不住了……你必须插进她体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c91.405": {
+      "target": "你调整姿势，将龟头抵在她的双腿之间。触手蠕虫抓住你的肉棒，钻进她的屄里，至少可以说……让瞄准变得困难。但它们也把你们俩都润滑得很好，让你能轻松地和其他触手一起滑入她体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c95.405": {
+      "target": "\"啊……`n-name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c97.405": {
+      "target": "琳妮用充满激情和渴望的眼神看着你，邀请你继续。你随着摩擦的触手一起抽插；它们的刺激增加了你和她的快感！她把臀部向上顶向你，甚至不再试图抵抗触手了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c102.405": {
+      "target": "你们俩高潮了！你将精液射进琳妮的屄里，与触手汁液和她的体液混合在一起！你继续抽插，直到一切都流出来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c108.405": {
+      "target": "你趴在她身上，把屁股和屄献给触手蠕虫！它们 eagerly 攻击你和琳妮，用它们光滑黏滑的身体摩擦你们暴露的会阴，直到找到柔软多肉的开口钻进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c110.405": {
+      "target": "\"啊……`n-name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c114.405": {
+      "target": "琳妮用充满激情和渴望的眼神看着你，暴露了她的欲望。你们俩互相拥抱，触手在你们俩的洞里进进出出，摩擦再摩擦……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c119.405": {
+      "target": "你们俩高潮了！你弓起身体，紧紧抱住琳妮，高潮的涟漪在你们体内荡漾！直到最后，感觉消退，你们俩放松下来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c127.405": {
+      "target": "她受不了了，是吧？那样的话，她需要更多训练！你抓住她，把她摔倒在地，脸朝上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c129.405": {
+      "target": "\"哇！？你在干什么，`name！？哦不，等等！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c149.405": {
+      "target": "你抱住她的腿，把她的赤脚拖进触手蠕虫堆里，固定在那里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c151.405": {
+      "target": "\"哇，不要！呀！哈哈哈！感觉又恶心又痒！放开我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c153.405": {
+      "target": "她踢着腿，试图挣脱你的控制！触手虫急切地缠住她的双脚，让你得以专心对付她！你迅速跨坐在她的腿上，将她的双腿牢牢困在蠕虫传送门的纠缠中！琳妮兴奋地咯咯笑着，试图推开你，但她根本使不上劲挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c157.405": {
+      "target": "\"不公平！只有我在被虫子伺候！而且只是我可怜的小脚丫！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c159.405": {
+      "target": "你坏笑着告诉她，你要把她按在这里，直到她被触手玩弄脚丫到高潮为止！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c161.405": {
+      "target": "\"哈哈，搞什么鬼！？我的高潮才不是那样来的！不过感觉确实不错~，虽然有点太痒了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c166.405": {
+      "target": "你告诉她你能让它更舒服，然后滑下去，把自己的脚和腿也浸入其中，接着是胯部。蠕虫们迅速反应，抓住并抚摸你的下半身，挤压着，用它们滑溜溜的身体在你身上到处游走！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c168.405": {
+      "target": "立刻感到愉悦。你很想就躺在那儿享受它们的服务，但你还有正事要做。你用双手抓住琳妮的屁股，让她倒吸一口气，然后凑上嘴，开始舔舐和吮吸她的阴部和阴蒂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c171.405": {
+      "target": "\"嗯哼..！好吧，在我...脚被舔的同时你还在做那个...感觉其实...超级棒..！哇-哇哦..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c173.405": {
+      "target": "你感觉到她的臀部弓起，双腿在你身下扭动。她的双手抓挠着地板，试图找东西抓住。当你舔遍她的胯部时，你自己的腿、脚和胯部也正享受着这些异界触手蠕虫的舌头浴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c175.405": {
+      "target": "\"...啊哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c180.405": {
+      "target": "你们俩一起高潮了！触手蠕虫贪婪地吸食着你们的体液；琳妮的液体太远，所以只有你在高潮后的恍惚中品尝到了她身体的滋味……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c199.405": {
+      "target": "之后，费了些力气才从它们的纠缠中挣脱，但最终你们俩都脱身了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c201.405": {
+      "target": "\"哈，真有趣~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c207.405": {
+      "target": "皮克西从她的魔法书上抬起头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c209.405": {
+      "target": "\"...完了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c211.405": {
+      "target": "完了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c213.405": {
+      "target": "她关闭了传送门，地板恢复了原样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "你可以在这里休息。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c3.102.0": {
+      "target": "休息",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c3.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c0.108t": {
+      "target": "前往墓地",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e16.p0.c0.108t": {
+      "target": "牛仔女",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e17.p0.c3.405": {
+      "target": "你问皮克西那个被囚禁的牛仔女是怎么回事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "\"我的宠物需要食物。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "她不是有一整套仆人能做这事吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c9.405": {
+      "target": "\"……牛仔女郎是另一种风味。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "所以她只是在宠它们？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c14.405": {
+      "target": "\"不不不……！我不想被活活吃掉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "你听到牛仔女郎在房间角落的牢房里绝望地抽泣。你觉得皮克茜其实什么都没跟她解释。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "你问她，如果你替她喂它们，她会不会放她走？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.405": {
+      "target": "……会。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.102.0": {
+      "target": "喂她的宠物",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c24.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c37.405": {
+      "target": "你走到房间中央就位，让自己悬在空中。你下方的传送门打开了，露出皮克茜的触手蠕虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "\"啊！！！天哪！天哪！它来了！！！咿！！！不！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "那个牛仔女郎真吵。你在她惊恐的哭喊声中降落到蠕虫上。虽然感觉很好，但有她在背景里尖叫还是很难进入状态，所以你朝她大喊让她闭嘴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c47.405": {
+      "target": "\"呃？什么……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c49.405": {
+      "target": "也许她没想到你——这个“祭品”——会跟她说这个。她停止了喊叫，但继续用惊恐的大眼睛看着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c53.405": {
+      "target": "现在她安静了，享受起来容易多了。你悬在蠕虫传送门上方，感受它们用滑溜溜、黏糊糊的身体挑逗和猥亵你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c58.405": {
+      "target": "没过多久，一股快感在你体内释放，你射进了蠕虫堆里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c69.405": {
+      "target": "当你恢复时，皮克茜关闭了传送门并解开了你的束缚，让你落地。你走到角落的牢房放出牛仔女郎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c71.405": {
+      "target": "\"等、等等，什么？刚才发生了什么？那是什么？嘿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c73.405": {
+      "target": "你告诉她，既然你已经替她喂了，她就不用再喂皮克茜的宠物了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c75.405": {
+      "target": "\"哦……嗯，谢谢？等等，就这样？它们就干这个？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c77.405": {
+      "target": "你问她有没有地方可以回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c79.405": {
+      "target": "\"我……呃，我一个人住在镇上的一个角落。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c82.405": {
+      "target": "你告诉她关于牛奶农场的事，问她是否有兴趣来那里住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c84.405": {
+      "target": "\"呃……当然，我想是吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c86.405": {
+      "target": "那就这么定了~。你开始带她出去，这时她停了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c89.405": {
+      "target": "\"等、等等，等一下！嗯……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c91.405": {
+      "target": "她紧张地扭动着。脸上泛起粉红。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c93.405": {
+      "target": "\"……我、我能也试着喂它们吗？看起来其实挺有趣的……嗯……嘿嘿……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c99.405": {
+      "target": "你等她玩够了 Pixie 的触手虫，然后把她引向牛奶农场。她离开时脸上带着恍惚而满足的笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.102.0": {
+      "target": "询问关于奶牛娘的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c9.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

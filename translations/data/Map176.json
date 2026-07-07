@@ -1,0 +1,1033 @@
+{
+  "_meta": {
+    "sourceFile": "Map176.json",
+    "entryCount": 146,
+    "translatedCount": 146,
+    "updatedAt": "2026-07-06T18:34:18.619Z",
+    "formattedAt": "2026-07-06T18:35:00.350Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"嗨，欢迎来到身体工坊！如果你愿意，我们可以帮你改造私处。只要站到平台上就行。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"别担心，绝对安全！不过在此之前，请先签好这些免责协议，免除我们的一切责任和后果，好吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "改造身体",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c7.405": {
+      "target": "\"你要改造身体吗？这需要一段时间，所以我可能会先下楼去等你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c10.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c14.405": {
+      "target": "\"好，回头见！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c16.405": {
+      "target": "琳妮离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c30.405": {
+      "target": "使用身体工坊服务？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c32.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c32.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c44.405": {
+      "target": "\"好的，一共500信用点，请~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.102.0": {
+      "target": "支付",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c46.102.1": {
+      "target": "不付钱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c8.405": {
+      "target": "你站到平台上，上面有一个X形架。看到你走上来，工作女仆们走过来把你绑在架子上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.405": {
+      "target": "\"绑好了~。现在，你想让我们改造哪个私处？全套服务500信用点。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.102.0": {
+      "target": "改造胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c12.102.1": {
+      "target": "改造阴部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c12.102.2": {
+      "target": "改造阴茎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c12.102.3": {
+      "target": "改造睾丸",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c26.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c2.405": {
+      "target": "\"你知道什么让我困扰吗？为什么这里叫‘魅魔塔’，可男魅魔也住在这里？不应该叫‘魅魔和男魅魔塔’吗？我是说，虽然我们数量上确实远超他们，而且他们似乎也不太在意。难道只有我这么想吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.102.0": {
+      "target": "增大胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c15.102.1": {
+      "target": "缩小胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c38.102.0": {
+      "target": "（恢复原状）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c38.102.1": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c8.102.0": {
+      "target": "长出阴部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c8.102.1": {
+      "target": "收紧小穴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c8.102.2": {
+      "target": "放松小穴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c8.102.3": {
+      "target": "移除小穴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c27.405": {
+      "target": "\"嗯，你打算怎么办？从屁股里尿出来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c29.405": {
+      "target": "看来你无法完全移除你的生殖器。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c34.405": {
+      "target": "\"你不是怀孕了吗？除非你想从鸡巴洞里生孩子，否则最好别这么做。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c36.405": {
+      "target": "看来你直到分娩后才能移除小穴……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c52.102.0": {
+      "target": "（撤销更改）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c52.102.1": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c42.102.0": {
+      "target": "增大鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c42.102.1": {
+      "target": "缩小鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c42.102.2": {
+      "target": "狗鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c42.102.3": {
+      "target": "马鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c42.102.4": {
+      "target": "狗鸡巴（带结）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c42.102.5": {
+      "target": "未割包皮",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c52.405": {
+      "target": "\"嗯，你打算怎么办？从屁股里尿出来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c54.405": {
+      "target": "看来你无法完全移除你的生殖器。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c129.102.0": {
+      "target": "（撤销更改）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c129.102.1": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c12.102.0": {
+      "target": "增大蛋蛋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c12.102.1": {
+      "target": "缩小蛋蛋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c31.102.0": {
+      "target": "（撤销更改）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c31.102.1": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.405": {
+      "target": "你羞愧地承认自己没有钱付给她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "\"什么？你钱不够？真的假的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "她的眼睛兴奋地闪着光，这种反应完全不像一个刚被告知顾客付不起钱的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "\"我明白了，明白了。所以！你以为你能享受我们的服务然后不付钱就跑掉？你知道我们怎么对付这种人吗？嗯，不用多想，因为你马上就会知道了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "她拉下X型架底部的杠杆，松开刹车。然后推着X型架（还有你，仍然被绑在上面）走出了入口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "你现在被安置在中央楼梯间外，一个交通相当频繁的地方。魅魔把X型架锁在房间中央，然后兴奋地咯咯笑着，向你展示她带出来的牌子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c23.405": {
+      "target": "[\\c[5]我是个想不付钱就享受身体工坊服务的小偷！请随意玩弄我的新身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c25.405": {
+      "target": "\\c[5]一定要来身体工坊哦，2楼东翼！\\c[0]]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "糟了。真的糟了。你暴露在公共场合。赤身裸体。被绑住，无助。完全彻底地脆弱不堪..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "具体来说，你在楼梯间外。周围的魅魔和梦魔不算太多。但那些路过的，都在咯咯笑着盯着你看..！之前为身体改造脱光已经够糟了。但这完全是另一回事！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "工坊工作人员架好你的架子，锁牢。她拍了拍它几下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "\"好了！又稳又牢。这家伙哪儿也去不了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "她对你得意地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "\"当然这也意味着你哪儿也去不了，至少在你的债还清之前！大概只需要...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "她的笑容更大了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "\"嗯，告诉你还有什么意思？放松，享受这一刻吧。不知不觉就结束了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "你绝望地恳求她。难道没有别的办法还债吗？比如，任何其他方式？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c25.405": {
+      "target": "\"有倒是有...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c28.405": {
+      "target": "...但那样做还有什么意思？哈哈哈！你也看得出来，我们这里讲究的就是乐趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "再说了，你受不了被人看见，对吧？别以为我没注意到~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "她邪恶地笑着，显然很享受你的窘迫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c41.102.0": {
+      "target": "梦魔伴侣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c41.102.1": {
+      "target": "魅魔伴侣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c41.102.2": {
+      "target": "无伴侣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c51.405": {
+      "target": "她向你展示了她带来的牌子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "[\\c[5]我是个想不付钱就做身体工坊手术的小偷！请随意玩弄我的新身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c55.405": {
+      "target": "\\c[5]一定要来身体工坊，东翼二楼！\\c[0]]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"好了，别担心。既然你这么害怕，我去给你找个伴陪着你~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "她走开了，把你一个人留在这里..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "不久之后，你收到了你的'伴'，一个来自身体工坊的魅魔工人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "\"那么，我听说你欠了我们一笔债，是时候来收了！在你的配合下，我们将进行现场广告！期待与你合作~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "你不觉得你能收回你的配合吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "\"哈哈哈！让我们开始这场表演吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "他对你施了一个法术，移除了你的生殖器！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.405": {
+      "target": "然后，他拿出一个扩音器，开始向整座塔广播！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c29.405": {
+      "target": "\"快来啊，都来看看！看看梦魔身体工坊能为你做什么！急需一根大鸡巴？今晚约会想秀一对弹力十足的奶子？我们都能满足！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c31.405": {
+      "target": "他那烦人的大嗓门很快引来了各种围观者。他们站在那里，盯着看..！盯着你，处于被绑着暴露的羞耻状态！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "\"欢迎大家！我们的身体工坊位于梦魔塔东翼三楼！你问为什么要去那里？嗯，如果你想用一些时髦的新身体部位来给性生活增添情趣，那么我们正好有你需要的东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "为了展示我们提供的一点小预告，今晚我们有可靠的助理在这里供大家观赏！仔细看...你不想错过这个！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c38.405": {
+      "target": "魅魔将注意力转向你...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c71.102.0": {
+      "target": "长出胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c71.102.1": {
+      "target": "让鸡巴变大",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c71.102.2": {
+      "target": "让阴部变大",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c88.405": {
+      "target": "梦魔花了当晚剩下的时间，向你展示身体工坊的技术，并邀请观众感受和玩弄你的新部位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c90.405": {
+      "target": "终于，表演结束了，你可以自由离开了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "“好了，别担心。既然你这么害怕，我就陪你在外面。你甚至可能会喜欢我们在还债期间做的事~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "她对你施了一个咒语，让你的乳房缩回体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "没过多久，你们俩就吸引了一些围观者。魅魔工人向他们招手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "“大家好！我们是身体工坊的，专门负责生长和改变你的性器官！你对你的胸部大小满意吗？也许你想让它们变大？如果感兴趣，请仔细看！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.405": {
+      "target": "她把一只手放在你的胸口，施了一个咒语。你的胸部感到压力在积聚……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c30.405": {
+      "target": "你叫出声来，肉团从你的胸口挤出，乳头凸出，迅速变大！乳房！巨大的晃动肉球迸发出来，沉重地挂在你身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c32.405": {
+      "target": "围观者惊叹地倒吸一口气，仔细看着。你满脸通红，无法忍受受到的关注。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "“它们看起来是不是很棒？不仅如此，它们感觉也很好哦~。来摸摸它们吧！别害羞；好好揉一揉~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c38.405": {
+      "target": "人群一个接一个地走上前来，抚摸和揉捏你新长出的丰满胸部，确认你的乳房确实货真价实！你喘息着，无数只手触摸和抚摸你的身体，在你无法拒绝的情况下玩弄你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c40.405": {
+      "target": "这一景象吸引了其他路人的注意，他们也排起队来抚摸你！很快，一群人出现了……！这些人都是从哪里来的！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c47.405": {
+      "target": "到最后，你的乳房被彻底……“爱抚”了一番。最终，你被释放了，债务也还清了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "你读完牌子后，她把牌子放在你面前，然后令你懊恼的是，给你戴上了眼罩和口塞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "“好了，我要回店里了。别到处乱跑，好吗~？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.405": {
+      "target": "她在你脸颊上亲了一下，然后无视你含糊的抗议，离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "眼睛被眼罩遮住后，你的听觉变得敏锐，能听到许多路人停下来查看你遭遇的声音。你想象他们读着那块详细描述你羞耻的牌子，然后抬头看着你被捆绑的赤裸身体，完全暴露在众人面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c14.405": {
+      "target": "光是想想……就让你硬了。等你意识到时，已经太晚了。你的鸡巴慢慢充血，变硬，开始兴奋地抽动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.405": {
+      "target": "光是想想……就让你硬了起来。等你意识到的时候，已经太晚了。你的小穴开始泛滥，顺着大腿流下一小片湿痕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c22.405": {
+      "target": "你尽力压制这种感觉，去想别的事情，但毫无用处。任何路过的人都会清楚地看到你变态的证据。讽刺的是，这恰恰让你更加兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c25.405": {
+      "target": "然后，事情发生了。路人开始走上前来触摸你。你知道这迟早会发生，但当第一根手指拂过你的胸口，然后向下随意地抚摸玩弄你的胯部时，你还是震惊不已。看不见猥亵你的人，你只能想象此刻那个人的脸——",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c28.405": {
+      "target": "正用手握住你的鸡巴，挑逗般地套弄着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c32.405": {
+      "target": "正用手指触碰你的阴蒂，轻轻地捻弄着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c36.405": {
+      "target": "一旦第一个人动了手，其他人也纷纷效仿。你感觉到第二双手从背后偷偷摸上来捏你的屁股，然后更多的手指抚摸你的侧腰，挑逗你的大腿内侧，让你敏感地扭动和挣扎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c38.405": {
+      "target": "越来越多的手触摸你，甚至还有嘴、舌头和尾巴！感觉你从头到脚的每一寸都在被无情地抚摸和挑逗。笑声嘲笑着你的处境，你既不知道袭击者的身份，又完全无力反抗，不过是每个路过之人的玩物。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c47.405": {
+      "target": "你的折磨持续了一整夜。早上，店员回来把你带回店里。她解开了你的手铐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c49.405": {
+      "target": "“嘻嘻，托你的福，我们生意好了不少~。希望你吸取教训，下次带钱来，好吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "“请大家把注意力集中到`name的胯部。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "他非得叫你的名字吗？所有人的目光都集中在你的胯部。你羞得满脸通红，双腿本能地想并拢，却无济于事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "梦魔把手放在你的胯部，念诵了一段咒语……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c14.405": {
+      "target": "一根粗壮的肉棒从你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "胯部伸出，随后是一对饱满的睾丸！你叫出声来，喘着气，感受着身体长出的新器官！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.405": {
+      "target": "胯部伸出！你叫出声来，喘着气，感受着身体长出的新器官！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "人群敬畏地低声议论着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c30.405": {
+      "target": "“正如你们所见，`name现在有了一根非常棒的鸡巴！看看它多么认真地摆动，仅仅因为被观察就兴奋变硬。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "你新长出的鸡巴在围观人群面前慢慢挺起。你把脸埋进手臂里，羞耻得无法忍受。他们甚至知道你的名字！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "“现在我知道你们在想什么。它看起来、听起来、闻起来甚至尝起来都像鸡巴，但我们怎么知道它真的是鸡巴呢？我们得测试一下确认，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "他抓住你勃起的阴茎，开始在人群面前撸动！你绷紧身体，在强烈的羞辱中因突如其来的快感而喘息！他们在看着你……看着你长着鸡巴，被强行榨精！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c41.405": {
+      "target": "\"看看`name的脸。看`they在触碰下如何呻吟？这个宝贝充满了神经，让它变得超级敏感和性感！如果你愿意，你也可以拥有这种快感，无论是为自己，还是为可爱的玩伴！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "他有力的手抓住你坚硬的工具，不让你逃脱或反抗！他的手掌和手指在你的柱体上上下移动，挤压和拉伸松弛的皮肤。几滴前液从你的龟头渗出。在这股羞耻的热浪下，你感到你的性欲在飙升！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c48.405": {
+      "target": "你在众人面前射精，引发他们大声的惊呼和欢呼！感觉如此强烈，又如此羞辱！如果不是X形架支撑着你，你肯定会瘫倒在地，化成一滩水..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c50.405": {
+      "target": "\"就是这样！一次健康、完整的高潮，来自`name，献给在场的每一位！现在，如果观众中有人想亲自触摸`their的鸡巴，请上前来！不要害羞！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "\"你有没有想过拥有一个女性入口是什么感觉？好了，不用再想了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "他把手放在你的胯部，施了一个法术..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "你感到体内在变化，一条隧道在你双腿间打开！你的胯部重新排列，形成了一个阴蒂和阴户！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "\"好了，一个完全成型且功能齐全的阴户！看看这精致的阴唇，里面隐藏着一个可爱的秘密。你觉得呢，亲爱的观众？我们要不要探索`name秘密的深处？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "观众们报以响亮的欢呼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "\"很好！让任何人都不要怀疑，我们在身体工坊是取悦观众的！让我们直接进去吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c24.405": {
+      "target": "他走到你身后，伸手绕过你，向下探到你的双腿间，用手指掰开你的阴唇！X形架的镣铐让你无法合拢双腿隐藏自己！观众们将你的阴户完全张开一览无余！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c26.405": {
+      "target": "他也用另一只手伸过来，用手指揉搓你的阴蒂！它超级敏感！你的心脏狂跳，无法跟上你的恐慌和兴奋，因为你在这么多人面前被锁着猥亵！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c30.405": {
+      "target": "然后，他淫魔尾巴的球状尖端从下方顶住你！你感到它挤进你的阴唇之间，摩擦着你敏感的内壁！它正在进入你体内！他那条巨大的、皮革般的尾巴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c32.405": {
+      "target": "观众们看得入迷。你感到所有人的目光都集中在你身上，捕捉你身体的每一次抽搐，每一声从你紧闭的双唇中漏出的喘息和呻吟。他的尾巴在你的阴户里搅动，浸透了你的体液，清楚地表明你的新部件运作正常..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "你高潮了！你的阴户用体液浸透了他的尾巴，你从架子上弓起身体，快感和羞辱交织成一次巨大的高潮！每个人都在看着你被尾巴操阴户而高潮..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

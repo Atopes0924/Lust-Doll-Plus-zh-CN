@@ -1,0 +1,414 @@
+{
+  "_meta": {
+    "sourceFile": "Map390.json",
+    "entryCount": 57,
+    "translatedCount": 57,
+    "updatedAt": "2026-07-06T18:34:19.314Z",
+    "formattedAt": "2026-07-06T18:35:01.575Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c1.320": {
+      "target": "催眠蛇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c5.405": {
+      "target": "你听到树上传来了滑行声……！你猛地转身，发现自己正与一条巨蛇面对面！它的眼睛直勾勾地盯着你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "……你的眼罩阻止了它的催眠！你最好小心点！它又绕过来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "它们看起来如此迷人。如此迷人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.102.0": {
+      "target": "眨眼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c16.102.1": {
+      "target": "凝视",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c23.405": {
+      "target": "你眨了眨眼，打破了催眠！好险……你最好小心点！它又绕过来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c27.405": {
+      "target": "你试图眨眼并移开视线，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "……那些圆圈……它们好像在动……越变越大……不知怎的，它们从蛇的眼睛里扩散开来，直到你眼中只剩下它们……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c45.405": {
+      "target": "当你被它色彩斑斓的眼睛迷住时，蛇慢慢缠绕住你，用它滑溜溜的身体一圈圈地裹住你！等你意识到时，你已经完全被缠住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "蛇头在你面前滑来滑去，继续用它的眼睛威胁你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.122": {
+      "target": "你被催眠蛇的缠绕紧紧裹住！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're wrapped up in the hypnotic snake's coils!\""
+    },
+    "e11.p0.c5.405": {
+      "target": "你使出全身力气挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你挣脱了蛇的缠绕，迅速爬到了安全的地方！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你使出全身力气挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "……你无法挣脱蛇的束缚！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "`Enemy狠狠地咬了你一口！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "`enemy滑来滑去，伺机发动攻击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而不知所措。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "“喵嗷！公、公平战斗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子抓了你一下！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "意识到你绝非它想象中的软柿子，催眠蛇很快就溜走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c6.102.0": {
+      "target": "缠绕并吞噬",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c12.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c1.405": {
+      "target": "`Enemy 死死地盯着你的眼睛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "……你的眼罩阻止了它的催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c10.405": {
+      "target": "它的眼睛看起来如此迷人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c12.102.0": {
+      "target": "眨眼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c12.102.1": {
+      "target": "凝视",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c19.405": {
+      "target": "你眨了眨眼，打破了催眠！好险……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "你试图眨眼并移开视线，但……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c37.405": {
+      "target": "……那些圆圈……它们好像在动……越来越大……不知怎的，它们从蛇的眼睛里扩散出来，直到你只能看到它们……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c41.405": {
+      "target": "当你被它色彩斑斓的眼睛迷住时，蛇慢慢缠绕在你身上，用它滑溜溜的身体一圈圈裹住你！等你意识到时，已经完全被缠住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "蛇头在你面前滑来滑去，继续用它的眼睛威胁你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c44.122": {
+      "target": "你被催眠蛇的缠绕紧紧裹住！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're wrapped up in the hypnotic snake's coils!\""
+    },
+    "e18.p0.c2.405": {
+      "target": "你让身体松弛下来，向蛇屈服。你甚至可以说你想要它。的确，它应该把你带进它的嘴里……它那张开的、肉质的嘴……那里更温暖……更黑暗……更紧……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "就这样，蛇的嘴合上了你的头。一切都变得漆黑。你感到它湿滑黏腻的肉体摩擦着你的脸和身体，开始吞下你！气味令人窒息。而且很紧。甚至比它缠绕时还要紧。你无法反抗。尽管这么紧，它还在你周围不断收紧，从四面八方挤压你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c16.405": {
+      "target": "当蛇的身体在你周围滑动摩擦时，你感到自己变得如此兴奋……你无法满足于这种紧缚感……这种窒息感……这种来自四面八方的压力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c20.405": {
+      "target": "无法再忍耐，你在蛇的肚子里高潮了！快感穿透你完全被困住的身体，让你因无法动弹而兴奋，因这种令人窒息的温暖从四面八方压迫你而兴奋！缺氧让你头晕目眩……你甚至还有意识吗？没关系，只要感觉好就行……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "不知何时，你被反刍了出来。你在森林的地面上醒来，浑身黏糊糊的，彻底恶心，但还活着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`enemy 紧紧缠住你，将你挤压在它的圈中！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "蛇盯着你的眼睛！你感到体内燥热！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c6.405": {
+      "target": "蛇的缠绕越来越紧！无法抵抗，你在它的抓握中变得无力！它的眼睛锁住你的眼睛，向你施加它的意志！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c9.405": {
+      "target": "一点一点地，你的精神防线崩溃，直到你再也无法违抗它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "猎物被制服后，蛇放开了你。与此同时，你感到强烈的冲动要脱掉衣服……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c17.405": {
+      "target": "然后，当你身上没有衣服时，蛇的缠绕再次裹住你，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c22.405": {
+      "target": "它的缠绕裹住你，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c31.405": {
+      "target": "把你缠得更紧了！你几乎无法呼吸！它的眼睛凝视着你的眼睛，继续催眠你，尽管你毫无抵抗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c35.405": {
+      "target": "感觉好舒服……不知怎的。被这样紧紧地包裹着……是眼睛吗？是眼睛在催眠你，让你感觉这么舒服吗？你发现自己想要被缠得更紧……！你的身体好热……好紧……！你想要更多……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c38.405": {
+      "target": "然后，你注意到蛇张开了它的下巴！它打算把你整个吞下去吗！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c40.102.0": {
+      "target": "抵抗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c40.102.1": {
+      "target": "屈服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c46.405": {
+      "target": "你不能让它吞噬你！你从内心深处唤起意志力，奋力挣扎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c55.405": {
+      "target": "……幸运的是，你挣脱了束缚，扭动着逃了出来！你继续与蛇搏斗，直到你感觉到它松开缠绕，从你身上滑走！看来它决定止损撤退了，谢天谢地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c61.405": {
+      "target": "你做不到。蛇太强了！你只能接受作为它猎物的命运……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

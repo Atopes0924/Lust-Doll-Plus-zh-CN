@@ -1,0 +1,704 @@
+{
+  "_meta": {
+    "sourceFile": "Map552.json",
+    "entryCount": 99,
+    "translatedCount": 99,
+    "updatedAt": "2026-07-06T18:34:19.750Z",
+    "formattedAt": "2026-07-06T18:35:02.298Z"
+  },
+  "entries": {
+    "e5.p2.c4.405": {
+      "target": "\\c[1][这台机器是用来挤牛奶的。它还能做其他事情，尽管只需要挤奶。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "这是外星人之前用来探查你的机器。你并不急于重复那种体验。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "\"那个外星人往这里倒了什么？看起来是白色的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.102.0": {
+      "target": "牛奶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c19.102.1": {
+      "target": "精液",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c28.405": {
+      "target": "\"哦！哇——哇哦！天哪……我不知道你还能用……那、那种东西做这个！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "她似乎相信了你。你最好澄清这个误会。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c36.405": {
+      "target": "\"牛奶？这就是我们被绑架的原因？为了我们的奶？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c38.405": {
+      "target": "看起来是这样。不过你确实听说他们在找某个特定的人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c40.405": {
+      "target": "无论如何，如果你往机器里倒些牛奶，也许就能像那个外星人一样打开门。但是怎么做呢……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c46.405": {
+      "target": "正当你思索时，你的平台猛地一晃！它自行移动，向中心靠拢，正好是你之前被探查时的位置……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "\"啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c53.405": {
+      "target": "贝尔试图阻止你移动，但力量太强了！你的平台咔嗒一声锁定就位，尽管她竭尽全力，却纹丝不动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c55.405": {
+      "target": "\"哦不！它动不了了！我该怎么办，`miss `name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c57.405": {
+      "target": "你看着机器。上面有一个控制面板，有几个按钮。你可以让贝尔按一些按钮，也许能把你放出来。但无法判断哪个按钮能做到，哪个按钮会……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c59.405": {
+      "target": "不过，这是让你脱身的唯一办法，而且你必须在外星人回来之前脱身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c85.102.0": {
+      "target": "按按钮1",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c85.102.1": {
+      "target": "按按钮2",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c85.102.2": {
+      "target": "按按钮3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c85.102.3": {
+      "target": "按按钮4",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c85.102.4": {
+      "target": "试着回忆",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c117.405": {
+      "target": "你听到咔嗒一声，你的平台从机器上松脱了！贝尔迅速把你移到远离机器的安全距离。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c119.405": {
+      "target": "\"呼……刚才好吓人啊，是吧，`miss `name？我以为心脏都要跳出来了……而且被锁在里面的又不是我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c124.405": {
+      "target": "之后，你让贝尔试验机器上的按钮，学习每个按钮的功能。这应该有助于避免再出什么意外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "机器里射出了看起来很熟悉的电探针！它们威胁性地悬浮在你头顶……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "\"啊！对不起！我一定是按错了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "贝尔开始疯狂地按面板上的一堆按钮，试图取消操作！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c21.405": {
+      "target": "探针闪烁着电火花，全部切换目标，瞄准了你裸露的胸部……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c23.405": {
+      "target": "\"真的很抱歉，`miss `name..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c30.405": {
+      "target": "探针压在你丰满的胸部上，用强烈的能量电击你的双峰！你全身紧绷，不由自主地绷紧身体，电流涌遍全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c32.405": {
+      "target": "探针有大量表面积可以覆盖，它们戳刺着你，电击你的胸肌，让它们好好锻炼了一番！顶部、底部，尤其是你疼痛挺立的乳头和敏感的乳晕都未能幸免，一次又一次地被反复电击！你只能咬牙坚持，直到结束……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "探针压在你的胸部上，用强烈的能量电击你的皮肤！你全身紧绷，不由自主地绷紧身体，电流涌遍全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "你只能默默承受，它们戳刺着你，电击你的胸肌，让它们好好锻炼了一番！顶部、底部，尤其是你疼痛挺立的乳头和敏感的乳晕都未能幸免，一次又一次地被反复电击！你只能咬牙坚持，直到结束……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c49.405": {
+      "target": "终于，电击停止了，探针也移开了。你大口喘着气，试图平复快速跳动的心脏。是时候试试另一个按钮了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c51.405": {
+      "target": "\"请……请别生气，如果我又按错了……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "等等，那是一个外星人！你告诉贝尔后退躲起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "（\"好……好的！\"）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "幸好，它似乎没有注意到你们俩。你看着它走向那台机器，就是之前探测你的那台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "\\c[1][牛奶。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "它往机器里倒入了某种白色液体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "机器发出嘶嘶声，释放出某样东西。外星人拿起那样东西，走到房间远端的一扇门前。它把那东西放进门的凹槽里，门打开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c28.405": {
+      "target": "外星人走了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "身后的路关上了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "\"你觉得那是什么，`miss `name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.405": {
+      "target": "绝对值得调查一下……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "\"明-明白了！哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "贝尔狠狠地按下了按钮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "机器伸出吸盘，贴在你的胸口！很快，你感到一阵有节奏的压力，机器开始吮吸你的乳头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "\"哇！原来他们就是这样给所有人挤奶的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c17.405": {
+      "target": "你感到一股吸力在你的胸部推拉，将乳汁从其中挤出！乳汁短促地流出，你的白色液体装满了杯子。随着乳汁从你的`breasts中被挤出，内部的压力减轻，你感到一阵舒适和放松。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.405": {
+      "target": "终于，泵停止了。机器嘶嘶作响，然后释放出一个奇怪的外星物体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c26.405": {
+      "target": "\"成功了，`miss `name！现在只需要把你弄出来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "你感到一股吸力在你的胸部推拉，试图吸出乳汁。不幸的是，你无奶可给。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c40.405": {
+      "target": "终于，泵停止了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c42.405": {
+      "target": "\"好吧，至少我们现在知道那个按钮是干什么的了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.405": {
+      "target": "机器嗡嗡作响地启动，带着刷子的机械臂弹出并包围了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c9.405": {
+      "target": "\"哦！小-小心，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "小心什么？刷子逼近你的`chest，让你无处可'小心'，它们开始用柔软的刷毛尖端挑逗和抚摸你的胸部！它们上下左右移动，温柔而持续地刺激着你的皮肤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c15.405": {
+      "target": "这种挑逗的感觉很舒服。如果你不在现在这个地方，你甚至可能想放松下来享受这种体验。但事实上，你的眼睛不停地瞟向房间的入口，想知道什么时候会有外星人经过并撞见你们俩……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c17.405": {
+      "target": "但刷子才不管你的焦虑。它们继续挑逗和刺激你的胸部和乳头，让你在这种情境下也兴奋起来。你感到血液涌向胸部，使其膨胀挺立，成为刷子的目标！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c29.405": {
+      "target": "终于，刷子停了下来。幸运的是，没有外星人来打扰你们的派对。不幸的是，你现在非常兴奋，乳头极度敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c31.405": {
+      "target": "\"我-我会努力这次做对的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c3.405": {
+      "target": "你努力回忆外星人在面板上对你进行探测时按了哪些按钮……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c13.405": {
+      "target": "你记得一清二楚！你迅速告诉贝尔哪些按钮激活探测器，哪些按钮解锁你的平台！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c15.405": {
+      "target": "“好的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c24.405": {
+      "target": "你只记得他们按下激活探测器的按钮。你告诉贝尔是哪些按钮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "“好……好的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c33.405": {
+      "target": "不行……你完全记不起他们按了哪些按钮！贝尔只能猜了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c35.405": {
+      "target": "“我……我会尽力的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c1.405": {
+      "target": "这是外星人的机器。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.102.0": {
+      "target": "用它挤奶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c20.102.1": {
+      "target": "让贝尔用它挤奶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c20.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c2.405": {
+      "target": "它关着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "使用外星钥匙？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c7.102.0": {
+      "target": "用钥匙解锁",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c7.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c5.405": {
+      "target": "你让贝尔使用它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.405": {
+      "target": "“呃……好……好吧..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c9.405": {
+      "target": "贝尔设置好机器，然后匆忙跑到平台中央。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c18.405": {
+      "target": "……她在干什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c20.405": {
+      "target": "“呃……我在想也许我需要像你一样摆姿势，机器才能识别我来挤奶。你知道……以防万一！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c22.405": {
+      "target": "她的胳膊会酸的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c34.405": {
+      "target": "不出所料，贝尔很快放下了胳膊，再也举不起来了。不过机器还是把挤奶杯贴到她胸前，开始吸吮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c45.405": {
+      "target": "过了一会儿，机器将挤奶杯贴在贝尔的胸部，开始吸吮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c63.405": {
+      "target": "挤奶一段时间后，机器停了下来。吸泵收回，但没有出现新的外星钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c65.405": {
+      "target": "\"都挤完了吗？也许我们现在该去别处看看了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c71.405": {
+      "target": "挤奶一段时间后，机器停了下来。吸泵收回，机器吐出一把外星钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c73.405": {
+      "target": "\"它吸光了我的奶……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "你让贝尔把你锁进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c8.405": {
+      "target": "\"小心点，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "她启动了挤奶功能。机器将挤奶器贴在你湿润的乳头上，开始吸吮，将你的奶收集到自身中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c31.405": {
+      "target": "过了一会儿，任务完成。挤奶器收回，但没有出现新的外星钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c33.405": {
+      "target": "\"都挤完了吗？也许我们现在该去别处看看了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c39.405": {
+      "target": "过了一会儿，任务完成。挤奶器收回，一把新的外星钥匙被送到你手中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c41.405": {
+      "target": "\"都完成了！我们走吧，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c2.405": {
+      "target": "这是外星人的挤奶机。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c7.102.0": {
+      "target": "使用",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c7.102.1": {
+      "target": "不使用",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

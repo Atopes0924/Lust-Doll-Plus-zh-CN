@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map246.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:18.865Z",
+    "formattedAt": "2026-07-06T18:35:00.734Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "你输入了访问密码。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "门挡住了你的去路。你转向琳达。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.405": {
+      "target": "\"访问密码是……该死，我现在想不起来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c21.405": {
+      "target": "你为什么要带她来？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c23.405": {
+      "target": "\"哼，抱歉啊！我现在压力很大，所以请原谅我没法记住这里的每一个小细节！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c29.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "_meta": {
+    "sourceFile": "Map352.json",
+    "entryCount": 38,
+    "translatedCount": 38,
+    "updatedAt": "2026-07-06T18:34:19.187Z",
+    "formattedAt": "2026-07-06T18:35:01.291Z"
+  },
+  "entries": {
+    "e3.p0.c0.320": {
+      "target": "肉寄生巢穴",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c10.405": {
+      "target": "\"哎呀，看看这是谁。你从那里出来了，是吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.405": {
+      "target": "是米斯蒂拉！她在这里等你吗？这是出口吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c14.405": {
+      "target": "\"我就觉得你不会被困在那里太久。现在把这些还给你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c16.405": {
+      "target": "她把衣服递还给你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "琳达看到她吓了一跳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.405": {
+      "target": "\"你！你就是那个`name带到塔里的女人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c25.405": {
+      "target": "她叫米斯蒂拉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.405": {
+      "target": "\"嗯？哎呀，你看起来可真特别，不是吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c29.405": {
+      "target": "米斯蒂拉对她微笑。琳达遮住自己，怒视回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c34.405": {
+      "target": "米斯蒂拉到底在想什么，把琳达拖进这摊浑水？这就是她想要的吗？把她变成和自己一样的肉寄生恶魔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c36.405": {
+      "target": "\"嗯，你不觉得你误会了什么吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c38.405": {
+      "target": "具体误会了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c40.405": {
+      "target": "\"关于我在这件事中的参与。最近你一直在指责我做了不少坏事，可我最近只是在帮你忙而已。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c42.405": {
+      "target": "她想说什么？说她不用为琳达变成这样负责？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.405": {
+      "target": "\"我为什么要负责？我对她这样的弱者可没什么特别的兴趣。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c46.405": {
+      "target": "\"喂！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c50.405": {
+      "target": "那她是怎么到这儿的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "\"不知道。也许她自己走来的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c54.405": {
+      "target": "太荒谬了。她一定在撒谎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c56.405": {
+      "target": "\"拜托，我撒谎能有什么好处？至少，我唯一愿意承认的所谓'坏事'，就是明知她在这肉巢里，却没有帮她或让她解脱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c58.405": {
+      "target": "她在撒谎吗？实际上看起来不像……但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c62.405": {
+      "target": "等等，她在塔里学到的东西呢？她不是想找出如何不需要核心就能传播肉寄生虫的秘密吗？琳达肯定知道那个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c64.405": {
+      "target": "\"如果我想扩大肉域，我只需要在周围种更多的肉核并广泛传播。我不需要琳达的信息来做这个。而且事实证明，我对我的领土大小非常满意。食肉动物不会从环境中索取超出所需的东西，尽管你可能不这么认为。那种贪婪只来自像你和她这样的‘文明人’。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c66.405": {
+      "target": "……所以她真的和琳达的转变无关？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c68.405": {
+      "target": "\"嘻嘻，不过挺有趣的，所以我不介意背一会儿黑锅~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c71.405": {
+      "target": "那她能帮琳达恢复正常吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c73.405": {
+      "target": "\"什么，你想回到那个软弱无力的自己？多无聊。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c75.405": {
+      "target": "\"嗯……这种形态也有它的不便之处……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c77.405": {
+      "target": "米斯蒂拉嗤之以鼻，看起来非常不感兴趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c79.405": {
+      "target": "\"如果你想自废武功，那不关我的事。我不知道怎么做，也不想知道。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c82.405": {
+      "target": "好吧，就这样吧。你为误会向米斯蒂拉道歉，并感谢她可疑的帮助。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c84.405": {
+      "target": "\"随时欢迎来访。也许下次你来的时候，我真的会吃掉你~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c86.405": {
+      "target": "她消失在地下，留下你们俩独自相处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c91.405": {
+      "target": "\"她在说什么？说我自己来的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c93.405": {
+      "target": "……谁知道呢。现在真正重要的是把她带回城市。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c95.405": {
+      "target": "\"对-对……那我们走吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "米斯蒂拉",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

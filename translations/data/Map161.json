@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "sourceFile": "Map161.json",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:18.560Z",
+    "formattedAt": "2026-07-06T18:35:00.259Z"
+  },
+  "entries": {
+    "e4.p0.c0.320": {
+      "target": "特兰西瓦尼亚",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c2.405": {
+      "target": "门关得很紧。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p1.c0.108t": {
+      "target": "旅馆",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c2.405": {
+      "target": "\"当他们押着我们经过刑讯室时，我有点害怕。但同时也有一点点……好奇？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "结果他们什么也没做，所以我想我现在只是失望。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "这里有一张海报：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "[有动力问题？不想起床找工作？宁愿打瞌睡也不愿处理家务？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "快来接受催眠疗法，你的所有问题瞬间解决！我们的专业催眠师随时待命，让你的人生重回正轨！别等了！今天就报名！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "如果你感兴趣（你当然感兴趣），在……你知道‘哪里’……找林尼~。]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "\"哇，这看起来太棒了！但是，我完全不知道这个林尼在哪里……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

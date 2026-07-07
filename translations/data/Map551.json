@@ -1,0 +1,984 @@
+{
+  "_meta": {
+    "sourceFile": "Map551.json",
+    "entryCount": 139,
+    "translatedCount": 139,
+    "updatedAt": "2026-07-06T18:34:19.747Z",
+    "formattedAt": "2026-07-06T18:35:02.292Z"
+  },
+  "entries": {
+    "e7.p0.c8.405": {
+      "target": "你感觉自己的`feet离开了地面！你升入空中，被向上拉向那个飞行物！光芒包围了你，让你连自己的手臂和腿都看不见了！嗡嗡声从四面八方传来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "你被吸进了那个飞行物。然后一切都变暗了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c67.320": {
+      "target": "U. F. O.",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c75.405": {
+      "target": "接下来你意识到自己在一个陌生的房间里。你躺在一张桌子上……被镣铐锁住，动弹不得！周围全是看起来高科技的机器，带有闪亮的面板。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c77.405": {
+      "target": "还有……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c82.405": {
+      "target": "这些奇怪的矮小生物是什么？有好几个围着你。它们看起来像人形，但同时又和你所知的任何东西都不一样。你怀疑它们是否友好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c84.405": {
+      "target": "\\c[1][Biba bibiba. Budibuba bibu bu bu bibudiba ba bibibubudiba.]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c86.405": {
+      "target": "它们从面部的孔洞里发出奇怪的声音，似乎在互相交流。它们怪异的外形……这些高科技机器和奇怪的语言……它们会是外星人吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c88.405": {
+      "target": "你试图和它们说话，但它们没有任何表示听懂你的意思。在彼此叽叽喳喳了一阵后，它们从你身边走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c96.405": {
+      "target": "你睁大眼睛看着，从周围的机器中伸出了奇怪的探针！它们连接在灵活的金属臂上，在你上方威胁性地盘旋。你挣扎着想要挣脱束缚，感受到自己被锁得有多牢固……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c98.102.0": {
+      "target": "被探针检查",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c98.102.1": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c105.405": {
+      "target": "探针触碰到了你的皮肤。一碰到，你就感到一股电击穿过你的肌肉！这些探针是带电的！强度还不至于疼痛，但确实让你兴奋起来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c109.405": {
+      "target": "它们开始探索你的身体，戳戳刺刺，摸索着更柔软和更坚硬的地方。电流刺激着你的神经，使你的肌肉紧绷，让你不由自主地抽搐！外星人评估着你的反应，每当电探针触碰到敏感部位而你退缩时，它们就兴奋地叽叽喳喳！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c111.405": {
+      "target": "你在电探针的戳刺下左右扭动，被迫跳跃和移动。虽然不太疼，但足够羞辱了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c120.405": {
+      "target": "然后它们碰到了你的鸡巴……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c122.405": {
+      "target": "等等，它们全都集中到你的鸡巴上了！你扭动臀部，试图躲开，但一整排电探针瞄准了你完全暴露的命根子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c128.405": {
+      "target": "你的家伙很快成了它们戳刺的焦点！电流穿过你无助的肉棒，立刻让它硬了起来！它绷得那么紧，疼得要命！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c130.405": {
+      "target": "而且……感觉出奇地好……你忍不住被电刺激挑起了性欲……！真是变态的兴奋方式！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c132.405": {
+      "target": "一次又一次，你的鸡巴被电击，被迫一次次硬到极限！它绷得那么紧，你担心它会断掉！然而，却又如此愉悦……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c138.405": {
+      "target": "你猛烈地射精了，你的鸡巴疯狂抽搐，喷出一股股白热的精液！外星人兴奋地叽叽喳喳，显然对这个反应很满意。它们移开探针，采集了你的体液样本。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c142.405": {
+      "target": "然后它们碰到了你的胯部……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c144.405": {
+      "target": "等等，它们全都集中到你的小穴上了！你扭动臀部试图逃脱，但一整组电探头正瞄准你身体最私密的地方！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c150.405": {
+      "target": "你的下身迅速成为它们戳刺的焦点！电流穿过你的阴蒂，立刻让它变得僵硬！它太紧张了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c152.405": {
+      "target": "而且……奇怪地感觉很好……你忍不住被电刺激挑起了性欲！多么变态的兴奋方式！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c154.405": {
+      "target": "一次又一次，你的胯部被电击，迫使你一次次僵硬到极限！你紧张得担心背会断掉！然而，感觉却如此美妙……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c159.405": {
+      "target": "你猛烈高潮，痉挛着喷出滚烫的液体！外星人兴奋地吱吱叫，显然对这个反应很满意。它们移开探头，采集了你的体液样本。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c167.405": {
+      "target": "外星人非常感兴趣地用它们的电探头从头到脚探查你的身体，并采集你的体液样本。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c181.405": {
+      "target": "一个新外星人来了，这个明显与其他不同。其他外星人退到一旁，压低身体以示尊敬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c183.405": {
+      "target": "\\c[1][Bibidibababibubibabibudibabububu bibubibubibu. Bidibu bubabudibababibubabidibabu bibu bubabubiba. Bubu babibibububidi.]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c185.405": {
+      "target": "你仍然一个字都听不懂它们在说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c190.405": {
+      "target": "……不，等等。等一下……？就一会儿？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c192.405": {
+      "target": "\\c[1][……bi…… babababi…… di…… hear…… Buba…… yes yes..?]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c194.405": {
+      "target": "它发出的奇怪声音……开始变得连贯了？你辨认出零星的单词。然后越来越多，直到形成句子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c197.405": {
+      "target": "不久，外星人的话语开始对你有意义了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c199.405": {
+      "target": "\\c[1][你现在能理解我们了，对吧？你应该能理解我们。我们能理解你。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c201.405": {
+      "target": "你谨慎地点点头。然后，意识到它们可能不明白这个动作的意思，你出声表示理解。外星人晃了晃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c204.405": {
+      "target": "\\c[1][我们是骄傲的外星人。我们带着光荣的使命来到这里。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c206.405": {
+      "target": "也许是因为施加在你身上的翻译方法，你隐约明白“外星人”只是你语言中描述它们最接近的词汇。它们实际上并不这样自称，但真正的术语你无法理解。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c211.405": {
+      "target": "\\c[1][我们光荣的使命是找到乳房的救世主！双峰的 goddess！奶子的 tititititi！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c213.405": {
+      "target": "外星人突然开始颤抖，发出彩虹般的光芒！其他外星人也跟着效仿，同样发出彩虹光芒并颤抖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c215.405": {
+      "target": "\\c[1][她在这里！我们收到信号！就在此刻，我们正在探测！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c221.405": {
+      "target": "\\c[1][...但我们还没有找到...]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c223.405": {
+      "target": "外星人失去了彩虹色，变得萎靡不振。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c225.405": {
+      "target": "\\c[1][是你吗？你是奶子中的奶子吗？我们发现了。你躲不了。做好准备。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c230.405": {
+      "target": "外星人解锁了你的平台，将其从机器上释放。它悬浮在空中，仿佛被磁化，或被无形的线吊着。他们操纵你离开房间，前往飞船的另一部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c241.405": {
+      "target": "你被带到一个新房间。这里……是所有失踪的牛仔女郎！她们都被铐住，手臂向上，双腿张开，和你现在的处境类似，被安置在墙壁的凹槽里。你到达时，她们都看向你，看到你也被抓，脸上露出惊讶和忧虑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c243.405": {
+      "target": "外星人把你推到一个空着的凹槽前。他们把你固定好，然后离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c246.405": {
+      "target": "\"发生了什么，`name？你怎么也在这里？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c248.405": {
+      "target": "牛仔女郎们质问你。你向她们解释你是如何在寻找她们时被俘的。一个巨大的飞行物——大概就是你此刻所在的这个——在半夜出现，把你吸了上去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c250.405": {
+      "target": "\"我们也是！太可怕了！还有那些探查实验！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c253.405": {
+      "target": "看来每个人都经历了同样的磨难。外星人提到他们在寻找某个与乳房相关的人。你知道那可能是谁吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c257.405": {
+      "target": "你得到的只有沉默。你猜这并不完全出乎意料。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c259.405": {
+      "target": "之后没什么可做的，只能和其他牛仔女郎一起在墙上等着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "最终，外星人来了。他们走向你们每个人，手里拿着这些巨大的白色……球体？它们湿漉漉的，看起来很柔软，在房间的灯光下闪闪发光，还滴着某种白色液体……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "\\c[1][营养。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "外星人解释道，把它举到你面前。这到底是什么？吃了这个你会没事吗？至少据你所知，它闻起来并不难闻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "……等等，它刚才动了一下吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c18.405": {
+      "target": "突然间，你不再觉得饿了。你紧闭嘴巴，把头转向一边，拒绝外星人的馈赠。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "\"那没用，`name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.405": {
+      "target": "一个牛仔女郎注意到你的动作，对你说。她是什么意思？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c26.405": {
+      "target": "然后，离她最近的外星人“喂”了她一个白色球体，你立刻明白了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c28.405": {
+      "target": "因为小球不是进入她的嘴里，而是进入她的胸部！你看着外星人把它压进她的乳头，用乳白色的液体覆盖了她的乳房！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "小球开始剧烈扭动！它紧贴着牛仔女的胸部，往她体内钻，仿佛想通过她的奶子钻进她身体里！她在束缚中挣扎，喘着气扭动着身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c34.405": {
+      "target": "它……它真的钻进她的奶子里了！你目瞪口呆地看着小球挤进她的身体，安放在她的胸腔里！它正在重新分布，填满她的乳房，把它们向外推，让它们变大了好几倍！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c39.405": {
+      "target": "\\c[1][营养。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c41.405": {
+      "target": "现在轮到你了。你身边的外星人把它拿着的小球凑近。你睁大眼睛看着它被压进你自己的胸口！它很温暖，还在搏动！这真的是某种活物！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c43.405": {
+      "target": "当它压向你时，你感觉到那个柔软臃肿的东西正挤进你的乳头！它蠕动着钻进去，拉伸你的皮肤并向外推！它太大了！根本塞不进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c52.405": {
+      "target": "然而，它确实做到了。片刻之间，小球挤进了你的胸腔！不知怎的，它通过你乳头上的小开口进入了你的身体！你能感觉到它在你的乳房里移动，填满它们并向外推！这疯狂的体验是怎么回事？这就是外星人打算在你被囚禁时喂养你的方式吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c54.405": {
+      "target": "……外星人看起来确实是彩虹色的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c64.405": {
+      "target": "别管它们了。你的胸口又热又痒……！你想抓它们。想揉它们。想用任何方式缓解迅速膨胀的双峰内部积聚的压力！你的乳头凸了出来，肿胀到了极限！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c66.405": {
+      "target": "你叫喊出来，感觉到这个巨大的“营养”小球正在成为你肉体的一部分。它正在改变你体内的东西……你的乳房内部……！你的胸口充满了剧烈的肿胀感！它要爆了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c74.405": {
+      "target": "你的奶子喷出了乳汁！把它排出来感觉太爽了……！以至于你当场就高潮了！你喘着气，眨着眼睛，星星在眼前晃动。你注意到其他人也处于类似状态。外星人非常彩虹……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c76.405": {
+      "target": "你不知道这怎么能滋养你，但显然这里就是这么运作的。任务完成后，外星人恢复了正常的灰色状态。它们用某种外星吸尘器收集挤出的乳汁，然后离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c81.405": {
+      "target": "然而，它确实做到了。片刻之间，小球挤进了你的胸腔！不知怎的，它通过你乳头上的小开口进入了你的身体！你能感觉到它在你的胸腔里移动，填满它并向外推！这疯狂的体验是怎么回事？这就是外星人打算在你被囚禁时喂养你的方式吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c83.405": {
+      "target": "……外星人看起来确实是彩虹色的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c91.405": {
+      "target": "一次非常创伤的经历之后，你胸口的肿胀消退了。你注意到牛仔女们在吃完“大餐”后都开始泌乳了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c93.405": {
+      "target": "你不知道这怎么能滋养你，但显然这里就是这么运作的。任务完成后，外星人恢复了正常的灰色状态。它们用某种外星吸尘器收集挤出的乳汁，然后离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "接下来的一段时间，你和其他牛仔女一起作为外星人的囚犯度过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "尽管你以这种直立姿势被固定了很长时间，但你的胳膊和腿并没有感到特别紧张。你几乎感觉不到自己的重量……你和牛仔女被铐住的这个平台里是不是有某种反重力技术？这也能解释漂浮现象。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "……到现在，贝尔一定因为你的失踪而抓狂了。你确实说过要帮她解决这个问题。然后却像其他人一样消失了……这次她真的有理由恐慌了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "不幸的是，以你目前的情况，对此你无能为力。你现在应该暂时忘记她，专注于寻找逃脱的方法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.405": {
+      "target": "\"……`name..！`name..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "你从睡梦中被唤醒。等等，那个声音……不可能吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c30.405": {
+      "target": "\"哦，谢天谢地，`name！我刚刚好害怕你不会睁开眼睛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c32.405": {
+      "target": "……贝尔！？她在这里做什么？她是怎么到这里的？外星人知道她在这里吗？她是怎么来的？还有其他牛仔女郎在这里吗？显然，你指的是那些没有被抓的。而且说真的，她到底是怎么到这里的？？？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "\"哇哇哇！对不起！请不要对我大喊大叫！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "她没什么好道歉的，但你问题的答案倒是很值得一听。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c42.405": {
+      "target": "\"嗯……啊……唔……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "贝尔看起来犹豫不决，紧张地扭动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c46.405": {
+      "target": "\"问……问题是什么来着？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c50.405": {
+      "target": "你用更平静的语气重复了一遍。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c52.405": {
+      "target": "\"啊……嗯……你过夜后我醒来，发现你不在……然后……然后！没、没人知道你去哪儿了，所以我真的很担心！我开始来回踱步，忧心忡忡！不知不觉就一路走到了这里……话说这里是哪儿？你为什么被绑着？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "……啊！其他人也在这里！哦，谢天谢地！大家都在！我刚刚好担心！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "其他牛仔女郎也骚动起来，注意到了新来的客人。你赶紧让她们安静下来，免得她们太激动惊动外星人。贝尔的话有很多可疑之处，但现在时间紧迫。你必须在外星人发现她之前挣脱束缚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c62.405": {
+      "target": "你简短地告诉她现在的位置，至少是你所了解的情况。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c64.405": {
+      "target": "\"宇、宇宙飞船？外、外星人？哦天哪！我希望他们不是……危、危险的……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c68.405": {
+      "target": "他们可能是……让她而不是你去面对他们并不理想。但现在你被绑在这张桌子上。你告诉她需要找到钥匙打开这些镣铐，而且不能被发现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c70.405": {
+      "target": "\"不被发现？我、我吗？哦，我不知道，`miss `name……我不太擅长偷偷摸摸的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c74.405": {
+      "target": "她必须去。现在只有她能救你和大家。你可能没有第二次机会了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c76.405": {
+      "target": "\"哇哇哇哇！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c81.405": {
+      "target": "贝尔跌倒在地板上，蜷缩着瑟瑟发抖。她看起来想把自己缩得尽可能小。这可能是个问题。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c90.102.0": {
+      "target": "鼓励她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c90.102.1": {
+      "target": "对她严厉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c90.102.2": {
+      "target": "向其他人求助",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c90.102.3": {
+      "target": "（继续）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c96.405": {
+      "target": "你告诉她，她比自己想象中更有能力！她不应该在还没尝试之前就自我否定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c98.405": {
+      "target": "\"真、真的吗？连我这样的人也能……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c106.405": {
+      "target": "你告诉她现在不是懦弱的时候！她和她的牛仔女同伴们的性命都掌握在她手中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c108.405": {
+      "target": "\"唔唔……！我知道！我明白，但是……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c116.405": {
+      "target": "你请其他牛仔女帮忙说服贝尔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c118.405": {
+      "target": "\"没……没错！你能做到的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c120.405": {
+      "target": "\"你比你自己想的更可靠！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c122.405": {
+      "target": "\"你能行的，贝尔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c135.405": {
+      "target": "贝尔露出了坚定的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c137.405": {
+      "target": "\"好……好吧！我去做！`Miss `name，你总是这么帮助我们牛仔女。现、现在轮到我报答你了！我出发了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c139.405": {
+      "target": "她动身了，决心完成她的任务！你看着她离开房间的背影，准备好迎接任何挑战！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c152.405": {
+      "target": "\"我好害怕！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c154.405": {
+      "target": "贝尔四肢着地，匆忙逃回房间。她爬到你身边，紧紧缩成一团。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c156.405": {
+      "target": "……看来光靠几句简短的鼓励还不足以让她克服恐惧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c160.405": {
+      "target": "\"我、我、我做不到！光是想到要一个人出去……就、就太可怕了！你能和我一起去吗，`miss `name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c162.405": {
+      "target": "她到底是怎么想的，你现在这样怎么陪她去？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c166.405": {
+      "target": "\"呃……！那个……！如果你和我一起去，我会安心很多！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c168.405": {
+      "target": "所以她就是不打算回答你的问题？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c172.405": {
+      "target": "\"求你了，`miss `name！没有你我真不行！求求你，求求你，漂亮的、漂亮的求求你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c174.405": {
+      "target": "她抓住你的平台，一边摇晃一边恳求你跟她走。无论她怎么哀求，都无法改变你被固定在那里、无法动弹的事实。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c180.405": {
+      "target": "\"啊。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c182.405": {
+      "target": "你的平台移动了。从墙上释放后，它悬停在了原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c184.405": {
+      "target": "贝尔试着推了你一下。平台随之移动，对她几乎没有阻力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c190.405": {
+      "target": "\"看，`miss `name！你根本没有被锁住！你可以移动！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c192.405": {
+      "target": "更像是“被移动”。而且她最好别在想她现在最可能在想的事情！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c196.405": {
+      "target": "\"我可以就这样带着你走！这样就不会那么吓人了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c198.405": {
+      "target": "先不提你只会是个累赘，她打算怎么在拖着你的时候不惊动可能遇到的外星人？就算是忍者大师也不可能带着这么大的累赘保持隐蔽！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c200.405": {
+      "target": "\"也……也许我们可以谈谈？……哦，对不起！我知道这要求太过分了，但有你在身边真的会让我安心很多！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c204.405": {
+      "target": "这不只是过分，而是完全过分！你被绑在一块漂浮的石板上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c206.405": {
+      "target": "\"求求你了，`miss `name……！我一个人真的不行……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c214.405": {
+      "target": "……她一个人显然也好不到哪里去，她已经清楚地证明了这一点。尽管这个计划很糟糕，但你也想不出更好的办法。你只希望如果外星人真的对你们有敌意，他们会考虑到你的处境。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c216.405": {
+      "target": "\"太感谢你了，`miss `name！好了，我现在很兴奋！我们走吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "前往控制室",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "_meta": {
+    "sourceFile": "Map164.json",
+    "entryCount": 38,
+    "translatedCount": 38,
+    "updatedAt": "2026-07-06T18:34:18.565Z",
+    "formattedAt": "2026-07-06T18:35:00.271Z"
+  },
+  "entries": {
+    "e2.p0.c8.405": {
+      "target": "突然，一道阴影从你头顶掠过！是你之前救下的那个魅魔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c10.405": {
+      "target": "\"嘿——！是你！我的白马王子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c16.405": {
+      "target": "她跳到你身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c18.405": {
+      "target": "\"你要去墓地吗？也带上我吧！你听说了吗？镇上的人接连失踪，大家都以为是魅魔干的！但根本不是这样！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c20.405": {
+      "target": "所以呢，墓地深处就是领主的宅邸。我敢肯定他们才是罪魁祸首！我们去看看吧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c25.405": {
+      "target": "...哦，对了，我叫瑞妮！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c27.405": {
+      "target": "你是`name。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c29.405": {
+      "target": "\"酷！我们走吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c58.405": {
+      "target": "当你进入墓地时，瑞妮出现了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c60.405": {
+      "target": "\"嘿`name！你要进墓地吗？我们还得去领主的宅邸看看呢！走吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.320": {
+      "target": "特兰西瓦尼亚",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c4.405": {
+      "target": "\"大家能回来都是因为你，对吧？你是那种好心肠的人吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "\"也许我也该离开镇子。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "\"这个镇子以前很太平。现在危险得大部分人都搬走了。都是因为魅魔开始掳走镇上的人...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "\"哈？等等，不是那样的！我们有时确实会带人去我们的塔里，但只是为了好玩，不是要关押他们！...当然，除非他们自己愿意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "这里其他人都认为是魅魔害大家失踪的吗？不对。我们不是那样的...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c25.405": {
+      "target": "\"...`Name！我想去领主的宅邸调查一下！我敢肯定他们才是罪魁祸首。你会跟我一起去的，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "我们得穿过墓地。就在前面！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c36.405": {
+      "target": "\"这个镇子以前很太平。现在危险得大部分人都搬走了。都是因为魅魔开始掳走镇上的人...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.108t": {
+      "target": "牛仔女",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c3.405": {
+      "target": "\"终于从那又挤又臭的牢房里出来了！是你救了大家，对吧？你简直...像个英雄什么的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.102.0": {
+      "target": "邀请她去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c5.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c8.405": {
+      "target": "\"哦？当然！既然我出来了，反正也没别的事可做，哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "牛仔女郎离开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "\"嗯？你想回去吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c8.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c21.405": {
+      "target": "大门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "大门锁着。牌子上写着：'墓地'。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c37.405": {
+      "target": "\"过了这里就是墓地，然后是主人的庄园。那地方挺阴森的。连我们魅魔都尽量不去靠近。那地方麻烦多过好处。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "\"但如果失踪的镇民在哪儿，他们肯定就在主人的庄园里！我们去看看吧，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c43.405": {
+      "target": "琳妮提议带你飞过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c45.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c45.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c60.405": {
+      "target": "大门锁着。牌子上写着：'墓地'。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.102.0": {
+      "target": "飞过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c0.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

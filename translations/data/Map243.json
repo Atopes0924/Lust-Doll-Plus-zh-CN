@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map243.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.858Z",
+    "formattedAt": "2026-07-06T18:35:00.722Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "\"我再也不出门了。从今往后我就过宅居生活了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "服装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.108t": {
+      "target": "服装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "药品",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c2.405": {
+      "target": "\"现在局势平静了，也许会有更多人再来这里。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "杂项",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

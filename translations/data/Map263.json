@@ -1,0 +1,585 @@
+{
+  "_meta": {
+    "sourceFile": "Map263.json",
+    "entryCount": 82,
+    "translatedCount": 82,
+    "updatedAt": "2026-07-06T18:34:18.897Z",
+    "formattedAt": "2026-07-06T18:35:00.787Z"
+  },
+  "entries": {
+    "e4.p0.c3.405": {
+      "target": "这个被感染的男性对你毫无反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "触须抓住了你！它们缠住你的手臂和脖子，以惊人的力量把你向上拉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "你试图挣脱，但你太累了！越来越多的触手缠上你的手臂和上半身，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.405": {
+      "target": "越来越多的触手缠上你的手臂和上半身，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c23.405": {
+      "target": "剥去你的衣服并",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c28.405": {
+      "target": "把你举到空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c37.405": {
+      "target": "很快，你被手臂吊着，悬在天花板上。你感到触须舔舐着你的脸、手臂和上半身，敏感地蠕动在你的耳朵周围，并搔痒般地逗弄你的腋窝。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c41.405": {
+      "target": "事实上，它们似乎对你的腋窝有点过于感兴趣了。它们钻进去时你总是躲开，它们注意到了吗？很难说它们有多少知觉，但也许你应该试着忍耐，保持不动，以防它们产生什么想法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c43.405": {
+      "target": "触须继续抚弄和戳刺……在你敏感的腋窝里进进出出……该死，这比你想象的要难忍！即使你用尽全力，似乎也无法控制自己躲开，尤其是当一根触须戳到特别敏感的地方时！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c46.405": {
+      "target": "……该死，它们现在肯定注意到了。尽管你试图阻止，越来越多的触手还是钻进了你敞开的腋窝。你挣扎着扭动手臂想挣脱，但它们牢牢抓住不放！抬起身体能暂时逃脱，但触手会跟着你再次找到腋窝……而且长时间抬着身体太累了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c48.405": {
+      "target": "情况每秒钟都在恶化！现在，许多触手已经发现了你这些脆弱的弱点，并用它们肉质的尖头钻进去。你挣扎着尖叫，双脚在空中乱踢想找到支撑点。持续的搔痒终于让你忍不住大笑起来，扭来扭去！你已经很累了，还要应付这个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c51.405": {
+      "target": "但你做到了。而且你必须做到。你什么也做不了，只能吊在那里，让它们一遍又一遍地抚弄你的腋窝，让你不停地大笑、尖叫、挣扎。这太屈辱了，被迫这样违背意愿地扭动。唯一的安慰是，周围的感染者似乎没有意识到你的遭遇。没人会看到你吊在这里，任由这些可怕的生物摆布。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c55.405": {
+      "target": "经过几分钟折磨人的搔痒戳刺，它们终于停下了！你吊在那里，试图喘口气，希望它们不会很快又开始……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c60.405": {
+      "target": "当你无助地悬在空中时，触手",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c64.405": {
+      "target": "拉开你的`term，并",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c68.405": {
+      "target": "开始侵犯你的脸！小的触手钻入你的鼻孔和耳朵里，感觉非常恶心和不受欢迎！粗的触手攻击你的嘴，猛地插进去，强迫你品尝它们黏糊糊的分泌物！又黏又咸又苦。你咬下去，但质地太有弹性，似乎毫无效果！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c70.405": {
+      "target": "你摇头，但触手跟着你的动作，不让你有任何喘息！拉动手臂也没用；那团肉完全抵抗你挣脱的努力！你真的什么也做不了，只能让它们随意摆布你的脸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c78.405": {
+      "target": "然后，你注意到自己……被向上拉？你的头撞到了肉质的表面，令你恐惧的是，它张开接纳了你！你重新开始挣扎，拼命地踢和拉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c89.405": {
+      "target": "你的脚勾住了一个肉质突起，你拼命抓住它！因此，你停止了上升。但这只能维持到你双脚都勾住那里为止……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c91.405": {
+      "target": "当你绞尽脑汁想找办法脱身时，肉质触手开始注意到你没有吸进去。它们开始在你赤裸的身体上下戳刺，寻找阻碍的原因。这痒得离谱，你忍不住扭动和尖叫，感到你的弱点被无数触手按压和摩擦！但你仍然用脚紧紧抓住。这是你唯一的救命稻草！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c93.405": {
+      "target": "它们悄悄滑过你的臀部和胯部，戳戳点点，在你皮肤上留下黏滑的痕迹。然后滑过你的膝盖，越来越接近那延迟的源头。你咽了口唾沫，现在不再那么扭动了，因为它们不再戳你的痒处，但对即将发生的事情感到非常焦虑..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c96.405": {
+      "target": "最初的几根触手触碰到了你撑着的双脚。几根好奇地扫过你的脚跟，抚过你的足弓。一阵电流般的刺激穿过你的身体，让你紧张起来！你尽力保持不动，而更多好奇的触须不断上下扫过你的脚底，不停地挠痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c98.405": {
+      "target": "你满脑子只想移动双脚，让它们远离那些挠痒的触手。你知道一旦移动，就会被吸进肉天花板……但实在太痒了！上上下下……上上下下……仿佛触须意识到抚摸你赤裸的脚底对你产生了什么效果..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c101.405": {
+      "target": "……够了，你再也受不了了！你尖叫一声，踢动双脚，松开了对肉突起的抓握！你立刻感到自己被向上吸去！而这一次，你的脚无处可抓了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c108.405": {
+      "target": "你的腿踢打着光滑的肉面和空气。你没有任何东西可抓，也无法阻止自己被这个肉怪继续向上吸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c116.405": {
+      "target": "你的头挤进了天花板，身体从肩膀以下悬在半空中！你的头和手臂被四面八方挤压着！感觉又暖又湿……而且呼吸困难..！你觉得自己快要窒息了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c119.405": {
+      "target": "然后一根触手钻进了你的嘴里！现在你真的要窒息了！你挣扎着咬它，想把它弄出来，但它不断深入，伸进你的喉咙！突然，你对氧气的需求消失了！那根喉咙触手在给你供氧吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c122.405": {
+      "target": "嗯……看来暂时不用担心窒息了，但这并不意味着你的处境有任何好转。触手继续戏弄和玩弄你的身体，一边把你吸上去，似乎很享受在你上半身到处游走和抚摸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c124.405": {
+      "target": "你感觉到它们挤压你的胸部，摩擦你的乳头，抚摸你的背部，甚至在你紧绷的腋窝里玩弄！你的手臂和头无法移动，身体的其他部分似乎也找不到任何着力点！你只能想象自己现在的样子——赤裸的身体胡乱扭动，被肉触手猥亵，卡在天花板里..！话说回来，你现在最不担心的可能就是自己的样子了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c130.405": {
+      "target": "肉壁收紧你的手臂和头，然后把你向上吸！现在你已经被吞没到腰部了！任何逃脱的希望都在迅速消失……你的腿继续踢打，撞到悬挂的肉触手，但对你的处境毫无帮助。照这样下去，真的没希望了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c132.405": {
+      "target": "随着肉壁继续从四面八方挤压你，你……开始感觉有点舒服。实际上这是一种出人意料的愉悦感，就像全身被全方位按摩一样。可惜这不是现实，而是你正被肉怪吞噬..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c135.405": {
+      "target": "当然，你的身体似乎不在乎这些。只要感觉舒服，它就会做出相应的反应。在这种情况下，就是变得兴奋..！而天花板外的触手继续戏弄和猥亵你仍在外面身体部分，也就是你完全裸露的胯部和臀部，这绝对没有帮助！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c137.405": {
+      "target": "触手缠绕你的大腿，挤压你的会阴，沿着你的臀缝向上滑动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c140.405": {
+      "target": "它们缠住你勃起的阴茎，用黏滑的身体玩弄它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c145.405": {
+      "target": "它们在你湿润的阴道里按压戏弄，一次又一次地插入你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c149.405": {
+      "target": "尽管令人不安，但你忍不住感到舒服，胯部被猥亵而你却这样被困住，无力反抗。虽然你想逃脱，但有一部分你绝对只想挂在这里任其发生。而那一部分似乎每秒钟都在变大..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c153.405": {
+      "target": "你被困在天花板里高潮了，上半身被肉壁吸住，下半身被肉触手侵犯。快感和兴奋让你昏昏沉沉，你只能屈服，肉壁继续吸吮着你，把你向上拉，直到你完全消失在周围的肉中……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c208.405": {
+      "target": "你挣扎踢打，直到挣脱它们！这场折磨让你疲惫不堪，但至少你自由了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "肉触手从天而降！它们想缠住你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.102.0": {
+      "target": "躲开它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c15.102.1": {
+      "target": "被抓住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c26.405": {
+      "target": "你躲开了！刚才真危险……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "你的双脚勾住了一块肉突，拼命抓住它保命！因此，你停止了上升。但这也只能维持你双脚勾住的时间……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "然后，你注意到某个熟悉的身影正在靠近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c9.405": {
+      "target": "“啊哈~，我这是撞见了什么？看来你有点小麻烦啊，`name~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "糟了。她现在是你最不想见到的人。她悠然地走到你光脚勾住肉突的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "“这两只调皮的小脚丫在这里干什么呢？只能挂在这里，动弹不得。要是有人现在趁它们动不了……‘挠痒痒’，那该多可惜啊？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "她把手伸向你的脚，仅用一根指尖，开始在你的紧绷脚底上下挠痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "“咕叽咕叽~！咕叽咕叽咕叽~！你的脚这里怕痒吗？那这里呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c23.405": {
+      "target": "你被这感觉刺激得猛地一抖！你皱起脸，全身肌肉紧绷试图忍耐。你勉强抓住了，但她手指在脚弓上挠痒的感觉让你陷入恐慌！只是一根手指，就已经如此难以忍受！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c27.405": {
+      "target": "“哎呀，看来一根手指对你来说不算什么，对吧，`name？那再加几根怎么样？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c29.405": {
+      "target": "突然，你感到另一根手指也在你敏感的脚底挠痒！接着又是一根！再来一根！转眼间，米丝蒂拉双手毫不留情地挠着你的脚，让你连试图忍耐的余地都没有！你狂笑着踢出双脚想摆脱她，结果却失去了抓力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c31.405": {
+      "target": "你立刻感到自己被向上吸去！而这次，你的脚无处可勾了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "“好了……停下。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你听到米丝蒂拉的声音。周围的肉停止了吸你。但此时，你几乎已经完全被吸进去了。她打算做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.405": {
+      "target": "突然，你感到一阵摇晃！包裹你的肉摆动起来，带着你一起移动！你感到自己在下降，然后被放平，仰面躺着。肉也合拢包裹住你的脚，只露出脚底。外面发生了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c16.405": {
+      "target": "“你知道，`name，刚才挠你脚底让你咯咯笑扭来扭去实在太好玩了，我真的还想再来一次。你理解的，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c18.405": {
+      "target": "她……她不会是认真的吧！趁你被困在这肉里连挣扎的空间都没有！你立刻开始挣扎，用尽剩下的力气，但它轻松地抵抗了你的动作！四面被封闭，你连动一寸的余地都没有！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c23.405": {
+      "target": "“嘻嘻，恐怕你哪儿也去不了。这些可爱怕痒的小脚丫都是我的了。而且你刚高潮过，它们会比平时更敏感哦~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "她用指尖在你的脚底轻轻一划，模仿刚才的动作。你畏缩了一下，至少试图这么做，但你的脚几乎动不了！你除了蜷起脚趾默默承受，无论多难忍也别无他法……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "而且很快就变得难以忍受。之前你动弹不得就已经够糟了，但现在你连选择都没有！她的指尖每一次挑逗般的轻抚，都会让你脑中警铃大作，让你紧张地挣扎着想逃脱，尽管知道这是徒劳的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c31.405": {
+      "target": "\"哦天哪，这对你来说一定非常痛苦吧~。被紧紧包裹着完全无法动弹，无法分散注意力，只能忍受我的指尖在你那极其敏感的脚底上持续不断的、折磨人的搔痒……如果我是你，我早就尖叫得停不下来了~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "她说得对。无法应对，你只能躺在黑暗中，所有的神经都集中在无助的脚底上。你感觉到两根可怕的指尖，在你的足弓上下挑逗，探索着你敏感肌肤的每一寸裸露之处。它们瞄准那些让你皮肤一跳的地方，不停地在那里和周围挑逗搔痒，让你发狂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "\"哦，我觉得我找到了一个弱弱点~。你这里真的很怕痒对不对？咯吱咯吱咯吱~！谁是怕痒的`girl~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "泪水湿润了你的眼睛，你脸红得厉害，既是因为用力，也是因为仅仅两根手指在你的脚底就让你变成这样而感到羞耻……至少……她现在看不到你双腿之间发生了什么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "……对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c43.405": {
+      "target": "\"啊哈~，这是什么？天哪，你其实喜欢被搔脚底，对吧？真是个小变态！而且你刚刚才高潮过！别以为你能瞒过我。我完全知道你那肉壳里在发生什么肮脏的事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c45.405": {
+      "target": "糟了，她注意到了！你不想承认，但被包裹着无助地躺着，脚底被这样搔痒……实际上让你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c48.405": {
+      "target": "硬了！太丢人了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c50.405": {
+      "target": "\"好吧，既然你这么享受，不如我来帮你一把？你刚刚才高潮，但看起来，如果我继续搔你的脚底，你还会再高潮的，对吧？尤其是如果我……这样~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c53.405": {
+      "target": "你感觉到胯部有什么东西在移动！你勃起的阴茎被拉出来，然后被肉包围。你准备好它开始吸吮你，但……它静止不动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c55.405": {
+      "target": "然后米斯蒂拉又开始在你的脚底搔一根手指。令你惊讶的是，你阴茎上的肉以完全相同的方式移动，感觉就像她也在用同一根手指搔你的阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "\"嘻嘻，你现在明白怎么回事了吧？那么是时候结束你了。咯吱咯吱咯吱~！为我高潮吧，亲爱的~！因为被搔脚底而高潮吧~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c60.405": {
+      "target": "她所有十根折磨人的指尖落在你的脚底，无情地搔痒你！同时，你阴茎周围的肉模仿她的动作，在你的阴茎上上下舞动！你陷入恐慌和混乱，感觉像是阴茎被搔痒，或者脚底被取悦，或者类似的感觉！？不管怎样，有一件事是肯定的。你现在就要高潮了，不管你愿不愿意！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c65.405": {
+      "target": "你在肉的牢笼里猛烈高潮，又一波精液射进你那折磨人的肉套里！尽管这是短时间内第二次，但仍然如此强烈和愉悦！你因强烈的快感而喘息，感觉天旋地转，脚底发麻。经历了这一切，你很快就昏了过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c69.405": {
+      "target": "湿了！太丢人了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c71.405": {
+      "target": "\"好吧，既然你这么享受，不如我来帮你一把？你刚刚才高潮，但看起来，如果我继续搔你的脚底，你还会再高潮的，对吧？尤其是如果我……这样~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c74.405": {
+      "target": "你感觉到胯部有什么东西在移动！你感觉到一块肉挤进了你的小穴里！你准备好它开始摩擦你，但……它静止不动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c76.405": {
+      "target": "然后米斯蒂拉又开始在你的脚底搔一根手指。令你惊讶的是，你阴道里的肉以完全相同的方式移动，感觉就像她也在用同一根手指搔你的小穴内部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c79.405": {
+      "target": "\"嘻嘻，你现在明白怎么回事了吧？那么是时候结束你了。咯吱咯吱咯吱~！为我高潮吧，亲爱的~！因为被搔脚底而高潮吧~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c81.405": {
+      "target": "她十根折磨人的指尖落在你的脚底，无情地挠痒！同时，你体内的肉模仿着她的动作，在你的小穴壁上上下舞动！你陷入恐慌和混乱，感觉像是小穴内部被挠痒，或是脚底被取悦，或者类似的感觉！？无论如何，有一件事是确定的。你现在就要高潮了，不管愿不愿意！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c86.405": {
+      "target": "你在肉做的监狱里猛烈高潮，臀部疯狂地顶向你那折磨人的肉棒！尽管这是短时间内第二次高潮，却依然如此强烈而愉悦！你因极度的快感而喘息，感觉天旋地转，脚底发麻。经历了这一切，你很快便昏了过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

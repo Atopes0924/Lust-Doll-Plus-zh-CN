@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map108.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:18.365Z",
+    "formattedAt": "2026-07-06T18:34:59.938Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "“欢迎试戴我们任何一款设计师眼镜。我们的宽框眼镜现在特别受欢迎。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "“请放心，这个过程完全安全。只需坐在这张椅子上放松，让机器来处理一切。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "“不知为什么，我女朋友特别喜欢我戴那种大‘爷爷’款式的眼镜。就是那种镜片很大、金色边框的？她说这样显得我很可爱。我不太确定，但能让她开心就好。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "眼镜",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "“谢谢，请进。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "“欢迎来到‘视力眼科诊所’。您想改变眼睛的外观吗？”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.102.0": {
+      "target": "改变眼睛",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c9.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c13.405": {
+      "target": "“谢谢，请进。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

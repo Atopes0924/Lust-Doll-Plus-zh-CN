@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "sourceFile": "Map458.json",
+    "entryCount": 18,
+    "translatedCount": 18,
+    "updatedAt": "2026-07-06T18:34:19.509Z",
+    "formattedAt": "2026-07-06T18:35:01.889Z"
+  },
+  "entries": {
+    "e2.p0.c11.405": {
+      "target": "\"哈！你以为你能随便进来为所欲为？做梦！我才不会如你所愿！哦啦！吃我强力一推！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c13.405": {
+      "target": "牛仔女孩正在把你往后推！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c16.102.0": {
+      "target": "抵抗推力",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c16.102.1": {
+      "target": "说服她别推",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c16.102.2": {
+      "target": "被推出去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c20.405": {
+      "target": "你站稳脚跟，顶住牛仔女孩的推力！你把她推回了洞穴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c22.405": {
+      "target": "\"哦不！我没想到会这样……求求你，我不想当奴隶！我有牛权！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c24.405": {
+      "target": "……哦，你不是奴隶贩子？真幸运。我就知道那些奴隶贩子渣滓不可能打败我！总之，这里没什么好东西，但请随意。你到底是谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c31.405": {
+      "target": "你赶紧告诉她你不是来找麻烦的！你语气中的某些东西似乎说服了她……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c33.405": {
+      "target": "\"哦，是这样吗？我还以为你是奴隶贩子呢！幸好你不是，否则我早就把你推出门了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c35.405": {
+      "target": "总之，这里没什么好东西，但请随意。你到底是谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c43.405": {
+      "target": "你无法抵抗她强大的技巧！牛仔女孩把你推出了洞穴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "牛仔女孩",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c5.405": {
+      "target": "\"要是那些奴隶贩子敢进来，我肯定把他们推回去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.102.0": {
+      "target": "邀请她去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c7.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c10.405": {
+      "target": "\"哦，一个不用担心奴隶贩子的地方？更重要的是，还有挤奶泵？太棒了！告诉我该去哪里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.405": {
+      "target": "牛仔女孩动身前往牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

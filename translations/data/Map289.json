@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map289.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:18.992Z",
+    "formattedAt": "2026-07-06T18:35:00.948Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"虽然我和其他人一样都是科学家，但他们总是让我在这里做秘书的工作，因为我们一直把拨给其他项目的经费花掉了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c4.405": {
+      "target": "这不公平！看在上帝的份上，雇个真正的秘书吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c3.405": {
+      "target": "\"欢迎来到‘24小时健身’！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.102.0": {
+      "target": "购买单次通行证",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c7.102.1": {
+      "target": "购买终身会员",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c12.405": {
+      "target": "谢谢！祝您训练愉快！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c20.405": {
+      "target": "非常感谢！祝您终身会员愉快！我们的健身房随时为您开放！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

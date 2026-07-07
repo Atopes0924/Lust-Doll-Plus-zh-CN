@@ -1,0 +1,207 @@
+{
+  "_meta": {
+    "sourceFile": "Map505.json",
+    "entryCount": 28,
+    "translatedCount": 28,
+    "updatedAt": "2026-07-06T18:34:19.644Z",
+    "formattedAt": "2026-07-06T18:35:02.117Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c7.405": {
+      "target": "这里的守卫站在一个大洞前。他们似乎在嘲弄洞里的什么东西。你看到他们往洞里踢石头、吐口水。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "离你最近的那个守卫背对着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.102.0": {
+      "target": "把他推下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.102.1": {
+      "target": "偷袭他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.102.2": {
+      "target": "别管他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p2.c2.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p2.c2.405": {
+      "target": "守卫昏过去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "你上前一步，把守卫推进了坑里！他惊叫着掉了下去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "另一个守卫吓了一跳！你和卡西迅速扑向他，在他拔剑之前把他打晕了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "在坑里，你可以看到一个奴隶和你推下去的守卫。他们似乎被困在了下面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "“嘿！上面是谁？救——唔唔！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "守卫试图呼救，但奴隶抓住他，开始和他扭打起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.405": {
+      "target": "“我们最好快点下去！如果有人听到，可能会拉响警报！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "你制服了守卫并把他打晕！卡西也成功制服了她的守卫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "下面，你可以看到一个奴隶。他似乎被困在了那里。注意到上面发生了什么事，他抬起头，看到了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "他似乎很惊讶，但没有说任何暴露你的话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "你和卡西逃跑了！你们躲起来，直到守卫失去你们的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "你绕到他身后，把他勒晕！卡西迅速扑向另一个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c12.405": {
+      "target": "守卫在你怀里瘫软下来，倒在地上。卡西那边的守卫也倒下了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "下面，你能看到一个奴隶。他似乎被困在那里。注意到上面发生了什么事，他抬起头，看到了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "他看起来很惊讶，但什么也没说，没有暴露你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c28.405": {
+      "target": "你和卡西试图偷偷靠近守卫，但是……他发现了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "“嘿！你们在那儿干什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "他拔出了剑！卡西迅速扑向另一个守卫，你来对付这个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你听到附近有骚动。看来守卫已经发现你们入侵了！他们正在追捕你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "“哦不！我们找个地方躲起来，`name！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

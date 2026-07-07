@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "sourceFile": "Map403.json",
+    "entryCount": 14,
+    "translatedCount": 14,
+    "updatedAt": "2026-07-06T18:34:19.385Z",
+    "formattedAt": "2026-07-06T18:35:01.677Z"
+  },
+  "entries": {
+    "e3.p0.c1.320": {
+      "target": "森林公园内部",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c11.405": {
+      "target": "嗯，之前那个部落猎人不见了。他去哪了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p1.c0.108t": {
+      "target": "巨型植物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "这里有一个巨大的软乎乎植物球茎。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.102.0": {
+      "target": "揉搓它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c4.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c12.405": {
+      "target": "你抓住球茎，开始上下揉搓！它似乎在掌中颤动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "在那边，你看到巨型植物绷紧了！然后它静止不动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "你继续揉搓植物球茎！它的颤动加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "你继续揉搓植物球茎！它的颤动加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "你不停地抚摸球茎，欣喜地看着它在掌中颤抖和颤动。你的手指在它柔软丝滑的表面上下挑逗，一遍又一遍地轻松滑过，无休止地刺激着它的每一处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "你注意到这里有足迹和被分开的灌木丛！后面藏着一条隐秘小径……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "通往入口",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

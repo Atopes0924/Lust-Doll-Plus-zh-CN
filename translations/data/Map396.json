@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map396.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:19.353Z",
+    "formattedAt": "2026-07-06T18:35:01.624Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "你进入一个被火炬光芒昏暗照亮的大厅。地板和墙壁上长满了藤蔓和奇异的植物，它们在破旧瓷砖的缝隙间蜿蜒爬行。你的两侧，地板陷入一片漆黑的深渊。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.320": {
+      "target": "神殿之下",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

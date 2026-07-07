@@ -1,0 +1,307 @@
+{
+  "_meta": {
+    "sourceFile": "Map221.json",
+    "entryCount": 42,
+    "translatedCount": 42,
+    "updatedAt": "2026-07-06T18:34:18.770Z",
+    "formattedAt": "2026-07-06T18:35:00.587Z"
+  },
+  "entries": {
+    "e1.p0.c8.320": {
+      "target": "披风少女",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c6.102.0": {
+      "target": "抓住她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c14.405": {
+      "target": "你把她逼到房间角落的一个笼子里！她无处可逃了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c16.102.0": {
+      "target": "追她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c16.102.1": {
+      "target": "后退",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c22.405": {
+      "target": "你扑向她……结果她又消失了！你迅速扫视四周，寻找她的踪迹！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c30.405": {
+      "target": "突然，你听到身后金属门关上的声音！等等，什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c32.405": {
+      "target": "你转过身，正好看到那个斗篷女孩把你身后的笼门锁上了。哦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c36.405": {
+      "target": "她安全地站在笼子外面，开始对你施法！你感到困意袭来……眼睛睁不开了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c38.405": {
+      "target": "不知不觉间，你瘫倒在地，沉沉睡去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c49.405": {
+      "target": "等等，这绝对是个陷阱！你迅速克服了追赶她的冲动，后退了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c51.405": {
+      "target": "斗篷女孩在笼子里看着你。见你没有跟来，她眯起了眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c59.405": {
+      "target": "然后，她从笼子里消失，出现在外面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c61.405": {
+      "target": "……看来你根本抓不住她。只能硬拼了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c71.405": {
+      "target": "她不可能一直这样下去！你追着她，多次试图抓住她！她不停地消失又出现在远处！真让人沮丧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c78.405": {
+      "target": "你再次试图抓住她！就在你快要抓住她的瞬间，她又消失并出现在别处！她是怎么做到的！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c84.405": {
+      "target": "你试图抓住斗篷女孩！就在你的手碰到她的那一刻，她的身影消失了，又出现在不远处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c95.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c21.405": {
+      "target": "`enemy念诵着不祥的咒语。你的黑暗触手转而攻击你，束缚住了你的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.122": {
+      "target": "你被黑暗触手缠住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're entangled by dark tentacles!\""
+    },
+    "e7.p0.c28.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "`enemy正在施法……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c52.405": {
+      "target": "`enemy用强大的黑暗魔法轰击你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "女孩后退了一步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "\"你……很强。但……不像主人的仆从。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "那是因为你不是。你告诉她你是如何和瑞妮一起来到这里，以及她如何被困在镜中陷阱里的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "\"你是魅魔的盟友？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "……算是吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "你倒在地上，视野渐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "你挣脱了黑暗触手！它们缩回传送门，传送门随之关闭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "你挣扎着，但无法挣脱黑暗触手的束缚！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "`enemy 挥刀向你砍来！你身上多了几道浅浅的伤口。`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`enemy 笨拙地摆弄着刀子，差点割伤自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`enemy 咯咯笑着舔了舔刀，另一只手伸进内裤里摸索。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "`enemy 抓住你的裆部用力一捏，脸上露出顽皮的笑容！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "\"来吧，你难道不想和我做点有趣的事吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "`enemy 凑过来，用舌头舔过你的脸颊！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "\"嗯，你味道不错。不知道……'下面'是什么味道？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c18.405": {
+      "target": "你感到史莱姆滑入你身体的缝隙，摩擦挑逗着你所有的弱点！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c23.405": {
+      "target": "一层黏滑的套子包裹住你的肉棒！它快速抽动，挤压着你，让你欲仙欲死！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c28.405": {
+      "target": "史莱姆在你的阴蒂周围按压揉搓，挑逗着你阴唇间的敏感肌肤！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c33.405": {
+      "target": "史莱姆挤压着你的乳房，揉捏摩擦你的乳头！乳头硬挺起来，每一下摩擦都变得更加敏感！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

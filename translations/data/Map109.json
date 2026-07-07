@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map109.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.366Z",
+    "formattedAt": "2026-07-06T18:34:59.942Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"欢迎光临‘顽皮猫咪’。我们出售轻度恋物癖和情趣配件。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"你是认真的吗？这东西根本不可能塞进我里面！他们到底是为什么样的惊人屁眼设计这种东西的？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"嘿！别那样偷看我肩膀后面！你、你看到了？这、这没什么意思，好吗！我只是好奇！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "女警",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "奶牛装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "振动棒",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c0.108t": {
+      "target": "内衣",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c0.108t": {
+      "target": "杂项",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

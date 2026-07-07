@@ -1,0 +1,1040 @@
+{
+  "_meta": {
+    "sourceFile": "Map384.json",
+    "entryCount": 147,
+    "translatedCount": 147,
+    "updatedAt": "2026-07-06T18:34:19.278Z",
+    "formattedAt": "2026-07-06T18:35:01.520Z"
+  },
+  "entries": {
+    "e1.p0.c54.405": {
+      "target": "你听到一声提示音，游戏结束了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c56.405": {
+      "target": "\"`name 以3分获胜！请前往出口。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c62.405": {
+      "target": "你听到一声提示音，游戏结束了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c64.405": {
+      "target": "\"`v2 以3分获胜！请前往出口。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.102.0": {
+      "target": "保存游戏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c9.102.1": {
+      "target": "加载游戏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c9.102.2": {
+      "target": "退出回合",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c9.102.3": {
+      "target": "使用梦境操控",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c9.102.4": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c22.405": {
+      "target": "退出回合？这将导致你失败。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.102.0": {
+      "target": "退出",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c23.102.1": {
+      "target": "不退出",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c36.405": {
+      "target": "操控梦境以确保某人获胜？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c37.102.0": {
+      "target": "确保自己获胜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.1": {
+      "target": "确保`island1获胜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.2": {
+      "target": "确保`island2获胜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.3": {
+      "target": "确保`island3获胜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.4": {
+      "target": "（算了）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e13.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e14.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e15.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e16.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e17.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e18.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e19.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e20.p0.c0.108t": {
+      "target": "`island",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e27.p0.c57.405": {
+      "target": "这对`v3`he",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c61.405": {
+      "target": "\"喵啊……你太擅长这个了，`name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c68.405": {
+      "target": "\"嗯哼，好吧，我没什么好抱怨的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c75.405": {
+      "target": "\"天哪，你什么时候学会这招的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c82.405": {
+      "target": "\"哇啊啊！是我输了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c89.405": {
+      "target": "\"嘎啊……真让人沮丧……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c96.405": {
+      "target": "\"呣噜……！我就知道……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c110.405": {
+      "target": "\"`name……很强。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c115.405": {
+      "target": "确认`his`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c117.405": {
+      "target": "你获得了一个胜利点数！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c145.405": {
+      "target": "你再也受不了了！`v3 突破了你的抵抗！你被迫高潮了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c149.405": {
+      "target": "\"喵~！是我赢了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c157.405": {
+      "target": "\"嘻嘻，后面还有更多呢！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c165.405": {
+      "target": "\"嗯哼，刚才真是惊险！下次再来找我，你可以再挑战我一次哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c173.405": {
+      "target": "\"我……赢了？哇哈哈哈！我赢了，我赢了！接招吧，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c181.405": {
+      "target": "\"呵呵……这就是挡我道的教训！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c189.405": {
+      "target": "\"哇——哇哦..！我……赢了`name..！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c205.405": {
+      "target": "\"是我赢了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c211.405": {
+      "target": "当你恢复时，一个传送器出现，恢复了你的能量和衣服，并将你传送到地图的另一部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c213.405": {
+      "target": "`v3获得了一个胜利点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c14.405": {
+      "target": "当你进入房间时，你发现`v2和`v3正在互相扭打！他们势均力敌，此刻正全神贯注，没有注意到你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c16.405": {
+      "target": "这意味着你可以轻易地扭转其中一人的局势……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c17.102.0": {
+      "target": "帮助`v3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c17.102.1": {
+      "target": "帮助`v2",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c17.102.2": {
+      "target": "谁也不帮",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c31.405": {
+      "target": "你决定让他们一决胜负，自己悄悄溜走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c69.405": {
+      "target": "你偷偷溜到`v2`him`his2`v3`v2",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c72.405": {
+      "target": "卡西用她的小手，带着紧张的决心抚摸着`v2`him`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c77.405": {
+      "target": "林尼开始用她性感的嘴唇和淫荡的舌头亲吻和挑逗`v2`v2`his",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c82.405": {
+      "target": "猎物如此整齐地呈现在她面前，芳恩不慌不忙地诱惑着`v2`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c87.405": {
+      "target": "意识到你在帮她，艾丽莎扑向了她不幸的猎物！她开始工作，兴奋地舔舐和抚摸`v2`he",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c92.405": {
+      "target": "琳达花了一会儿才理解情况，但只用了片刻就采取了行动。她迅速开始抚摸和揉搓`v2的胯部，毫不浪费时间直奔主题！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c97.405": {
+      "target": "金毫不犹豫地发动了进攻！他用脸蹭着`v2`his",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c102.405": {
+      "target": "宁芙迅速行动，靠近`v2`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c107.405": {
+      "target": "尼莫莎不慌不忙，性感地摩擦`v2`him`he",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c113.405": {
+      "target": "不久，`v2高潮了，在你手中变得瘫软！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c115.405": {
+      "target": "一个传送器出现，恢复了`v2的体力和衣物，并将所有人传送到地图的不同位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c117.405": {
+      "target": "你和`v3获得了一个胜利点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c58.405": {
+      "target": "突然，你被人抓住了！是`v2`he`v3`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c67.405": {
+      "target": "卡西在你身上摩擦，用她灵巧的爪子抚摸和挑逗你！她温暖怀抱的感觉传遍了你被束缚的身体的每一处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c73.405": {
+      "target": "瑞妮靠近你，嘴唇撅起，准备献上她那恶魔般的吸吮之吻！无论你如何挣扎，都无法阻止她接近你无助的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c80.405": {
+      "target": "邪恶地笑着，芳恩用双手抓住你的阴茎和`balls",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c84.405": {
+      "target": "福恩邪恶地笑着，抚弄你的阴蒂，用手挑逗你的大腿内侧，迫使你兴奋起来！无视你的挣扎，她反复抚摸和揉搓你的私处，毫不留情地让你兴奋起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c92.405": {
+      "target": "艾丽莎扑向你，让你连反抗的念头都来不及有！她一遍又一遍地舔舐和爱抚你的身体，像一条疯狂着魔的母狗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c99.405": {
+      "target": "琳达跪下，双手抓住你的下体，紧紧握住！她开始快速挤压，把你的一切都揉碎在掌心里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c103.405": {
+      "target": "琳达跪下，双手抓住你的胯部，紧紧握住！她开始快速挤压，把你的私处揉碎在掌心里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c111.405": {
+      "target": "金靠在你身上，用他毛茸茸的大手掌用力揉捏你的胯部！他丝毫不给你反抗的余地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c117.405": {
+      "target": "宁芙靠近，不让你逃脱！他把手掌压在你双腿之间，在你被制住的时候上下揉搓你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c123.405": {
+      "target": "尼莫莎尽情地对你，用她肉感的手掌摩擦你的胯部，同时轻咬你的后颈。她身体的气味如此诱人……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c129.405": {
+      "target": "你被迫达到高潮，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c132.405": {
+      "target": "喷出你的精液，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c136.405": {
+      "target": "溅出你的体液，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c140.405": {
+      "target": "让你精疲力竭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c142.405": {
+      "target": "一个传送器出现，恢复了你的体力和衣物，并将所有人传送到地图的不同位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c144.405": {
+      "target": "你的伏击者们获得了一个胜利点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c46.405": {
+      "target": "哇……所有人都同时进入了这个房间！在这种情况下，第一个行动的人很可能会——",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c48.405": {
+      "target": "宁芙指向你，让所有人都看向你这边！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c50.405": {
+      "target": "……哦，糟了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c54.405": {
+      "target": "哇……所有人都同时进入了这个房间！在这种情况下，第一个行动的人很可能会——",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c56.405": {
+      "target": "\"抓住 `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c58.405": {
+      "target": "……哦，糟了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c5.405": {
+      "target": "哇……所有人都同时进入了这个房间！在这种情况下，第一个行动的人很可能会被攻击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c7.405": {
+      "target": "除非……你能让所有人都瞄准某个人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c8.102.0": {
+      "target": "瞄准 `v1",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e43.p0.c8.102.1": {
+      "target": "瞄准 `v2",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e43.p0.c8.102.2": {
+      "target": "瞄准 `v3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e43.p0.c8.102.3": {
+      "target": "不瞄准任何人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e43.p0.c70.405": {
+      "target": "也许最好不要这样引人注目。你等待别人先行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c72.405": {
+      "target": "宁芙指向你，让所有人都看向你这边！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c74.405": {
+      "target": "……哦，糟了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c78.405": {
+      "target": "也许最好不要这样引人注目。你等待别人先行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c80.405": {
+      "target": "\"抓住 `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c82.405": {
+      "target": "……哦，糟了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c7.405": {
+      "target": "你拔腿就跑，但其他人追上来把你逼到角落！她们邪恶地咯咯笑着，剥光你的衣服，把你按倒在地板上，然后轮流",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c20.405": {
+      "target": "将她们的乳房压在你的脸和手掌上，用那枕头般的柔软让你窒息！她们甚至在你身上上下挤压揉搓，坚硬的乳头挑逗着你的皮肤，直到你被迫在她们身上高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c25.405": {
+      "target": "在你被束缚的俯卧身体上到处触摸爱抚！她们揉搓你的乳头，挑逗你的侧身，上下抚摸你的手臂和大腿！面对三个人，你毫无机会，被迫忍受她们刺激的触摸，直到你被迫高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c31.405": {
+      "target": "爱抚你的乳房，用指尖挑逗你坚挺的乳头，同时将她们的乳房压在你的脸和手掌上，用那枕头般的柔软让你窒息！她们甚至在你身上上下挤压揉搓，坚硬的乳头挑逗着你的皮肤，直到你忍不住高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c37.405": {
+      "target": "将她们的乳房压在你的脸和身体上，用那枕头般的柔软让你窒息！你的阴茎一勃起，也立刻遭到她们的攻击！柔软多肉的乳房包裹并挤压你的阴茎，反复揉搓，直到你呻吟着高潮，将精液射在一对柔软而坚挺的乳房之间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c42.405": {
+      "target": "兴高采烈地打你的屁股！第一个女孩打完，下一个接着上，确保你可怜的屁股得不到休息，被反复拍打直到变得鲜红。然后，一边抚摸揉搓你滴水的阴茎，一边反复戳你的肛门，在里面转来转去，推来推去，直到你大声喊叫着高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c47.405": {
+      "target": "挑逗和猥亵你的身体，找出并爱抚你的每个弱点！一个女孩亲吻和取悦你的嘴。另一个挑逗和拧你的乳头。最后一个抚摸和爱抚你的阴茎。在她们三个的夹击下，你很快被迫达到高潮，喷出精液，让你精疲力竭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c53.405": {
+      "target": "兴高采烈地打你的屁股！第一个女孩打完，下一个接着上，确保你可怜的屁股得不到休息，被反复拍打直到变得鲜红。然后，一边抚摸揉搓你滴水的阴蒂和阴道，一边反复戳你的肛门，在里面转来转去，推来推去，直到你大声喊叫着高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c58.405": {
+      "target": "挑逗和猥亵你的身体，找出并爱抚你的每个弱点！一个女孩亲吻和取悦你的嘴。另一个挑逗和拧你的乳头。最后一个爱抚你的阴蒂并抽插你的阴道。在她们三个的夹击下，你很快被迫达到高潮，喷出液体，让你精疲力竭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c66.405": {
+      "target": "挠你全身！你忍不住大笑并拼命挣扎，手指在你的腋窝里抚摸，在你的侧身和肚子上跳舞，折磨你的臀部和内侧大腿，在你无助的`feet",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c70.405": {
+      "target": "挠你全身！你忍不住大笑并拼命挣扎，手指在你的腋窝里抚摸，在你的侧身和肚子上跳舞，折磨你的臀部和内侧大腿，在你无助的`feet",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c78.405": {
+      "target": "用她们赤裸的脚踩踏和摩擦你全身！一个女孩爱抚并崇拜你的`toes",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c88.405": {
+      "target": "一个传送器出现了，恢复了你的精力和衣服，并把所有人传送到地图的不同位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c90.405": {
+      "target": "每个人都获得了一个胜利点（除了你..！）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c10.405": {
+      "target": "你大喊着让大家瞄准卡西！她震惊地想逃跑，但其他人迅速追上并包围了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c12.405": {
+      "target": "\"喵啊！这不公平！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c17.405": {
+      "target": "卡西抗议着，你们抓住她的四肢，按住她防止她反抗！你们开始拥抱和按摩她的身体，同时大量地摸头和揉乱她的头发！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c19.405": {
+      "target": "你趴到她双腿之间，开始膜拜她的阴蒂和阴道，用灵巧的舌头舔舐她最敏感的地方！无法抵抗体内积聚的快感，她很快就高潮了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c26.405": {
+      "target": "你大喊着让大家瞄准林妮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c28.405": {
+      "target": "\"咿呀！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c30.405": {
+      "target": "林妮尖叫着，兴奋地咯咯笑，试图逃跑！大家追赶她，很快追上并抓住她，防止她逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c35.405": {
+      "target": "把她按住后，你们开始抚摸和揉捏她青春性感的魅魔身体！你尤其注意揉搓和拍打她敏感的臀部，并彻底抚摸她同样敏感的尾巴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c42.405": {
+      "target": "你大喊着让大家瞄准芳恩！她意识到这绝对是一场赢不了的战斗，试图逃跑！你们一起追上去，最终把她逼到了角落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c44.405": {
+      "target": "\"等等等等，我们谈谈这个！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c49.405": {
+      "target": "芳恩试图和所有人讲道理，但你用一个热情的吻让她安静下来！你把舌头伸进她嘴里，品尝她的味道，同时大家揉搓和抚摸她丰满的乳房、紧实的小腹和美味的大腿！你的手向下伸去，用力抚摸她的体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c56.405": {
+      "target": "你大喊着让大家瞄准艾莉莎！她很快惊慌失措，拔腿就跑！你们一起追上去，最终把她困住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c58.405": {
+      "target": "\"哇！哇！哇！啊哇哇啊啊！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c64.405": {
+      "target": "其他人坐在她身上按住她，你抓住她抽搐的肉棒，开始缓慢而有条理地上下套弄……上下……上下……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c68.405": {
+      "target": "其他人坐在她身上按住她，你开始缓慢而有条理地用你的手指来回摩擦她的阴蒂……来回……来回……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c77.405": {
+      "target": "你大喊着让大家瞄准琳达！她朝你投来最刻薄的白眼，然后大家一拥而上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c79.405": {
+      "target": "\"嘎！这太不公平了！我会记住的，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c84.405": {
+      "target": "琳达迅速被按住并全身遭到猥亵，每个人都参与抚摸和挤压她最敏感的部位！她除了屈服别无选择，她根本不够强壮，无法挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c91.405": {
+      "target": "你大喊着让大家瞄准金！他惊慌失措，试图逃跑，但被自己的脚绊倒了！他很快被抓住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c93.405": {
+      "target": "\"不不不！我还没准备好！我还没准备好面对这个！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c99.405": {
+      "target": "在按住这个可怜的猫男的同时，你们轮流挑逗他的肉棒和睾丸，到处触摸、揉搓和挤压它们！他毫无机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c106.405": {
+      "target": "你大喊着让大家瞄准宁芙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c110.405": {
+      "target": "他冲向出口，但在最后一刻被抓住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c115.405": {
+      "target": "确保警告大家宁芙的“蛇”后，你小心地脱下他的短裤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c121.405": {
+      "target": "你们每个人都围着他那尺寸可观的肉棒，在他无法反抗时抓住并揉搓它的每一寸！他在地上扭动，无法保持静止，因为你们在他最敏感的地方取悦他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c128.405": {
+      "target": "你大喊着让大家瞄准尼莫莎！她没有反抗，轻易被抓住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c130.405": {
+      "target": "\"……嗯。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c135.405": {
+      "target": "出乎意料地配合，尼莫萨成了大家宠爱的对象。你们围着她，揉搓抚摸她圆滚滚的肚子，享受着她柔软温暖的触感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c145.405": {
+      "target": "一个传送器出现，恢复了`v1的能量和衣服，并将所有人传送到地图的不同位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c147.405": {
+      "target": "除了`v1，每个人都获得了一个胜利点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map412.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:19.401Z",
+    "formattedAt": "2026-07-06T18:35:01.716Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "电梯现在不运行了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "这里被封闭了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

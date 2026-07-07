@@ -1,0 +1,200 @@
+{
+  "_meta": {
+    "sourceFile": "Map085.json",
+    "entryCount": 27,
+    "translatedCount": 27,
+    "updatedAt": "2026-07-06T18:34:18.301Z",
+    "formattedAt": "2026-07-06T18:34:59.816Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "“欢迎光临硬件超市。请随意浏览我们的库存。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "“自从读了《五十度灰白黑》之后，我忍不住用另一种眼光看五金店。你绝不会想到那些无辜的装修工具会有如此……‘另类用途’。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "一个粗犷的工人站在一旁，不耐烦地等着能让他施展技能的活儿。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "一个粗犷的工人坐在这里等着下一份工作。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "一个粗犷的工人消磨着时间，等着有活儿上门。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "“这地方有些挺有用的东西，不过老板有点吓人。我听说他跟那些黑心房东有生意往来。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.108t": {
+      "target": "杂项",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c0.108t": {
+      "target": "装修",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c6.405": {
+      "target": "墙上有一块广告牌，宣传房屋装修服务。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "装修工人们正在外面为你做项目。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "墙上有一块广告牌，宣传房屋装修服务。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.102.0": {
+      "target": "装修安全屋地下室",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c33.102.1": {
+      "target": "装修牛奶场侧室",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c41.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c2.405": {
+      "target": "把卡西的安全屋装修一下也许不错，但话说回来……她似乎不想让任何人知道这个地方。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你向工人们询问装修一个未完工的地下室。敲定细节后，他们给出了报价：10,000信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.102.0": {
+      "target": "付钱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c9.102.1": {
+      "target": "重新考虑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c14.405": {
+      "target": "和卡西确认后，你付钱装修了安全屋地下室！他们需要一些时间才能完工。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "你向工人们询问装修牛奶场侧室的事。敲定细节后，他们给出了报价：10,000信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c4.102.0": {
+      "target": "付钱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c4.102.1": {
+      "target": "重新考虑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c9.405": {
+      "target": "你付钱装修了牛奶场侧室！他们需要一些时间才能完工。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c0.108t": {
+      "target": "小鹿",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e13.p0.c7.405": {
+      "target": "小鹿发现了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "她对你微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "\"我们回公寓去吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

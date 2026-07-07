@@ -1,0 +1,487 @@
+{
+  "_meta": {
+    "sourceFile": "Map170.json",
+    "entryCount": 68,
+    "translatedCount": 68,
+    "updatedAt": "2026-07-06T18:34:18.601Z",
+    "formattedAt": "2026-07-06T18:35:00.318Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "女王",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p0.c3.405": {
+      "target": "\"女王确实很漂亮，但她的性格问题很严重。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c5.405": {
+      "target": "...别告诉别人我说过这话。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"女王确实很漂亮，但她的性格问题很严重。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "...别告诉别人我说过这话。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"女王确实很漂亮，但她的性格问题很严重。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "...别告诉别人我说过这话。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"女王确实很漂亮，但她的性格问题很严重。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "...别告诉别人我说过这话。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"女王确实很漂亮，但她的性格问题很严重。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "...别告诉别人我说过这话。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "你回到了顶层。在你面前的是亚历克斯特里安娜女王。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c21.405": {
+      "target": "\"我的臣民，你渴望什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.102.0": {
+      "target": "前往挤奶监狱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c23.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c26.405": {
+      "target": "\"来吧，让你疲惫的头休息一下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c39.405": {
+      "target": "\"那么你可以退下了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c41.405": {
+      "target": "你走下楼梯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "你到达了顶层。在你面前，躺在一张巨大的床上的是……魅魔女王！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c53.405": {
+      "target": "\"欢迎，`name。我是亚历克斯特里安娜，魅魔女王。你可以跪下了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c55.102.0": {
+      "target": "跪下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c55.102.1": {
+      "target": "保持站立",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c61.405": {
+      "target": "你恭敬地跪下。瑞尼赞许地点点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c68.405": {
+      "target": "\"`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "瑞尼责备你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "\"放松点，臣民。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c74.405": {
+      "target": "亚历克斯让她安静。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c81.405": {
+      "target": "\"正常情况下，像你这样的低等生物是不允许瞻仰我光辉的尊容的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c83.405": {
+      "target": "然而，你干涉镇上事务的消息传到了我的耳中。你造成了巨大的骚乱。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c87.405": {
+      "target": "\"这、这是我的主意，陛下！是我——\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c89.405": {
+      "target": "瑞尼试图为你辩护。亚历克斯举起手掌，让她安静。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c93.405": {
+      "target": "\"你必须保持沉默，臣民。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c95.405": {
+      "target": "至于你，`name，你被允许为自己辩解。你在特兰西瓦尼亚做出那些行为，是出于什么原因？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c97.102.0": {
+      "target": "为了帮助瑞尼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c97.102.1": {
+      "target": "为了做正确的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c97.102.2": {
+      "target": "没什么特别的原因",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c102.405": {
+      "target": "\"为了朋友做到这种地步。你真的如此无私吗，我很好奇？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c108.405": {
+      "target": "\"真的吗？我听到的这些利他之言是否属实？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c114.405": {
+      "target": "\"所以你只是为了自己取乐。真是……有趣……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c118.405": {
+      "target": "女王对你微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c120.405": {
+      "target": "\"不过，你的行动远比言语更有说服力。不论意图如何，你确实洗清了魅魔的名声。而且你救了我们的瑞尼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c122.405": {
+      "target": "我喜欢你。允许你上前。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c124.102.0": {
+      "target": "靠近",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c124.102.1": {
+      "target": "不要靠近",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c131.405": {
+      "target": "你最好别。你有一种感觉，如果你躺在这个垫子上，就再也不想起来了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c133.405": {
+      "target": "\"怎么了？我已经允许你加入我了。你要拒绝女王的邀请吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c138.405": {
+      "target": "她的眼睛一闪，引诱你向前..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c140.102.0": {
+      "target": "服从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c140.102.1": {
+      "target": "反抗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c151.405": {
+      "target": "你感到女王的目光迫使你服从她的命令，但是..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c156.405": {
+      "target": "你摆脱了她的催眠，拒绝了女王的邀请！没想到会发生这样的转折，她漂亮的脸蛋扭曲成一副狰狞的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c160.405": {
+      "target": "\"你……你..！你竟敢拒绝我的邀请？你这低贱的生物……你怎么敢……你怎么敢..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c162.405": {
+      "target": "她看起来无法接受你会这样！她越来越生气……这可糟了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c170.405": {
+      "target": "\"对……对不起，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c172.405": {
+      "target": "突然，你感到琳妮从背后抱住你！她把体重压在你背上，迫使你和她一起倒在床上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c177.405": {
+      "target": "你感到自己陷入垫子中。你试图挣扎，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c179.405": {
+      "target": "为什么感觉还在下沉？垫子不应该这么深，然而，你继续向下坠落，被琳妮抱在怀里。好温暖……好舒服……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c181.405": {
+      "target": "好……好……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "你靠近一些，坐在床边。它好软，像一朵棉花糖云……你觉得如果躺上去，就再也不想起来了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "\"真是个勇敢的灵魂。而且好可爱~。我必须好好奖励你的努力。来，躺下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "你突然有种冲动想躺在她身边。这太难抗拒了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "不知不觉间，你被女王拥入怀中。她把你拉倒在床上！你陷入柔软的床垫，感到柔软的垫子包裹着你的身体。好舒缓……你感到眼皮下垂，越来越沉重……身体的每一部分都变得沉重……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "你需要……睡觉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.320": {
+      "target": "魅魔塔？",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e9.p0.c19.405": {
+      "target": "你在哪里？你完全不认识这个地方。你记得最后是在魅魔塔，会见女王……你看到周围有魅魔，穿着性感的皮革服装。但这似乎不是你到过的塔的任何部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "……你被绑住了！你的手臂被绑在背后。你动不了！这是什么？你穿着什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "\"嘿，177号囚犯！快点走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "你跳了起来，感觉有什么东西抽打在你赤裸的屁股上！你转身看到`term拿着一个鞭子！`He威胁要再抽你一次。你最好照`he说的做..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

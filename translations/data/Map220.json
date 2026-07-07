@@ -1,0 +1,363 @@
+{
+  "_meta": {
+    "sourceFile": "Map220.json",
+    "entryCount": 50,
+    "translatedCount": 50,
+    "updatedAt": "2026-07-06T18:34:18.767Z",
+    "formattedAt": "2026-07-06T18:35:00.582Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "骚扰她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c4.405": {
+      "target": "你靠近并挑逗被感染的女性身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "……似乎对她没有影响！她身上的那些寄生虫在作祟吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.405": {
+      "target": "你将魔力注入双眼，试图催眠`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "`eThey似乎没有眼睛可以让你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "`enemy看起来吓坏了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.320": {
+      "target": "被感染的女性",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c5.405": {
+      "target": "一个赤身裸体的女人，半身包括大部分脸部都覆盖着红褐色的肉块，蹒跚而行。肉块抽搐搏动，给你一种不安的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "她仿佛梦游般走着，朝你的方向而来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了`enemy的寄生虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你无法挣脱`enemy的寄生虫！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "`enemy站定不动，然后剧烈颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "`enemy似乎陷入了恍惚状态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "`enemy四处游荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "`enemy转向你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "`enemy的肉寄生虫朝你刺来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "你迅速闪避开来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "`enemy的肉寄生虫朝你刺来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c55.405": {
+      "target": "它缠住了你的头！你无法挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c56.122": {
+      "target": "你的脸被`enemy的肉寄生虫缠住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"Your face is caught in `enemy's meat parasite!\""
+    },
+    "e12.p0.c62.405": {
+      "target": "`enemy的肉寄生虫朝你刺来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c64.405": {
+      "target": "它从你的`term身上弹开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c73.405": {
+      "target": "`enemy蹒跚着消失在黑暗中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而犹豫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "“喵嗷！公、公平战斗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子抓伤了你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c1.405": {
+      "target": "被感染的女性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "被感染的女性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "被感染的女性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "被感染的女性抓住了你！你无法挣脱她！她把覆盖着肉的头向前凑过来，你厌恶地扭开脸，尽量不被碰到。但它越来越近……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c28.405": {
+      "target": "突然，她的头掉了下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "……不，那只是感染她的红肉的一部分。它啪嗒一声掉在你胸口，令人作呕，然后蠕动着向下爬到你的胯部。你惊恐地看着它紧贴着你的阴部，牢牢地粘在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c38.405": {
+      "target": "被感染的女性放开了你，蹒跚着走开，不再对你感兴趣。但你没时间管她了。你伸手试图把那块红肉扯下来。它摸起来温热，还在搏动，但无论你怎么用力，它都扯不下来。你最好尽快找到办法把它弄掉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c43.405": {
+      "target": "被感染的女性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "你身上的肉寄生虫快把你逼疯了！它们挂在你身上，吮吸着你的`tits，每时每刻都在摸你的屁股和阴部，你根本没法集中精力战斗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "你分心之际，没有注意到逼近的影子，等发现时为时已晚……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c13.405": {
+      "target": "突然，你的眼前一片漆黑！你感到一个湿漉漉的肉块压在头上，紧紧吸住你的脸！你伸手去抓去扯，但它就是不肯松开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "氧气被切断，恐慌袭来！你拼命想把它抓下来，但它实在太坚韧了！一些滑溜溜的东西钻进了你的鼻子和嘴巴！你弄不出来！你在窒息！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "然后突然间，一股难以置信的平静流遍全身。你停止了挣扎，变得放松。你仍然无法呼吸，但……你发现自己不再需要了。你也不再想移除寄生虫了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.405": {
+      "target": "相反，它们在你体内感觉很好，触手蔓延开来，植入你全身，爬进它们能找到的每一个孔洞。它们在你身上移动的方式……就是让人感到如此愉悦……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "当你意识到这一点时，快感加剧，压倒了你所有的其他感官！你忍不住爱上这种感觉——身体如此敏感的部位被无尽的肉触手反复不断地揉搓爱抚！强烈的快感很快在你体内引发高潮，快感淹没了你的全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "你坚持着，承受着一波波快感的浪潮。但，这……并没有结束。相反，摩擦着你的肉触手正引发又一次高潮。接着又一次。你无能为力，只能感受无尽的愉悦感贯穿你的整个存在..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c29.405": {
+      "target": "然后突然，你注意到你的身体在自行移动！你抵抗着，保持自我控制。就在你抵抗的那一刻，快感消退了！震惊之下，你抓住你的寄生虫，试图弄清楚如何让它们重新开始！再次，你感到身体在移动，而这次你没有抵抗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c31.405": {
+      "target": "就这样，快感如潮水般涌回。你很快明白了：只要你不抵抗，你的寄生虫就会用你所能想要的一切快感来奖励你。你已经对这种感觉上瘾了，甚至不敢想反抗，生怕它读取你的想法而停止取悦你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c38.405": {
+      "target": "就这样，你加入了其他感染者，在寄生虫的驱使下，漫无目的地在废弃的基地走廊里游荡。很快，你的大脑停止了思考。现在，只要这种快感流淌在你的血管里，其他一切对你来说都不重要了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c40.405": {
+      "target": "什么都没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c42.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`enemy's parasite smothers you! You're losing air! `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

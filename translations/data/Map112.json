@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map112.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.371Z",
+    "formattedAt": "2026-07-06T18:34:59.955Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"欢迎来到‘运动弹性’。我们这里出售各种运动装备，满足您的所有运动需求。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"那天我在踢足球。比赛到了关键时刻，还剩30秒。就在我射门时，我的短裤从后面撕裂开来，屁股暴露在所有人面前！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "多亏了我的进球我们赢了，但那天之后大家只记得我的股沟。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"这些衣服甚至比我在某些恋物癖角色扮演店里看到的还要暴露！到了这种地步，还不如干脆什么都不穿，直接穿着胸罩和内裤出门算了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "风衣",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "杂项",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "T恤",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c0.108t": {
+      "target": "运动文胸",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

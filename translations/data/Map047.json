@@ -1,0 +1,802 @@
+{
+  "_meta": {
+    "sourceFile": "Map047.json",
+    "entryCount": 113,
+    "translatedCount": 113,
+    "updatedAt": "2026-07-06T18:34:18.216Z",
+    "formattedAt": "2026-07-06T18:34:59.631Z"
+  },
+  "entries": {
+    "e5.p0.c22.405": {
+      "target": "你看到一个熟悉的屁股正在被一些妖精折磨。当你走近时，它们散开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c24.405": {
+      "target": "\"`Miss `name？帮、帮帮忙，求你了！我又卡住了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c29.405": {
+      "target": "你听到附近有些妖精在叽叽喳喳地叫。它们听起来不知为何相当兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c41.405": {
+      "target": "……好吧，这就说得通了。有个女孩半截身子卡在一根空心原木里。只有她赤裸的臀部露在外面，以一种相当淫秽的方式突出着。从她乱蹬的双腿和不快的呜咽声来看，她似乎卡在里面出不来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c43.405": {
+      "target": "与此同时，有一群妖精在她被困时厚颜无耻地玩弄着她。它们在屁股蛋上蹦来蹦去，拉扯她的尾巴，总之就是让这个可怜女孩的整个经历更加屈辱和痛苦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c45.405": {
+      "target": "说到这个，那个屁股和尾巴看起来莫名眼熟……附近，你看到地上扔着一件沾满灰尘的工装裤和一双破旧的靴子。你有一种奇怪的感觉，你知道这个女孩是谁了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c47.102.0": {
+      "target": "接近",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c47.102.1": {
+      "target": "别管她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c51.405": {
+      "target": "看到你走近，妖精们散开飞走了！它们似乎正在附近的树枝上重新集结，观察你要做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c53.405": {
+      "target": "你对着原木里现在的住户喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c55.405": {
+      "target": "\"哦、哦！`Miss `name？帮帮我，求你了！我卡住了！我出不了这根原木！\"贝尔焦急但如释重负的声音从原木里传出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c58.405": {
+      "target": "你问她是怎么搞成这样的。她不是应该回谷仓了吗？还有为什么她光着身子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c60.405": {
+      "target": "\"嗯……说来话长……我，呃……看到外面有只蝴蝶，我有点好奇，就跟了上去！它一直飞，我就一直跟啊跟，直到发现自己到了这里，这片森林里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c62.405": {
+      "target": "而且，说来好笑，我不知道回去的路！所以我四处走，直到遇到这些妖精，它们说如果我能帮它们从这根原木里拿点东西出来，就帮我回家！原木有点小，所以我脱了工装裤好挤进去。然后我又脱了靴子，因为不穿工装裤只穿靴子感觉怪怪的。你试过吗，`miss `name？感觉比什么都不穿还裸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c64.405": {
+      "target": "总之，我脱光了，然后挤进了这根原木。但里面还是太紧了，我想出来，却出不来了！就像原木突然缩小了一样！所以现在我被卡住了！哦，求你别把我丢在这里，`miss `name！你要是走了，妖精们会回来拍我的屁股蛋，我真的不想那样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c66.405": {
+      "target": "有种感觉告诉你，她卡住的原因可能是妖精的魔法……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "她那丰满的屁股实在太诱人了。你不可能先放她走而不先占点便宜！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "你弯下腰，抓住她的腿，装模作样地试图把她拉出来。你告诉她你弄不出来。她暂时卡在那里了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "\"不——会——吧……求你别丢下我一个人，`miss `name..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "你从没打算那么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "你跪在她两腿之间，打了她的屁股一下，她尖叫一声，身体僵住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c15.405": {
+      "target": "\"`Miss `name？怎么了？发生什么事了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.405": {
+      "target": "你告诉她那是一只蚊子。有一群蚊子在附近嗡嗡叫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c19.405": {
+      "target": "\"哦..！请别让它们咬我！我不想发痒！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c21.405": {
+      "target": "你告诉她不会的。有你在，不会让它们得逞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c26.405": {
+      "target": "小妖精们很快明白了你的意思。她们在她屁股周围飞舞，发出嗡嗡声，并用小手指掐她的臀瓣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c28.405": {
+      "target": "\"啊！一只蚊子！又来了一只，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "小妖精们飞走了，给你留出空间打她的屁股，你高兴地照做了。你问她还好吗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "\"有点疼，`miss `name！但、但我没事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "那就好。一定是因为她这里肉多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c36.405": {
+      "target": "\"什、什么？请别这么说！太尴尬了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c38.405": {
+      "target": "你告诉她这只是实话，同时捏了捏她的臀瓣，让她跳起来尖叫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c40.405": {
+      "target": "\"啊！请别捏那里，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c48.405": {
+      "target": "你继续和小妖精们玩了一会儿'蚊子'把戏。不久，贝尔那美味丰满的屁股上布满了你的红色掌印。你能感觉到它们散发出的热量，她的屁股被打了太多次，以至于明显在抽动。另外，你注意到某种清澈的液体从她的下体滴落。不过贝尔自己似乎还没注意到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c50.405": {
+      "target": "\"为什么蚊子只叮我的屁股……？它们没咬我别的地方……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c52.405": {
+      "target": "一定是因为它又大又多汁。你知道自己无法抗拒这样一个甜美柔软的屁股。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c54.405": {
+      "target": "\"不……我的屁股又热又痛……我觉得它们再也经不起打了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c57.405": {
+      "target": "幸运的是，你刚想起自己带着一些治疗草药喷雾。你向你的小共犯们眨了眨眼。她们再次领会了你的信号，开始向贝尔汗湿的、皱巴巴的臀瓣上撒粉。你告诉她你现在要给她按摩草药，然后开始揉捏她圆润的臀瓣，把粉末揉进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c59.405": {
+      "target": "\"啊..！好像有效果了，`miss `name！我的屁股开始发麻了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c61.405": {
+      "target": "那就好，你告诉她。如果没弄错的话，妖精粉尘确实有一些治疗效果。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c64.405": {
+      "target": "当然，更重要的是，它还有更强烈的效果：让她的皮肤感觉更敏感。当你继续抚摸她圆润的臀瓣时，你注意到她的臀部在扭动和蠕动。看起来效果开始显现了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c66.405": {
+      "target": "\"啊……嗯……`Miss `name……这药感觉怪怪的……好舒服……像……像做爱一样……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c68.405": {
+      "target": "你告诉她这是正常反应。但她必须忍耐，否则药效会打折扣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c70.405": {
+      "target": "\"但……但是……！真的好舒服……！如果你继续揉那里……我……我可能会……露出很丢人的东西……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c72.405": {
+      "target": "你坏笑着让她忍耐。快结束了。只剩最后一步——把药塞进她的屁眼里，那里效果会更强。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c74.405": {
+      "target": "\"好吧……等等，什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c77.405": {
+      "target": "无视随之而来的抗议，你掰开她的臀瓣，让她汗湿的屁眼暴露在空气中！你看着它恐惧地收缩，仿佛已经试图抵抗被插入。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c79.405": {
+      "target": "\"等、等等，`miss `name！我的屁股感觉太奇怪了！要是你把什么东西放进去，我真的会……会射……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c81.405": {
+      "target": "你爱抚着她的臀瓣，她很快开始淫荡地呻吟，早已无法抵抗妖精粉尘的敏感化效果。你告诉她你已经看到了这么多。只要能让她的屁股好好痊愈，没什么好害羞的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c83.405": {
+      "target": "她呜咽着表示同意，不再反抗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c85.102.0": {
+      "target": "用鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c85.102.1": {
+      "target": "用手指",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c89.405": {
+      "target": "脱掉衣服，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c95.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c99.405": {
+      "target": "让妖精把粉尘撒在你的鸡巴和她收缩的屁眼上。当敏感化粉尘接触到她最私密的地方之一时，她发出一声兴奋的喘息！你知道为什么；此刻光是让妖精粉尘碰到你的鸡巴，就让你觉得光是那种刺麻感就能让你高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c102.405": {
+      "target": "润滑了你的肉棒和她的屁眼后，你猛地插入她！感受到你进入体内，她忍不住疯狂扭动，被欲望和积压的性欲冲昏了头！你来回抽插，用妖精粉尘涂满她的肛壁，把她的整个屁股变成一片巨大的敏感带！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c107.405": {
+      "target": "随着一声高喊，你们一起高潮了！你用白色的种子灌满她，而她因强烈的快感颤抖着，大概没想到肛交能让身体如此舒服……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c113.405": {
+      "target": "你让妖精把粉尘撒在她收缩的屁眼上。当敏感化粉尘接触到她最私密的地方之一时，她发出一声兴奋的喘息！她的屁眼淫荡地蠕动着，邀请你去触碰！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c116.405": {
+      "target": "你用一根手指探向她的屁眼。她立刻绷紧身体，发出极度兴奋的呻吟！看着她对你最细微的动作反应如此激烈，真是不可思议！照这样下去，她可能真的只靠你用手指绕着她的屁眼画圈就能高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c119.405": {
+      "target": "虽然那样也很有趣，但你觉得插进去会更爽。将手指浸入她充沛的液体中，你用指尖抵住她的屁眼，越探越深，感受着她随着你每插入一寸而扭动颤抖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c124.405": {
+      "target": "你在她体内扭动手指，很快让她达到高潮！随着一声难以置信的呻吟，她释放了，喷出大量液体，享受着你对她的屁股的爱抚带来的强烈高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "看着她踢蹬的双脚，你有了个主意。你蹲下抓住她的脚踝，她惊叫一声。你坐下来，把她的腿并拢，用胳膊环住，让她的脚抵在你胸口。你进一步用双腿夹紧她的腿来固定。她还能挣扎一下，但只要你不松手，她就挣不脱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "\"你在干什么？我的腿动不了了！是你抓着它们吗，`miss `name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "她小心翼翼地踢着，试探你抓住她的力度。在这个姿势下，你能闻到她的脚底。上面有一股汗味，毫无疑问是因为她穿着那双靴子走了这么久。你告诉她现在她的脚有多臭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "\"对、对不起！请、请不要闻我的脚！这太丢人了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.405": {
+      "target": "你没有听她的，而是把脸凑过去深深吸了一口气，用下巴蹭着她的脚底，让她清楚你在做什么。她尖叫着扭动抗议！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "\"不、不要！请不要那样做！感觉真的很……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "她可疑地住了口。你问她刚才想说什么。她犹豫着说：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c17.405": {
+      "target": "\"感觉真的很……痒。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "你感到她的腿紧张地抽搐了一下。看来她担心你因为她说了那个词而有了什么想法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c21.405": {
+      "target": "她担心得没错。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c25.405": {
+      "target": "你告诉她你已经决定了她的惩罚是什么。你和仙子们要惩罚她，挠她汗湿怕痒的脚，直到她笑晕过去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "\"哦、哦不！求你了，`miss `name！我受不了被挠脚！求你了，不、要！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "她的恳求被置若罔闻。得到许可后，潜伏的仙子们急切地围在她翻起的脚底周围。一共有六个仙子，每只脚底三个。每只脚底上，一个仙子攻击脚后跟。另一个用小手在足弓上上下挠。最后一个挑逗她的脚趾和趾缝。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "三十只小仙子的手指在贝尔柔软敏感的脚底上工作，让她尖叫、咯咯笑，并重新奋力挣扎！由于她的脚在靴子里塞了这么久，这肯定让它们比平时更敏感。更不用说，仙子们似乎在挠她时往她脚上撒了粉末，这会刺激她的神经，让她的脚更加怕痒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "\"啊哈哈哈哈哈！！！求、求你，`miss `name！别再让那些仙子挠我的脚了！嘻嘻哈哈哈！我受不了了！我真的受不了了！救救我！哈哈哈嘻嘻嘻！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c36.405": {
+      "target": "你问她是否后悔乱跑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "\"我后悔！我真的后悔！嘻嘻哈哈哈！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "你问她是否后悔让大家担心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "\"我后悔！求求你，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "你问她是否还会再犯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c46.405": {
+      "target": "\"我不会我不会我不会！我发誓！……哈哈哈嘻嘻嘻！求求你，饶了我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c48.405": {
+      "target": "看起来她相当懊悔。你松开她的腿，从她身边挪开。仙女们一直想挠她痒痒，但很快发现她腿踢得太厉害，很难继续。她们最终飞回附近盘旋，让她休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c52.405": {
+      "target": "\"哈啊……哈啊……谢谢你……\" 她喘着气，双脚互相摩擦揉搓，以缓解痒痒后的不适感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c54.405": {
+      "target": "你注意到她两腿之间某个非常明显的部位有液体滴落。你立即告知了她你的发现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.405": {
+      "target": "\"什么？哦不！求你了，我好羞愧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "她是因为脚被挠痒痒而兴奋了吗？谁会想到她这么受虐？也许你应该再玩玩她的脚，因为她似乎很喜欢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.405": {
+      "target": "\"不——！哦求求你，求求你别再挠我的脚了！它、它们真的再也受不了了！咿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c63.405": {
+      "target": "你抓住她的一条腿，用胳膊和腿在地上缠住它。把她的脚抬起来，你轻轻咬她的足弓。她的整条腿因这感觉而抽搐。尽管如此，尽管她抗议，她表现得相当好。她没有太挣扎，也没有试图用另一条腿踢你。也许她累了，也许她真的太享受而无法抗拒。而且，此时你更多的是在取悦和崇拜她的脚，而不是挠痒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.405": {
+      "target": "你把她的脚趾含在嘴里吮吸，指尖在她被束缚的脚底上下滑动，从脚掌到足弓再到颤抖的脚跟，然后再回来。你看着她淫荡地扭动臀部，听着她的尖笑越来越像兴奋的呻吟。她不再试图逃开，于是你松开她的腿，双手放在她脚的两侧，用指尖轻轻逗弄和挠她的整个脚底，同时用舌头取悦她扭动的脚趾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c67.405": {
+      "target": "\"啊嗯……`Miss `name……我的脚……你把我的脚弄得……好舒服……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "她的臀部有节奏地颤抖和晃动，轻易地暴露了她的欲望。她的另一只脚不停地蜷缩和伸展，也渴望得到关注。旁观的小仙女们很快注意到了这一点。她们降落在贝尔那只自由的脚上，附近所有六只仙女都来了。你怀疑她们是否会像之前一样无情地挠她，但看起来她们要效仿你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "每只仙女都围在她翻转的脚底周围。她们靠近，开始舔舐和轻咬她脚上的敏感点。她的脚随之抽搐颤抖，但她保持不动，让仙女们以与你截然不同的方式刺激她，但同样愉悦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c75.405": {
+      "target": "\"啊嗯~……`name..！`name..！我……我受不了了..！求、求你了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c77.405": {
+      "target": "看来她到极限了。你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c81.405": {
+      "target": "踢掉鞋子，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c85.405": {
+      "target": "把脚底压在她湿透的胯部。她的大腿夹住你的脚，你感觉到她试图用你的脚摩擦。你短暂地考虑过把脚抽回来逗她，但决定她已经受够了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c88.405": {
+      "target": "只需用力摩擦几下，你就听到她绷紧身体，沉重地呻吟，然后感觉到她的爱液喷出，浸湿了你的脚底。最终，她的高潮过去，仙女们离开，对她失去了兴趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.102.0": {
+      "target": "帮她出来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c4.102.1": {
+      "target": "惩罚她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c12.405": {
+      "target": "你抓住她的腿夹在腋下，抵住圆木，用力拉！费了一番力气，贝尔终于从圆木里弹了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "\"哇！我终于自由了！哦，谢谢你，`miss `name！我还以为我会永远卡在那里，被仙女们戏弄到发疯呢！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "你告诉她不用谢。等她穿好衣服，你把她带回了牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c28.405": {
+      "target": "你告诉她你会帮她离开那里。但首先，她需要因为擅自跑掉、给你和大家添麻烦而受到惩罚。她知道你们有多担心她吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "\"什么？哦不！对不起，`miss `name！求、求您别惩罚我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "但你必须这么做。你需要给她一个深刻而重要的教训，让她再也不敢有这种念头。而你正好知道该怎么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c34.405": {
+      "target": "你向树梢上的小精灵们招手，呼唤它们过来。看到你打算配合它们，它们兴高采烈地飞了回来，迫不及待地继续恶作剧。它们在附近盘旋，等着你先行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c40.102.0": {
+      "target": "玩弄她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c40.102.1": {
+      "target": "玩弄她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c52.405": {
+      "target": "让她缓了一会儿后，你站起来，抓住她的腿，用身体抵住圆木，把她从圆木里拉了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c59.405": {
+      "target": "\"啊……我终于自由了！哦，谢谢你，`miss `name！呃……也谢谢你让我感觉很好，即使是通过做……'那个'。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c61.405": {
+      "target": "你告诉她不用谢。等她穿好衣服，你把她带回了牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c69.320": {
+      "target": "牛奶农场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

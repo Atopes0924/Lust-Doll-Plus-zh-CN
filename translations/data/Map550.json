@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map550.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:19.743Z",
+    "formattedAt": "2026-07-06T18:35:02.286Z"
+  },
+  "entries": {
+    "e2.p0.c5.405": {
+      "target": "房间中央有一个华丽的盆，宽得像一个大浴缸。它的尺寸表明，在法老时代这里可能曾有充足的泉水。但现在只剩下一个小水洼了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c10.405": {
+      "target": "\"这就是传说中的治愈泉水仅剩的部分吗？嗯……至少我们还能庆幸找到了最后这一点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

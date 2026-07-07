@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map104.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:18.358Z",
+    "formattedAt": "2026-07-06T18:34:59.921Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"欢迎光临‘淑女秘密’。我们出售女性服饰，能激发你内心的女神气质。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "文胸与内裤",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c2.405": {
+      "target": "\"每次我带男朋友来这里，他都像迷路的小孩一样黏着我。有一次，我让其他女孩围住他，自己躲进试衣间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "现在他再也不肯踏进这里了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"这条裤子显屁股大吗？显？我买了。我受够了总有人说我没屁股。看谁还敢说我没屁股！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "发饰",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "裙子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c0.108t": {
+      "target": "长款服饰",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c0.108t": {
+      "target": "热裤",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

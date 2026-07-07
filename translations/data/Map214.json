@@ -1,0 +1,368 @@
+{
+  "_meta": {
+    "sourceFile": "Map214.json",
+    "entryCount": 51,
+    "translatedCount": 51,
+    "updatedAt": "2026-07-06T18:34:18.751Z",
+    "formattedAt": "2026-07-06T18:35:00.556Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "出发",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c0.320": {
+      "target": "废弃基地",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c15.405": {
+      "target": "你回到了废弃基地的入口！从这里返回城市轻而易举。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c17.405": {
+      "target": "你把琳达带回了科学实验室塔。结果发现，琳达之前确实是在瞎操心。其他人虽然惊讶，但很容易就接受了这个情况，并承诺会想办法帮助她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c19.405": {
+      "target": "不过，看起来琳达发现她的肉寄生虫在各种事情上都挺有用的，所以听上去，她可能并不急着想办法恢复正常……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.320": {
+      "target": "科学实验室塔",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c0.108t": {
+      "target": "前往深处",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c5.405": {
+      "target": "你的阴茎感觉像是被湿漉漉的舌头舔遍了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "你感到整个阴茎被紧紧包裹。一阵兴奋的浪潮涌过全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "肉寄生虫玩弄着你的鸡巴，强烈的快感在你的腹股沟蔓延！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.405": {
+      "target": "黏滑的红色肉块摩擦着你的肉穴，让你一阵情欲激荡！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c28.405": {
+      "target": "你胯下的肉块剧烈震动，快感的浪潮一波波袭来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "你感觉会阴被湿漉漉的舌头舔了个遍！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "米丝蒂拉",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c6.405": {
+      "target": "当你进入废弃基地时，你发现米丝蒂拉就在入口处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "“哎呀呀，这不是`name~吗。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "怎么回事？上次见到她时，她在科学实验室塔独自离开了。她知道琳达发生了什么吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c12.405": {
+      "target": "“事实上，我知道。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "你等她继续说下去，但她没有再多说。于是你追问她。如果她绑架了琳达，那么……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c18.405": {
+      "target": "“好了好了，没必要威胁。我们先把那个话题放一边吧。你难道不好奇你在那座塔里看到了什么吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.405": {
+      "target": "……好吧。她告诉过你要留意一个肉核。但是，你在塔里并没有看到类似的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c24.405": {
+      "target": "“我也这么想。我把那个地方翻了个底朝天，也没看到核。这难道不奇怪吗？就好像那些科学家触发了寄生肉的本能，让它生长和吞噬，而根本不需要核一样。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c26.405": {
+      "target": "这听起来……是不是既美味又可怕？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "她暗示什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "\"哦，没什么~。总之，我们回到琳达的话题吧。你想知道她在哪儿，对吧？我带你去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c45.405": {
+      "target": "你跟着她深入废弃基地的深处。她做了个手势，分开血肉，露出一个洞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c47.405": {
+      "target": "\"她在下面。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c49.405": {
+      "target": "你朝洞里窥视。看起来基地还在往下延伸，不过已经完全被肉寄生虫感染，变成了一个地狱般的血肉洞穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c52.405": {
+      "target": "所以她确实绑架了琳达！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c54.405": {
+      "target": "\"就算是我做的，你又能怎样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c56.405": {
+      "target": "她咧嘴一笑，俯视着你。看来只要她有她的肉，她就自信你连碰都碰不到她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c59.405": {
+      "target": "……她为什么绑架她？是为了找出如何让肉寄生虫无需核心就能生长的方法吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c61.405": {
+      "target": "\"哎呀，问题真多。你会把我无聊到睡着的，`name。这就是你的计划吗？把我弄睡着，然后去救那个可怜的科学家？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c63.405": {
+      "target": "如果你想要答案，就证明你配得到它们。和之前一样，我不会干涉发生在你身上的任何事。如果你想下去救她，或者让她自生自灭，选择权在你~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c67.405": {
+      "target": "看来要救琳达，你必须勇敢地深入下层。正当你做准备时，你注意到米丝蒂拉站在那里，好像在等你。你问她打算做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c69.405": {
+      "target": "\"哦，没什么。只是想着也许和你一起下去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c73.405": {
+      "target": "什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c75.405": {
+      "target": "\"别误会。我说过，我无意再进一步帮助你，也不会妨碍你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c78.405": {
+      "target": "……不过，如果你搞砸了，陷入困境，我可不能保证不会拿你找点乐子~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c82.405": {
+      "target": "我只是好奇你在下面的东西面前表现如何。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c88.405": {
+      "target": "就好像你能信任她似的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c90.405": {
+      "target": "\"好吧，如果你不想让我跟着你，随时可以阻止我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c94.405": {
+      "target": "\"很高兴你明白了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c96.405": {
+      "target": "看来在下去冒险之前，你最好做好准备。而且不止一方面……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你`chest",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "你胸口的寄生体吸吮并拨弄你的乳头，感觉诡异得像黏滑的舌头！这种感觉太过强烈，让你一时跪倒在地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c16.405": {
+      "target": "黏滑的肉体在你`tits",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "你`胸口的寄生体迅速向内挤压，紧紧勒住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "你胸口的寄生体吸吮并拨弄你的乳头，感觉诡异得像黏滑的舌头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "黏滑的肉体在你`tits",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "前往米丝蒂拉的巢穴",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

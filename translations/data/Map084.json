@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map084.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.299Z",
+    "formattedAt": "2026-07-06T18:34:59.810Z"
+  },
+  "entries": {
+    "e3.p0.c0.320": {
+      "target": "地下商场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c0.108t": {
+      "target": "运动柔韧",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

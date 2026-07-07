@@ -1,0 +1,984 @@
+{
+  "_meta": {
+    "sourceFile": "Map553.json",
+    "entryCount": 139,
+    "translatedCount": 139,
+    "updatedAt": "2026-07-06T18:34:19.754Z",
+    "formattedAt": "2026-07-06T18:35:02.304Z"
+  },
+  "entries": {
+    "e5.p0.c13.405": {
+      "target": "你撞上了一个外星人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c15.405": {
+      "target": "\\c[1][我找到了那头松绑的牛和那头被绑的牛。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c17.405": {
+      "target": "它向其他外星人发出信号，它们跑过来把你围住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "你发现了一些外星人！它们似乎还没注意到你和贝尔。考虑到大多数人都会觉得你身上绑着的那个巨大漂浮金属块很难忽视，这倒是挺奇怪的。不过话说回来，你也不知道它们到底有没有眼睛……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "（“那些就是外外外星人吗？我们要怎么绕过它们？要是它们很危险怎么办？”）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "你让贝尔鼓起勇气。所有人的性命都掌握在她和你手中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.405": {
+      "target": "（“哦……！我……我会尽力的……！”）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "它们似乎还没发现你们俩。也许你应该观察它们一会儿，看看能了解到什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.108t": {
+      "target": "跳过场景",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c5.405": {
+      "target": "你想在被外星人抓住时跳过场景吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.102.0": {
+      "target": "跳过场景",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c7.102.1": {
+      "target": "不跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c12.405": {
+      "target": "场景将被跳过。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "场景将不会被跳过。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "\\c[1][你现在不在我们希望你待的地方。立刻返回等候室。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "哎呀。其中一个外星人终于注意到你和贝尔在逃跑了！是时候看看它们如何应对你们的逃脱了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "“啊！对对对对不起，我不该想把`miss `name带走……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "贝尔的开场白是立刻道歉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "外星人围住了你和贝尔！它们挥舞着手臂，对你们俩做出威胁的姿态！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "“哇！它们朝我挥舞小胳膊！我好害怕！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "贝尔畏缩着，试图拖着你逃跑！外星人跟着她，继续挥舞着手臂。其中一个试图从她手中夺走你的平台……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "\"哦不..！`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "\\c[1][不要移动被绑的奶牛。远离被绑的奶牛。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c31.405": {
+      "target": "外星人把你拉开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "……或者没有。也许这并不奇怪，但外星人的面条手臂并没有足够的力量压倒贝尔。即使其他外星人也只能软弱地拍打她，造成很小的物理伤害……但根据她在面条攻击下畏缩的样子来看，心理伤害很大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "\"不！我好害怕！我该怎么办，`miss `name！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.405": {
+      "target": "目前，站稳脚跟就好。这些外星人似乎并不怎么能伤害她，至少物理上如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c46.405": {
+      "target": "\"你……你说得对……我试试..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "贝尔鼓起勇气。她站起来对抗外星人！他们被她相对压倒性的力量击退！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c55.405": {
+      "target": "\\c[1][自由的奶牛太强了。我们无法用力量取胜。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c57.405": {
+      "target": "外星人重新集结，包围了你们两个，但没有攻击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c62.405": {
+      "target": "\"现在怎么了，`miss `name？我们该试着逃跑吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c64.405": {
+      "target": "这是个好问题。他们似乎无法在物理上制服贝尔，但你怀疑他们不会就这么放你们走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "\\c[1][我们必须阻止自由的奶牛。瞄准产奶器。那是弱点。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "哦糟了。他们正在制定攻击计划！你警告贝尔保护她的胸部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c73.405": {
+      "target": "\"嗯？啥？啥啥啥！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "困惑中，贝尔试图用手臂遮住自己。就在这时，一个外星人抓住了你的平台，迫使贝尔也再次抓住它，这样你就不会被从她身边拉走！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c82.405": {
+      "target": "突然，外星人掏出射线枪，向贝尔发射激光束！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c84.405": {
+      "target": "\"咿！哇哇哇！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c89.405": {
+      "target": "哦糟了！贝尔没事吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c91.405": {
+      "target": "\"呃……我不知道……！不疼还是怎么的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c93.405": {
+      "target": "紧张的几秒钟过去了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c102.405": {
+      "target": "贝尔的衣服完全分解了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c104.405": {
+      "target": "\"啊哇哇！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c106.405": {
+      "target": "\\c[1][弱点暴露了。我们必须现在进攻，同志们。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c113.405": {
+      "target": "外星人扑向现在赤裸的贝尔！它们爬到她身上，用面条般的手臂摩擦她的胸部，触碰并挑逗她的乳头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c115.405": {
+      "target": "贝尔试图保护自己，拨开它们的手臂！这导致她再次松开你的平台，让外星人抓住了你！当它们开始把你拖走时，她迅速抓住你的平台把你拉回来。但这又让她的胸部暴露出来，再次遭受面条手臂的猥亵！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c117.405": {
+      "target": "\"啊哇！啊哇哇哇哇！？它们在摸我，`miss `name！它们想把你带走！我该怎么办！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c129.102.0": {
+      "target": "告诉她打败它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c129.102.1": {
+      "target": "告诉她放弃你",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c129.102.2": {
+      "target": "告诉她和你一起逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c134.405": {
+      "target": "你告诉贝尔用武力阻止它们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c136.405": {
+      "target": "\"好……好吧！……呃……不好意思！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c144.405": {
+      "target": "贝尔推开了一个攻击者！外星人仰面摔倒在地，四肢无助地乱动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c150.405": {
+      "target": "\"哦不！非常抱歉……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c152.405": {
+      "target": "太好了！她比外星人强壮得多。如果她继续这样，肯定能打败它们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c158.405": {
+      "target": "……她为什么不继续推倒更多的外星人？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c160.405": {
+      "target": "\"我做不到，`miss `name！它在地上挣扎得那么可怜……！对不起，外星人先生……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c164.405": {
+      "target": "现在是说这个的时候吗！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c166.405": {
+      "target": "\"咕……请不要让我伤害它们……！太可怜了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c168.405": {
+      "target": "她那种态度怎么可能打败他们……那么……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c175.405": {
+      "target": "你告诉她别担心你，专心逃跑！你们都看到了，这些外星人打不过她。没什么好怕的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c177.405": {
+      "target": "“我……我做不到！那不可能！我需要你在我身边，告诉我该做什么、该去哪里！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c181.405": {
+      "target": "你这样只会拖累她。她一个人就能救你和其他人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c183.405": {
+      "target": "“不不不不不！我做不到！我不会！没……没有你，我的腿就像果冻一样软！我开始看到各种可怕的怪……怪物潜伏在阴影里，等着把我吃掉！我做不到！我真的做不到！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c187.405": {
+      "target": "尽管她可以轻松打败这些外星人……！那么……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c200.405": {
+      "target": "没办法了。她只能拖着你一起逃跑了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c202.405": {
+      "target": "“好……好吧！我试试！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c207.405": {
+      "target": "贝尔拉着你的平台，试图摆脱包围你们的外星人！你的平台移动缓慢，阻碍了她加速的努力！是因为让它悬浮的技术原因吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c209.405": {
+      "target": "不管怎样，照这样下去，你们永远也逃不掉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c216.405": {
+      "target": "\\c[1][被绑的母牛和自由的母牛去哪了？快找到它们。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c218.405": {
+      "target": "……什么？你不就在这儿吗？贝尔还没把你拉那么远。然而……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c223.405": {
+      "target": "没错！这些外星人不擅长感知你们！之前，他们几乎要踩到你们头上才发现你和贝尔的存在！令人惊讶的是，只要几英尺的距离，他们就会失去你们的踪迹！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c225.405": {
+      "target": "（“他们看不见我们吗，`miss `name？我们离得还这么近……”）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c227.405": {
+      "target": "显然看不见。最好利用这一点离开这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c233.405": {
+      "target": "当贝尔轻松地偷偷带你离开时，你听到外星人在说话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c235.405": {
+      "target": "\\c[1][母牛在飞船里乱跑。通知所有人准备制服。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c240.405": {
+      "target": "你把信息转告给贝尔。看来他们在为你们俩准备什么。最好别知道那是什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c242.405": {
+      "target": "“好的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c248.405": {
+      "target": "贝尔的工作服被外星人的射线枪撕破了。她把你拉到安全的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\\c[1][药已备好。我们准备动手。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "他们携带某种可疑物质！涂在面条般的手臂尖端。他们靠近贝尔，准备对她使用！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "\"哦不！请不要！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "贝尔蜷缩着，试图让自己看起来比外星人更小。你催促她快跑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.405": {
+      "target": "她没能及时把你拖走！外星人戳着贝尔的胸部，将物质涂抹在她身上！他们似乎想涂在她的乳头上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "\"哇！好滑好黏！救救我，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "你现在只能提供精神支持！你让她更快地把你拖走。只要你们离他们远一些，他们就找不到你们俩了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c37.405": {
+      "target": "终于，贝尔带着你逃到了几英尺外。外星人失去了你们的踪迹，返回了常规巡逻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.405": {
+      "target": "你问贝尔感觉如何。她身上沾了很多他们的“药”。尤其是乳头上。现在它们闪闪发亮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c43.405": {
+      "target": "\"我呃……感觉有点热……乳头周围麻麻的……！不过，我没事。我能继续……我想！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c45.405": {
+      "target": "\\c[18]你最好尽量避免再遇到这些外星人。\\c[0]你不知道这黏糊糊的东西有什么作用，但你能看出它正在影响她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c50.405": {
+      "target": "外星人用奇怪的乳液揉搓贝尔的胸部。她把你拖到了安全的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c5.405": {
+      "target": "\"哦不！`miss `name，救命！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "\\c[1][发射牛奶光束。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.405": {
+      "target": "外星人用射线枪射击贝尔的乳头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c15.405": {
+      "target": "\"哇啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.405": {
+      "target": "他们的激光命中，正中她的胸部！每射一枪，贝尔的乳房就向外鼓起，乳汁开始从乳头滴落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c26.405": {
+      "target": "你叫贝尔快跑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c28.405": {
+      "target": "\"咿！跑……跑！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c37.405": {
+      "target": "在短暂但还算安全的距离外，贝尔瘫倒在地板上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c39.405": {
+      "target": "\"啊啊啊啊啊……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c41.405": {
+      "target": "你问贝尔她怎么样了。你能看到她在喘气时乳房在颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c45.405": {
+      "target": "\"我的乳房好烫……而且……好胀！我不知道我还能承受多少..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c47.405": {
+      "target": "你最好小心点。你不确定外星人在策划什么，但如果他们继续这样折腾贝尔的胸部，\\c[18]这对你们两个来说肯定没有好下场..！\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c52.405": {
+      "target": "外星人向贝尔开火，让她无法控制地泌乳。她把你拉到安全的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.405": {
+      "target": "他们向贝尔发射激光！她来不及逃脱！他们在射她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c9.405": {
+      "target": "\"啊哇哇！啊哇哇哇哇！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c12.405": {
+      "target": "\\c[1][我们快到了，同志们。继续保持出色的工作。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c14.405": {
+      "target": "贝尔挣扎着把你从他们身边拖走，即使激光在射她的奶子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.405": {
+      "target": "然后..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c23.405": {
+      "target": "\"不，求你了！我受不了了..！太多了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c25.405": {
+      "target": "贝尔松开你的平台，瘫倒在地，用胳膊抱住自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.405": {
+      "target": "\\c[1][我们现在抓住这头松散的母牛了。是时候了，同志们。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c34.405": {
+      "target": "外星人包围了她，继续用光束射她的奶子！贝尔在地上扭动，再也受不了了！你催促她站起来，但是……没用！她放弃了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c41.405": {
+      "target": "\"求……求你了……别再来了！我的乳房好胀！它们……它们要爆了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c43.405": {
+      "target": "外星人继续开火，对贝尔的哀求置之不理！你无法阻止他们……你只能眼睁睁地看着他们击倒这位可怜的牛仔女郎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c57.405": {
+      "target": "他们最终还是停了下来。但那时，贝尔已经彻底崩溃了，四肢摊开躺在地上，她的奶子因刚刚经历的一切而颤抖。不仅如此，它们还肿得这么大！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c59.405": {
+      "target": "外星人正在变成彩虹色..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c65.405": {
+      "target": "\\c[1][弥赛亚..！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c67.405": {
+      "target": "\\c[1][弥赛亚..！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c69.405": {
+      "target": "\\c[1][弥赛亚来了..！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c76.405": {
+      "target": "它们最终会停下来。但到那时，贝尔已经彻底瘫软在地，她的双乳因刚刚经历的一切而颤抖着……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c78.405": {
+      "target": "外星人正在变成彩虹色..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c84.405": {
+      "target": "\\c[1][时候到了。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c86.405": {
+      "target": "\\c[1][时候到了。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c88.405": {
+      "target": "\\c[1][时候到了。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c97.405": {
+      "target": "你听到外星人一遍又一遍地重复着同样的话，同时扑向无助的贝尔！它们的手臂上沾满了滑腻的药膏..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c99.405": {
+      "target": "\"嗯嗯… 嗯哇..！ 哦—哦..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c101.405": {
+      "target": "贝尔的呻吟和喊叫声响彻空中。外星人按摩着她颤抖的乳房，揉捏搓弄，让她发出…… unmistakable 的快感喊叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c105.405": {
+      "target": "随着它们的动作，长长的奶柱从贝尔肿胀的乳头中喷出。这就是她体内积聚压力的原因……奶水！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c107.405": {
+      "target": "\"哦求你了！太舒服了..！我受不了了！更多……更多..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c109.405": {
+      "target": "贝尔变得狂野..！无法忍受挤奶的快感，她退化成了发情的奶牛女！奶水不断从她的双峰滴落，她发出疯狂的快感和解脱的哞叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c113.405": {
+      "target": "你已经无法再对她说什么了。你看着外星人不停地挤奶，直到她高潮，让她在地板上扭动成一团。她倒下后，你的逃跑尝试也戛然而止。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c115.405": {
+      "target": "外星人为贝尔准备了一个平台，将她的手脚绑在上面。它们把你们两个拖回牢房，等待作为挤奶俘虏的命运。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c117.405": {
+      "target": "这一次，没有人能帮你逃跑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c119.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c123.405": {
+      "target": "外星人向贝尔开火，导致她的胸部膨胀到无法动弹！你和都被抓住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c125.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c3.405": {
+      "target": "\\c[1][别挡路，奶牛。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

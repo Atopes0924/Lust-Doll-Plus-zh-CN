@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map063.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.254Z",
+    "formattedAt": "2026-07-06T18:34:59.700Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "托儿所",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c2.405": {
+      "target": "\"你喜欢在街上和陌生人搭话吗？你觉得这很有趣吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "你该小心点，否则……他们会反过来跟你搭话！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.320": {
+      "target": "新方舟市",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

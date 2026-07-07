@@ -1,0 +1,809 @@
+{
+  "_meta": {
+    "sourceFile": "Map003.json",
+    "entryCount": 114,
+    "translatedCount": 114,
+    "updatedAt": "2026-07-06T18:34:18.038Z",
+    "formattedAt": "2026-07-06T18:34:59.376Z"
+  },
+  "entries": {
+    "e1.p0.c55.320": {
+      "target": "欲念",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e1.p0.c56.320": {
+      "target": "人偶",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e1.p0.c93.102.0": {
+      "target": "加载自动存档",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c93.102.1": {
+      "target": "加载存档",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c93.102.2": {
+      "target": "开始新游戏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c93.102.3": {
+      "target": "支持游戏开发",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c93.102.4": {
+      "target": "退出游戏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c140.102.0": {
+      "target": "确认退出",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c140.102.1": {
+      "target": "取消",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c156.320": {
+      "target": "起点",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e1.p0.c232.320": {
+      "target": "史莱姆球",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e40.p0.c2.405": {
+      "target": "当前任务：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c8.405": {
+      "target": "-前往新方舟城",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c19.405": {
+      "target": "-新方舟贫民窟：在恶魔之饮点一杯豪斯啤酒",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c40.405": {
+      "target": "-寻找能实现你梦想愿望的人",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c48.405": {
+      "target": "\\c[8]-（暂无可用任务）\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c0.108t": {
+      "target": "r86.1`b     ",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e90.p0.c3.405": {
+      "target": "-森林公园：帮助魅魔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e90.p0.c10.405": {
+      "target": "-特兰西瓦尼亚：拜访魅魔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e90.p0.c15.405": {
+      "target": "-特兰西瓦尼亚：结识魅魔林妮",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e90.p0.c21.405": {
+      "target": "-特兰西瓦尼亚：与林妮调查失踪案",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e90.p0.c28.405": {
+      "target": "-特兰西瓦尼亚：与林妮交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e90.p0.c33.405": {
+      "target": "-特兰西瓦尼亚：与林妮一起去见魅魔女王",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e90.p0.c41.405": {
+      "target": "-特兰西瓦尼亚：与林妮交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e90.p0.c50.405": {
+      "target": "\\c[8]-特兰西瓦尼亚：与林妮交谈\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c4.405": {
+      "target": "-新方舟城：结识你的公寓邻居芳",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c12.405": {
+      "target": "-新方舟城：查明芳与刑架的关系",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c16.405": {
+      "target": "-新方舟城：结识你的公寓邻居芳",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c23.405": {
+      "target": "\\c[8]-新方舟城：结识你的公寓邻居芳\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c32.405": {
+      "target": "-新方舟贫民窟：在刑架处与福恩会面",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c40.405": {
+      "target": "-新方舟贫民窟：在福恩的公寓与她交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c45.405": {
+      "target": "-新方舟贫民窟：在刑架处与阿琳和福恩交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c49.405": {
+      "target": "\\c[8]-新方舟贫民窟：在福恩的公寓与她交谈\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c58.405": {
+      "target": "-新方舟贫民窟：在刑架处与福恩会面",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c64.405": {
+      "target": "-新方舟贫民窟：找到福恩",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c71.405": {
+      "target": "-新方舟上层：找到福恩",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c76.405": {
+      "target": "-新方舟市：与福恩一起闲逛",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e91.p0.c81.405": {
+      "target": "\\c[8]-新方舟市：与福恩一起闲逛\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c3.405": {
+      "target": "-废弃小镇：安抚猫娘",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c12.405": {
+      "target": "-废弃小镇：赢得卡西的信任",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c22.405": {
+      "target": "-新方舟贫民窟：从唐手中救出卡西",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c29.405": {
+      "target": "-废弃小镇：与卡西交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c34.405": {
+      "target": "-新方舟贫民窟：向唐询问沙漠小镇的位置",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c39.405": {
+      "target": "-阳光城：调查奴隶贸易",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c45.405": {
+      "target": "-奴隶贩子藏身处：潜入金矿",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c53.405": {
+      "target": "-金矿：破坏奴隶金矿的运营。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e92.p0.c60.405": {
+      "target": "\\c[8]-金矿：破坏奴隶金矿的运营。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c2.405": {
+      "target": "-？？？：寻找贝尔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c7.405": {
+      "target": "-牛奶农场：与贝尔交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c13.405": {
+      "target": "-牛奶农场：帮助贝尔挤奶",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c20.405": {
+      "target": "\\c[8]-牛奶农场：帮助贝尔挤奶\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c26.405": {
+      "target": "-牛奶农场：调查牛奶农场失踪事件",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c34.405": {
+      "target": "-牛奶农场：吸引神秘飞行物的注意",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c42.405": {
+      "target": "-U. F. O.：寻找逃脱方法",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e98.p0.c49.405": {
+      "target": "\\c[8]-U. F. O.：寻找逃脱方法\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e99.p0.c3.405": {
+      "target": "-新方舟城：处理科学实验室塔的肉寄生虫 infestation",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e99.p0.c10.405": {
+      "target": "-？？？：寻找琳达",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e99.p0.c16.405": {
+      "target": "-废弃基地：营救琳达",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e99.p0.c23.405": {
+      "target": "-新方舟城：与琳达交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e99.p0.c28.405": {
+      "target": "-新方舟城：资助清理科学实验室塔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e99.p0.c33.405": {
+      "target": "\\c[8]-新方舟城：资助清理科学实验室塔\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c3.405": {
+      "target": "-废弃城镇：与卡西和艾丽莎一起玩",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c11.405": {
+      "target": "-新方舟城：给艾丽莎找工作",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c18.405": {
+      "target": "-？？？：想办法帮助艾丽莎",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c24.405": {
+      "target": "\\c[8]-？？？：想办法帮助艾丽莎\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c32.405": {
+      "target": "-？？？：查明艾丽莎的情况",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c39.405": {
+      "target": "-废弃城镇：与卡西谈论艾丽莎",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c44.405": {
+      "target": "-魅魔塔：告诉瑞妮关于艾丽莎的事",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c49.405": {
+      "target": "-废弃城镇：查看卡西和艾丽莎的情况",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c55.405": {
+      "target": "-废弃城镇：帮助艾丽莎恢复",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e100.p0.c62.405": {
+      "target": "\\c[8]-废弃城镇：帮助艾丽莎恢复\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e102.p0.c3.405": {
+      "target": "-新方舟城：结识澡堂女孩萨米",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e102.p0.c10.405": {
+      "target": "\\c[8]-新方舟城：结识澡堂女孩萨米\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e103.p0.c3.405": {
+      "target": "-庄园：安抚玛琳",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e103.p0.c11.405": {
+      "target": "-庄园：完成玛琳的挑战",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e103.p0.c18.405": {
+      "target": "\\c[8]-庄园：完成玛琳的挑战\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e104.p0.c3.405": {
+      "target": "-森林公园：训练金",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e104.p0.c10.405": {
+      "target": "-森林公园：训练金……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e104.p0.c15.405": {
+      "target": "-废弃城镇：消除卡西对金的误解",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e104.p0.c21.405": {
+      "target": "\\c[8]-废弃城镇：消除卡西对金的误解\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e105.p0.c2.405": {
+      "target": "-上新城：为克莱斯取回刺虫毒液",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e105.p0.c7.405": {
+      "target": "\\c[8]-上新城：为克莱斯取回刺虫毒液\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e106.p0.c3.405": {
+      "target": "-新方舟城：结识夜店常客基蒂",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e106.p0.c10.405": {
+      "target": "\\c[8]-新方舟城：结识夜店常客基蒂\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e111.p0.c2.405": {
+      "target": "-森林公园内部：跟随部落猎人",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e111.p0.c9.405": {
+      "target": "-森林公园内部：与宁芙交合",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e111.p0.c16.405": {
+      "target": "\\c[8]-森林公园内部：与宁芙交合\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c2.405": {
+      "target": "-森林公园内部：帮助尼莫莎解决植物问题",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c8.405": {
+      "target": "-森林公园内部：探索神庙",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c16.405": {
+      "target": "-澡堂神庙：找到尼莫萨和宁芙",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c23.405": {
+      "target": "-神庙下层：陪同宁芙和尼莫萨前往祭坛",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c29.405": {
+      "target": "-神庙下层：接受双胞胎试炼",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c36.405": {
+      "target": "\\c[8]-神庙下层：接受双胞胎试炼\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c2.405": {
+      "target": "-阳光城：与研究员交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c7.405": {
+      "target": "-沙漠：访问研究地点",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c13.405": {
+      "target": "-研究地点：与索尼娅交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c20.405": {
+      "target": "-奴隶贩子藏身处：与米哈伊尔谈论索尼娅的请求",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c25.405": {
+      "target": "\\c[8]-奴隶贩子藏身处：与米哈伊尔谈论索尼娅的请求\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c31.405": {
+      "target": "-研究地点：与索尼娅交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c36.405": {
+      "target": "-研究地点：寻找可绑架的人用于索尼娅的项目",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e114.p0.c41.405": {
+      "target": "\\c[8]-研究地点：寻找可绑架的人用于索尼娅的项目\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e116.p0.c2.405": {
+      "target": "-科学实验室塔：向琳达展示粘液球",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e116.p0.c7.405": {
+      "target": "-？？？：寻找粘液球",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e116.p0.c13.405": {
+      "target": "-下水道：喂养粘液球",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e116.p0.c20.405": {
+      "target": "\\c[8]-下水道：喂养粘液球\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e117.p0.c3.405": {
+      "target": "-阳光城、沙漠镇：与艾琳交谈",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e117.p0.c11.405": {
+      "target": "-沙漠：寻找金字塔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e117.p0.c20.405": {
+      "target": "\\c[8]-沉没金字塔：探索金字塔\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e117.p0.c24.405": {
+      "target": "-沉没金字塔：探索金字塔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e118.p0.c3.405": {
+      "target": "-庄园：调查锁着的门",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e118.p0.c10.405": {
+      "target": "\\c[8]-庄园：调查锁着的门\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e120.p0.c2.405": {
+      "target": "-阳光沙漠镇：参观竞技场",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e120.p0.c8.405": {
+      "target": "-阳光沙漠镇：在竞技场战斗",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e120.p0.c15.405": {
+      "target": "\\c[8]-阳光沙漠镇：追击菲莉和沙漠女巫\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

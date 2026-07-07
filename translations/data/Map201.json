@@ -1,0 +1,1061 @@
+{
+  "_meta": {
+    "sourceFile": "Map201.json",
+    "entryCount": 150,
+    "translatedCount": 150,
+    "updatedAt": "2026-07-06T18:34:18.686Z",
+    "formattedAt": "2026-07-06T18:35:00.459Z"
+  },
+  "entries": {
+    "e1.p1.c0.108t": {
+      "target": "妖精女王",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "她们正玩得太开心，没空和你说话。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "\"我……*嚼嚼* 不，我们……忙着呢！*嚼* \"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "妖精女王的皇家嘴角沾了一小块奶酪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "\"你想在这里待多久都行。不过等你离开后，要是想再回来，可得带新礼物哦！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.102.0": {
+      "target": "交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c28.405": {
+      "target": "\"怎么了？想再试试我的游戏？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c32.405": {
+      "target": "\"嗯，你喜欢我的皇家小树林吗？不过我得承认，这里的设施是为小个子准备的，所以如果你觉得不方便，我也能理解。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c34.405": {
+      "target": "……这样吧，玩个游戏怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c38.102.0": {
+      "target": "玩耍",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c43.405": {
+      "target": "和之前一样，妖精女王拿出一个小巧的闪光球，把它抛向空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "你问她想玩什么游戏。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "\"别担心，很简单。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c51.405": {
+      "target": "她伸手从附近一个隐蔽的壁龛里拿出一个苹果大小的闪光球，把它抛向空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c60.405": {
+      "target": "附近一只妖精俯冲下来接住了球！她拍打着翅膀飞到你面前，把球紧紧抱在小小的身体前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c62.405": {
+      "target": "又有四个仙子加入她，飞在空中。她们每人拿着一个和第一个一模一样的光球，只是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c64.405": {
+      "target": "\"那四个光球是假的。只有我扔的第一个是真的。准备好了吗？盯紧奖品哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c69.405": {
+      "target": "仙子们动起来了！她们以复杂的轨迹盘旋飞舞，让人难以分辨谁拿着真光球！和之前一样，她们在半空中开始互相抛掷光球！你很快就搞不清谁拿着最初的那个光球了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c73.405": {
+      "target": "仙子们动起来了！她们以复杂的轨迹盘旋飞舞，让人难以分辨谁拿着真光球！不过，你还能记得最初拿着光球的是谁，所以你只需要记住她的样子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c75.405": {
+      "target": "……但看来她们也考虑到了这一点。就在你以为自己搞清楚了的时候，她们开始在半空中互相抛掷光球！现在无法保证第一个仙子手里还拿着正确的光球了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c82.405": {
+      "target": "表演结束，五个仙子再次在你面前飞舞，紧握着她们最后拿到的光球。女王开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c84.405": {
+      "target": "\"现在……哪个仙子拿着真光球？仔细选……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c86.102.0": {
+      "target": "选择一个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c91.405": {
+      "target": "你选定了你认为拿着最初光球的仙子。她把光球递给你，让它落入你的掌心……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c102.405": {
+      "target": "光球发出耀眼的光芒！时间仿佛凝固，光芒笼罩了你。仙子林渐渐消失，只剩下无尽的白色……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c104.405": {
+      "target": "一个深沉而舒缓的声音在你脑海中回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c118.405": {
+      "target": "……！光球融化了！你手上只剩下一摊黏糊糊、臭烘烘的东西！其他仙子咯咯笑着飞走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c120.405": {
+      "target": "\"哎呀！看来那不是正确的光球。希望你下次运气好点~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c122.405": {
+      "target": "仙子女王咯咯地笑了。你把手擦干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c131.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c0.320": {
+      "target": "妖精林",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e13.p0.c0.108t": {
+      "target": "公牛",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e13.p0.c7.405": {
+      "target": "这里有一头公牛，至少你是这么认为的，从露出的角和刷子般的尾巴来看。他仰面躺着，双腿分开，让仙子们可以完全接触到他暴露的阴茎和睾丸。他的身体从头到脚都被藤蔓完全缠住，动弹不得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "对他来说非常不幸的是，此刻一群仙子正在挑逗他脆弱的部位，而他无法自卫……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "这里有一头公牛，至少你是这么认为的，从露出的角和刷子般的尾巴来看。他的身体从头到脚都被藤蔓完全缠住，动弹不得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "看来他是这里的仙子们的囚犯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.102.0": {
+      "target": "观看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c19.102.1": {
+      "target": "帮助他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c19.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c3.405": {
+      "target": "你决定让自己舒服地坐下，观看仙女们戏弄被困的公牛。她们在公牛的阴茎和睾丸周围飞舞，挥舞着和自己一样高的羽毛。不出所料，她们正用羽毛挑逗和搔痒他暴露的生殖器上所有弱点。从阴茎头滴落的充足前液，以及它因承受无情挑逗而剧烈抽动的样子来看，她们似乎已经玩了一会儿了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c5.405": {
+      "target": "\"唔唔..！嗯嗯！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "可怜的公牛发出闷闷的抗议咕哝声，继续挣扎着对抗束缚。尽管他可能很强壮，但还不足以挣脱困住他的大量藤蔓。他只能被困在那里，继续忍受这些残酷的仙女们想让他承受的一切。而现在，她们想让他那过于敏感的阴茎和睾丸承受羽毛的挑逗，没有任何喘息的机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.405": {
+      "target": "突然，一股精液从公牛抽动的阴茎头喷出！仙女们迅速后退，咯咯笑着，看着公牛的阴茎吐出更多滴精液。难以置信……这么多黏糊糊的白色东西流出来！这充分说明了这些仙女挑逗他被困的阴茎有多久了。既然已经射了，它开始放松并变得柔软。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c16.405": {
+      "target": "然后仙女们再次围住阴茎。她们用小小的嘴巴贴上去，开始舔食流出的精液。公牛颤抖着尖叫，以新的活力挣扎着对抗束缚！在高潮后不久，被这么多小舌头舔舐阴茎和睾丸，一定非常敏感。仅仅看着眼前发生的一切，就让你极度兴奋..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c18.405": {
+      "target": "阴茎被清理干净后，仙女们再次退开。一个飞到它的上方，开始从翅膀上洒下闪亮的粉末，覆盖在柔软的阴茎上。显然意识到发生了什么，公牛发出闷闷的抗议咕哝声，继续挣扎着对抗束缚，尽管他知道这是徒劳的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "你看着他的阴茎抽动，再次开始勃起。尽管几分钟前才射过，现在它又直立抽动，准备好再次被取悦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "仙女们咯咯地欢笑着，手持折磨人的羽毛，降落在可怜公牛无助的阴茎和睾丸上，渴望重新开始挑逗阴茎的循环。你咽了口唾沫，明白只要一步走错，你就可能取代他的位置，承受仙女们无尽的挑逗折磨..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.102.0": {
+      "target": "坐在他的阴茎上",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c24.102.1": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c29.405": {
+      "target": "不过，看着这个真的让你兴奋起来了..！尽管打扰仙女们的玩耍时间可能不是最明智的举动，但你还是发现自己走向她们，想要亲自参与其中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c31.405": {
+      "target": "看到你过来，仙女们从公牛身边退开一段距离，看着你要做什么。公牛似乎也对这突然的发展感到困惑。他对着塞嘴的藤蔓发出疑问的咕哝声，询问发生了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "不过没必要回答他。相反，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c37.405": {
+      "target": "脱掉衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c43.405": {
+      "target": "坐在他的大腿上，把他抽动的阴茎夹在你的大腿之间。意识到有人来了，而且不是仙女，他开始恳求你帮助他。也许你会帮。但在此之前，你想先找点乐子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c45.405": {
+      "target": "你开始用大腿摩擦他的阴茎，享受着他灼热的阴茎在你皮肤上抽动的感觉。其他仙女看着，对这个新情况咯咯笑。公牛发出半心半意的抗议呻吟，无疑非常疲惫，但无法对抗身体的本能欲望。他的阴茎强烈地搏动，乞求进入你体内。幸运的是，这种感觉非常相互。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c49.405": {
+      "target": "你从他身上起来，然后调整位置，将他滚烫的阴茎插入你紧缩的屁眼！他猛地一抽，感觉到自己的阴茎突然被温暖柔软的肛门腔包裹！感受着他填满你，你夹紧他，同时伸手自慰自己抽动的阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c51.405": {
+      "target": "你扭动臀部，用他的阴茎搅动你的内部，反复摩擦你的前列腺。高潮的冲动迅速升起，你紧紧握住自己的阴茎，用力地抽动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c56.405": {
+      "target": "你高潮了，从指间射出白色炽热的精液！公牛也射进了你紧缩的屁眼里，用他自己的黏糊精子填满你。你继续抽动自己，挤出越来越多的精液，直到你的存货耗尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c61.405": {
+      "target": "你从他身上起来，然后调整位置，将他滚烫的阴茎插入你紧缩的屁眼！他猛地一抽，感觉到自己的阴茎突然被温暖柔软的肛门腔包裹！感受着他填满你，你夹紧他，同时伸手自慰自己抽动的阴蒂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c63.405": {
+      "target": "扭动臀部，你用他的鸡巴搅动体内，反复摩擦你的肛壁。高潮的冲动迅速涌起，你用力揉搓自己的阴蒂，充满活力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c68.405": {
+      "target": "你高潮了，液体从指缝间喷溅而出！公牛也射进了你紧致收缩的屁眼里，用他那黏糊糊的精液填满你。你继续夹紧他，挤出越来越多的精液，直到他的存货耗尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c72.405": {
+      "target": "你感觉有点不对劲……刚才他射在你里面的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c79.405": {
+      "target": "你从公牛身上挣脱，瘫倒在地，大口喘气。幸运的是，完事后你得以放松。但至于那头公牛，小妖精们已经在清理他那肮脏疲惫的肉棒，准备再次折磨它……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "“你给我们找到金苹果了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.102.0": {
+      "target": "交出金苹果",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c7.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c11.405": {
+      "target": "“耶，耶！金苹果！多汁又甜美！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "小妖精们迅速抢走水果，飞走去享用，留下她们曾经的玩具独自一人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.405": {
+      "target": "藤蔓脱落，释放了公牛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.405": {
+      "target": "“哞！谢谢你，谢谢你，好心的`sir！我还以为永远逃不出那些可怕的生物了！哦，它们折磨得我好苦！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c20.405": {
+      "target": "好吧，它们可能玩腻了就会放他走，但现在不重要了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c23.405": {
+      "target": "你告诉他牛奶农场的事，问他是否有兴趣住在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c25.405": {
+      "target": "“需要牛奶的农场？算我一个！为了我亲爱的救星，什么都行！我的命是你的，听凭差遣！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.405": {
+      "target": "……再说一次，它们最终可能还是会放他走，但这无关紧要。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c29.405": {
+      "target": "你告诉他去农场的路线，然后送他离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c50.405": {
+      "target": "你走近小妖精们，询问关于被囚禁的公牛的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c52.405": {
+      "target": "“他闯入了我们的领地，但没有给我们的女王带合适的礼物。现在他自己成了礼物，供我们小妖精取乐！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c54.405": {
+      "target": "你听到公牛发出闷闷的抗议声。你觉得他根本不知道来这里会碰上什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c57.405": {
+      "target": "你问她们是否愿意用任何东西交换他的自由。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c59.405": {
+      "target": "“交换？交换……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c61.405": {
+      "target": "小仙女们互相忙碌着，讨论着用什么来交换她们的玩具才划算。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c63.405": {
+      "target": "“……一个金苹果！给我们带一个金苹果来，我们就把他给你！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c65.405": {
+      "target": "听起来很简单。那么，去哪里找一个金苹果呢……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "“对！丰满，丰满，超级丰满！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "突然，你感到臀部剧烈颤抖！你低头一看，它们正在向外扩张！你的屁股变大了，体积膨胀！你……你正在变得……丰满！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c9.405": {
+      "target": "转眼间，你站在那里，下半身变得丰满多了。你感觉到一个存在赞许地点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c1.405": {
+      "target": "“我有一种病……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "……就是对丰满的渴望！你呢？你是否渴望那无法说谎的臀部，那种其他傻瓜无法否认的臀部？你能理解吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c7.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c7.102.2": {
+      "target": "什么？",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c14.405": {
+      "target": "“哦。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "“你想要大屁股吗？我敢打赌那会看起来惊艳极了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c19.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c26.405": {
+      "target": "“哦。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "声音渐渐消失。你回到了仙女女王面前。你问她刚才和谁说话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c41.405": {
+      "target": "“啊，有人和你说话了吗？每个人看到的东西都不一样。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "她看到了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "“这是个秘密~……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "“嘿——丰满的家伙！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "“哼，又来了？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.102.0": {
+      "target": "请求变得丰满",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.102.1": {
+      "target": "请求变得苗条",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.102.2": {
+      "target": "保持原样",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c19.405": {
+      "target": "\"是啊……是啊！我还以为你永远不会问呢！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "突然，你感到臀部剧烈颤抖！你低头一看，发现它们正在向外扩张！你的屁股变大，体积膨胀！你……你正在变得……丰满！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c23.405": {
+      "target": "转眼间，你站在那里，下半身变得粗壮了许多。你感觉到一个存在赞许地点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c32.405": {
+      "target": "\"什么，为什么！？……好吧。你最好别后悔，尽管你肯定会后悔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "你的屁股和臀部缩小，失去了丰满的体积！转眼间，它们恢复到了原来的大小。你感觉到一个存在轻蔑地摇了摇头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "\"乐意效劳！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c44.405": {
+      "target": "\"滚开，你这根棍子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.102.0": {
+      "target": "询问巨型植物",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c10.405": {
+      "target": "\"挡在我们尊贵领地外的那棵大植物？你想过去，对吧？确实有办法。要我们透露那种信息，我们需要交换一份特别的礼物！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "什么样的礼物？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c14.405": {
+      "target": "\"嗯！我们想要……一种前所未有的美味！一种普通手段无法获得的独特点心！一种奇妙、美味的物品，能让所有品尝者为之着迷！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c16.405": {
+      "target": "那么！你能为我们提供这样的美味吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c18.102.0": {
+      "target": "呈上物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c18.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c31.405": {
+      "target": "\"这条鱼……不，它不应受到特殊对待。如果你想得到我们的青睐，必须做出不同的选择！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c38.405": {
+      "target": "\"金苹果对大多数人来说绝对算得上是稀罕物。味道也毫不逊色。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c40.405": {
+      "target": "然而！作为这片森林的妖精女王，这种味道对本王的舌头来说自然再熟悉不过。因此，它不符合我们规定的要求。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c47.405": {
+      "target": "\"是的，你当然可以说这是一种非自然的物质……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c49.405": {
+      "target": "但味道呢？你以为这么平淡的味道能刺激味蕾吗？别这样考验我们！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c58.405": {
+      "target": "最好别得寸进尺。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c62.405": {
+      "target": "\"你是想毒害女王吗！？不可饶恕！也许只是手滑才犯下这种蠢事。这次我们就原谅你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c71.405": {
+      "target": "\"这……这样扭曲的食物也能算作适合食用吗？如果是的话，就由你先尝一口给我们看看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c73.405": {
+      "target": "……也许你该选点别的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c92.405": {
+      "target": "她甚至都没注意到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c109.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c2.405": {
+      "target": "\"……哦！这是什么？这种形状……这种质地……！？这神秘的气味……这是对自然循环的何等亵渎！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c4.405": {
+      "target": "奶酪？你说这能吃？我们可没那么确定……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "……实验对象！尝尝这个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c9.405": {
+      "target": "……什么！你说美味至极！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.405": {
+      "target": "那么……我们也要尝尝。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c16.405": {
+      "target": "……哦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c20.405": {
+      "target": "……唔哦哦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c24.405": {
+      "target": "……唔哦哦哦哦！！！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c28.405": {
+      "target": "我……不，我们……接受这份礼物！……居然让我们忘了用“朕”自称……真是可怕的东西！我……我们必须得到它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c30.405": {
+      "target": "是的是的，你想通过那棵大植物？我的臣民会给你带路。现在，请见谅，因为我必须……好好享用……这道美味！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c34.405": {
+      "target": "她挥手示意你离开时，另一只妖精走上前来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c36.405": {
+      "target": "\"这边！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c38.405": {
+      "target": "她朝南飞去，回到了你进来的方向。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

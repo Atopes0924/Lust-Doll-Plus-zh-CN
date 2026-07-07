@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map265.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.900Z",
+    "formattedAt": "2026-07-06T18:35:00.791Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "\"要下去吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c7.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c20.405": {
+      "target": "\"别拖太久。谁知道她能在下面撑多久~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "这个被感染的女性茫然地站在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.108t": {
+      "target": "米斯蒂拉",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c5.405": {
+      "target": "米斯蒂拉正带着讥讽的假笑注视着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c0.108t": {
+      "target": "前往入口",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

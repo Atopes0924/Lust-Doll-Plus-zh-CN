@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "sourceFile": "Map156.json",
+    "entryCount": 19,
+    "translatedCount": 19,
+    "updatedAt": "2026-07-06T18:34:18.550Z",
+    "formattedAt": "2026-07-06T18:35:00.239Z"
+  },
+  "entries": {
+    "e1.p0.c3.405": {
+      "target": "你来到一个古雅的小镇。路灯排列在看起来更古老的维多利亚时代建筑和鹅卵石小径旁。这里的氛围比你醒来后去过的任何其他地方都更质朴。几乎感觉像是穿越回了过去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c7.405": {
+      "target": "你来到一个古雅的小镇。路灯排列在看起来更古老的维多利亚时代建筑和鹅卵石小径旁。这里的氛围比你醒来后去过的任何其他地方都更质朴。几乎感觉像是穿越回了过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c9.405": {
+      "target": "一种不祥的感觉弥漫在环境中。对于这么大的一个镇子来说，确实太安静了……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.320": {
+      "target": "荒野",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e2.p0.c18.405": {
+      "target": "嗯，那不是阿莉莎吗？你走过去见她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c22.405": {
+      "target": "\"...啊！`N-Name！我什么都没做错！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c24.405": {
+      "target": "也很高兴见到她？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c28.405": {
+      "target": "\"呃，是啊！我是说，也很高兴见到你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c30.405": {
+      "target": "这么可疑的问候……她有什么好内疚的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c32.405": {
+      "target": "\"没、没什么！我只是说错话了，哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c36.405": {
+      "target": "好吧，先不管这个，她去哪了？卡西说她很久没回房子了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c38.405": {
+      "target": "\"哦，她、她这么说了吗？我最近工作太忙了。说到这个，我得去上班了。再见！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c42.405": {
+      "target": "说完这话，她跑向了远处。她还好吗？她看起来有点疲惫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "出发",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "前往墓地",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.108t": {
+      "target": "前往魅魔塔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c6.405": {
+      "target": "但没有人来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "你在这里的泥土中发现了一些蹄印。它们看起来很眼熟……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "你在这里的泥土中发现了一些脚印。它们看起来很眼熟……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

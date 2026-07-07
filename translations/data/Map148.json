@@ -1,0 +1,697 @@
+{
+  "_meta": {
+    "sourceFile": "Map148.json",
+    "entryCount": 98,
+    "translatedCount": 98,
+    "updatedAt": "2026-07-06T18:34:18.496Z",
+    "formattedAt": "2026-07-06T18:35:00.169Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "服务员拦住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c4.405": {
+      "target": "\"请走左侧楼梯返回新方舟城！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "你无法逃脱！机械手抓住你，试图剥去你的衣物，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "[错误：无法移除受试者的衣物。受试者必须手动移除衣物以进行清洁操作。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "看来你运气不错。你听到身后传来失望的呻吟声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "不过，它似乎也不会放你过去。看来你得想办法解决你的欲望了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "门滑开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "看来这条通道仅供高级通行证持有者使用。你无法进入。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "这个隔间已经有人了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "这个隔间已经有人了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "这个隔间已经有人了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c2.405": {
+      "target": "这个隔间已经有人了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c3.405": {
+      "target": "服务员拦住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c5.405": {
+      "target": "\"抱歉，上城新方舟是一个有规矩的文明社会！禁止携带武器，不符合要求者将被禁止入内！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c12.405": {
+      "target": "服务员拦住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c14.405": {
+      "target": "\"抱歉，上城新方舟是一个有规矩的文明社会！您需要穿着更得体的服装，不符合要求者将被禁止入内！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c20.405": {
+      "target": "有一长队人在等候。你要排队吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c21.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c21.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c24.405": {
+      "target": "你排在其他人后面。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c35.405": {
+      "target": "排了很长时间的队后，你终于到了前面。看来有一个隔间已经为你准备好了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c37.405": {
+      "target": "……等等，隔间后面的是镣铐吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c2.405": {
+      "target": "\"欢迎来到新上城！这里是一个有规则的文明社会。禁止携带武器，或穿着不得体的服装！不符合要求者将被禁止入内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c4.405": {
+      "target": "新上城严禁任何淫秽行为！任何试图在高度性兴奋状态下进入的人将被公开净化！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c2.405": {
+      "target": "回到入口处？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c3.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e29.p0.c3.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e29.p0.c6.405": {
+      "target": "你决定穿过人群回到入口处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c12.405": {
+      "target": "你不太确定自己为什么会觉得这是个好主意。尽管刚刚当众受辱并被强迫高潮，你显然还是决定放弃前往新上城。这意味着你必须沿着队伍往回走，经过这里的每一个人，忍受他们的目光。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c16.405": {
+      "target": "……又来了。仅仅是走过人群，让他们默默地看着你，就让你感到燥热不安。你的膝盖发软，呼吸困难。听到房间里回荡的窃窃私语和低语声，你的耳朵发烫。也许他们在谈论你。那些声音对你的影响，简直就像真的一样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c19.405": {
+      "target": "一个女人挡在路上，没看见你。你试图侧身挤过去，但没有空间。你怯生生地请她让路。她没听见。你稍微大声地请求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c21.405": {
+      "target": "\"哦，抱歉！没看见你——……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c23.405": {
+      "target": "她认出你的脸后声音渐渐变小。她满脸通红，移开视线，迅速给你让出很大空间。你身后有人咯咯笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c25.405": {
+      "target": "你希望地面能把你吞没。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c29.405": {
+      "target": "不知怎的，你熬过了这场折磨，回到了入口处。你尽力忽略胯下涌起的羞耻感，继续走自己的路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c10.405": {
+      "target": "你逃不掉了！机械手抓住你，剥去你的衣物，然后铐住你的手腕和脚踝，把你固定住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c13.405": {
+      "target": "你被锁在原地，赤裸的身体戴着镣铐，面向排队的人群！警报声惊动了他们，所有人都朝你的方向看来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c15.405": {
+      "target": "……以及你那羞耻的兴奋状态……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c18.405": {
+      "target": "你的脸涨得通红。你迅速闭上眼睛，但这无济于事。你无法忘记每个人看着你如此屈辱模样时的表情。即使现在，知道所有人都这样看着你，让你恨不得蜷缩起来，羞耻地消失在某处洞里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c20.405": {
+      "target": "你忍不住注意到：这也让你兴奋起来。被所有人这样盯着……让你难以置信地欲火中烧。你希望不是这样。你希望你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c23.405": {
+      "target": "阴茎不要一秒比一秒更硬更挺，以如此淫荡的方式立正并剧烈抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c25.405": {
+      "target": "然后，机械运动的声音吸引了你的注意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c33.405": {
+      "target": "你抬头一看，惊恐地发现几只带有刷头的机械臂正伸向你的胯部！你扭动臀部，试图甩开它们，但这是徒劳的。被困在这里，你无处可逃！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c35.405": {
+      "target": "它们开始沿着你的阴茎刷洗，每只手臂负责不同的部位。一只刷过顶端。另一只斜着刷下面。一只用快速的动作刺激你的龟头。另一只将软毛锯过龟头下敏感的皮肤。还有几只向下刷你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c38.405": {
+      "target": "蛋蛋，把它们上下弹动，还有",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c42.405": {
+      "target": "污秽，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c46.405": {
+      "target": "让你因为这种敏感的处理而跳跃和坐立不安。它们比普通刷子更柔软、更具刺激性，毫无疑问是专门为此目的制造的。无论你如何扭动和转身，它们都能轻松跟上你，确保你除了按它们的要求射精外别无选择！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c50.405": {
+      "target": "你的乳房也没有被忽略。几根刷臂从机器中伸出，瞄准它们！它们从你的肉丘上方、下方和周围包抄过来，用快速的刷洗推动它们。你的每个乳头都受到两侧刷子的夹击，用快速的交替刷法将你的奶头刷成坚硬、敏感的凸起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c57.405": {
+      "target": "你无能为力。你不想在这么多人面前射精，但到了这一步，已经由不得你了。一股巨大的感觉在你的胯部膨胀，你弓起背，大声喊叫，在众目睽睽之下将你的种子喷射到空气中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c59.405": {
+      "target": "你简直想死。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c63.405": {
+      "target": "大腿内侧现在没有这么滑腻湿润，小水滴溅在地板上的声音也不是从你正下方传来的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c65.405": {
+      "target": "然后，机械运动的声音吸引了你的注意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c73.405": {
+      "target": "你抬起头，惊恐地看到几根带有刷头附件的机械臂正伸向你的胯部。你扭动臀部，试图甩掉它们，但这是徒劳的。被困在这里，你无处可逃！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c75.405": {
+      "target": "它们开始沿着你的阴唇刷洗，每根手臂负责不同的区域。两根交替刷洗你的外唇。另一根用快速的刷动刺激你的阴蒂。两根挤进你的体内，持续进出，用柔软的刷毛在你敏感的阴道内壁上锯动，让你因为这种敏感的处理而跳跃和坐立不安。它们比普通刷子更柔软、更具刺激性，毫无疑问是专门为此目的制造的。无论你如何扭动和转身，它们都能轻松跟上你，确保你除了按它们的要求高潮外别无选择！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c79.405": {
+      "target": "你的乳房也没有被忽略。几根刷臂从机器中伸出，瞄准它们！它们从你的肉丘上方、下方和周围包抄过来，用快速的刷洗推动它们。你的每个乳头都受到两侧刷子的夹击，用快速的交替刷法将你的奶头刷成坚硬、敏感的凸起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c86.405": {
+      "target": "你无能为力。你不想在这么多人面前高潮，但到了这一步，已经由不得你了。一股巨大的感觉在你的胯部膨胀，你弓起背，大声喊叫，在众目睽睽之下将你的液体喷射到你面前的地板上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c88.405": {
+      "target": "你简直想死。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c99.405": {
+      "target": "手臂缩回，你的镣铐解开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c101.405": {
+      "target": "[操作完成。请取回所有衣物和物品。未取回的物品将被处理。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c104.405": {
+      "target": "你满脸通红，开始抓起自己的物品，打算尽快离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c109.405": {
+      "target": "你满脸通红，迅速抓起物品离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c4.405": {
+      "target": "你走进开放的隔间等待。机器开始扫描你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c10.405": {
+      "target": "机器内闪过一道红光！屏幕上出现一条信息：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c12.405": {
+      "target": "[警告：检测到高度兴奋！开始清洁操作。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c14.405": {
+      "target": "机械手从隔间中冲出，伸向你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c16.102.0": {
+      "target": "闪避",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e31.p0.c16.102.1": {
+      "target": "被抓住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e31.p0.c25.405": {
+      "target": "你向后跳开，躲开了那些手的范围！它们很快缩了回去，隔间重置，等待下一个使用者到来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c27.405": {
+      "target": "……你刚才是不是听到身后传来失望的呻吟声？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c45.405": {
+      "target": "机器内部闪过一道绿光。屏幕上出现一条信息：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c47.405": {
+      "target": "[通过。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c49.405": {
+      "target": "隔间的另一侧打开，让你通过。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c2.405": {
+      "target": "这个隔间已经有人了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c17.405": {
+      "target": "突然，你感到自己再次兴奋起来……！是你的性欲锁定红宝石激活了！它正在把你的情欲拉回来！这意味着……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c19.405": {
+      "target": "[警告：检测到高性奋水平！开始清洁操作。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c21.405": {
+      "target": "机器中再次弹出机械手，向你伸来！你试图逃跑，但还在从高潮中恢复，来不及逃脱！它们很快抓住了你，把你拖回你刚刚逃离的地方……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c28.405": {
+      "target": "你再次被锁在墙上，赤裸的身体展示给房间里的每个人。只是这次是你连续第二轮。你上次高潮的痕迹甚至还在双腿之间清晰可见……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c30.405": {
+      "target": "你听到人群的窃窃私语。毫无疑问，现在每个人都在看着你。看到有人接受清洁操作是一回事。看到有人这么快又接受一次是另一回事！这种事以前发生过吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c32.405": {
+      "target": "你看着刷子臂再次出现，降落在你的胯部，感到疯狂！尽管知道没用，你还是试图逃脱，来回扭动臀部。但刷子臂毫不留情地追着你，完全不为你的躲避所动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c40.405": {
+      "target": "*刷刷刷！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c42.405": {
+      "target": "*刷刷刷！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c44.405": {
+      "target": "柔软的刷毛刷过你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c47.405": {
+      "target": "硬挺的阴茎，再次瞄准所有敏感点！感觉太刺激了！因为你刚高潮过，你的阴茎比平时敏感得多……而刷子们毫不迟疑地利用了这一点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c49.405": {
+      "target": "尽管刚刚高潮，你已经再次感到射精的冲动在积聚。被困在这里，四肢被锁，被所有人盯着，你几乎无法抵抗。他们都在看着。看着你和你的硬挺阴茎被无数刷子再次挑逗到高潮……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c54.405": {
+      "target": "你再次在所有人面前高潮！你向前弓身，臀部挺出，阴茎喷出更多精液，加入地板上的污渍……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c58.405": {
+      "target": "跳动的阴蒂，再次瞄准所有敏感点！感觉太刺激了！因为你刚高潮过，你的阴蒂比平时敏感得多……而刷子们毫不迟疑地利用了这一点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c60.405": {
+      "target": "尽管你刚刚高潮过，但那股想要射精的冲动已经再次涌上心头。你被锁在这里，四肢动弹不得，被所有人盯着，几乎无力抵抗。他们都在看着。看着你和你那被无数刷子再次挑逗到高潮的阴部..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c65.405": {
+      "target": "你再次在众人面前高潮！你向前弓身，臀部挺出，更多的体液喷涌而出，在地板上留下更多狼藉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c76.405": {
+      "target": "[操作完成。请取回所有衣物和物品。未取走的物品将被处理。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c78.405": {
+      "target": "锁扣松开了。你瘫倒在地板上，气喘吁吁，头晕目眩。你必须拿到你的红宝石..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c83.405": {
+      "target": "你在自己的物品中摸索着……找到了！你抓住它，握在掌心，集中精神试图将其关闭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c85.405": {
+      "target": "不过，射了两次之后，你感到非常疲惫。更别提在这么多围观者面前经历这一切所感受到的屈辱……你似乎就是无法集中精神..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c107.405": {
+      "target": "[警告：检测到高度兴奋状态！开始清洁操作。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c109.405": {
+      "target": "机器人的镣铐抓住你，把你拉回墙上！这突如其来的动作让红宝石从你手中滑落！你无助地看着它滚到一台机器下面，够不着了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c111.405": {
+      "target": "这下你真的完蛋了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c118.405": {
+      "target": "当刷子再次落下骚扰你的身体时，你注意到人群中一阵骚动。现在很明显出了状况。大多数人似乎满足于看戏，但你确实注意到有些人正指着你的隔间向工作人员报告。你只能希望他们能尽快救你出去..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c131.405": {
+      "target": "他们花了痛苦的一段时间才找到人进入机器并关闭它。到那时，你已经被挑逗并高潮了好几次，以至于当你终于能休息时，你直接瘫倒在地上。地板上黏糊糊、湿漉漉的，满是你连续释放的产物。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c133.405": {
+      "target": "无论如何，如果你想被允许进入新上城，看来你最好关掉你的红宝石。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

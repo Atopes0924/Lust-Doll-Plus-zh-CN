@@ -1,0 +1,2545 @@
+{
+  "_meta": {
+    "sourceFile": "Map233.json",
+    "entryCount": 362,
+    "translatedCount": 362,
+    "updatedAt": "2026-07-06T18:34:18.827Z",
+    "formattedAt": "2026-07-06T18:35:00.669Z"
+  },
+  "entries": {
+    "e3.p0.c6.405": {
+      "target": "这里有一扇带铁栅栏窗的门。你走近时，听到里面传来说话声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.405": {
+      "target": "\"……那个？怎么了？还要再来点吗？还是你已经受够了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c19.405": {
+      "target": "你透过窗户往里窥视。映入眼帘的景象令人心惊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "是瑞妮！她被链条倒吊着，链条固定在腿上的绑带上。她的双臂也被反绑在身后。就连她的头也被一条遮眼带裹住，嘴里还塞着环状口塞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.405": {
+      "target": "房间里还有另一个女人。一个高挑苍白的女人，穿着深色连衣裙，背对着你。她正在玩弄瑞妮的尾巴，一只手捏着尾巴末端，另一只手激烈地套弄着。你注意到尾巴上泛着湿润的光泽，一定是涂了油。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c30.405": {
+      "target": "\"啊呃……呃啊……！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c32.405": {
+      "target": "瑞妮在陌生女人无情地抚摸她的尾巴时呻吟尖叫。女人紧紧抓住尾巴，一路滑到球状的末端，然后让尾巴从指间滑脱。瑞妮迅速甩动尾巴，试图不让女人再次抓住。但这只是徒劳。女人轻松地再次抓住尾巴，继续更激烈地抽送。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c34.405": {
+      "target": "\"别担心，我很快就会知道你和你的可爱朋友擅自闯入的事。等我先把你的尾巴玩成碎片再说。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c47.405": {
+      "target": "瑞妮还在被那个苍白的女人折磨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c55.102.0": {
+      "target": "继续偷看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c55.102.1": {
+      "target": "试图救出瑞妮",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c55.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.405": {
+      "target": "瑞妮在这里，被绑着倒吊着。她看起来受了不少苦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "这里没有其他人的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.102.0": {
+      "target": "帮她下来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c15.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c30.405": {
+      "target": "你小心地把瑞妮放到地上，然后解开她的束缚。她躺在那里，累得说不出话。你问她还好吗，她虚弱地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c32.405": {
+      "target": "\"谢谢你来找我，`name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "你只休息到足够她恢复力气能行动为止。等她能站起来后，她站起身跟着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "你在这面镜子里看到了房间的倒影，但看不到你自己的倒影……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c1.405": {
+      "target": "你感觉到你的左腿在动！似乎就在附近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "感觉像是放在柔软有弹性的表面上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "\"...我想我们该进去看看...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "你站在那里，无法将目光从眼前的场景移开。那个苍白的女人继续揉捏着琳妮的尾巴，像玩弄一根又长又灵活的阴茎一样自慰着它。从琳妮扭动呻吟的样子来看，那感觉可能真的和阴茎差不多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "\"嗯哼嗯哼~，魅魔的弱点真是有趣。没想到只是反复抚摸你的尾巴，你就变成了这样饥渴的小东西。我敢打赌，如果我在揉你尾巴的时候，碰你……这里，你一定会很喜欢的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "她松开琳妮的尾巴，用一根手指在她朝上的裂缝上挑逗。琳妮立刻弓起身子，挺出臀部想要更多。但伊迪丝的手指已经移开了。琳妮沮丧地叫喊起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "\"哎呀，差一点！你差点就高潮了，对吧？那可不行。我还想看你多痛苦地扭动一会儿呢。你会配合的，对吧？毕竟，你也没有选择~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "伊迪丝继续挑逗琳妮的尾巴。看起来她不打算很快停下来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "你试了试门把手。令你惊讶的是，它竟然能转动！你尽可能安静地打开门，溜进房间，思考着如何在不惊动其他人的情况下打倒那个女人，救出琳妮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你慢慢靠近，进入攻击距离。她完全专注于折磨可怜的琳妮，完全不知道你在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "或者你是这么以为的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "\"...我闻到你的味道了~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "女人转过身来，直接看向你！震惊之下，你迅速冲向她，希望在她做出任何动作之前将她打倒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.405": {
+      "target": "她的眼睛发出红光。突然，你的动作变慢了！你感觉自己像漂浮在水里。每一个动作都变得迟缓，仿佛被周围的空气所抵抗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c25.405": {
+      "target": "女人召唤出一把凶险的红色镰刀。你惊慌地试图后退。她走近，毫不犹豫地，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "划破了你的衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "把你肢解，一条条砍断！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c36.405": {
+      "target": "接下来的场景是一个女性对女性的断肢场景，导致坏结局……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c38.102.0": {
+      "target": "观看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c38.102.1": {
+      "target": "跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c46.405": {
+      "target": "你被这个名叫伊迪丝的女人砍倒，随后被俘，你和琳妮都几乎没有逃脱的希望……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c48.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "你跌倒在地，双腿不再支撑你。你的手臂也无力地落在地上。不过你的伤口并不疼。你怀疑是不是因为震惊。但同时也没有流血。本该是四肢的地方并没有豁口，而是……什么都没有？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "\"惊讶吗？我的镰刀可以分离它砍到的东西，而不造成伤口。你的身体继续表现得好像你的四肢还连着一样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c14.405": {
+      "target": "她说的是真的。虽然你的胳膊和腿不再与身体相连，但当你命令它们动时，它们仍然会动。你的手张开又合上，你的腿按照你的指令踢出和移动。你仍然能感觉到它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "但当你与四肢分离时，这根本帮不上忙。你无法这样反抗，你们俩都心知肚明。女人收起镰刀，召唤她的仆人来带走你和你的身体部位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "他们把你带进房间，绑在一个X形架上。你之前只能透过窗户缝隙的有限视角观察房间里的 occupants。但现在，你能从内部更好地环顾房间。你所见之物让你充满恐惧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "房间里摆放着各种束缚和刑具，被火把照亮，在墙上投下阴森的影子。你不确定什么更让你不安：那些你能识别用途的工具，还是那些你不能的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c28.405": {
+      "target": "其中一面墙上还镶嵌着一面大镜子，和地窖里的那面很像；这一定就是他们抓住瑞妮时把她弄出来的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c31.405": {
+      "target": "一旦你被固定好，你的四肢就被拿到附近的长凳上，绑住固定，防止你移动它们。然后仆人们离开了，他们的任务完成了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "那个苍白的女人走近你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "“我叫伊迪丝，欢迎来到我的游乐场~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "你瞪着她，决心保持坚强，无论她对你做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.405": {
+      "target": "“……你的眼睛不错。它们很坚强，就像不久前的瑞妮一样。不过我想知道，一旦我揭开那层眼罩，它们现在会是什么样子？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "你做好了最坏的打算，但伊迪丝却转过身去。她走到瑞妮身边，解开她的束缚，把她放到地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "“站起来。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c52.405": {
+      "target": "瑞妮服从了，用颤抖的双腿站起来。她看起来衣衫褴褛、疲惫不堪。口水从她合不拢的嘴里流出来。汗水覆盖了她的全身，你能看到她的胸膛起伏着，热气不断呼入凉爽的洞穴空气中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c54.405": {
+      "target": "你向她喊话，问她是否还好。她转向你的方向，透过口塞咕哝着你的名字。伊迪丝笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c56.405": {
+      "target": "\"你不想见你的朋友吗？去吧。去找`them。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c58.405": {
+      "target": "得到许可后，她脚步不稳但迅速地走向你。你再次向她喊话，引导她朝你的方向来。当她到达你身边时，她瘫倒在你身旁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "伊迪丝跟在她后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c63.405": {
+      "target": "\"你一定听到我们说话了。你不好奇`they现在是什么样子吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c65.405": {
+      "target": "瑞妮没有回答她。伊迪丝残忍地笑着，把她拉起来，推到她身上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "“看到了吗？你能分辨出来，对吧？少了什么东西，是不是？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "瑞妮摇了摇头，否认她的话。伊迪丝慢慢揭开她脸上的眼罩，让她能看到你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "Rinny 悲伤地凝视着你，打量着你的新形态。她的眼神诉说着她对你陷入这团混乱的深深歉意。你说你会带你们俩离开这里。无论如何。尽管疲惫不堪，她还是发出了肯定的呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c79.405": {
+      "target": "Edith 将鞋跟踩在 Rinny 的后腰上，把她按倒在你面前的地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c81.405": {
+      "target": "\"好了，你们可爱的小重逢结束了。快点把你那张嘴用在更有用的地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c88.405": {
+      "target": "Rinny 顺从地开始舔你，用她的舌头刺激你的肉棒。你感觉到她温暖的气息拂过你的胯部，她脸上明显写满了想要高潮的渴望。这……也让你兴奋起来。尽管身处困境，你还是迅速勃起了，无法抗拒她舌头舔舐你柱身带来的快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c90.405": {
+      "target": "她把你的肉棒含进嘴里，在温暖的口腔中取悦它。她的舌头舔舐并按压着你柱身的底部，让你的腰间充满淫靡的快感。你忍不住呻吟起来，无法抑制从唇间泄出的情欲之声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c93.405": {
+      "target": "当 Edith 抓住 Rinny 的尾巴开始抚摸时，Rinny 睁大了眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c95.405": {
+      "target": "\"我说停了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c97.405": {
+      "target": "她的动作恢复了。当 Edith 刺激并逗弄她的尾巴时，你能看到 Rinny 眼中痛苦的神情，她想要高潮的欲望随着每一次抚摸而愈发强烈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c99.405": {
+      "target": "\"没错。很好。让`them达到高潮，我或许会考虑让你也来一次。你很想那样，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c101.405": {
+      "target": "Rinny 肯定地呻吟着。她更加热情地对待你，用嘴唇吮吸，用舌头有力地舔舐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c106.405": {
+      "target": "一股难以抗拒的感觉从你的腰间升起，你射在了她的嘴里，用你的白色种子填满了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c110.405": {
+      "target": "Rinny 顺从地开始舔你，用她的舌头刺激你的小穴。你感觉到她温暖的气息拂过你的胯部，她脸上明显写满了想要高潮的渴望。这……也让你兴奋起来。尽管身处困境，你还是迅速湿润了，无法抗拒她舌头舔舐你阴蒂带来的快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c112.405": {
+      "target": "她把舌头伸进你的小穴，在你温暖的内腔中取悦你。你能感觉到它舔舐着你的内壁，让你的腰间充满淫靡的快感。很难忍住不挺动臀部，不因欲望而大声呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c115.405": {
+      "target": "当 Edith 抓住 Rinny 的尾巴开始抚摸时，Rinny 睁大了眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c117.405": {
+      "target": "\"我说停了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c119.405": {
+      "target": "她的动作恢复了。当 Edith 刺激并逗弄她的尾巴时，你能看到 Rinny 眼中痛苦的神情，她想要高潮的欲望随着每一次抚摸而愈发强烈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c121.405": {
+      "target": "\"没错。很好。让`them达到高潮，我或许会考虑让你也来一次。你很想那样，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c123.405": {
+      "target": "Rinny 肯定地呻吟着。她更加热情地对待你，用嘴唇吮吸，用舌头有力地舔舐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c128.405": {
+      "target": "一股难以抗拒的感觉从你的腰间升起，你高潮了，将你的液体溅入她的嘴里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c134.405": {
+      "target": "\"好女孩，Rinny。一定要全部吞下去。现在过来这边。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c136.405": {
+      "target": "琳妮犹豫了。她的眼睛凝视着你的眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c138.405": {
+      "target": "\"...看来你还是不明白谁才是主人。也许我该惩罚`them，你才会更听话？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c141.405": {
+      "target": "琳妮睁大了眼睛。她不情愿地离开你，回到伊迪丝身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c143.405": {
+      "target": "\"嗯~，真感人。你更关心`them，而不是你自己。你真是个好女孩，Rinny。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c145.405": {
+      "target": "别担心，`they哪儿也去不了。毕竟，像这样的人肯定对训练你服从很有用~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c149.405": {
+      "target": "伊迪丝邪恶地笑着，把琳妮带走了。你独自留在那里，四肢无力，只能祈祷小精灵，甚至其他魅魔能来救你们俩……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c151.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "伊迪丝把你和琳妮囚禁了起来。她现在在她扭曲的游戏中玩弄你们俩……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "下次你见到琳妮时，她的四肢也被从身体上分离了。你们的躯干被放在地牢的地上，而你们的四肢被绑在附近的桌子上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.405": {
+      "target": "伊迪丝坐在椅子上，翘着腿，残忍地微笑着俯视你们俩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "\"那么，今天我们玩什么有趣的活动呢..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c37.405": {
+      "target": "\"嗯嗯~，真是有趣……接下来我们做什么呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c66.102.0": {
+      "target": "拒绝打屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c66.102.1": {
+      "target": "足崇拜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c66.102.2": {
+      "target": "影虫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c66.102.3": {
+      "target": "（下一步）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c8.405": {
+      "target": "她向仆人们点头示意，仆人们便把你和琳妮都抱了起来。琳妮被仰面放在一张小软垫桌上。而你则被悬挂在她上方的空中，这样你俯视着她，她仰视着你。你四周都是戴着丝质手套的仆人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c10.405": {
+      "target": "\"我得说，我已经相当喜欢看琳妮被挑逗的样子了。那真是一道相当美妙的风景，\"伊迪丝沉思道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.405": {
+      "target": "\"那我们加注吧。Rinny，你不能再说话，也不能从你那甜美的嘴唇里发出任何声音。如果你哪怕呻吟或吱一声，`name here，就会被在`their可爱的小屁股上打十下。明白吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c14.405": {
+      "target": "琳妮脸色苍白，她的目光闪烁地投向你的眼睛。她……似乎完全没有信心能做到。她咬紧牙关，准备尽可能久地坚持住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "仆人们开始用戴着丝质手套的指尖挑逗和抚摸她赤裸的躯干。无数只手抚摸和揉捏她的皮肤，爱抚她的脖子，揉弄她的耳朵，挑逗她丰满的乳房和初绽的乳头，搔弄她的腋下和身侧，刺激她的大腿内侧，揉捏她紧绷的臀部，甚至性感地抚摸她的尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.405": {
+      "target": "她扭动着身体，尽力反抗。她一次又一次试图滚开，但他们总是把她拉回来，不让她逃脱折磨人的爱抚。即使她有四肢，也不太可能抵挡住所有那些触摸她身体的手。而现在，这几乎是不可能的，但这并没有阻止她尝试。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c26.405": {
+      "target": "尽管如此，你仍能清楚地看到她越来越兴奋。她的胸口剧烈起伏，不停地摇头，对自己身体淫荡的背叛感到沮丧。你们短暂地对视了一眼，她立刻闭上眼睛别过头去。但很明显，伤害已经造成。这种安排就是为了让她知道，你正在目睹这一切发生在自己身上。看到她这副模样，你也不禁兴奋起来。而看到你因注视她而兴奋，她似乎也无法控制地兴奋起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c29.405": {
+      "target": "\"嗯哼..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c31.405": {
+      "target": "终于，林妮发出了一声轻响。仆人们立刻停下了手中的动作。林妮睁大了眼睛，意识到自己做了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c36.405": {
+      "target": "*啪！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c38.405": {
+      "target": "你感到臀部上方一阵刺痛。回头一看，一个仆人正举着拍板从你屁股上移开，随即又挥了下来。拍板的力量将你推向束缚，让你弓起背，尖叫出声。下一击让你眼泪夺眶而出。再下一击，你尽力忍住哭喊，忍受着刺痛和臀部下方升腾的热度。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c40.405": {
+      "target": "一次又一次，总共十下拍打。你的屁股因重击而阵阵抽痛。你试图放慢急促的呼吸，让自己冷静下来。林妮绝望地看着，无疑因允许这一切发生在你身上而感到沉重的内疚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c44.405": {
+      "target": "她周围的仆人又开始抚摸她的身体。她倒吸一口气，再次努力不发出任何声音。与此同时，伊迪丝脸上带着施虐的快感注视着这一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c46.405": {
+      "target": "这次林妮坚持得更久，用纯粹的意志力忍耐着。很明显，她极度渴望大声呻吟，仰头欢叫。只会越来越难。你知道，伊迪丝知道，她也知道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c51.405": {
+      "target": "\"啊—嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c53.405": {
+      "target": "她第二次发出了声音。仆人们收回手，你则承受了十下更重的拍打，落在已经泛红的臀部上。每一下都让冲击波传遍全身，将你的屁股拍平在板面上。与林妮不同，你可以随意喊叫。但为了感谢她的努力，你咬紧牙关，默默承受了这十下，没有发出一个音节。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c57.405": {
+      "target": "然后他们又开始抚摸她，重复这个过程。林妮尽可能久地挣扎着。这对她来说也是一个残酷的挑逗与拒绝循环，因为一旦她发出呻吟，爱抚就会停止。但她似乎不开口释放欲望就无法达到高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c59.405": {
+      "target": "相比之下，忍受几轮十下拍打也没那么糟，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c63.405": {
+      "target": "他们继续这个循环，次数多到你不愿去想。结束后，他们用魔法治愈了你青肿的屁股。但对于林妮，他们似乎满足于让她处于极度饥渴的状态，因挫败和未满足的欲望而痛苦哭泣……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "她向后靠在椅子上，踢掉高跟鞋，露出苍白赤裸的双脚。尽管身处困境，你还是忍不住盯着它们，看着它们在火光中伸展，纤细的脚趾因重获自由而扭动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "\"啊，这样好多了。穿了一整天高跟鞋，我的脚真是酸死了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c9.405": {
+      "target": "你注意到她带着会意的微笑打量着你。你脸红了，移开视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "\"嗯哼~，你喜欢它们，对吧，`name？你敢否认试试。你那变态的脸上写得清清楚楚。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "你咽了口唾沫，点了点头。伊迪丝眯起眼睛，笑容更大了。她向一个仆人简短地点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c20.405": {
+      "target": "突然，你感到你分离的双腿被抓住了。下一秒，一阵强烈的痒感传遍全身！是你的脚！你的脚被仆人们按住，正在被挠痒！他们用丝质手套的指尖挑逗和抚摸你敏感的脚底，从脚跟到脚趾下方，还有脚背！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c22.405": {
+      "target": "刺激太过强烈，你忍不住大笑起来，在地上打滚，痛苦地痒着！无论你怎么踢蹬挣扎，你的腿都被牢牢抓住，无力抵抗挠痒的手指！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c24.405": {
+      "target": "\"啊，`name！？\" 琳妮喊道。\"住手！这太残忍了！`They 根本无法抵抗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c26.405": {
+      "target": "\"没错。在我下令之前，他们不会停止挠`their 娇嫩的脚。但我觉得不太想这么做，因为我的双脚也很酸痛~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c28.405": {
+      "target": "\"我、我来按摩它们！行吗？快叫他们停下！可怜的`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c30.405": {
+      "target": "\"哦？好吧，我在等~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c33.405": {
+      "target": "\"但是……我没有手臂！我得先拿回手臂！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c35.405": {
+      "target": "\"不，我不这么认为。我挺喜欢你没手没脚的样子。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c37.405": {
+      "target": "\"但是……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c39.405": {
+      "target": "与此同时，仆人们没有停止挠你。你在地上扭动，试图忍受不断袭向脚底的痒感。琳妮看着你，明显很担心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c44.405": {
+      "target": "突然，你感觉分离的双腿被抓住了。下一秒，一阵刺痛穿透了你！是你的脚！你的脚被仆人们固定住，反复抽打！他们用细小的硬棍击打你敏感的脚底，让你痛得退缩尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c46.405": {
+      "target": "你咬紧牙关，尽量不说话也不反应，任由他们一下下抽打。泪水浸湿了你紧闭的双眼。无论你怎么踢蹬挣扎，你的腿都被困住，无力抵抗这痛苦的击打！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c48.405": {
+      "target": "\"啊，`name！？\" 琳妮喊道。\"住手！这太残忍了！`They 根本无法抵抗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c50.405": {
+      "target": "\"没错。在我下令之前，他们不会停止抽打`their 娇嫩的脚。但我觉得不太想这么做，因为我的双脚也很酸痛~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c52.405": {
+      "target": "\"我、我来按摩它们！行吗？快叫他们停下！可怜的`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c54.405": {
+      "target": "\"哦？好吧，我在等~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c57.405": {
+      "target": "\"但是……我没有手臂！我得先拿回手臂！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c59.405": {
+      "target": "\"不，我不这么认为。我挺喜欢你没手没脚的样子。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c61.405": {
+      "target": "\"但是……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c63.405": {
+      "target": "与此同时，仆人们没有停止抽打你。你在地上扭动，试图忍受不断袭向脚底的刺痛。琳妮看着你，明显很担心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c72.405": {
+      "target": "然后，她以没有手脚所能达到的最快速度蠕动到伊迪丝身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c74.405": {
+      "target": "\"嗯？怎么了，琳妮？你想说什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c76.405": {
+      "target": "\"...我、我用嘴给它们按摩，行了吧？所以请别再折磨`them了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c78.405": {
+      "target": "伊迪丝笑了笑。她示意仆人们停下，给了你急需的喘息机会。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c80.405": {
+      "target": "\"好了，继续吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c82.405": {
+      "target": "她蜷起脚趾，示意她上前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c89.405": {
+      "target": "凛尼趴在地上，一点点挪过去，直到伊迪丝苍白修长的脚掌悬在她面前。犹豫片刻后，她低下头，试探性地从脚后跟舔起。她的脸因味道而皱起，但仍继续舔着，舌头沿着足弓向上推，再回到脚后跟，又向上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c91.405": {
+      "target": "你喘着粗气，看着凛尼努力满足伊迪丝的自私任性。她的舌头舔过伊迪丝的脚趾间，又舔舐足弓。她的样子，尤其是当她瞥向你时……让你充满羞耻的兴奋。你宁愿是自己吮吸她的脚趾、轻轻啃咬，但你感觉伊迪丝知道这一点，故意让凛尼代替你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c93.405": {
+      "target": "\"嗯，不错……你的表现几乎可以称得上值得称赞。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c96.405": {
+      "target": "她抬起脚后跟，然后将柔软的脚掌直接压在凛尼脸上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c98.405": {
+      "target": "\"舔用力点。我要我的汗脚干净清爽。现在。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c100.405": {
+      "target": "你咽下抗议，看着凛尼更用力地舔舐，努力让你免受惩罚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c102.405": {
+      "target": "伊迪丝伸手到两腿之间，开始自慰。凛尼继续舔着她的脚，吮吸每个脚趾。她的下巴现在一定很酸，但似乎除非伊迪丝允许，否则她不会停下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c106.405": {
+      "target": "她终于高潮了。恢复镇定后，她低头看着凛尼，露出恶意的微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c108.405": {
+      "target": "\"嗯，我想这算是及格的表现。干得好，凛尼。我想这样我就可以放过`name了。至少暂时……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "伊迪丝站起身，走到凛尼躺着的地方，把她抱起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "\"嘿，放开我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c12.405": {
+      "target": "无视她的抗议和扭动挣扎，伊迪丝念出一道奇怪的咒语。她的影子闪烁，在你眼前活了过来。影子碎片脱落，组合成无数黑色小虫，带着令人不安的黏腻声响掉到地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c14.405": {
+      "target": "\"这些是我的影虫。如果它们碰到你的身体，它们的汁液会直接刺激你的神经，给你带来如此强烈的快感~。我曾经把一个囚犯绑在桌子上，让一只虫在她赤裸的身体上自由爬行。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.405": {
+      "target": "她回忆起往事，露出温柔的微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.405": {
+      "target": "\"那个可怜的女孩。只过了5分钟，她就变得……非常愿意做我吩咐的任何事。让我看看，我好奇`name能撑多久？如果你不想知道，我建议你动起来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c21.405": {
+      "target": "她一点头，影虫们就朝你涌来！你转身拼命爬走，完全不想知道那些虫能给你带来什么样的‘强烈快感’。你不知道能逃到哪里，甚至不知道是否有地方可逃。你唯一能做的就是尽量拉开你和施虐者虫子之间的距离，尽可能拖延不可避免的结局……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c23.405": {
+      "target": "与此同时，伊迪丝重新坐下，把林妮放在自己腿上。林妮抗议着，大喊着让她别再玩弄你。以你对她的了解，她一定很沮丧，眼睁睁看着你遭受这种虐待却无能为力。也许这就是伊迪丝一直以来的计划。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "你勉强跟了一会儿。但没过多久，你就被困在房间的远角，蠕虫慢慢逼近，却又快得惊人。汗珠从你额头渗出，既有挣扎到这里的努力，也有对即将发生之事的恐惧……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c33.405": {
+      "target": "就在它们快要碰到你时，仆人们把你抱了起来，让你远离蠕虫。但这并不意味着你安全了。他们不情愿地把你带到一张束缚台前，把你绑住，让你完全无助。伊迪丝笑着，抱着林妮向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c35.405": {
+      "target": "“嗯，这挣扎还挺有趣的。别担心，我不会让那么多蠕虫得逞的。毕竟，我可不想让你这么快就坏掉。那还有什么意思呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c39.405": {
+      "target": "她弯下腰，捡起一条蠕虫，把它凑近你，你畏缩着躲开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c41.405": {
+      "target": "“看看它，是不是看起来恶心极了？你能想象这条又脏又黏的东西爬遍你全身吗？在你无力反抗的时候，留下它那恶心的神经液痕迹，遍布你的身体~……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c43.405": {
+      "target": "她用蠕虫威胁你，然后把它放在桌子的远角。它开始慢慢向你爬来，而这一次，你无处可逃！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c47.405": {
+      "target": "伊迪丝从你身边走开，靠在一张软垫长椅上，把林妮夹在两腿之间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c49.405": {
+      "target": "“那么，林妮，你的任务是：用你的嘴让我满意。做得好，我就放了`name。别拖太久，除非你真的对`their的心理承受能力那么有信心~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c51.405": {
+      "target": "林妮立刻开始行动。但你无暇顾及她们。蠕虫爬得很慢，却又同样快得惊人。它一寸一寸地向你的胯部靠近，很快消失在你的腿根后面！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c57.405": {
+      "target": "然后它碰到了你。瞬间，一股强烈的感觉从你的胯部直冲而上！你的背猛地弓起，眼睛因震惊而睁大，难以置信的快感灼烧着你，让你几乎无法呼吸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c59.405": {
+      "target": "“哦~，你现在的表情真不错，`name。别忍着~。就算你高潮了，快感也不会结束。它会一直持续，直到蠕虫的毒素完全渗透你的系统。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c61.405": {
+      "target": "“……嗯~……听到这个是不是让你更努力了，林妮？你真是个好女孩~。为了`name，尽力而为，好吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c66.405": {
+      "target": "你只听到这些，蠕虫就爬进了你的小穴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c70.405": {
+      "target": "你只听到这些，蠕虫就爬上了你的鸡巴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c74.405": {
+      "target": "蠕虫的汁液直接渗入你的生殖器，你很快就被一波波强烈的快感淹没！你只能弓起背，一遍又一遍地尖叫，感觉精力随着不停的高潮而流失！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c80.405": {
+      "target": "不知什么时候，伊迪丝终于对林妮的表现满意了。你最终回过神来，摆脱了蠕虫和它的毒素，但也筋疲力尽……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.405": {
+      "target": "等她玩够你们俩之后，仆人们会照顾你，喂你吃饭，给你洗澡，确保你的基本需求得到满足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c16.405": {
+      "target": "晚上，你和林妮被允许睡在同一个房间，没人监听，但你们被分别限制在不同的床上。你问她感觉如何。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c18.405": {
+      "target": "“我没事。我的身体很擅长处理这种事，毕竟我是魅魔嘛。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c20.405": {
+      "target": "她对你露出一个虚弱但令人安心的微笑。不过，伊迪丝确实让你干得比她更辛苦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c22.405": {
+      "target": "\"她大概是想在我们之间挑拨离间。别担心，既然我们知道这一点，就不会受影响。我们只需要忍耐，直到有机会逃跑！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "怀着这些坚定的想法，你们俩渐渐入睡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c44.405": {
+      "target": "第二天，伊迪丝扭曲的游戏继续着。之后的一天也是如此。在过去的几次中，有一件事变得非常清楚：伊迪丝不仅让琳妮干得更辛苦，还只让你高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c56.405": {
+      "target": "\"我知道，我知道。她只是在玩心理游戏。说实话，我很高兴她针对的是我而不是你。我对自己的身体抵抗这种事很有信心。其实这比我在你的位置、被允许高潮而你一直被拒绝要好受些。所以别担心，我不会让她击垮我的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c58.405": {
+      "target": "尽管如此，她这么说，但看到她一次次达到高潮，而她的性欲却得不到满足，这很可能让她同样沮丧。你无法想象她此刻的感受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c78.405": {
+      "target": "随着游戏的继续，你们俩越来越疲惫。不仅是持续的性折磨和挫败感，还有处境的不确定和绝望。真的有办法摆脱这一切吗？还是说，你们余下的生命都将如此度过？被迫在这个施虐女巫的摆布下起舞？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c80.405": {
+      "target": "晚上，琳妮经常安慰你说她没事，不用担心她。但即便如此，你还是能看出她在伊迪丝的残酷游戏中不再那么努力了。这很难责怪她。反正明天还是一样，又有什么意义呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c88.405": {
+      "target": "然后有一天，事情发生了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c90.405": {
+      "target": "\"停下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c92.405": {
+      "target": "琳妮像往常一样服侍着伊迪丝，她停下来抬起头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c94.405": {
+      "target": "\"这太无聊了。我对这可怜的表现一点兴趣都没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c96.405": {
+      "target": "...嘿！把他们绑起来，面对面！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c109.405": {
+      "target": "仆人们迅速服从命令，把你和琳妮面对面绑起来，相隔几米远。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c111.405": {
+      "target": "伊迪丝站起来走近你们俩。她手里拿着两个瓶子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c117.405": {
+      "target": "\"我想是时候让事情变得有趣一点了。看到这些瓶子了吗？它们里面装着非常有趣的东西。这个是一种强效春药。喝下去后，你的身体会变得极其敏感，甚至抚摸手指都能让你高潮~。此外，它能让使用者多次高潮，这样他们就能继续享受药水的效果。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c119.405": {
+      "target": "现在这个。这个也是一种强效春药，效果差不多。但是！它不是让你多次高潮，而是高潮抑制剂。无论你多么兴奋，你永远都不会高潮，直到药水从你体内排出。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c121.405": {
+      "target": "她站在你面前，展示着两个瓶子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c123.405": {
+      "target": "\"选一个。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c125.102.0": {
+      "target": "多次高潮春药",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c125.102.1": {
+      "target": "高潮抑制剂",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c125.102.2": {
+      "target": "两个都不选",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c128.405": {
+      "target": "伊迪丝微微一笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c130.405": {
+      "target": "\"我明白了，你想要这个。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c132.405": {
+      "target": "她把瓶子递给仆人们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c134.405": {
+      "target": "\"也就是说，琳妮，你得到这个~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c136.405": {
+      "target": "琳妮看不到你选了哪个。反正你的选择可能也无所谓……对吧？毕竟伊迪丝一心要折磨她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c138.405": {
+      "target": "尽管如此，你为自己着想还是感到有点内疚……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c143.405": {
+      "target": "伊迪丝微微一笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c145.405": {
+      "target": "\"我明白了，你想要这个。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c147.405": {
+      "target": "她把另一个瓶子递给仆人们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c149.405": {
+      "target": "\"也就是说，琳妮，你得到这个~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c151.405": {
+      "target": "你大喊那不是你选的！你意识到琳妮看不到你做了什么选择。反正有区别吗？毕竟伊迪丝一心要折磨她……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c156.405": {
+      "target": "伊迪丝微微一笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c158.405": {
+      "target": "\"我明白了，你想要这个。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c160.405": {
+      "target": "她把一个瓶子递给仆人们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c162.405": {
+      "target": "\"也就是说，琳妮，你得到这个~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c164.405": {
+      "target": "你困惑地说你两个都没选。你意识到琳妮看不到你是否真的做了选择。反正有区别吗？毕竟伊迪丝一心要折磨她……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c179.405": {
+      "target": "仆人们强迫你们喝下各自的药水。她们堵住你们俩的嘴，然后开始抚摸你们的身体。你立刻感到丝绸手套触碰皮肤时带来阵阵快感。仿佛你整个身体表面都变成了敏感带；对任何挑逗的抚摸或揉搓按摩都异常敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c181.405": {
+      "target": "全身被敏感化后，触碰很快让你达到高潮。你透过迷离的双眼看着琳妮。她也遭受着药水的影响。但对她来说，等待她的只有无尽的挑逗和地狱般的禁欲。更糟的是，她必须眼睁睁看着你经历每一次她被剥夺的高潮。但即使你想，也无法阻止身体对感官刺激的反应。你试图告诉她坚持住，但在你不断高潮面前，这话听起来既嘲讽又廉价。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c183.405": {
+      "target": "尽管林尼在受苦，但你却无能为力帮助她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c202.405": {
+      "target": "终于，夜晚降临，你可以休息了。你试图告诉林尼，伊迪丝只是在戏弄她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c204.405": {
+      "target": "“……我知道……真的，我知道……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c206.405": {
+      "target": "她虚弱地说。她看起来如此……挫败。她的声音里没有往常的活力，只有疲惫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c208.405": {
+      "target": "从那时起，一切都变了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c224.405": {
+      "target": "“你是故意想让我无聊吗，林尼？就像你什么都没学到一样。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c226.405": {
+      "target": "“我……我很抱歉……我会更努力的……求你了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c228.405": {
+      "target": "林尼的身心都已到极限。相比之下，伊迪丝对她的要求却更加严格。以前令人满意的表现，突然变得不够了。即使林尼做了伊迪丝要求的一切，有时也会无缘无故地受到惩罚。她永远无法确定伊迪丝会做什么，所以她只能竭尽全力避免受罚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c230.405": {
+      "target": "与此同时，你受到的待遇比她公平得多。尽管你们都知道原因，但林尼还是忍不住对你有些怨恨。这真是太令人沮丧了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c244.405": {
+      "target": "然后有一天，林尼终于到达极限，泪流满面。她们才刚刚开始碰她，她就已满脸通红、湿漉漉的。她痛苦的哭喊声响彻整个房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c246.405": {
+      "target": "“求……求你了……让我高潮吧……！我什么都愿意做……求你了，我的小穴好痛……！我太饥渴了，甚至无法思考！求你了，我求你了，伊迪丝主人……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c252.405": {
+      "target": "伊迪丝一示意，仆人们都停了下来。她悠闲地走到林尼躺着的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c254.405": {
+      "target": "“哎呀，是这样吗？你什么都愿意做？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c256.405": {
+      "target": "她紧闭双眼，泪水流淌，低下了头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c258.405": {
+      "target": "“……是的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c265.405": {
+      "target": "伊迪丝残酷地笑了，为她的投降而欣喜。她解开她的束缚，把她抱起来，然后带到你面前。她把她举在你面前，让你们的脸相对，近到你能感觉到她炽热的呼吸拂过你的脸颊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c267.405": {
+      "target": "“好吧，我会让你高潮的，林尼。我可以让你想高潮多少次就高潮多少次。但前提是你愿意让`name代替你的位置。将是`them受苦，一直处于高潮边缘，永远无法跨越。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c269.405": {
+      "target": "“而且我会确保你目睹每一秒。我会让我的每一个仆人操遍你想要的每一个洞，确保你得到你从`name那里夺走的每一次高潮。我会让你日夜被操，同时看着`them被挑逗、被边缘、被拒绝，一次又一次，就像你现在遭遇的一样。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c272.405": {
+      "target": "她把她压得更近，让你们的鼻子和额头相触。她无法控制地颤抖着，身体散发出如此多的热量……她紧闭双眼，泪水顺着脸颊滑落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c274.405": {
+      "target": "“看着`them，林尼。我要你看着`their眼睛，清楚地告诉`them：‘我要`name替我受苦。我要`them永远不被允许高潮。我要被一遍又一遍地操，清楚地知道自己是个为了自己病态、变态的满足而抛弃朋友的淫荡婊子。’”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c277.405": {
+      "target": "琳妮猛地睁开眼睛。她惊恐地看着你；伊迪丝话语的分量暂时恢复了她的理智。她显然已经走投无路。她内心已空无一物。她的身心早已支离破碎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c279.405": {
+      "target": "但即便如此，她仍在犹豫……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c281.102.0": {
+      "target": "让她说出来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c281.102.1": {
+      "target": "保持沉默",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c286.405": {
+      "target": "你无声地说出那些话，尽力不让伊迪丝察觉。也许她根本不在乎，但你不想冒险。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c288.405": {
+      "target": "看到你表示同意，她最后的抵抗也消散了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c290.405": {
+      "target": "\"……我、我想让`name代、代替我受苦……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c292.405": {
+      "target": "伊迪丝的笑容更灿烂了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c294.405": {
+      "target": "\"我要`them永远...不能再高潮。我...我...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c297.405": {
+      "target": "她的话哽在喉咙里。泪水顺着脸颊流下。她闭上眼睛，再也无法忍受看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c299.405": {
+      "target": "\"我是个淫荡的婊子……把朋友丢在一边……我把他们丢在一边……这样我才能高、高潮……我是个淫荡的婊子……我是个淫荡的婊子……我是个淫荡的婊子……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c301.405": {
+      "target": "她像坏掉的唱片一样反复重复着那些话。伊迪丝把她从你身边拉开，盯着她的脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c307.405": {
+      "target": "\"很好。听你这么说我很高兴，Rinny。按承诺，我会让你再次体验高潮的快乐。作为回报，`name将永远无法感受高潮的快感。我会确保这一点。所以每次你高潮时，都会想起你从`name那里夺走了什么，在`their悲惨的一生中。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c309.405": {
+      "target": "她把她放回桌上，向她的仆人们点了点头。他们开始取悦她直至高潮，毫无疑问这只是第一次。你的命运也同样被决定了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c313.405": {
+      "target": "就这样了。琳妮崩溃了。她再也不会和以前一样了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c315.405": {
+      "target": "而不久之后，你也会放弃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c317.405": {
+      "target": "扩展坏结局 - 被伊迪丝捕获",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c323.405": {
+      "target": "你什么也没说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c325.405": {
+      "target": "……最终，她也没有说出口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c329.405": {
+      "target": "\"我明白了……琳妮，你真了不起。你真是太善良了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c331.405": {
+      "target": "她坐下来，把`name放在她腿上，正对着你。然后她向仆人们点了点头。他们走到你被捆绑着躺下的地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c333.405": {
+      "target": "\"既然你这么大方，那些我原本打算在你同意后给你的高潮……你不介意我送给`name吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c335.405": {
+      "target": "Rinny瞪大了眼睛。你惊慌失措，拼命挣扎想要挣脱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c341.405": {
+      "target": "\"你真是个好女孩，Rinny。如此高尚，愿意为他人牺牲自己。别担心，我会让你亲眼见证你无私行为的成果。每次`name高潮时，你都会在`them面前，这样你就能看到每一个……激烈的……愉悦的高潮，你为了`their而放弃的那些。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c343.405": {
+      "target": "你感觉到仆人们开始触碰你，用他们戴着丝质手套的手抚摸和爱抚你。你大声哭喊，拼命挣扎，但显然无济于事。你向Rinny大喊，让她别看，让她挣扎，施展她的魔法，做点什么……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c347.405": {
+      "target": "Rinny没有回应。她的眼中失去了生机。最后一点火花……刚刚熄灭了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c349.405": {
+      "target": "不久之后，你也会放弃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c351.405": {
+      "target": "~扩展结局~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c2.405": {
+      "target": "Rinny在这里看起来有点不舒服。Edith一定对她很严厉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c4.405": {
+      "target": "\"别担心我，`name。我没事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c5.102.0": {
+      "target": "搜索房间",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c5.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c8.405": {
+      "target": "Rinny把你放下，开始环顾房间，检查各个架子，上面摆满了各种折磨和欢愉的器具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c10.405": {
+      "target": "她在其中一个软垫架子上找到了你的左腿！她把它放进了背包里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c12.405": {
+      "target": "\"嘻嘻，幸好你也没被她抓住。我可不想你任由她摆布……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c0.108t": {
+      "target": "Marin",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e23.p0.c10.405": {
+      "target": "\"哈……哈……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "看起来Marin需要休息一会儿才能继续工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c19.405": {
+      "target": "哎呀呀，看看这是谁。Marin躲在这种地方干什么？看到你发现了她，她做了个鬼脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c21.405": {
+      "target": "\"我才没躲！我只是在这里打扫卫生。现在请原谅，我还有重要的家务要做。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c25.405": {
+      "target": "Marin试图侧身绕过你逃跑。没那么容易。你挡在她面前，拦住了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c27.405": {
+      "target": "\"嘿！让开，`name！我可没空理你，你不如找个安静的角落自己待着，干你那些一个人时干的事去？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c36.102.0": {
+      "target": "别让她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c36.102.1": {
+      "target": "让她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c42.405": {
+      "target": "你最喜欢的女仆一如既往地出言不逊。可惜，她得从繁忙的日程中挤出点时间给你了。毕竟，你得……'感谢'她之前做的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c44.405": {
+      "target": "\"呃呃！放开我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c53.405": {
+      "target": "她试图强行从你身边挤过去，但你一把搂住她纤细的腰，不让她离开！你拖着她，她又踢又叫，把她带到束缚台前，把她放在上面，开始扒她的衣服，而她则对你破口大骂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c55.405": {
+      "target": "\"从我身上下来，你这大笨蛋！你真差劲！你的`dick闻起来像湿奶酪！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c74.102.0": {
+      "target": "用胸罩和内裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c74.102.1": {
+      "target": "只用长袜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c90.405": {
+      "target": "可以理解。你让到一边，让她过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c92.405": {
+      "target": "\"哼，你明白就好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c94.405": {
+      "target": "没想到这招居然奏效了，玛琳趁你改变主意前赶紧逃走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c16.405": {
+      "target": "那是什么？听起来她想穿上这套胸罩和内裤！真是绝妙的选择！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c18.405": {
+      "target": "费了好大劲，你才把活生生的黑色内衣套在她身上！尽管她知道没有笛子就不可能脱下来，她还是拼命拉扯着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c20.405": {
+      "target": "你告诉她，如果她道歉，你或许会考虑放过她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c22.405": {
+      "target": "\"咬我啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c33.405": {
+      "target": "她扑向你的笛子，但你把她按住了！你赶在她打断之前吹响了旋律，唤醒她的内衣！它们迅速活了过来，迫不及待地要挑逗和猥亵它们当前的主人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c35.405": {
+      "target": "\"咕..！不、不要..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c39.405": {
+      "target": "玛琳绷紧身体，咬着嘴唇，感觉内衣开始在她身上蠕动。你能看到它们伸出熟悉的触须，摩擦挤压着她娇嫩乳头周围的皮肤，在她敏感的下体和臀部来回游走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c41.405": {
+      "target": "不过，你得承认她挺有骨气。即使被自己的内衣猥亵，她仍然试图反抗，想从你手里抢走笛子。但这场战斗她绝无胜算，局势对她太不利了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c45.405": {
+      "target": "随着活体内衣继续挑逗她，玛琳的挣扎越来越弱。看来这些戏弄正在夺走她的力气。不久，她就只是躺在那里，背靠着束缚台，喘着粗气，而你按住她，内衣片在她身上滑动摩擦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c47.405": {
+      "target": "你问她有没有什么话要对你说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c52.405": {
+      "target": "你可以等多久都行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c54.405": {
+      "target": "\"...对、对不起，行了吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c56.405": {
+      "target": "她用一种充满不情愿的声音说道。对不起什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c58.405": {
+      "target": "\"...在你睡觉的时候...用这些内衣...捉弄你...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c62.405": {
+      "target": "...很好！你把手从她身上拿开。但她仍然躺在那里，活体内衣继续摩擦着她的私处。看来它们对她影响很大。她期待地抬头看着你...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c70.102.0": {
+      "target": "操她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c70.102.1": {
+      "target": "用手指弄她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c76.405": {
+      "target": "既然她现在这么配合，也许你可以奖励她的良好表现~。她瞪着你，但什么也没说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c78.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c81.405": {
+      "target": "脱掉衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c86.405": {
+      "target": "在她双腿间摆好位置。你的龟头顶着她的活体内裤裆部，用力顶开一个洞钻进去。从那里，你挤进去，找到玛琳的穴口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c90.405": {
+      "target": "找到目标后，你开始抽插她，在活体内裤间进进出出！内裤的触手不区分你和她的部位，四处摸索着猥亵你们俩，摩擦着能碰到的任何皮肤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c92.405": {
+      "target": "玛琳抓住长凳边缘，在你猛干她时大声呻吟！你感觉到她完全湿润的阴户紧紧夹住你勃起的阴茎，仿佛要把你困在里面！而且感觉太棒了...你欲罢不能..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c97.405": {
+      "target": "你在玛琳体内射精，大声呻吟着释放！她绷紧身体，接受你的种子，和你一起高潮，而她的活体内裤继续摩擦着她最敏感的部位！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c107.405": {
+      "target": "完事后，你把玛琳从活体内裤中释放出来，收回它们。她躺在那里喘着气。看来她最好休息一下再回去工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c115.405": {
+      "target": "既然她现在这么配合，也许你可以奖励她的良好表现~。她瞪着你，但什么也没说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c119.405": {
+      "target": "你把手伸进她的活体内裤里！它迅速集中到这个新入侵者上，用橡胶般柔软的触手猥亵你的手，沾满黏滑的液体！多么恶心却又刺激的感觉...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c121.405": {
+      "target": "你想着玛琳的私处一直被这些触手上下滑动，它们一定让她感觉多么恶心地舒服。难怪她快要崩溃了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c125.405": {
+      "target": "你用指尖探查，发现她突出的阴蒂被许多小触手包围着。你隔着它们按压，加上指尖的摩擦压力。玛琳立刻做出反应，弓起臀部迎向你的手指！你继续在那里揉捏拨弄，着迷地看着玛琳的臀部颤抖摆动，显然很快就会高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c130.405": {
+      "target": "就这样，玛琳高潮了！她从长凳上抬起身体，在你的手指间高潮，而活体内衣继续揉搓和抚摸她！多么色情的场面！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c139.405": {
+      "target": "结束后，你从活体内衣中释放玛琳，把它们收回来。她躺在那儿喘着气。看来她最好休息一下再回去工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c12.405": {
+      "target": "如果她想这么玩，那好吧。你就用自己的特殊方式捉弄她~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c14.405": {
+      "target": "你抓起那双活体长袜，套上玛琳赤裸的双脚，覆盖住她纤细优雅的双腿！但你停在那里时，她困惑地看着你。不，就这样。这就是你对她用的全部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c17.405": {
+      "target": "\"什、什么？你只弄我的脚，你这个怪胎？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c19.405": {
+      "target": "她现在这么说，但过一会儿，她就会变成那个只靠脚部快感就兴奋的怪胎了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c21.405": {
+      "target": "\"做、做梦！我才不会因为那种东西感到舒服！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c29.405": {
+      "target": "她说了。你吹响长笛，让她的长袜活了过来！它们现出原形，变成黏糊糊的肉感触手，在玛琳赤裸的脚底滑动吮吸，挑逗她纤细的脚趾间，舔遍她的脚跟、脚踝和双腿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c31.405": {
+      "target": "玛琳在原地扭动，试图保持镇定。起初，看起来确实对她毫无影响。但不久，她脸上的红晕加深，开始移动和扭动双脚，仿佛无法保持静止。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c35.405": {
+      "target": "你告诉她她的脚趾蜷曲了。她立刻静止双脚，尽力不让它们移动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c37.405": {
+      "target": "\"只、只是痒而已！一点都不舒服！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c39.405": {
+      "target": "幸好她澄清了，否则你可能会以为她因为被舔脚而兴奋呢~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c41.405": {
+      "target": "\"哼！才没有！我才不像你这种变态！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c44.405": {
+      "target": "你耐心地看着她，长袜不停地舔舐她赤裸双脚的每一寸。她在出汗，咬着下唇。你注意到她的手紧抓着桌子边缘。她是不是呼吸很重？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c46.405": {
+      "target": "她没有回答你的问题。至少没有用语言回答。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c51.405": {
+      "target": "相反，你看到她的手臂伸向双腿之间！你迅速抓住它，阻止她继续！她因被拒绝而惊讶地睁大眼睛，挣扎着想挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c53.405": {
+      "target": "你跳上桌子，跨坐在她腰上，按住她的手臂防止她碰自己！她大叫起来，看起来非常沮丧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c55.405": {
+      "target": "\"滚开！马上放开我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c59.405": {
+      "target": "她应该感谢你。她差点就要清楚地表明被舔脚对她有多大影响了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c61.405": {
+      "target": "\"闭嘴，我不在乎！好吧，很舒服！我的脚现在很舒服！你满意了吧？现在放开我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c63.405": {
+      "target": "看来她已经放弃了假装不受影响。也许是因为她被你按住，光脚被取悦却无能为力的处境让她如此激动。不过，你不会让她这么容易过关，尤其是在她刚才那么恶语相向之后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c66.405": {
+      "target": "你问她那个摸脚就能高潮的怪胎到底是谁？她对你怒目而视。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c68.405": {
+      "target": "\"我……是我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c72.405": {
+      "target": "她是……什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c74.405": {
+      "target": "\"……我就是那个摸脚就能高潮的怪胎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c76.405": {
+      "target": "很好听~。那么接下来，谁是那个喜欢被摸脚的变态色魔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c80.405": {
+      "target": "\"我……我就是那个喜欢被摸脚的变态色魔……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c82.405": {
+      "target": "……嗯，如果她的脸再红下去，可能会晕过去。也许可以到此为止了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c86.405": {
+      "target": "你说你对她的回答很满意，然后松开她的手，从她身上下来。既然她是个摸脚怪胎和变态色魔，那她在被舔脚的时候想自慰当然也很自然~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c88.405": {
+      "target": "她甚至没有力气回应你。她的手直接伸到两腿之间，开始抚摸自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c92.405": {
+      "target": "没过几秒，她就绷紧了身体，弓起背，脚趾蜷曲，在脚被爱抚中高潮了！她瘫倒在束缚台上，喘着气，带着兴奋和压抑后的释放。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c100.405": {
+      "target": "嗯，真是有趣的一幕。你收回你的活丝袜，告诉她应该休息一下再回去工作，……你这个脚变态~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c12.405": {
+      "target": "你感到脑海深处一阵刺痛。\\c[10]有种感觉告诉你，一旦进去，离开这里就不会那么容易了……\\c[0]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

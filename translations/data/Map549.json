@@ -1,0 +1,718 @@
+{
+  "_meta": {
+    "sourceFile": "Map549.json",
+    "entryCount": 101,
+    "translatedCount": 101,
+    "updatedAt": "2026-07-06T18:34:19.741Z",
+    "formattedAt": "2026-07-06T18:35:02.281Z"
+  },
+  "entries": {
+    "e6.p0.c5.405": {
+      "target": "这里的岩壁底部有一条裂缝。它……相当小，但你感觉如果脱掉衣服趴在地上，也许能爬进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "不过你也不确定为什么要这么做……直到你注意到裂缝深处有什么东西在闪闪发光。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.102.0": {
+      "target": "爬进去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c17.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c24.405": {
+      "target": "你让艾琳在你进洞时望风。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c26.405": {
+      "target": "\"明白！监视的任务就交给我吧！这双眼睛将时刻警惕危险的迹象！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c39.405": {
+      "target": "你趴下爬进裂缝。你仍然太大，无法完全进入，腿和屁股露在外面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c41.405": {
+      "target": "里面似乎什么也没留下。其实也不太舒服。你当初为什么决定进来来着？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c43.405": {
+      "target": "你开始从裂缝中退出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c48.405": {
+      "target": "你趴下爬进裂缝。里面很深，但不够大，无法容纳你的整个身体。值得注意的是，你的腿和屁股露在外面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c50.405": {
+      "target": "想想看，在这沙漠中央遇到这种情况的可能性很小。但是……如果有人碰巧看到你这样，你就会被困在一个非常尴尬的姿势里……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c52.405": {
+      "target": "另一方面，你觉得你几乎能够到之前看到的那个闪闪发光的东西了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c54.102.0": {
+      "target": "伸手去够",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c54.102.1": {
+      "target": "退出去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c58.405": {
+      "target": "你伸手摸索，手指碰到了什么坚硬细长的东西！有两个！感觉像是……细小的棍子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c60.405": {
+      "target": "抓住它们，你开始倒着爬出这个小洞穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c71.405": {
+      "target": "最好别冒险。你退出小裂缝，站了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "……你卡住了！看来你钻得太深了。要想出来，你得费点功夫了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "你喊艾琳，告诉他你需要一些时间才能出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "\"哦！需要帮助吗？力量不是我的强项，但……也许我可以提供一些口头鼓励？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.102.0": {
+      "target": "请求加油",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c18.102.1": {
+      "target": "没必要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c22.405": {
+      "target": "你告诉他，你需要一些加油打气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "“当然！我的全力精神支持随时为你服务！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "当你用力挤出去时，艾琳开始为你加油鼓劲！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "你让他继续留意麻烦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c35.405": {
+      "target": "“好的，听你的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c37.405": {
+      "target": "艾琳重新回去放哨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c67.102.0": {
+      "target": "推",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c67.102.1": {
+      "target": "扭动",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c67.102.2": {
+      "target": "休息 [韧性]",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c88.405": {
+      "target": "你使出全身力气推！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c113.405": {
+      "target": "你扭动身体，试图挣脱出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c122.405": {
+      "target": "你休息了一小会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c188.405": {
+      "target": "你把自己从裂缝中拉出来，甩掉那只鹰身女妖！你迅速站起来面对她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c190.405": {
+      "target": "“哎呀！不卡住了！快跑，对！快跑！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c192.405": {
+      "target": "鹰身女妖飞向天空，迅速撤退，因为她不再占上风。你看着她匆忙离去，消失在地平线上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c200.405": {
+      "target": "你把自己从裂缝中拉出来，从两腿间拔出那个黏糊糊的球体！你用指责的目光盯着它。它咕噜作响，原地抖动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c205.405": {
+      "target": "……你怎么能对它生气呢？你把它放下，整理了一下自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c210.405": {
+      "target": "你从裂缝中挤了出来！那有点吓人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c220.405": {
+      "target": "“你没事吧，`name？刚才真吓人，对吧？幸好结局好，一切都好！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c228.405": {
+      "target": "你手里攥着两根细长的棒子，弯成直角。拿着它们时，它们似乎指向某些方向，仿佛在指引你前往某处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c230.405": {
+      "target": "真是神秘。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c242.405": {
+      "target": "你再也无法忍受鹰身女妖的羽毛在你腿间和胯部搔痒！你大叫着，在裂缝中被困住的同时高潮了！你弓起身体顶住裂缝顶部，拼命对抗着坚不可摧的岩石。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c244.405": {
+      "target": "\"哦嚯！放弃了吧，是吧~！好好好。嘻嘻嘻！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c250.405": {
+      "target": "你感觉她的重量从你身上移开。她开始拽着你的脚踝把你从洞里拉出来。精疲力竭的你无力反抗，细棒从手中滑落，她抓起你，用爪子带着你飞走了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c262.405": {
+      "target": "你再也忍不住了！你高潮了，全身紧绷，同时那颗黏糊糊的球体还在你身后摩擦着你的胯部！快感流遍你的每一寸肌肤，让你暂时忘记了自己身在何处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c266.405": {
+      "target": "过了一会儿，你恢复了神智。那颗黏糊糊的球体不再那么用力地推挤，你终于能把自己挤出来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "突然，你听到一阵骚动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "\"哇啊！别、别过来！别靠近这里！我可是警告过你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c34.405": {
+      "target": "\"嘎嘎！新鲜的肉！让我摸摸你英俊的脸~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c36.405": {
+      "target": "哦不……听起来有只鹰身女妖发现了你和艾琳！你能听到他们就在附近打斗..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c41.405": {
+      "target": "\"呱哈哈！新鲜的肉抓到了！抓到个多汁的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c43.405": {
+      "target": "\"哇啊！放开我，你这混蛋！哦……哦不！救救我，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c45.405": {
+      "target": "你听到挣扎的声音和鹰身女妖的咯咯笑声，接着是一阵巨大的翅膀拍打声！艾琳的抗议声越来越远，毫无疑问，他被那只禽兽入侵者带走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "现在安静了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c57.405": {
+      "target": "\"哇啊！？住手，求你了！我投降！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c59.405": {
+      "target": "\"嘎嘎！新鲜的肉这么弱！肯定是皮包骨！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c61.405": {
+      "target": "……哦？这边还有更多新鲜的肉吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c65.405": {
+      "target": "突然，你感到屁股上压了一个羽毛般的东西！你被坐在了上面！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c67.405": {
+      "target": "\"诶嘿嘿~。给我当个舒服的坐垫！又软又舒服！现在是恶作剧时间了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c69.405": {
+      "target": "鹰身女妖坐在你身上，让你更难从裂缝中退出去，但并非不可能。现在的问题是，在你被困住试图逃脱的过程中，你是否能忍受她打算对你做的事..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c83.405": {
+      "target": "突然，你听到艾琳吓了一跳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c85.405": {
+      "target": "\"呃...嘿，`name，你这个黏糊糊的朋友好像有点呃...怎么说呢...它对你两腿之间的事超级感兴趣！我该阻止它吗？我觉得我该阻止它，但是呃，它不会咬我，或者溶解我的手吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c88.405": {
+      "target": "...哇，好湿！好吧，呃，抱歉`name，它真是...执着！这次你可能得自己应付了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c90.405": {
+      "target": "当他表示认输时，你很快感觉到了明显的湿润迹象，你的黏糊球正压在你的胯部！它在你身上摩擦，从后面舔你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c103.405": {
+      "target": "突然，你听到了翅膀拍打的声音！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c105.405": {
+      "target": "\"这是什么？这是什么这是什么？想躲在这墙里面？嗯？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c107.405": {
+      "target": "哦糟了！那是鹰身女妖吗？偏偏在这个时候找到你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c110.405": {
+      "target": "\"但看来你卡住了。哼哼哼~。卡住了，是吗？卡住了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c112.405": {
+      "target": "鹰身女妖的爪子戳着你的腿和屁股，试探你的反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c116.405": {
+      "target": "突然，你感到屁股上有个羽毛般的重物！你被坐住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c118.405": {
+      "target": "\"诶嘿嘿~。真是个好坐垫！又软又舒服！现在是恶作剧时间~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c120.405": {
+      "target": "鹰身女妖坐在你身上，让你更难从裂缝中退出去，但并非不可能。现在的问题是，在你卡住试图脱身时，能否忍受她打算对你做的事..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c128.405": {
+      "target": "突然，你感到有什么东西压在你的胯部！感觉又大又湿又滑！而且非常熟悉...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c134.405": {
+      "target": "...等等，那是你的黏糊球！它钻进了你赤裸的双腿之间，现在正摩擦你的胯部，从后面舔你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c136.405": {
+      "target": "因为它如此急切地压着你，让你更难从当前的困境中退出来！更不用说，你在试图逃离这里时，向后推它反而会无意中鼓励它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c138.405": {
+      "target": "不过，你也做不了什么别的..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "鹰身女妖用羽毛抚过你的大腿内侧！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "鹰身女妖用她羽毛般的屁股蹭你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "鹰身女妖用羽毛挑逗地滑过你赤裸的双腿！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "鹰身女妖用翅尖搔你的脚底！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c39.405": {
+      "target": "黏糊球舔舐着你的腹股沟！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "你感觉到那黏糊糊的球体挤进了你的双腿之间！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c49.405": {
+      "target": "那黏糊糊的球体在你的会阴处上下摩擦！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "你还是被卡得很紧……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "你已经稍微挣脱了一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "你现在更加挣脱了一些。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c27.405": {
+      "target": "你现在挣脱了很多！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "你几乎要自由了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "\"加油，`name，你能行的！别让这岩缝打败你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "\"来吧，`name！快，快！扭动你的臀部！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "\"上啊，`name！把这想象成……从管子里挤牙膏！像牙膏一样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "\"嘿！嘿！`name有本事！`they一定会出来，不管你怎么说！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c27.405": {
+      "target": "\"`name！`name！`They一定能搞定！如果`they都做不到，那就没人能做到了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "\"比钢铁还强！比火还热！`name是个精瘦的机器！要让它们看看`they的本事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c39.405": {
+      "target": "\"`name会把你打得落花流水！`They身体倍儿棒，`they无人能敌！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c45.405": {
+      "target": "\"谁是第一？`name是第一！不需要第二第三，因为`they能搞定一切！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "\"耶！耶！摇滚吧`name，摇滚吧！没什么能让你倒下！你绝不会停下！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c57.405": {
+      "target": "\"嘿，嘿！让开！`name要过来了，`they会把你们收拾掉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c63.405": {
+      "target": "\"`They不会放弃，因为`name的名字里就没有放弃！`They不会停歇，直到`they进入游戏！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

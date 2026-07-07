@@ -1,0 +1,272 @@
+{
+  "_meta": {
+    "sourceFile": "Map377.json",
+    "entryCount": 37,
+    "translatedCount": 37,
+    "updatedAt": "2026-07-06T18:34:19.259Z",
+    "formattedAt": "2026-07-06T18:35:01.483Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c13.405": {
+      "target": "你将魔力注入双眼，试图催眠`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c15.405": {
+      "target": "`eThey似乎没有眼睛可以让你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c1.320": {
+      "target": "肉爬行者",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c5.405": {
+      "target": "你注意到附近的墙壁上有几个凸起在奇怪地移动。走近一看，你意识到那些根本不是凸起，而是肉爬虫！你看着它们从墙上爬下来，然后……开始飞快地向你冲来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你拉扯着紧贴在你身上的爬虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你成功把它们扯了下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "你拉扯着紧贴在你身上的爬虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c17.405": {
+      "target": "……你无法挣脱它们！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "`Enemy四处乱窜，动作相当诡异。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "`Enemy试图淹没你，但你向后跳开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "`Enemy淹没了你！好几只跳起来挂在你身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.122": {
+      "target": "你身上有肉爬虫黏着！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You've got meat crawlers clinging to you!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而犹豫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "“喵嗷！公、公平战斗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子抓伤了你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "肉爬虫们逃走了，溜进了阴影中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.102.0": {
+      "target": "爬虫袭击",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c11.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c6.405": {
+      "target": "`Enemy用嘴咬住你的衣服往下拽，把它们脱掉了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "`enemy脱掉了你的下装！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c22.405": {
+      "target": "`Enemy把你的鸡巴吸进它张开的巨口中，用肉质的嘴唇紧紧挤压着它！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c26.405": {
+      "target": "`Enemy用嘴吸吮你的胯部，挤压着你那里敏感的肉！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c38.405": {
+      "target": "`Enemy用嘴咬住你的衣服往下拽，把它们脱掉了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c45.405": {
+      "target": "`Enemy 吮吸着你的乳头，粗暴地拉扯着变硬的蓓蕾！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c52.405": {
+      "target": "`Enemy 紧紧抱住你，牢牢地贴在你身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "爬行者遍布你的全身，用它们叠加的重量把你压垮！它们不停地用嘴啃咬你的肉体，用它们那奇怪的瓣状嘴挤压着，而且它们的抓握力出奇地强；你甚至很难让其中一只松开对你的钳制。有一只甚至直接趴在你胯部，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c11.405": {
+      "target": "尽管你努力想把它弄开，它还是用它那张大嘴吸吮着你的阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c15.405": {
+      "target": "尽管你努力想把它弄开，它还是吸吮着你的阴唇！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c19.405": {
+      "target": "这一切很快就让你筋疲力尽，甚至让你欲火焚身……你无法抗拒。感觉全身都被种满了草莓印！你的膝盖发软，开始弯曲。你慢慢踉跄，然后一屁股瘫坐在地上，失去了支撑自己的力量！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c26.405": {
+      "target": "撞击让你身下的爬行者松开了些，但它们很快恢复过来，再次缠上你！即使被你压在地板和身体之间，它们也没有停止啃咬，用一种近乎机械的方式揉捏和吸吮着你的肉体。你除了躺在这里任它们摆布之外，别无他法。你已经没有力气反抗了。你甚至不确定自己还想反抗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c29.405": {
+      "target": "不久，它们的吸吮动作挑起了你的性欲，把你推向高潮的边缘。只需再对你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c32.405": {
+      "target": "阴茎挤压吸吮几下，你就越过了顶点..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c36.405": {
+      "target": "你剧烈地绷紧身体，臀部抽搐着，快感的浪潮涌遍全身，最终将你乳白色的精液喷射进那只正吸吮着你阴茎的爬行者嘴里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c40.405": {
+      "target": "阴蒂挤压吸吮几下，你就越过了顶点..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c44.405": {
+      "target": "你剧烈地绷紧身体，臀部抽搐着，快感的浪潮涌遍全身，最终将你的淫水喷射进那只正吸吮着你胯部的爬行者嘴里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

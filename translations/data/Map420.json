@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "sourceFile": "Map420.json",
+    "entryCount": 18,
+    "translatedCount": 18,
+    "updatedAt": "2026-07-06T18:34:19.427Z",
+    "formattedAt": "2026-07-06T18:35:01.757Z"
+  },
+  "entries": {
+    "e1.p0.c5.405": {
+      "target": "你不该把贝尔一个人留在这里。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c12.405": {
+      "target": "\"这里有事要做，所以我会留在这里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c30.405": {
+      "target": "看来宁芙要留在这里了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c1.320": {
+      "target": "神庙",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c4.320": {
+      "target": "澡堂神庙",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c15.405": {
+      "target": "寺庙内部出乎意料地维护得很好。比你预想的要干净得多，仿佛有人在打理这个地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c20.405": {
+      "target": "\"等等，`name。有点不对劲。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c22.405": {
+      "target": "你转过身。尼莫萨和宁芙脸上都带着警惕的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.405": {
+      "target": "\"寺庙本应空无一人。但并非如此。有人在这里。小心点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c41.405": {
+      "target": "尼莫萨和宁芙在里面等你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c43.405": {
+      "target": "\"我们一起走吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c47.405": {
+      "target": "尼莫萨在里面等你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c49.405": {
+      "target": "\"我们一起走吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c61.405": {
+      "target": "宁芙在里面等你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"我听说这个地方最近开放了，所以来看看。不过这里以前不是一座寺庙吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.108t": {
+      "target": "尼莫萨",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c6.405": {
+      "target": "\"`Name和朋友在一起，对吧？我不会打扰的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "宁芙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

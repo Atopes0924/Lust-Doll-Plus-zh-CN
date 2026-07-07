@@ -1,0 +1,53 @@
+{
+  "gameDataDir": "../www/data",
+  "translationsDir": "./translations/data",
+  "backupDir": "./backup",
+  "manifestFile": "./translations/manifest.json",
+  "databaseFiles": [
+    "Actors.json",
+    "Items.json",
+    "Armors.json",
+    "Weapons.json",
+    "Skills.json",
+    "States.json",
+    "Classes.json",
+    "Enemies.json",
+    "System.json",
+    "CommonEvents.json",
+    "MapInfos.json"
+  ],
+  "mapFilePattern": "^Map\\d+\\.json$",
+  "mergeOnExtract": true,
+  "skipEmptySource": true,
+  "playerOnlyExtract": true,
+  "applyTiers": ["core", "label", "ui"],
+  "translateModel": "deepseek-v4-flash",
+  "translateConcurrency": 5,
+  "translateBatchSize": 20,
+  "translatePricing": {
+    "inputPerMillion": 1,
+    "outputPerMillion": 2
+  },
+  "pluginsDir": "../www/js/plugins",
+  "pluginsTranslationsDir": "./translations/plugins",
+  "pluginsBackupDir": "./backup/plugins",
+  "pluginFiles": [
+    "!Indivi-MainMenu.js",
+    "!Indivi-SceneEquip.js",
+    "!Indivi-SceneOptions.js",
+    "!Indivi-SelectItemMods.js",
+    "!Indivi-SceneSkillMods.js",
+    "!Indivi-SaveFileMods.js",
+    "mrcopra - HealthBar.js"
+  ],
+  "chineseUiAdapt": {
+    "enabled": true,
+    "locale": "zh_CN",
+    "fontSize": 19,
+    "lineHeight": 34,
+    "messageFontSize": 19,
+    "eventTextFontSize": 16,
+    "messageFontOutline": 2,
+    "messageRightMargin": 2
+  }
+}

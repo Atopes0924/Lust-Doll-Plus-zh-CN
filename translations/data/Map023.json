@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "sourceFile": "Map023.json",
+    "entryCount": 15,
+    "translatedCount": 15,
+    "updatedAt": "2026-07-06T18:34:18.099Z",
+    "formattedAt": "2026-07-06T18:34:59.479Z"
+  },
+  "entries": {
+    "e1.p0.c0.108t": {
+      "target": "仓库",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c6.405": {
+      "target": "小路在湖岸边戛然而止。放眼望去，此处之外尽是茫茫水面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.405": {
+      "target": "如果你有钓竿，或许可以在这里钓鱼……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c25.102.0": {
+      "target": "无饵钓鱼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c31.102.0": {
+      "target": "用虫饵钓鱼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c38.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c11.405": {
+      "target": "你将鱼线抛入水中……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "你钓到了什么东西！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c30.405": {
+      "target": "……只是些海草。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c37.405": {
+      "target": "……一条长相怪异的鱼？它正对着你笑。真恶心……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c44.405": {
+      "target": "……只是垃圾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c51.405": {
+      "target": "……是一条小鱼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c58.405": {
+      "target": "……是一条鱼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c65.405": {
+      "target": "……是一条大鱼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c73.405": {
+      "target": "你什么也没钓到……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

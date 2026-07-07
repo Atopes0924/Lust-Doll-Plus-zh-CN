@@ -1,0 +1,347 @@
+{
+  "_meta": {
+    "sourceFile": "Map165.json",
+    "entryCount": 48,
+    "translatedCount": 48,
+    "updatedAt": "2026-07-06T18:34:18.567Z",
+    "formattedAt": "2026-07-06T18:35:00.275Z"
+  },
+  "entries": {
+    "e3.p0.c0.320": {
+      "target": "特兰西瓦尼亚",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c2.405": {
+      "target": "一只魅魔蹲在这里，看起来百无聊赖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "\"这里是魅魔塔。没有邀请不得入内。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c2.405": {
+      "target": "一只魅魔蹲在这里，看起来百无聊赖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c4.405": {
+      "target": "\"这里是魅魔塔。没有邀请不得——\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c6.405": {
+      "target": "\"哦！\"她看到你时惊呼道。\"你就是瑞妮提到的那个人。没错，非常欢迎你进来。她见到你会很高兴的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c8.405": {
+      "target": "她在塔和你所在的岩架之间的空隙上挥了挥手。一座桥在深渊上凭空出现。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c2.405": {
+      "target": "一只魅魔蹲在这里，看起来百无聊赖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c4.405": {
+      "target": "\"唉，站岗真是无聊透顶。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "你听到一个神秘的声音从某处对你说话……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "\"如果你现在消失，你能毫无遗憾地离去吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "如果明天你就不复存在，抛下这具凡人的躯壳，那样也可以吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "不行，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.405": {
+      "target": "\"毕竟，你一直渴望着某样东西。……一种深藏在心底的、令人痛苦的欲望。……一个你发誓永不泄露的秘密渴望，因为害怕羞耻和失去你所敬重之人的尊重。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "你一直渴望体验它……哪怕只有一次，但你始终未能鼓起勇气去寻找它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "……如果那个机会永远不会到来呢？因为你一等再等，从未主动出击。就这样，你失去了机会。要是你早点行动，在一切还来得及之前就好了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.405": {
+      "target": "要是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c23.405": {
+      "target": "那个声音渐渐消失了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "……你猛然惊醒，一身冷汗。你不知道那个梦从何而来，但它深深触动了你的灵魂。你意识到了。你一直想要却羞于启齿的东西。但如果你不在有能力时行动，总有一天你将不再有能力……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c32.405": {
+      "target": "要是有人愿意满足你就好了。有人致力于帮助你实现需求。一个你可以信任、帮助你达成心愿的人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c34.405": {
+      "target": "但是谁呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.108t": {
+      "target": "前往镇入口",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c6.405": {
+      "target": "你应该告诉琳妮关于艾丽莎的事。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "你要怎么处理你的身体？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.102.0": {
+      "target": "修改阴茎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c18.102.1": {
+      "target": "修改睾丸",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c18.102.2": {
+      "target": "(完成)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c61.102.0": {
+      "target": "增大阴茎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c61.102.1": {
+      "target": "缩小阴茎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c61.102.2": {
+      "target": "狗阴茎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c61.102.3": {
+      "target": "马阴茎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c61.102.4": {
+      "target": "狗阴茎（带结）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c71.405": {
+      "target": "\"嗯，你打算做什么？从屁股里尿尿？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c73.405": {
+      "target": "看来你无法完全移除你的生殖器。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c115.102.0": {
+      "target": "（撤销更改）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c115.102.1": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c137.102.0": {
+      "target": "增大睾丸",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c137.102.1": {
+      "target": "缩小睾丸",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c152.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c166.405": {
+      "target": "[你不再违反规则。祝您愉快，公民。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c168.405": {
+      "target": "UNA守卫返回岗位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "你要怎么处理你的身体？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.102.0": {
+      "target": "增大胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c24.102.1": {
+      "target": "缩小胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c43.102.0": {
+      "target": "(完成)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c54.405": {
+      "target": "[你不再违反规则了。祝你愉快，市民。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c56.405": {
+      "target": "联合国卫兵回到了岗位上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c4.405": {
+      "target": "你应该告诉瑞妮关于艾丽莎的事。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

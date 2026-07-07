@@ -1,0 +1,725 @@
+{
+  "_meta": {
+    "sourceFile": "Map316.json",
+    "entryCount": 102,
+    "translatedCount": 102,
+    "updatedAt": "2026-07-06T18:34:19.068Z",
+    "formattedAt": "2026-07-06T18:35:01.083Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "\"你需要帮忙吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "等等，你真的是我的学生吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"我最后说一次，你已经有过机会了！你他妈已经有五次机会了！不行就是不行！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"我发誓我会做得更好……！再给我一次机会吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "\"嗯？有什么事吗？如果你没什么需要，我真的挺忙的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p1.c0.108t": {
+      "target": "克莱斯",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c7.405": {
+      "target": "这里有一座供奉医生克莱斯的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "克莱斯应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c32.405": {
+      "target": "你感到变化在全世界回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "克莱斯现在变成了毛茸茸的形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "你感到变化在全世界回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "克莱斯现在变成了人类形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "\"哦！`name，那个肚子……难道……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "\"真奇怪……乳房通常不会长到如此宏伟的规模……啊，抱歉。我这样盯着看太失礼了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "\"这可真是个不寻常的景象。那是什么奇怪的小生物？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "\"啊，恭喜你，`name！希望你能生个健康的孩子。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "\"你还好吗，`name？偶尔放纵一下没关系，但别太过火，否则你会后悔的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c43.405": {
+      "target": "\"哈哈，你是在后悔喝太多了吗？最好放松一下，别忘了多喝水。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c49.405": {
+      "target": "\"你好，`name。有什么我能帮你的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c57.405": {
+      "target": "\"啊，你是我班上的学生。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c59.405": {
+      "target": "你做了自我介绍。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c61.405": {
+      "target": "\"很高兴见到你。有什么我能帮你的吗，`name？你有什么问题要问我吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c67.405": {
+      "target": "\"你好，`name。有什么我能帮你的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "你告诉他你被一只刺针虫蜇了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "\"啊，是这样吗？那种虫子很容易受惊，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "他看了看桌上的文件，过了一会儿，把它们收起来，站了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"好，那我们这就去把你治好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "现在？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "\"你还有别的地方要去吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c20.405": {
+      "target": "没有特别的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "\"别担心，应该不会太久。我们越早治好你越好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "你跟着克莱斯去了医院。他和前台说了几句话，然后带你进了一间检查室。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "\"在这里等一下。我马上回来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c43.405": {
+      "target": "过了一会儿他回来了，穿着医生的衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c45.405": {
+      "target": "\"现在让我们看看能不能让你感觉好点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c51.405": {
+      "target": "你跟着克莱斯去了医院。他和前台说了几句话，然后带你进了一间检查室。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c53.405": {
+      "target": "\"在这里等一下。我马上回来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c63.405": {
+      "target": "过了一会儿他回来了，穿得相当可疑，像个医生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c65.405": {
+      "target": "\"哈哈，这应该不太意外吧？我在大学也教医疗护理，但这是我为社会的主要职责。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c67.405": {
+      "target": "现在让我们看看能不能让你感觉好点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c74.405": {
+      "target": "他让你坐在检查台上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c76.405": {
+      "target": "\"你身上哪里被蜇了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c78.405": {
+      "target": "你犹豫地指向自己的胸口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c80.405": {
+      "target": "\"……啊，好的。这样的话，能请你脱掉衣服吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c89.405": {
+      "target": "你脱下衣服，重新坐回台上。克莱斯走近，观察着你的乳头。他靠得有点近，不是吗？你能闻到他身上飘来的淡淡古龙水味。说实话，这……有点尴尬。不，实际上，这非常尴尬！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c91.405": {
+      "target": "\"……你的乳头很敏感吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c93.405": {
+      "target": "他非得这么问吗！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c97.405": {
+      "target": "\"哈哈，抱歉抱歉！让我换个说法。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c99.405": {
+      "target": "他笑着后退了几步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c101.405": {
+      "target": "\"你的乳头有没有异常敏感的感觉？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c103.405": {
+      "target": "你点了点头。是因为刺蜂毒液吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c105.405": {
+      "target": "\"很可能就是这个原因。幸运的是，治疗起来其实很简单。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c109.405": {
+      "target": "他走到柜子前，取出一罐药膏和两支小刷子。你隐约猜到他要拿这些东西做什么，但还是问了一句。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c111.405": {
+      "target": "\"我会用这些刷子把药膏涂在你的乳头上！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c113.405": {
+      "target": "果然如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c117.405": {
+      "target": "\"这能清除你体内的毒液。不过，可能会有点敏感，但大约一个小时就能完全吸收。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c119.405": {
+      "target": "他打开药膏，将刷子蘸了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c121.405": {
+      "target": "\"准备好了就告诉我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c123.405": {
+      "target": "……随时都可以。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c137.405": {
+      "target": "他伸手进口袋，递给你一些信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c139.405": {
+      "target": "\"去医院，进去后往左走。那里的医生会治好你。这些应该够付医疗费了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.102.0": {
+      "target": "和他交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c19.102.1": {
+      "target": "询问稀有虫子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c19.102.2": {
+      "target": "说你被蜇了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c19.102.3": {
+      "target": "把虫毒给他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c24.405": {
+      "target": "你开始和他聊起他的工作。交谈中，你也顺便介绍了一下自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "\"啊，你是冒险者？既然如此，如果你不介意的话，我有个任务想委托给你。你看，我正在寻找一种稀有虫子的毒液来帮助我的研究，就是这种。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c31.405": {
+      "target": "他给你看了一张虫子的图片。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "\"它叫刺虫，可以在森林地区找到，但它……相当害羞。不过如果你有这个诱饵，我相信它会出现的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "你需要一个瓶子来装它的毒液。如果你能带一些回来给我，我会好好酬谢你的。我自己也想去，但显然你也看得出来，我是个医生，不是冒险者，哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c46.405": {
+      "target": "他给你看了一张虫子的图片。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c48.405": {
+      "target": "\"它叫刺虫，可以在森林地区找到，但它……相当害羞。不过如果你有这个诱饵，我相信它会出现的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c50.405": {
+      "target": "你需要一个瓶子来装它的毒液。如果你能带一些回来给我，我会好好酬谢你的。我自己也想去，但显然你也看得出来，我是个医生，不是冒险者，哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c61.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c5.405": {
+      "target": "你递上了瓶装虫毒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "\"你带来了吗？太好了，完美。非常感谢你的帮助。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "他递给你一大笔信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "你问他打算用它做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c14.405": {
+      "target": "\"学院有一些投资者对它对人体产生的效果感兴趣。我会就此进行研究。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "投资者？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c49.405": {
+      "target": "\"哈哈，勾起你的好奇心了？对这种研究感兴趣的人可不少。事实上，他们中的许多人经常参加附近画廊的定期私人派对。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.405": {
+      "target": "\"如果你愿意，我可以给你发邀请函。这可是相当清爽的体验！不过你得准备好合适的服装，还有派对面具。你可以在孔雀羽商店找到你需要的一切。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "你了解了画廊的私人派对！下次去那里时你就可以参加了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c57.405": {
+      "target": "\"哈哈，勾起你的好奇心了？对这种研究感兴趣的人可不少。事实上，他们很多人都会定期参加附近画廊的私人派对。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c59.405": {
+      "target": "如果你愿意，我可以给你发邀请函。这可是相当清爽的体验！不过你得准备好合适的服装，还有派对面具。你可以在孔雀羽商店找到你需要的一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "……哦！就像你现在穿的一样！这样的话，也许你正好合适。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c63.405": {
+      "target": "你了解了画廊的私人派对！下次去那里时你就可以参加了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "刷子第一次触碰到你敏感的乳头时，你猛地坐直了身体！你早知道会很敏感，但没想到仅仅是被刷子刷过乳头，就会带来如此强烈的刺激冲击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "接下来的过程丝毫没有变得轻松。你咽下喘息，双手紧抓桌沿，努力不让自己退缩！刷子在你的乳晕上转了一圈又一圈，你能感觉到刷子的每一根毛都在你过度敏感的皮肤上挑逗！你的每一丝意识都被迫集中在乳头那酥麻敏感的感觉上。无论你多么努力地想用其他念头分散注意力，每次刷子拂过，你都会被拉回医生的诊室……回到你那疯狂敏感的乳头上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c14.405": {
+      "target": "你实在受不了了！你抽身退开，用手保护你可怜的胸部，不让刷子再挑逗一下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "\"啊，你不该碰它们。你会把药弄花，那样就需要更长时间才能完成了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.405": {
+      "target": "你怎么可能受得了这个！？再这样下去，你发誓你会疯掉的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c22.405": {
+      "target": "\"嗯，那可能是个问题。你至少还需要57分钟的治疗才能痊愈。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.405": {
+      "target": "你难以置信地看着时钟。连5分钟都还没到……！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "\"啊哈哈，加油嘛。你能做到的。我相信你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "他说得倒轻松！！！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c37.405": {
+      "target": "不知怎么的，你熬过了整整一个小时，刷子在你可怜又过度敏感的乳头上挑逗。其实到最后也没那么糟，因为那时你的脑子已经混乱到根本没意识到克莱斯已经结束了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.405": {
+      "target": "\"好了，应该没问题了！你做得很好，`name。毒液应该已经全部清除了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c41.405": {
+      "target": "你有意识地揉了揉乳头，松了口气，只感觉到了正常的敏感度。你不情愿地向他道谢，然后离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

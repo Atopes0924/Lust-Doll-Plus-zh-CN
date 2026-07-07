@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map368.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.232Z",
+    "formattedAt": "2026-07-06T18:35:01.375Z"
+  },
+  "entries": {
+    "e2.p0.c10.405": {
+      "target": "\"啊哈！原来里面更大！真有趣！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c15.405": {
+      "target": "\"啊哈哈，开玩笑的！开玩笑！我们得保持警惕，`name！不知道下面会藏着什么可怕的惊吓！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.320": {
+      "target": "沉没金字塔",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

@@ -1,0 +1,1866 @@
+{
+  "_meta": {
+    "sourceFile": "Map400.json",
+    "entryCount": 265,
+    "translatedCount": 265,
+    "updatedAt": "2026-07-06T18:34:19.377Z",
+    "formattedAt": "2026-07-06T18:35:01.659Z"
+  },
+  "entries": {
+    "e1.p0.c4.320": {
+      "target": "鹰身女妖巢穴",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e1.p0.c23.405": {
+      "target": "你被带到了一个鹰身女妖的巢穴，位于高原的顶端。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c31.405": {
+      "target": "鹰身女妖们剥光你的衣服，用某种细绳把你的手臂绑在背后。然后你被扔到巢穴中央一张羽绒床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c33.405": {
+      "target": "你周围有几只巢穴鹰身女妖，用锐利的目光注视着你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c40.405": {
+      "target": "\"姐妹们看，这个`doll的小家伙挺可爱的，你们觉得呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c42.405": {
+      "target": "\"不过有点小。要是断了怎么办？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c44.405": {
+      "target": "\"不会吧！哈哈，那也太可怜了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c49.405": {
+      "target": "\"姐妹们看，这个`doll的家伙挺大的，你们觉得呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c51.405": {
+      "target": "\"哇，你觉得能放进我里面吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c53.405": {
+      "target": "\"你说什么呢？你是我们当中最松的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c57.405": {
+      "target": "\"姐妹们看，这个`doll的家伙挺不错的，你们觉得呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c59.405": {
+      "target": "\"是啊，嘻嘻，正是我喜欢的类型~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c61.405": {
+      "target": "\"嘿，我先来！是我先看到`them的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c68.405": {
+      "target": "鹰身女妖们转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c70.405": {
+      "target": "\"嘎！好吧，你明白了。从现在起，你就是我们的配偶，把你的种子给我们，让我们能繁衍后代。现在……开始！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c74.405": {
+      "target": "\"姐妹们看，这个`doll没有那东西。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c76.405": {
+      "target": "\"那`them对我们来说就没什么用了，对吧？我们该怎么处置`them？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c78.405": {
+      "target": "\"`They可以当我们的宠物玩具，供我们取乐！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c80.405": {
+      "target": "\"嘻嘻，听起来很有趣！嘎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.405": {
+      "target": "这里的鹰身女妖正在熟睡。你小心地经过，确保不打扰到她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "看起来你也许能从这里爬下去，但你需要先腾出双手。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "看起来你可以从这里爬下去。但艾琳仍然被囚禁着……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.102.0": {
+      "target": "爬下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c10.102.1": {
+      "target": "留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c14.405": {
+      "target": "你决定把艾琳留在这里。你爬下悬崖，回到了沙漠地表。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c16.405": {
+      "target": "唯一的问题是，你现在到底在哪儿？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c28.405": {
+      "target": "看起来你可以从这里爬下去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c29.102.0": {
+      "target": "爬下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c29.102.1": {
+      "target": "留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c36.405": {
+      "target": "你和艾琳爬下悬崖，回到了沙漠地表。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c38.405": {
+      "target": "“呼，这可真是累人的一番折腾！但我们还没脱离险境呢！我们赶紧离开这里吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c51.405": {
+      "target": "现在你的双手自由了，你可以从这里爬下去。时间也刚好，看起来太阳要升起来了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.102.0": {
+      "target": "爬下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c52.102.1": {
+      "target": "留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c56.405": {
+      "target": "你爬下悬崖，回到了沙漠地表。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c58.405": {
+      "target": "唯一的问题是，你现在到底在哪儿？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.405": {
+      "target": "这里有一些小骨头，可能是鹰身女妖之前吃剩下的。有些看起来还挺锋利的……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.102.0": {
+      "target": "用骨头割断绑绳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c8.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c20.405": {
+      "target": "你调整姿势，把骨头挪到身后，开始在上面磨蹭绑绳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "……你看不出有没有进展。希望这样能磨断线绳。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.102.0": {
+      "target": "继续磨",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c24.102.1": {
+      "target": "停下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c38.405": {
+      "target": "绳索断裂，你的双手解放了！现在得离开这里……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c48.405": {
+      "target": "你听到巢穴里传来声响……！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c53.405": {
+      "target": "你继续工作，锯着束缚你的绳索。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c80.405": {
+      "target": "这里有一些小骨头，可能是哈比上次吃剩的。有几根看起来有点锋利……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "“嗯？嘿！你以为你在干什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.405": {
+      "target": "被惊动的哈比们跳起来围住了你！她们叠在你身上，让你再也站不起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "你无能为力，只能今晚放弃，等待下一次机会……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "要躺回这里吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c6.102.1": {
+      "target": "是的，然后睡觉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c6.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.405": {
+      "target": "你趴在地上等待。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "你听到一只哈比在动弹。她睡意朦胧地叫了一声，看了看你还在那里，然后又回去睡了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c17.405": {
+      "target": "又安静了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "你趴在地上等待。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "什么也没发生。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c30.405": {
+      "target": "真的要睡觉吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c31.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c36.405": {
+      "target": "你放弃了逃跑，准备过夜……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "你的手臂已经自由了，最好趁现在赶紧离开这里！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "你被推倒在地，仰面朝天。还没来得及挣扎，一个巨大的羽毛屁股就压了下来，紧贴在你的脸上。那柔软温暖的触感包裹着你的头，让你看不见其他一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "你的身体被一阵轻微的痒痒和挑逗的感觉唤醒。即使看不见，你也知道那是什么：无数翅膀的羽毛，从头到脚抚摸着你，让你在它们挑逗的爱抚下扭动。好几根羽毛集中在你的乳头上，还有更多集中在敏感的下体。你感到温暖、羽毛般的身体依偎着你，从两侧摩擦着你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "你的肉棒迅速勃起。它立刻被一股湿润、橡胶般的温暖所吞没。哈比们毫不浪费时间地为你榨取宝贵的精液，上面的那只上下剧烈弹动，而其他的则用翅膀羽毛挑逗你的`balls，每一次挑逗的抚摸都引诱着你的精子从藏身处出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "你的胯下传来一阵紧绷感，随着一声轻哼，你将精液射进了鹰身女妖的子宫里。她确保榨干你的每一滴，然后才从你身上起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "但你没有时间休息。她们立刻用翅膀上的羽毛挑逗你的阴茎，让它慢慢再次勃起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.405": {
+      "target": "\"好了，下一个是我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c24.405": {
+      "target": "你感觉到第二只鹰身女妖的阴道吸住了你的阴茎。她用力挤压你，就像在榨橙汁一样！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c28.405": {
+      "target": "这次你坚持得久了一点，但还是射了。那紧致温暖的感觉离开了你的阴茎，它再次遭到羽毛的攻击，被挑逗和搔痒，直到不得不再次勃起，迎接下一位鹰身女妖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "你不知道这种模式会持续多久。但你很确定巢穴里的每一只鹰身女妖都在排队等着轮到自己。你记得刚到这里时看到了多少只？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "……大概十只左右？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c37.405": {
+      "target": "她们在那里无情地挑逗你，反复抚摸，直到你的阴道收紧，你开始感到高潮的来临。你扭动身体，挺动臀部，呻吟声被闷在鹰身女妖的屁股里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c40.405": {
+      "target": "就在这时，挑逗的感觉突然减弱了。羽毛还在，但变得更轻了，仍在挑逗，却不足以让你达到高潮。你听到她们咯咯笑，发出一声沮丧的轻哼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c42.405": {
+      "target": "\"你想高潮吗？如果想，就先让我高潮。用你的舌头，\"坐在你脸上的鹰身女妖说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c44.102.0": {
+      "target": "反抗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c44.102.1": {
+      "target": "舔她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c49.405": {
+      "target": "你抵抗住诱惑，发誓不让她们得逞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c51.405": {
+      "target": "一旦她们发现你不打算玩这个游戏，就停止了挑逗，坐在你身上的鹰身女妖也下来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c53.405": {
+      "target": "\"挺倔的嘛，是吧？好吧，如果你想这么玩……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c58.405": {
+      "target": "她们让你站起来，围在你身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c60.405": {
+      "target": "\"你很擅长抵抗我们的羽毛嘛，嗯？我们只好彻底摧毁你的身体了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c62.405": {
+      "target": "她们开始用羽毛拂遍你的全身，用翅膀上的羽毛抚过你的背、前胸、臀部、两侧、腋下、乳头、屁股、胯下以及身体上其他所有暴露的部位。你踮起`toes跳来跳去，感觉相当痒，却又有些舒服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c64.405": {
+      "target": "\"你喜欢这样？那你不介意来个四五小时吧？我要鹰身女妖时刻不停地伺候你！别让`them有片刻休息！嘎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c68.405": {
+      "target": "她们继续用翅膀抚摸你的身体，信守承诺不给你任何休息时间。每当一个累了，就会被新的替换，确保你的全身持续受到羽毛的挑逗攻击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c70.405": {
+      "target": "没过多久，你开始从她们的羽毛抚摸中感到非常愉悦。片刻之间，你就准备好要高潮了。即使如此，羽毛抚摸也没有停止或减轻。它持续不断，让你当场高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c74.405": {
+      "target": "……而且这之后还会继续。随着你的高潮，你的身体再次变得敏感，让你在性欲恢复前难以忍受，将痒感转化为快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c76.405": {
+      "target": "然后循环往复。持续四到五个小时。直到你记不清自己高潮了多少次，也记不清它们何时开始变得难以忍受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c78.405": {
+      "target": "然后……甚至超越那个阶段。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c84.405": {
+      "target": "你顺从地开始舔她的胯部，被不断在你可怜的身体上拨弄的羽毛刺激着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c86.405": {
+      "target": "“哦，真会挑逗！不过，还不错……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c88.405": {
+      "target": "她把胯部压得更深，塞进你嘴里。你勤奋地吮吸着，舔舐她的内部，让她达到高潮。她的体液咸咸的，气味有点难闻，但你忍受着。你必须忍受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c93.405": {
+      "target": "几分钟后，她压着你剧烈颤抖！满足之后，她从你身上起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c96.405": {
+      "target": "“下一个是我！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c98.405": {
+      "target": "立刻，另一只鹰身女妖跳起来，一屁股坐在你脸上。你躺在那里，目瞪口呆，直到阴蒂上的几根羽毛迫使你行动。你开始舔她，努力让她高潮，而你的身体则不断被挑逗，徘徊在高潮边缘。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c101.405": {
+      "target": "她完事后，下一个接替她的位置。你的下巴开始因这持续的活动而酸痛。还有多少人想坐在你脸上？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c103.405": {
+      "target": "“告诉你，直到我们每个人都尽兴，你才能高潮。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c105.405": {
+      "target": "糟了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c118.405": {
+      "target": "鹰身女妖把你当玩具，在剩下的时间里玩弄你、折腾你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "新的一天开始了。不幸的是，你知道等待你的是什么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "“呱，过来，肉！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "这里的鹰身女妖正熟睡着。你小心地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "这里的鹰身女妖正熟睡着。你小心地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "这里的鹰身女妖正熟睡着。你小心地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "这里的鹰身女妖正熟睡着。你小心地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "这里的鹰身女妖正熟睡着。你小心地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "这里的鹰身女妖正睡得香甜。你小心翼翼地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "这里的鹰身女妖正睡得香甜。你小心翼翼地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "这里的鹰身女妖正睡得香甜。你小心翼翼地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c2.405": {
+      "target": "这里的鹰身女妖正屁股朝天睡着。她怎么能这样睡？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "你很想戳她一下，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.102.0": {
+      "target": "戳鹰身女妖的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c16.405": {
+      "target": "你将手指按进鹰身女妖柔软、毛茸茸的臀瓣里，令人愉悦地挤压着！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c20.405": {
+      "target": "“……嗯……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "“……哦哦~……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c30.405": {
+      "target": "“……嘻嘻，不是屁股……不是屁股..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c35.405": {
+      "target": "“……软绵绵的……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "“嗯……嘎..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c45.405": {
+      "target": "“……你可以把它……放在任何你想要的地方~……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c50.405": {
+      "target": "“……不，那很蠢……我喜欢蠢……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c55.405": {
+      "target": "“……一直往南走……就能出去……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c2.405": {
+      "target": "这里的鹰身女妖正睡得香甜。你小心翼翼地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c2.405": {
+      "target": "这里的鹰身女妖正睡得香甜。你小心翼翼地经过，确保不打扰她。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c0.108t": {
+      "target": "艾琳",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e22.p0.c6.405": {
+      "target": "你悄悄靠近艾琳。他睡得很沉。他的衣服和物品散落在附近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "你应该先设法挣脱束缚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "你偷偷靠近艾林。他睡得很沉。他的衣服和物品散落在附近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c23.102.0": {
+      "target": "叫醒他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c23.102.1": {
+      "target": "'叫醒'他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c23.102.2": {
+      "target": "翻他的东西",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c23.102.3": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c6.405": {
+      "target": "你发现了艾林！他被一群鹰身女妖包围了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c8.405": {
+      "target": "\"女、女士们！尊敬的女士们，拜托！我必须承认，我并不是一个精力充沛的男人！求求你们，我们能不能好好谈谈..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c10.405": {
+      "target": "\"呱哈哈哈！这家伙叫我们女士！看我用爪子戳他时他扭动的样子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "\"他好可爱！我太爱他了！我想要他给我生好多好多小鹰身女妖！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c16.405": {
+      "target": "鹰身女妖们围着他，蹭来蹭去，用长长的羽毛挑逗他的身体。艾林缩在地上，尽量让自己显得渺小。但鹰身女妖们似乎很乐意尽可能长时间地玩弄她们的新玩具，他无处可逃..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c18.102.0": {
+      "target": "面对鹰身女妖",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c18.102.1": {
+      "target": "等到天黑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c18.102.2": {
+      "target": "直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c25.405": {
+      "target": "你躲起来，等到天黑，而艾林则忍受着鹰身女妖们的围攻和爱抚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c33.405": {
+      "target": "终于，巢穴安静下来。你爬进巢穴内部。希望艾林还有力气从这里逃出去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c39.405": {
+      "target": "你决定暂时把艾林留在这里。你迅速开始往地面返回，以免被鹰身女妖发现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c3.405": {
+      "target": "你轻轻摇晃他，试图不用太大力量把他弄醒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c5.405": {
+      "target": "\"嗯……啥？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c7.405": {
+      "target": "艾林慢慢睁开眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "你迅速用手捂住他的嘴，示意他保持安静。他睁大眼睛，点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c17.405": {
+      "target": "你小心翼翼地解开他的束缚，扶他起来。他迅速抓起衣服穿上，然后跟在你身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c5.405": {
+      "target": "你轻轻摇晃他，试图不用太大力气就把他弄醒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c7.405": {
+      "target": "\"嗯……啥？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c9.405": {
+      "target": "阿林慢慢睁开眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c13.405": {
+      "target": "你迅速用手捂住他的嘴，示意他保持安静。他睁大眼睛，点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c24.405": {
+      "target": "然后……你俯身压在他身上。他盯着你，有些困惑。当你伸手开始揉搓他的阴茎和睾丸时，那困惑的表情变得越来越大，越来越惊恐！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c26.405": {
+      "target": "在你旁边，一只鹰身女妖翻了个身，在睡梦中喃喃自语。阿林没有说话。他似乎意识到，如果他不保持安静，就会吵醒你们周围所有的鹰身女妖。不用说也知道，那会对你们俩逃离这里造成什么影响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c30.405": {
+      "target": "不过，他的眼睛清楚地告诉了你他此刻在想什么。看到他这么紧张，你脸上露出了微笑。如果你们俩不保持安静，鹰身女妖就会醒来。光是想到这种风险就让你兴奋不已……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c32.405": {
+      "target": "这显然也对他产生了影响。尽管身处如此境地，他的阴茎还是迅速勃起，在你掌中变得坚硬而跳动~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c43.102.0": {
+      "target": "股间摩擦",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c43.102.1": {
+      "target": "操小穴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c43.102.2": {
+      "target": "手交",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c70.405": {
+      "target": "片刻之后，你和阿林一起被抓住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c4.405": {
+      "target": "你在他身上调整了一下姿势，掏出自己勃起的阴茎，将臀部压向他的！你们的阴茎互相摩擦，同时取悦着彼此。你用自己的胯部磨蹭着他的，而你们俩都努力压抑着呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c9.405": {
+      "target": "一只鹰身女妖动了动！你们俩都僵住了。你感觉到阿林温暖的呼吸喷在你的脖子上。他正拼命不暴露你们俩。看到他这个样子，你心中闪过一个恶作剧的念头。你俯下身，又开始用臀部磨蹭他……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c14.405": {
+      "target": "(\"等、等等……`name，鹰身女妖……！\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c16.405": {
+      "target": "阿林打破了沉默，试图阻止你。此刻他正做出最不可思议的表情，努力压抑着呻吟。看到他这样慢慢失控，让你欲火焚身……！尽管吵醒别人的风险很大，你还是放任自己发出满足的叹息，沉溺在这一刻……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c18.405": {
+      "target": "(\"`name，我……我受不了了……嗯……！\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c23.405": {
+      "target": "你和阿林一起高潮了！你弓起身体，将阴茎压在他的上面，感受着你们做爱的产物从紧贴的身体间溢出！你的叫声惊醒了鹰身女妖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c25.405": {
+      "target": "\"嘎！嘿，你！你在干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c4.405": {
+      "target": "你仔细翻找阿林的物品。你找到了金字塔地图！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c8.102.0": {
+      "target": "阅读它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c8.102.1": {
+      "target": "拿走它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c8.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c12.405": {
+      "target": "1. 从阳光镇出发，北入口 [0,-2]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c13.405": {
+      "target": "2. 西2，北4 [-2, -6]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c14.405": {
+      "target": "3. 西4，北3 [-6, -9]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c15.405": {
+      "target": "4. --st 1, --rt- - [-?, -14]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c16.405": {
+      "target": "5. W--t -, No--- 3 [-1?,-?7]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c18.405": {
+      "target": "7. 到达金字塔？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c22.405": {
+      "target": "1. 从阳光镇出发，北入口",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c23.405": {
+      "target": "2. 西2，北4",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c24.405": {
+      "target": "3. 西4，北3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c25.405": {
+      "target": "4. --st 1, --rt- -",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c26.405": {
+      "target": "5. W--t -, No--- 3",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c28.405": {
+      "target": "7. 到达金字塔？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c34.405": {
+      "target": "你默默地将他的地图收入囊中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c5.405": {
+      "target": "你在他身上调整姿势，向下压住他挺起的阴茎，缓缓将其纳入你的小穴。你感觉到他在你体内向上顶，抵着你的内壁搏动。他大声呻吟，随即又克制住自己，压抑下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c10.405": {
+      "target": "附近，一只鹰身女妖抖了抖羽毛！你和艾琳僵在原地！你仔细观察她的动作。她挠了挠腿，然后翻了个身，又睡着了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c15.405": {
+      "target": "你呼出一口气，感受到侥幸逃脱的甜蜜解脱。但威胁显然仍在。你向下压住艾琳的阴茎，缓慢移动以尽量减少发出的声响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c17.405": {
+      "target": "下……上……下……上……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c19.405": {
+      "target": "艾琳带着克制的快感呻吟着。他也在努力不发出声音，但显然无法自控，因为你正这样紧夹着他的阴茎。看到你对他产生的影响，让你兴奋不已……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c23.405": {
+      "target": "（“`name…… `name……！我受不了了……如果你继续动，我会……！”）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c25.405": {
+      "target": "射精？就是这个意思~。你扭动臀部，用你的小穴搅动他悸动的肉棒。他闭上眼睛，无法抑制快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c27.405": {
+      "target": "(\"嗯...呃..！\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c32.405": {
+      "target": "艾琳射了，将他的种子射进你的小穴！你将他夹紧，引发了自己的高潮！尽管你努力保持安静，你的快感呻吟最终还是唤醒了鹰身女妖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c34.405": {
+      "target": "\"嘎！嘿，你！你在干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c38.405": {
+      "target": "你感觉有点不一样……刚才他射进你里面的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c3.405": {
+      "target": "你把手指放在他唇边，再次示意他保持安静。然后你双手下移，握住他坚硬的阴茎和睾丸。握住他的肉棒，你慢慢上下移动手，非常小心而细致地取悦他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c5.405": {
+      "target": "艾琳呼吸沉重，在你摆弄他的热棒时绷紧了身体。附近一只鹰身女妖在睡梦中喃喃自语，他压抑住呻吟，努力保持安静。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c10.405": {
+      "target": "但你越是抚摸和套弄他的阴茎，他就越难控制自己。他的臀部在你身下移动。他的呼吸变得更深更明显。他在坚持，但能坚持多久呢……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c12.405": {
+      "target": "(\"`n-name，停下……我忍不住了……如果你继续碰我..！\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c16.405": {
+      "target": "你对他露出诱惑的微笑，保持你的节奏，完全没有停下或放慢。他必须自己保持安静，如果不想吵醒所有鹰身女妖，让你们俩被抓！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c18.405": {
+      "target": "(\"那太疯狂了..！\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c23.405": {
+      "target": "艾琳再也无法抵抗你对他阴茎的握持！他弓起身子，伴随着一声尖锐的呻吟，射在你手里！周围，鹰身女妖被突如其来的声音惊动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c25.405": {
+      "target": "\"嘎！嘿，你！你在干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c6.405": {
+      "target": "你从藏身处出来，直面鹰身女妖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c8.405": {
+      "target": "\"`n-name！你是来救我的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c10.405": {
+      "target": "艾琳看着你，眼中充满希望！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c16.405": {
+      "target": "你立刻被鹰身女妖包围并捕获。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c35.405": {
+      "target": "她们毫不客气地把你扔在艾琳旁边。他震惊地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c37.405": {
+      "target": "\"这……这只是你计划的一部分，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c39.405": {
+      "target": "……现在是了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c9.405": {
+      "target": "艾琳还在那里，被绑着，赤身裸体，被鹰身女妖包围着。他看起来相当疲惫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c11.405": {
+      "target": "\"啊哈，`name..！他们又抓住你了？……那看来救援是不会来了，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c13.405": {
+      "target": "鹰身女妖们剥光你的衣服，用某种细绳把你的手臂绑在背后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c17.405": {
+      "target": "你发现了艾琳！他被绑着，赤身裸体，被鹰身女妖包围着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c19.405": {
+      "target": "\"`n-name！哦不，他们连你也抓了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c21.405": {
+      "target": "确实如此。鹰身女妖们剥光你的衣服，用某种细绳把你的手臂绑在背后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c30.405": {
+      "target": "\"嘎！嘎！把`them放在另一个旁边！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c32.405": {
+      "target": "你被推倒在艾琳旁边的一张羽绒床上！他紧张地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c36.405": {
+      "target": "\"你、你有办法让我们逃出去，对、对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c38.405": {
+      "target": "你正在想办法……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c42.405": {
+      "target": "周围的鹰身女妖开始向你们俩逼近，邪恶地笑着，看着她们的新玩具……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c8.405": {
+      "target": "鹰身女妖们围住你们俩。她们开始用又长又硬的羽毛挑逗和搔痒你们赤裸的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c10.405": {
+      "target": "\"啊！求求你们，女士们！我对那个真的很敏感！咿……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c12.405": {
+      "target": "艾琳扭动着身体，试图躲开羽毛！他会把自己累坏的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c14.405": {
+      "target": "不过你在羽毛攻势下也好不到哪去。鹰身女妖们攻击你的身体，搔痒你所有的弱点：你的乳头、腋窝、侧腰和臀部……！她们似乎特别喜欢针对你和艾琳的胯部区域！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c20.405": {
+      "target": "你们俩的阴茎都迅速勃起，当羽毛拂过时挺立起来。看到你们的反应，更多的鹰身女妖把注意力转向你们的肉棒！你们的阴茎正被无数根羽毛刷弄和挑逗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c24.405": {
+      "target": "你的小穴很快就湿了，而艾琳的阴茎也渐渐挺起。看到你们的反应，更多的鹰身女妖把注意力转向你们的胯部区域！你的阴蒂和小穴，以及艾琳的阴茎和睾丸正被无数根羽毛刷弄和挑逗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c30.405": {
+      "target": "\"嘎嘎！先射的是弱者！弱小的猎物需要训练~。谁会先射？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c32.405": {
+      "target": "哦，糟了……听起来谁先高潮谁就要倒大霉了……要么是你，要么是艾琳……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c35.102.0": {
+      "target": "坚持住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c35.102.1": {
+      "target": "先射精",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c43.405": {
+      "target": "你最好接下这个。你怀疑阿琳能否一次应付这么多鹰身女妖..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c49.405": {
+      "target": "你没有保留，羽毛在你生殖器上迅速让你射精了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c59.405": {
+      "target": "鹰身女妖们整天都在戏弄你和阿琳...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c3.405": {
+      "target": "他总比你强！你努力忍住不射，抵抗着无数在你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c6.405": {
+      "target": "鸡巴上舞动的羽毛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c10.405": {
+      "target": "胯部上舞动的羽毛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c14.405": {
+      "target": "阿琳也在努力坚持，但他显然不习惯抵抗这种攻击。你能看到他的防线在每秒钟崩溃！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c28.405": {
+      "target": "...但你的防线先崩溃了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c30.405": {
+      "target": "你试图坚持，但...大量在你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c33.405": {
+      "target": "鸡巴上蠕动的羽毛让你受不了！你射了，把精液喷得到处都是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c37.405": {
+      "target": "阴蒂和胯部上蠕动的羽毛让你受不了！你高潮了，把汁液喷得到处都是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c3.405": {
+      "target": "突然，阿琳绷紧了身体，大声呻吟！他的鸡巴射出大股精液，因为所有触碰它的羽毛而高潮！这就定了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c5.405": {
+      "target": "\"咔哈哈！他射了！他射了！抓住他，姐妹们！抓住他！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c7.405": {
+      "target": "\"啊..！请等-等一下..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c12.405": {
+      "target": "鹰身女妖们蜂拥而上围住阿琳，用爪子抓住他，在他身上摩擦，即使他还在高潮余韵中！你几乎看不到他被鹰身女妖们挤在中间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c17.405": {
+      "target": "她们现在真的在叠罗汉压他，不仅用羽毛，还用她们鸟身上的一切：抓握的爪子、毛茸茸的羽毛屁股、大张的嘴和非常湿的洞！你看着阿琳在鹰身女妖堆下挣扎，她们在他身上磨蹭和猥亵，同时轮流用她们的屄把他勃起的鸡巴里的精液挤出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c19.405": {
+      "target": "这景象真是壮观。你忍不住",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c22.405": {
+      "target": "硬了",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c26.405": {
+      "target": "湿了",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c30.405": {
+      "target": "自己，看着他射进每一个肮脏的鹰身女妖屄里..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c37.405": {
+      "target": "鹰身女妖们整天操阿琳，几乎不给他片刻休息。你想知道他会不会没事...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c3.405": {
+      "target": "\"咔哈哈！`they来了！`they来了！抓住`them，姐妹们！抓住`them！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c5.405": {
+      "target": "看来艾琳暂时安全了。作为交换，你将承受鹰身女妖的全部注意力。它们蜂拥到你身边，留下艾琳独自一人，她担忧地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c7.405": {
+      "target": "\"挺、挺住，`name！你能对付这些鹰身女妖！我知道你能行！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c9.405": {
+      "target": "艾琳的话在你脑海中回响，你做好了迎接即将到来的鸟群袭击的准备！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c15.405": {
+      "target": "鹰身女妖们在地面上向你袭来，这次可不止用羽毛了！舌头和嘴巴用舔舐和亲吻覆盖你的身体，抓握的利爪挤压爱抚你的四肢，肥厚的鹰身女妖大腿和羽毛丰满的臀部把你压在地板上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c17.405": {
+      "target": "没有时间呼吸……你陷入了一场狂热的鹰身女妖狂欢之中！粗暴而火热。很快就变得汗湿而恶心。你感觉到处都是鹰身女妖。气味令人窒息……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c21.405": {
+      "target": "但不可否认这很有效。不久之后，气味和热度就不再那么困扰你了。尤其是当感觉如此美妙的时候……！你因兴奋而喘息，无法得到片刻休息。你有时似乎听到艾琳的声音，但你太专注于眼前的事而无法倾听……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c24.405": {
+      "target": "你的阴茎昂首挺立，每个鹰身女妖都轮流骑到你身上直到高潮！你的阴茎插入无数鹰身女妖的阴部，迫使你一次又一次地射精。即使再也射不出东西，它们也不停下，疯狂地咯咯叫着、呱呱叫着，像某种疯狂的仪式……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c28.405": {
+      "target": "鹰身女妖把你按在地上，一遍又一遍地舔舐吮吸你的阴蒂和阴户。每次你高潮，就感觉另一个鹰身女妖接替前一个的位置。它们坐在你的胯部，把你压在地板上，强迫你一次又一次地高潮！即使你耗尽力气不再挣扎，它们也不停下，疯狂地咯咯叫着、呱呱叫着，像某种疯狂的仪式……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c38.405": {
+      "target": "鹰身女妖就这样继续着，操弄和猥亵你直到太阳下山。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c8.405": {
+      "target": "终于，夜幕降临，巢穴陷入沉睡。你应该趁此机会寻找逃脱的方法……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

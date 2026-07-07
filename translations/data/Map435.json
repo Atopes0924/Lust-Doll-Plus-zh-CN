@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map435.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:19.463Z",
+    "formattedAt": "2026-07-06T18:35:01.826Z"
+  },
+  "entries": {
+    "e6.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c4.405": {
+      "target": "这里有东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p1.c2.405": {
+      "target": "这里有东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p3.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p4.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "sourceFile": "Map160.json",
+    "entryCount": 18,
+    "translatedCount": 18,
+    "updatedAt": "2026-07-06T18:34:18.558Z",
+    "formattedAt": "2026-07-06T18:35:00.255Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "这里的墙壁奇怪地变色了。试着触摸时，你穿了过去。看来这堵墙只是幻象。你鼓起勇气，走进墙壁，穿到了另一边……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "在墙的另一边，一座宏伟的塔楼悬浮在一个巨大的深坑之上。它一定受到某种幻术魔法的保护，因为从墙外完全看不见。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "沿着塔楼的阳台，你看到几个人影飞进飞出。他们看起来像长着蝙蝠翅膀和恶魔尾巴的人。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c2.405": {
+      "target": "这里的墙壁奇怪地变色了。试着触摸时，你穿了过去。看来这堵墙只是幻象。你鼓起勇气，走进墙壁，穿到了另一边……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c7.405": {
+      "target": "在墙的另一边，一座宏伟的塔楼悬浮在一个巨大的深坑之上。它一定受到某种幻术魔法的保护，因为从墙外完全看不见。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c9.405": {
+      "target": "沿着塔楼的阳台，你看到几个人影飞进飞出。他们看起来像长着蝙蝠翅膀和恶魔尾巴的人。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p2.c3.405": {
+      "target": "在墙的另一边，一座宏伟的塔楼悬浮在一个巨大的深坑之上。它一定受到某种幻术魔法的保护，因为从墙外完全看不见。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p2.c5.405": {
+      "target": "沿着塔楼的阳台，你看到几个人影飞进飞出。他们看起来像长着蝙蝠翅膀和恶魔尾巴的人。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"所以那天我看到了我的邻居。结果发现，他并没有被拐走，只是出去聚会然后生病回家了。有趣的故事，对吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.405": {
+      "target": "\"晚上，我看到其中一个邻居在外面。她不久前消失得无影无踪，所以看到她在那里我很惊讶。但是，她脸色苍白得奇怪，而且……有点吓人。所以我没有出去见她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "从那以后我再也没见过她。我现在有点害怕晚上出门。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "这里的魅魔向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "\"嘿，干得好，`name。如果你愿意，我会告诉其他人别再一直烦你了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.102.0": {
+      "target": "启用遭遇",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c5.102.1": {
+      "target": "禁用遭遇",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c8.405": {
+      "target": "\"当然，我会让大家知道你可以随便上~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c20.405": {
+      "target": "\"当然，我会传话让他们别再找你麻烦了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c22.405": {
+      "target": "不过，如果你碰巧‘找’上我们，那就另当别论了~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

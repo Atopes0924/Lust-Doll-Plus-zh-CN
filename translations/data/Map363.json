@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "sourceFile": "Map363.json",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:19.213Z",
+    "formattedAt": "2026-07-06T18:35:01.348Z"
+  },
+  "entries": {
+    "e3.p0.c12.405": {
+      "target": "\"我的好`name，我必须告诉你一件极其紧急的事。我……拥有这种力量，你看。这种……超自然的力量，过去曾多次救过我。我不会声称它万无一失！但这力量的准确性不容忽视！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c16.405": {
+      "target": "你看，`name，我小腿后面有几根细毛。这些毛……当我身处即将到来的危险时，它们会竖起来，甚至根据危险程度跳舞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c18.405": {
+      "target": "我仁慈的`name。我向你透露这个秘密的原因是，此刻，那些毛正竖着，而且正在跳舞！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c22.405": {
+      "target": "那可能是因为这里是奴隶贩子的藏身处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.405": {
+      "target": "\"奴-奴……奴隶贩子！？哦，天哪，`name！我们为什么要来这种丧尽天良的地方？如此愚蠢地踏入恶魔的巢穴……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c28.405": {
+      "target": "没事。他没什么好担心的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c30.405": {
+      "target": "\"我……是这样吗？……我相信你，`name。如果你认为在这个无法无天的地方我们不会遭遇不测，那我就跟着你……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c32.405": {
+      "target": "哦，天哪……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c0.108t": {
+      "target": "传送",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

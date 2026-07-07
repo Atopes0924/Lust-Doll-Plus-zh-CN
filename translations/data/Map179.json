@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map179.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.629Z",
+    "formattedAt": "2026-07-06T18:35:00.369Z"
+  },
+  "entries": {
+    "e3.p0.c0.320": {
+      "target": "墓地",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c0.108t": {
+      "target": "前往庄园",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "前往镇入口",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "前往小精灵巢穴",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

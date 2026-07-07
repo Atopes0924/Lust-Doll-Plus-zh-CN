@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "sourceFile": "Map105.json",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:18.360Z",
+    "formattedAt": "2026-07-06T18:34:59.926Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"欢迎来到‘活力羊’。我们售卖地下爱好者青睐的 niche 服饰。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"你知道吗，我永远不会穿在这里买的任何衣服。但这丝毫不妨碍我每次踏进这里都花一大笔钱。看看这些设计！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"你知道我觉得什么很酷吗？这里的一切曾经都是日常穿着。你能想象蒸汽朋克时尚曾经是普通服饰吗？那时人人都戴着高顶帽和贝雷帽，怎么样？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "颈部饰品",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "杂项",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "袜子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c0.108t": {
+      "target": "背部丝带",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c0.108t": {
+      "target": "耳环",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c0.108t": {
+      "target": "拖鞋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c0.108t": {
+      "target": "汉堡",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

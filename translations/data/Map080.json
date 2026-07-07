@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map080.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.294Z",
+    "formattedAt": "2026-07-06T18:34:59.787Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "男厕所",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "女厕所",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

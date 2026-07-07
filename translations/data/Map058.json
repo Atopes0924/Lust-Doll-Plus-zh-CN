@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "sourceFile": "Map058.json",
+    "entryCount": 11,
+    "translatedCount": 11,
+    "updatedAt": "2026-07-06T18:34:18.245Z",
+    "formattedAt": "2026-07-06T18:34:59.678Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "24小时塑形健身！",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c3.405": {
+      "target": "你走进了一家健身馆。房间两侧的墙壁都镶着镜子，让房间显得比实际大得多。房间里摆放着软垫长凳、一个哑铃架，还有一张用于地面训练的大垫子。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "摇滚俱乐部",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c3.405": {
+      "target": "踏入夜总会，狂野的摇滚乐灌入耳中。迪斯科球在明亮的舞池上洒下璀璨光芒，DJ 在电子台前调动着人群的气氛。这里似乎是新方舟城许多夜店常客尽情放松、舞去烦恼的热门地点。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.320": {
+      "target": "新方舟市",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c0.108t": {
+      "target": "奶牛女郎",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "“嘿，你觉得我能回牛奶农场吗？我保证不会那么滥用挤奶设备了……大概吧。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.102.0": {
+      "target": "邀请她去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c5.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c8.405": {
+      "target": "“耶——！挤奶机，我来啦！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "奶牛女郎离开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

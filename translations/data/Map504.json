@@ -1,0 +1,291 @@
+{
+  "_meta": {
+    "sourceFile": "Map504.json",
+    "entryCount": 40,
+    "translatedCount": 40,
+    "updatedAt": "2026-07-06T18:34:19.642Z",
+    "formattedAt": "2026-07-06T18:35:02.113Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "她睡着了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "\"……不，不要！求你了，别……救救我……我不想被‘拥抱’……！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c3.405": {
+      "target": "\"我们真的能自由吗？我不想抱太大希望，但是……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "\"人们在这里活不了多久。再过几个月，这里的人都会消失，换上一批新的奴隶。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"……也许这是我应得的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"不是我们不感激帮助。但我们能去哪里？我们只会再次被抓住，沦为奴隶。这就是我们这些不幸之人的命运。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"我听说矿井深处出了点麻烦。有些矿工挖到了沙虫巢穴。我怀疑守卫根本不会采取什么行动，只会无视问题，直到它自行消失。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "他呼吸非常急促。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"我……动不了了。请让我休息一下……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "\"我们有足够的武器反击。只要给我们信号！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "\"我们可以收集镐和铲子，但最好能有真正的武器。你有可以分给我们的吗？我们最多需要7件武器。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c17.405": {
+      "target": "你给了`v1件武器。注意：给出的武器将丢失。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.102.0": {
+      "target": "提供武器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c19.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c37.405": {
+      "target": "给予`term?``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c38.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c50.405": {
+      "target": "你交出了`term。你已给出`v1件武器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c53.405": {
+      "target": "\"谢谢，够了。我们会好好利用这些的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c74.405": {
+      "target": "\"别管我。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"专心休息。别想其他事。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "在这个房间里，你看到几个衣衫褴褛的奴隶蜷缩在肮脏的临时床铺上。你和卡西进来时，许多人好奇地转头看着你们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "\"这里的环境太……糟糕了。怎么能让人过这种日子……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "“你是谁？你不是守卫。你想对我们做什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "其中一个奴隶开口了，是个看起来年纪较大的男人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c15.102.0": {
+      "target": "告诉他你是来解放他们的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c15.102.1": {
+      "target": "告诉他该换班了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c15.102.2": {
+      "target": "告诉他你走错路了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c18.405": {
+      "target": "“解放我们？去哪儿？我们被沙漠包围着。就算逃出去也无处可去。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "“你敢拿这个开玩笑。我们中很多人好不容易才停止疼痛，得以入睡。这是他们在逼我们回去干活前唯一的喘息机会。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "“你来到这个地狱般的地方那一刻就已经走错路了。不过算了，我们想休息，别来烦我们就行。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "那个男人双眼凹陷，神情阴郁。看来这里的大多数人都已经认命了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.102.0": {
+      "target": "说服他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c32.102.1": {
+      "target": "别管他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c40.405": {
+      "target": "你告诉他们，如果他们想在这里烂下去，一直挖到身体垮掉，那是他们的选择。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c42.405": {
+      "target": "但如果他们想推翻压迫者，开始真正地活着，现在就是时候。之后不会再有机会了！任何愿意做必要之事的人，现在就站出来。否则，他们将永远活在暴君的脚下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c46.405": {
+      "target": "你振奋人心的话语似乎打动了一些人。终于，有一个人站起来走上前。接着是另一个。很快，你身后就有了一小群奴隶，准备为自由而战！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "“我们会在这里等到时机成熟。请帮我们逃离这个可怕的地方！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c55.405": {
+      "target": "你试图说服他们，要想自由就必须战斗，但……你的话似乎无法触动他们。过了一会儿，很明显他们只想独处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c60.405": {
+      "target": "“走吧，`name。我们不能再在这里浪费时间了。如果想帮助这些人，我们得靠自己。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,1166 @@
+{
+  "_meta": {
+    "sourceFile": "Map450.json",
+    "entryCount": 165,
+    "translatedCount": 165,
+    "updatedAt": "2026-07-06T18:34:19.493Z",
+    "formattedAt": "2026-07-06T18:35:01.860Z"
+  },
+  "entries": {
+    "e3.p0.c3.405": {
+      "target": "锁着呢。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.405": {
+      "target": "你打开了门。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "“你就打算站在那儿？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c18.405": {
+      "target": "“你就打算站在那儿？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.102.0": {
+      "target": "承认你不是奴隶贩子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c20.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c23.405": {
+      "target": "“……什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c25.102.0": {
+      "target": "坚持你不是奴隶贩子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c25.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c30.405": {
+      "target": "奴隶贩子呼叫同伙！他们很快围住你，把你拖到城郊的商队那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "“又是你？你最好赶紧滚，不然我叫所有人过来，让你后悔来这儿！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.102.0": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c46.102.1": {
+      "target": "留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c50.405": {
+      "target": "你趁奴隶贩子还没叫来同伙，飞快地逃走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c63.405": {
+      "target": "奴隶贩子呼叫同伙！他们很快围住你，把你拖到城郊的商队那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c73.405": {
+      "target": "奴隶贩子看着你，然后愣了一下。\\c[18]他很快变得充满敌意……！\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c75.405": {
+      "target": "“你带着那个纹身，想在这儿耍什么花招？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c81.102.0": {
+      "target": "虚张声势",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c81.102.1": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c81.102.2": {
+      "target": "什么都不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c95.405": {
+      "target": "你试图虚张声势，说你是他们的一员。似乎奏效了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c97.405": {
+      "target": "“什么，你是我们的人？天啊，别这么吓我。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c99.405": {
+      "target": "奴隶贩子打开门，让你进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c109.405": {
+      "target": "你试图虚张声势，说你是他们的一员。但不太有说服力……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c111.405": {
+      "target": "奴隶贩子呼叫同伙时，你飞快地逃跑了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c126.405": {
+      "target": "你在奴隶贩子叫来同伙之前迅速逃走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c139.405": {
+      "target": "奴隶贩子向其他人呼喊！他们很快包围了你，把你拖到城郊的商队那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c147.405": {
+      "target": "\"拍卖会上没有剩下的奴隶了。你得等到下次，可能还要过一段时间。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c151.405": {
+      "target": "\"你想要什么？是来买奴隶的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c153.102.0": {
+      "target": "询问购买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c153.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c156.405": {
+      "target": "奴隶贩子上下打量着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c158.405": {
+      "target": "\"新货还没到。我们很快会举办一场拍卖会，到时候再来看看吧。拍卖期间你可以竞拍奴隶，如果有特别想要的。或者你也可以等到拍卖结束后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c160.405": {
+      "target": "没卖掉的我们会再留一段时间，到时候你可以直接买。虽然只能挑剩下的，但比拍卖时竞拍便宜，前提是拍卖后还有剩下的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c162.405": {
+      "target": "你要等到拍卖会吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c164.102.0": {
+      "target": "等待拍卖",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c164.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c7.405": {
+      "target": "\"多亏了我们的老大米哈伊尔，我们的运作才如此紧密。其他人不可能独自组织或搞清楚这一切。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "\"这个地方只是用来储存和打扮奴隶，然后拍卖给城里的富人。我们实际上在别处进行所有的奴隶训练，在沙漠里的秘密藏身处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "但你已经知道了，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "\"总是要遮住脸，真是麻烦，你不觉得吗？我们才是别人该害怕的人，为什么我们要小心被谁看到？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "你注意到了他的纹身……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "你在城里消磨时间，等待下一次拍卖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "终于，奴隶屋外聚集了一群人。看来拍卖要开始了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "一个奴隶贩子走上台，做了简短的开场白。看来出价以1000为单位递增。例如，出价5相当于5000信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "……看来只有少数几个人准备竞拍奴隶。大多数人似乎只是来看热闹的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "第一个奴隶被带上来。一个年轻、神色焦虑的黑皮肤女士！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "起拍价25！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.102.0": {
+      "target": "加价1",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c35.102.1": {
+      "target": "加价3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c35.102.2": {
+      "target": "加价5",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c35.102.3": {
+      "target": "不出价",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c39.405": {
+      "target": "你出价`v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c44.405": {
+      "target": "你出价`v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "你出价`v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c53.405": {
+      "target": "你决定不出价。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c68.405": {
+      "target": "有人出价`v2！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c70.405": {
+      "target": "另一个人出价`v3！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c77.405": {
+      "target": "另一个人出价`v3！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c89.405": {
+      "target": "突然，你被人从背后推了一把！你撞到前面的人，导致他们打翻了饮料！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c92.405": {
+      "target": "花了一点时间才消除误会。与此同时，其他人继续出价。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c94.405": {
+      "target": "当你抬起头时，至少看到了那个女人和新主人走下舞台……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c105.405": {
+      "target": "有几个人出价，最终有人以`v3信用点中标！女人跟着他们走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c116.405": {
+      "target": "下一个奴隶上来了。一个肌肉男！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c118.405": {
+      "target": "起拍价30！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c129.102.0": {
+      "target": "加价1",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c129.102.1": {
+      "target": "加价3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c129.102.2": {
+      "target": "出价 +5",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c129.102.3": {
+      "target": "不出价",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c133.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c138.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c143.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c147.405": {
+      "target": "你决定不出价。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c161.405": {
+      "target": "……片刻之后，有人出价 `v3！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c169.405": {
+      "target": "有人跟着出价 `v2！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c171.405": {
+      "target": "然后又有人出价 `v3！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c181.405": {
+      "target": "就在这时，你感到鼻子里面一阵痒……！你揉了揉，但痒意不退！……你要打喷嚏了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c194.405": {
+      "target": "你打了一个响亮的喷嚏！呼！真爽！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c197.405": {
+      "target": "你抬起头，正好看到别人赢得了竞拍！哎呀。那个男人很快就跟他们走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c208.405": {
+      "target": "那个男人收到了几个出价，最终以 `v3 信用点成交。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c218.405": {
+      "target": "今晚最后一个奴隶登场了。奴隶贩子们把他们从下面带上来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c238.405": {
+      "target": "那是一个火辣的女孩，有着狂野的红发……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c240.405": {
+      "target": "她站得笔直，昂着头，丝毫没有被众人注视她赤裸身体的目光吓到。她的眼中闪烁着其他奴隶所没有的光芒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c242.405": {
+      "target": "起拍价 40！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c254.102.0": {
+      "target": "出价 +1",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c254.102.1": {
+      "target": "出价 +3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c254.102.2": {
+      "target": "出价 +5",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c254.102.3": {
+      "target": "不出价",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c258.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c263.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c268.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c272.405": {
+      "target": "你决定不出价。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c287.405": {
+      "target": "有人出价 `v2！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c289.405": {
+      "target": "然后，有人出价 `v3！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c297.405": {
+      "target": "有人跟着出价 `v2！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c299.405": {
+      "target": "然后另一个，出价 `v3！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c307.405": {
+      "target": "然后有人出价 `v2！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c309.405": {
+      "target": "然后…… `v3！竞争激烈！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c325.405": {
+      "target": "你看着其他人疯狂竞拍这最后一个奴隶，每个人都希望将她据为己有。出价稳步上升，竞拍者一个接一个地退出……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "突然，一个离谱的出价出现了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "一个深色皮肤、头戴头巾的老年男子出现在视野中。他身旁簇拥着几个肌肉发达的男人，无疑是他的保镖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.405": {
+      "target": "人群中传来一阵低语。你听到有人低声说着“国王萨乌尔”这个名字。这个肥胖的男人就是他吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c30.102.0": {
+      "target": "出价 +1",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c30.102.1": {
+      "target": "出价 +3",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c30.102.2": {
+      "target": "出价 +5",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c30.102.3": {
+      "target": "不出价",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c35.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c47.405": {
+      "target": "你出价 `v1！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c52.405": {
+      "target": "你决定不出价。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c64.405": {
+      "target": "索尔国王停顿了一下。他似乎正在考虑什么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c72.405": {
+      "target": "……99,000 信用点。远超初始出价的两倍。人群中一片寂静。所有人都看着你，等待你的回应……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c75.102.0": {
+      "target": "出价 100",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c75.102.1": {
+      "target": "不出价",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c81.405": {
+      "target": "你决定不出价。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c92.405": {
+      "target": "索尔出价 `v3！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c106.405": {
+      "target": "以 `v1 信用点的出价，索尔国王获胜！人群分开，给他让出空间，他走到前面，领取了他的新奴隶——那个火辣的长发红发女郎。他带着她走下舞台，回到城中，保镖们紧随其后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c111.405": {
+      "target": "你出价 100！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c113.405": {
+      "target": "索尔国王没有说话。所有人都屏息注视着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c118.405": {
+      "target": "终于，他微笑着挥了挥手，认输了！人群沸腾了！你赢得了竞拍！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c121.405": {
+      "target": "你走到前面。所有人都看着你交出所需的信用点，确认你确实有足够的资金。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c123.405": {
+      "target": "拍卖师将锁链和钥匙交给了你的新奴隶。当你带她走下舞台时，索尔国王亲自过来迎接你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c128.405": {
+      "target": "“真是令人惊叹的财富展示，`sir。请原谅我的唐突，我叫索尔。能否有幸得知您的名字？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c130.102.0": {
+      "target": "自我介绍",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c130.102.1": {
+      "target": "保持沉默",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c134.405": {
+      "target": "“`name。好名字。我会记住的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c136.405": {
+      "target": "他伸出了手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c138.102.0": {
+      "target": "握手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c138.102.1": {
+      "target": "让他晾着",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c138.102.2": {
+      "target": "亲密地握住他的手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c141.405": {
+      "target": "你握住了他的手。他的手大而温暖，握力坚定，适合一个习惯于这种场合的男人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c143.405": {
+      "target": "他向你恭敬地点点头，松开了你的手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c145.405": {
+      "target": "\"恭喜你获得新奴隶，`name。毫无疑问，她将成为你家庭中的优秀一员。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c150.405": {
+      "target": "你没有动。过了一会儿，他收回了手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c152.405": {
+      "target": "\"一个谨慎的`man，我明白了。我尊重这一点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c157.405": {
+      "target": "你握住他的大手。你握着它。你继续握着。你用指尖轻轻抚摸他的手掌，同时目不转睛地盯着他的眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c159.405": {
+      "target": "当他试图抽回手时，你紧紧抓住，迫使他从你的指间滑出。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c162.405": {
+      "target": "他看起来有点不自在，尴尬地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c164.405": {
+      "target": "\"啊……一种不寻常的问候方式。我一定会记住你的，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c171.405": {
+      "target": "\"哦，一个神秘的`man。好吧，如果你希望保持匿名，我会尊重你的意愿。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c177.405": {
+      "target": "说完，他离开了，他的保镖跟在后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c185.405": {
+      "target": "拍卖结束了。奴隶贩子们回到奴隶屋，人群散去。很快，舞台区域又空无一人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c191.405": {
+      "target": "你站在那里，手里牵着新奴隶的链子。她站在那里，怒视着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c194.405": {
+      "target": "你自我介绍，并询问她的名字。过了一会儿，她开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c196.405": {
+      "target": "\"纽特。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c198.405": {
+      "target": "她的名字是纽特？她点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c201.102.0": {
+      "target": "留下她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c201.102.1": {
+      "target": "放她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c205.405": {
+      "target": "你考虑把她留作奴隶，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c219.405": {
+      "target": "你解开她的束缚，放她自由。你告诉她，她自由了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c221.405": {
+      "target": "她疑惑地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c223.405": {
+      "target": "“你是什么意思？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c225.405": {
+      "target": "就是你听到的意思。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c229.405": {
+      "target": "令人惊讶的是，这似乎反而让她更加生气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c231.405": {
+      "target": "“我无法仅仅通过解开锁链就获得自由。每个人都看到你买下了我。他们会把我当成逃跑的奴隶。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c233.405": {
+      "target": "看来没那么简单。那她怎样才能获得自由？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c235.405": {
+      "target": "“不可能。只要我还待在阳光镇，我就是你的财产。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c239.405": {
+      "target": "也就是说你必须带她离开阳光镇。她看起来很生气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c241.405": {
+      "target": "“我不会离开阳光镇。这是我的家，即使我必须戴着锁链生活在这里。如果你想强行带我离开，那就试试看。我不会让你轻易得逞的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c243.405": {
+      "target": "作为一个奴隶，她可真够倔强的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c247.405": {
+      "target": "好吧，事实是，你没有必要把她留在身边。如果她想留在这里，那就随她吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c249.405": {
+      "target": "“这是什么嘲弄？只有傻瓜才会花这么多钱来放我自由。你在耍我。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c251.405": {
+      "target": "她想怎么想就怎么想吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c255.405": {
+      "target": "“……那么，我走了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c257.405": {
+      "target": "她开始离开。你看着她走远，消失在建筑物后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,1741 @@
+{
+  "_meta": {
+    "sourceFile": "CommonEvents.json",
+    "entryCount": 242,
+    "translatedCount": 242,
+    "updatedAt": "2026-07-06T18:34:18.016Z",
+    "formattedAt": "2026-07-06T18:34:59.346Z"
+  },
+  "entries": {
+    "e87.p0.c4.405": {
+      "target": "你躺下准备睡觉。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e108.p0.c132.405": {
+      "target": "你用`weapon攻击`enemy！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e108.p0.c136.405": {
+      "target": "你用`weapon攻击`enemy！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e108.p0.c143.405": {
+      "target": "你用`weapon挑逗`enemy！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e109.p0.c4.122": {
+      "target": "你面对`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e112.p0.c5.405": {
+      "target": "你喝下一瓶体力饮料！`pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c14.405": {
+      "target": "你喝下一瓶魔力药水！`mpheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c24.405": {
+      "target": "你将一瓶欲情药水泼向`enemy！似乎没有任何效果！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c30.405": {
+      "target": "你将一瓶欲情药水泼向`enemy！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c33.122": {
+      "target": "lusttonic",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"lusttonic\""
+    },
+    "e112.p0.c44.405": {
+      "target": "你喝下一些美味的恶魔奶！`pheal `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c55.405": {
+      "target": "你喝下一些美味的天使奶！`pheal `lheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c64.405": {
+      "target": "你喝下一瓶体力饮料！`pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c73.405": {
+      "target": "你喝下一瓶魔力药水！`mpheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c83.405": {
+      "target": "你将一瓶欲情药水泼向`enemy！似乎没有任何效果！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c89.405": {
+      "target": "你将一瓶欲情药水泼向`enemy！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e112.p0.c92.122": {
+      "target": "lusttonic",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"lusttonic\""
+    },
+    "e122.p0.c4.405": {
+      "target": "你准备反击……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e122.p0.c29.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e124.p0.c43.122": {
+      "target": "drainkiss",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"drainkiss\""
+    },
+    "e125.p0.c5.405": {
+      "target": "你扑上去吮吸`enemy，吸取他们的能量！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e125.p0.c10.405": {
+      "target": "你亲吻`enemy，用你的力量吸走他们的生命力！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e125.p0.c15.405": {
+      "target": "你的嘴唇与`enemy接触，偷走他们的力量！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e125.p0.c20.405": {
+      "target": "你亲吻并从`enemy身上窃取力量！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e126.p0.c19.122": {
+      "target": "`enemy被震惊了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 114,
+      "rawScript": "\"`enemy is shocked!\""
+    },
+    "e126.p0.c24.122": {
+      "target": "elecshock",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"elecshock\""
+    },
+    "e127.p0.c5.405": {
+      "target": "你将能量注入双手，对`enemy释放出痛苦的电击！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e127.p0.c10.405": {
+      "target": "你抓住`enemy的身体，让电流涌遍他们全身！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e127.p0.c15.405": {
+      "target": "你的双手接触到`enemy，用电流电击他们！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e127.p0.c20.405": {
+      "target": "抓住`enemy，你将魔力集中于双手，召唤出电击！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e128.p0.c4.122": {
+      "target": "`enemy被击晕了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 115,
+      "rawScript": "\"`enemy is stunned!\""
+    },
+    "e128.p0.c5.122": {
+      "target": "`enemy不再被击晕！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 114,
+      "rawScript": "\"`enemy is no longer stunned!\""
+    },
+    "e128.p0.c23.122": {
+      "target": "hypnoticeyes",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"hypnoticeyes\""
+    },
+    "e129.p0.c3.405": {
+      "target": "你将魔力注入双眼，催眠了`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e129.p0.c7.405": {
+      "target": "`enemy被击晕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e129.p0.c13.405": {
+      "target": "`enemy攻击力下降！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e129.p0.c19.405": {
+      "target": "`enemy防御力下降！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e129.p0.c25.405": {
+      "target": "`enemy感到一阵强烈的性奋！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e131.p0.c13.122": {
+      "target": "facing",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"facing\""
+    },
+    "e132.p0.c9.122": {
+      "target": "你无法移动！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You can't move!\""
+    },
+    "e132.p0.c12.122": {
+      "target": "你可以再次移动了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You can move again!\""
+    },
+    "e132.p0.c18.405": {
+      "target": "`txt",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e132.p0.c48.405": {
+      "target": "`txt",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e132.p0.c162.102.0": {
+      "target": "挣扎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e132.p0.c162.102.1": {
+      "target": "攻击",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e132.p0.c162.102.2": {
+      "target": "情境",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e132.p0.c162.102.3": {
+      "target": "使用物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e132.p0.c162.102.4": {
+      "target": "使用技能",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e132.p0.c162.102.5": {
+      "target": "被动",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e132.p0.c165.122": {
+      "target": "struggle",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"struggle\""
+    },
+    "e132.p0.c170.122": {
+      "target": "attack",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"attack\""
+    },
+    "e136.p0.c50.102.0": {
+      "target": "防御",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e136.p0.c50.102.1": {
+      "target": "等待",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e136.p0.c50.102.2": {
+      "target": "投降",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e136.p0.c50.102.3": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e136.p0.c56.405": {
+      "target": "你防御了`enemy的下一次攻击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e136.p0.c67.122": {
+      "target": "guard",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"guard\""
+    },
+    "e136.p0.c70.122": {
+      "target": "wait",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"wait\""
+    },
+    "e136.p0.c75.405": {
+      "target": "向`enemy投降？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e136.p0.c76.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e136.p0.c76.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e136.p0.c83.405": {
+      "target": "你向`enemy投降了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e136.p0.c86.122": {
+      "target": "surrender",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"surrender\""
+    },
+    "e136.p0.c95.122": {
+      "target": "run",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"run\""
+    },
+    "e136.p0.c106.405": {
+      "target": "你拔腿就跑，把`enemy甩在身后！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e136.p0.c118.405": {
+      "target": "你试图逃跑，但无法摆脱`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e137.p0.c81.405": {
+      "target": "你格挡并反击了`enemy的攻击！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e137.p0.c96.405": {
+      "target": "`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e137.p0.c110.405": {
+      "target": "`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e137.p0.c125.405": {
+      "target": "`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e137.p0.c142.405": {
+      "target": "`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e137.p0.c157.405": {
+      "target": "`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e137.p0.c168.405": {
+      "target": "黑暗触手缩回它们的传送门，然后传送门关闭了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e138.p0.c9.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c9.405": {
+      "target": "[你仍然违反规定。你公然挥舞武器，并且暴露过多皮肤。你将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c14.405": {
+      "target": "[你仍然违反规定。你公然挥舞武器。你将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c19.405": {
+      "target": "[你仍然违反规定。你穿着过于暴露。你将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c28.405": {
+      "target": "[你不再违反规定。日安，市民。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c30.405": {
+      "target": "UNA守卫返回岗位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c51.405": {
+      "target": "一名UNA守卫飞到你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c54.405": {
+      "target": "[警告：你穿着过于暴露，并且公然挥舞武器。你必须在10秒内遮盖好并收起武器，否则将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c59.405": {
+      "target": "[警告：你公然挥舞武器。请在10秒内藏好，否则将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c64.405": {
+      "target": "[警告：你穿着过于暴露。你必须在10秒内遮盖好，否则将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c70.102.0": {
+      "target": "整理衣服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e147.p0.c70.102.1": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e147.p0.c70.102.2": {
+      "target": "什么都不做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e147.p0.c91.405": {
+      "target": "你从UNA守卫手中逃脱！甩掉它后，你躲进上纽阿克，回到电梯码头，在那里等待一切平息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c107.405": {
+      "target": "你试图逃跑，但UNA守卫紧追不舍！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c109.405": {
+      "target": "[你未能在规定时间内服从。现在你将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e147.p0.c116.405": {
+      "target": "[你未能在规定时间内服从。现在你将被逮捕。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e148.p0.c4.405": {
+      "target": "\\c[4]你想继续玩吗？因为\\c[18]你无法逃脱你的命运\\c[4]，这只是为了看看你被困后会发生什么。包含性癖：\\c[27]`term\\c[4]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e148.p0.c6.405": {
+      "target": "注意不要覆盖你的存档！但如果覆盖了，你可以使用自动存档（存档文件1），或开始新游戏+。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e148.p0.c17.102.0": {
+      "target": "继续",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e148.p0.c17.102.1": {
+      "target": "返回标题",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e150.p0.c19.405": {
+      "target": "你喝下了汤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c21.405": {
+      "target": "你呃……大概不该喝那个。`dmg``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c35.405": {
+      "target": "你喝下了汤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c37.405": {
+      "target": "不算难喝。也不算好喝。但不算难喝。`pheal``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c47.405": {
+      "target": "你喝下了汤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c49.405": {
+      "target": "太好喝了！再来一碗！`pheal``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c60.405": {
+      "target": "你喝下了汤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c62.405": {
+      "target": "这味道让你觉得自己做了坏事……`pheal `ldmg``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c72.405": {
+      "target": "你使用了驱散喷雾！直到下次睡觉前，遭遇会减少。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c82.405": {
+      "target": "你吃下了美味点心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c84.405": {
+      "target": "吃完苹果后，你感觉更健康了！`pheal``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c93.405": {
+      "target": "你吃下了美味点心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c95.405": {
+      "target": "吃完苹果后，你感觉格外健康！`pheal``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c104.405": {
+      "target": "这条奇怪的鱼身上覆盖着神秘的融化奶酪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c106.405": {
+      "target": "它对你微笑。你感到不祥之兆。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c114.405": {
+      "target": "你咬了一口紫色蘑菇。味道相当酸爽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c116.405": {
+      "target": "你感到与自然更加协调。 `mpheal``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c173.405": {
+      "target": "你吃掉了那块奶酪！太饱了！ `pheal``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c183.405": {
+      "target": "你吃掉了你的那块奶酪！太饱了！……而且很下流。 `pheal `ldmg``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c193.405": {
+      "target": "你吃掉了那片奶酪！美味！ `pheal``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e150.p0.c203.405": {
+      "target": "你吃掉了那片奶酪！美味！……而且有点下流。 `pheal `ldmg``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e154.p0.c12.405": {
+      "target": "林尼可爱地笑了！ `enemy变得不愿攻击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e154.p0.c23.405": {
+      "target": "林尼抓住`enemy，释放电击！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e154.p0.c33.405": {
+      "target": "林尼亲吻`enemy，吸取大量能量！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e155.p0.c7.405": {
+      "target": "琳达用肉触手抽打`enemy！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e155.p0.c15.405": {
+      "target": "琳达尖叫着蜷缩在角落里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e155.p0.c18.405": {
+      "target": "“别让它吃了我！我还年轻，不想死！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e155.p0.c32.405": {
+      "target": "琳达站得远远的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e155.p0.c35.405": {
+      "target": "“尽量别弄坏任何设备！至少那些看起来还能用的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e155.p0.c48.405": {
+      "target": "琳达把附近的实验用品扔向`enemy！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e155.p0.c56.405": {
+      "target": "琳达专注于敌人！他们似乎失去了力量！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e156.p0.c3.405": {
+      "target": "卡西敏捷地绕着`enemy跳跃，分散其注意力并降低其警惕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e156.p0.c15.405": {
+      "target": "卡西用锋利的爪子划向`enemy！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e157.p0.c3.405": {
+      "target": "艾琳从远处向你喊出鼓励的话！你感到有点动力了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e157.p0.c10.405": {
+      "target": "Alynn 准备战斗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e157.p0.c12.405": {
+      "target": "……他突然改变主意，反而跑开躲起来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e157.p0.c20.405": {
+      "target": "Alynn 在 `enemy 周围跳来跳去，疯狂挥舞手臂大喊大叫！`enemy 暂时被分散了注意力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e170.p0.c4.405": {
+      "target": "你满脑子只想着有多想触碰自己……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e170.p0.c9.405": {
+      "target": "你极度难以克制自己，恨不得现在就当场自慰……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e170.p0.c15.405": {
+      "target": "你的肉棒不停地抽动，不断提醒着你那急切的欲望……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e170.p0.c19.405": {
+      "target": "你的小穴不停地抽痛，不断提醒着你那急切的欲望……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e174.p0.c5.405": {
+      "target": "你敏锐地意识到自己裸露的身体……你现在看起来多么淫荡……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e174.p0.c10.405": {
+      "target": "羞耻和屈辱感让你的脸颊涨得通红。你必须把自己遮起来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e174.p0.c15.405": {
+      "target": "现在有那么多双眼睛看着你……他们在看你……看你那羞耻的裸体……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c13.405": {
+      "target": "好痒……好开心……！好痒……好开心……！好……痒…………但好开心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c18.405": {
+      "target": "痒痒痒……开心开心……！又痒又开心！痒得开心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c23.405": {
+      "target": "谁痒了……你痒了！痒得太棒了！好开心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c28.405": {
+      "target": "痒就是生命！痒就是爱！还能比这更美好吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c33.405": {
+      "target": "这里痒痒！那里痒痒！到处都痒痒！生活真美好！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c45.405": {
+      "target": "你的皮肤好痒！不过你好像有点喜欢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c50.405": {
+      "target": "你在附近的表面上摩擦身体，暂时缓解了遍及全身的瘙痒。不过你好像还挺享受？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c55.405": {
+      "target": "你痒得停不下来！不过其实还挺好玩的……！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c69.405": {
+      "target": "你的皮肤好痒！你不停地抓挠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c74.405": {
+      "target": "你抓挠着身体，暂时缓解了遍及全身的瘙痒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c83.405": {
+      "target": "你的皮肤好痒！你希望能挠一挠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c88.405": {
+      "target": "你在附近的表面上摩擦身体，暂时缓解了遍布全身的瘙痒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e175.p0.c95.405": {
+      "target": "你痒得停不下来！快把你逼疯了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e176.p0.c4.405": {
+      "target": "你的身体感觉现在恢复了正常的敏感度！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e176.p0.c14.405": {
+      "target": "风吹过你的皮肤。感觉……令人兴奋……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e176.p0.c19.405": {
+      "target": "仅仅是空气拂过身体的感觉就奇怪地让你兴奋起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e176.p0.c24.405": {
+      "target": "你似乎忍不住要触摸自己。感觉异常刺激……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e177.p0.c5.405": {
+      "target": "你的乳头感受到夹子向下拉扯的重量。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e177.p0.c10.405": {
+      "target": "你感觉好像有人在不停地捏你的乳头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e177.p0.c15.405": {
+      "target": "你的乳头因持续的挤压而抽痛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e178.p0.c5.405": {
+      "target": "你睾丸的皮肤感觉很紧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e178.p0.c10.405": {
+      "target": "戴着这些夹子走路很困难。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e178.p0.c15.405": {
+      "target": "感觉好像有人抓着你的睾丸的松弛皮肤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e179.p0.c5.405": {
+      "target": "睾丸上持续的震动让你心神不宁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e179.p0.c10.405": {
+      "target": "你无法不极度在意睾丸上的嗡嗡感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e179.p0.c15.405": {
+      "target": "你的睾丸因被长时间震动而感到刺痛和怪异！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e180.p0.c5.405": {
+      "target": "有什么东西在你体内移动！你停顿了一下，对这种内部的胀满感感到不安。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e180.p0.c10.405": {
+      "target": "你感觉到有东西压迫着你的肛壁。有东西在你的肛门内部挑逗，但你把它夹了回去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e180.p0.c15.405": {
+      "target": "你的肚子好胀……好像有什么东西在里面移动……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e181.p0.c6.405": {
+      "target": "你的乳头奇痒无比。你尽力忍住不去揉搓它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e181.p0.c11.405": {
+      "target": "你轻轻揉搓一个乳头，试图缓解瘙痒。这动作非常轻柔，结果却没什么帮助。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e181.p0.c16.405": {
+      "target": "乳头上持续的感觉正慢慢把你逼疯..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e182.p0.c5.405": {
+      "target": "你感觉到精液从体内漏出。它顺着大腿滴落，又湿又黏，令人恶心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e182.p0.c10.405": {
+      "target": "你胀得厉害，连移动都很费劲。你真想找个地方坐下，再也不动了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e182.p0.c15.405": {
+      "target": "每走一步，你的肚子都会晃动。液体在你体内晃荡，你感到胃里一阵恶心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e183.p0.c5.405": {
+      "target": "你的阴部绳子摩擦着阴蒂，让你兴奋起来！你挪动重心想把它移开，结果反而磨得更厉害了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e183.p0.c10.405": {
+      "target": "每走一步，绳子都会摩擦你的阴部！太刺激了……让你难以集中注意力。最糟的是，你对此几乎无能为力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e183.p0.c15.405": {
+      "target": "你感觉到绳子在双腿间敏感地摩擦！它正好在你移动时给爱之按钮施加压力。不幸的是，你不可能不动……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e184.p0.c4.405": {
+      "target": "你的头砰砰直跳！让你想蜷缩起来，在某个黑暗的房间里昏过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e184.p0.c9.405": {
+      "target": "一阵恶心涌上心头，你咽下了想吐午饭的冲动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e184.p0.c14.405": {
+      "target": "你的视野不停地旋转再旋转。非得这样不可吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e185.p0.c4.405": {
+      "target": "你打着嗝，跌跌撞撞，看起来晕乎乎的，感觉棒极了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e185.p0.c9.405": {
+      "target": "你感觉……可爱！或者性感。甚至可能是性感可爱~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e185.p0.c14.405": {
+      "target": "你被一块石头绊倒了。或者可能是你自己的两只脚。或者根本什么都没有。真的很难说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e186.p0.c6.405": {
+      "target": "硬挺乳头上的震动让你发狂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e186.p0.c11.405": {
+      "target": "你的乳头简直硬得要命..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e186.p0.c16.405": {
+      "target": "你不知道自己还能忍受这种乳头刺激多久！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e186.p0.c24.405": {
+      "target": "持续的震动让你的乳头感到刺痛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e186.p0.c29.405": {
+      "target": "在持续的刺激下，你感觉乳头都凸出来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e186.p0.c34.405": {
+      "target": "乳头上的嗡嗡声感觉真刺激……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e187.p0.c47.405": {
+      "target": "你的胸罩活过来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e187.p0.c54.405": {
+      "target": "你的内裤苏醒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e187.p0.c62.405": {
+      "target": "你的长袜开始蠕动并移动起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c3.405": {
+      "target": "你的活体内衣很快就让你难以承受了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c6.405": {
+      "target": "你的胸罩不断摩擦着你的`breasts，有节奏地挤压和释放！你能感觉到一根根触手舔舐着你肿胀的乳头，没有放过任何一个敏感的凸起和周围的乳晕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c12.405": {
+      "target": "你的内裤裆部不断在你完全勃起的阴茎上磨蹭！每一秒你都被无尽的抚摸攻击着过于敏感的皮肤，一次又一次地冲击着你想要射精的冲动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c17.405": {
+      "target": "你悸动的阴部无法逃脱所有触碰它的触手！即使你扭动臀部，你的内裤仍然紧贴你的裆部，用其渗出的黏滑春药触手在你体内猥亵！它们不断在你湿透的隧道内摩擦，刺激你的内壁，带来永不停歇的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c21.405": {
+      "target": "你感觉到内裤在你柔嫩的臀部上摸索和摩擦！触手不断挤进你的臀缝之间，上下轻拂，挑逗你会阴和股沟的敏感皮肤，甚至进入你的肛门入口！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c27.405": {
+      "target": "你感觉到无数根来自长袜的触手摩擦着你纤细的双腿、柔软的脚底和每一根脚趾之间！你只能勉强站立，而每一寸敏感皮肤都被春药浸透，被无尽的舔舐般的抚摸挑逗，你根本无法逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c42.405": {
+      "target": "……够了，你再也受不了了！你双膝跪地，剧烈颤抖着，大声呻吟着高潮了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e188.p0.c44.405": {
+      "target": "当然，就算你高潮了，也不意味着你的内衣会停止猥亵你。即使你沉浸在快感中，你仍然能感觉到无尽的触手攻击着你最敏感的地方。它们真的不会停下来，除非被命令停止，或者你把它们脱掉..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e192.p0.c4.405": {
+      "target": "你感到一阵颤抖传遍全身。你的乳房喷出乳汁，留下一小条细流顺着你的前胸淌下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e192.p0.c10.405": {
+      "target": "你感到乳房紧绷肿胀。你想捏它们，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e192.p0.c14.405": {
+      "target": "你感到乳房紧绷肿胀。你捏住乳头，一小股乳汁喷出，顺着你的手指滴落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e192.p0.c21.405": {
+      "target": "你的乳房突然喷出乳汁。乳汁顺着你的身体流下，感觉又挑逗又湿漉漉的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e192.p0.c26.405": {
+      "target": "你的乳房隐隐作痛。过了一会儿，你感到稍微缓解了一些，但乳头周围还是湿的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c7.405": {
+      "target": "你感到肚子里有东西在踢！你揉了揉被踢的地方，安抚着体内正在成长的宝宝。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c11.405": {
+      "target": "你感到肚子里有东西在踢！你想揉一揉，但你的手现在正……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c18.405": {
+      "target": "你感到相当饥饿。这很合理，毕竟你现在是两个人吃饭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c23.405": {
+      "target": "你的肚子感觉柔软而肿胀。你小心翼翼地行动，尽量不在当前状态下过度劳累。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c37.405": {
+      "target": "你感到有些昏昏欲睡。而且比平时更饿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c42.405": {
+      "target": "你的胸部相当柔软。触摸时感觉敏感而肿胀。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c47.405": {
+      "target": "你感到胃里有一种饱胀感。一阵恶心涌上心头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c52.405": {
+      "target": "你的胸部感觉浮肿。触摸乳头时，发现周围区域有些湿润。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c71.405": {
+      "target": "你怀孕已经有一段时间了。你的腹部明显隆起，你能感觉到里面有生命在活动。你的胸部也变大了，为哺乳做好了准备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e193.p0.c73.405": {
+      "target": "由于你的身体现在正在孕育另一个生命，你发现自己比以前精力更少。找个安全的地方分娩可能是个好主意……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e194.p0.c15.405": {
+      "target": "你的身体在乞求你睡觉！你几乎无法保持清醒..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e194.p0.c29.405": {
+      "target": "你感到非常困倦。这开始影响你的行动能力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e194.p0.c42.405": {
+      "target": "你已经醒了很长时间，开始感到有点困了。也许你应该找个地方休息一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e196.p0.c4.405": {
+      "target": "够了。你再也忍不住了……你……快要高潮了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e196.p0.c9.405": {
+      "target": "你当场达到高潮，快感传遍全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e196.p0.c15.405": {
+      "target": "\"哇！你呃……你还好吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e196.p0.c26.405": {
+      "target": "高潮过后，你喘了口气，然后尽可能清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c14.405": {
+      "target": "你屁股里的振动让你充满强烈的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c19.405": {
+      "target": "你觉得你会因为这些在你屁眼里的振动而高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c24.405": {
+      "target": "你屁股的振动感觉非常刺激！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c32.405": {
+      "target": "你的屁股随着里面跳蛋的强度而颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c37.405": {
+      "target": "你夹紧臀部，感觉到振动在你的体内隆隆作响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c42.405": {
+      "target": "你屁股里的振动让你充满淫荡的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c70.405": {
+      "target": "你花了一点时间压抑住因小穴内强烈振动而发出的快感叹息！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c75.405": {
+      "target": "你感到生殖器上传来强烈的震动，让你忍不住大声呻吟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c80.405": {
+      "target": "震动感在你的小穴壁上荡漾，挑逗着你接近高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c88.405": {
+      "target": "你的小穴因跳蛋的刺激而变得湿润。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c93.405": {
+      "target": "小穴里的跳蛋传来一阵有节奏的震动，让你浑身一颤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c98.405": {
+      "target": "由于小穴里持续的嗡嗡震动，你很难走直线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c121.405": {
+      "target": "肉棒上的震动让你欲火焚身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c126.405": {
+      "target": "你的阴茎因兴奋而抽动、胀痛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c131.405": {
+      "target": "你感到一股强烈的射精冲动从腹股沟升起……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c139.405": {
+      "target": "震动挑逗着你的肉棒，刺激它勃起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c144.405": {
+      "target": "你的阴茎在跳蛋的刺激下轻轻抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c149.405": {
+      "target": "跳蛋在你敏感的肉棒上愉快地嗡嗡作响，让你充满淫荡的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c184.405": {
+      "target": "你的跳蛋正对着你的`cock嗡嗡作响！太让人分心了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c189.405": {
+      "target": "你的`cock跳蛋在你的生殖器上嗡嗡作响，催促你高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e197.p0.c194.405": {
+      "target": "你的`cock因持续震动而感到刺痛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

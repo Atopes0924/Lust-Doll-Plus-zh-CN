@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map472.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.559Z",
+    "formattedAt": "2026-07-06T18:35:01.969Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "\"哎呀，最好把酒收起来。要是米哈伊尔发现我在上班时喝酒，非把我揍得半死不可。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "...操，我什么时候变得这么怂了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "商店",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

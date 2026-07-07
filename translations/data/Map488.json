@@ -1,0 +1,830 @@
+{
+  "_meta": {
+    "sourceFile": "Map488.json",
+    "entryCount": 117,
+    "translatedCount": 117,
+    "updatedAt": "2026-07-06T18:34:19.596Z",
+    "formattedAt": "2026-07-06T18:35:02.032Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.405": {
+      "target": "被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "尼莫萨",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "宁芙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e13.p0.c10.405": {
+      "target": "宁芙突然喊叫起来！你附近有坑吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "宁芙突然喊叫起来！但你不明白他在说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.102.0": {
+      "target": "继续前进",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c20.102.1": {
+      "target": "返回",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c30.405": {
+      "target": "你后退了。他似乎放松了一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.405": {
+      "target": "你面前是一条相对普通的小路，通向另一扇石门。你看到`term在对面的类似小路上。看起来`he在看着你，等着你先过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c19.405": {
+      "target": "你面前是一条相对普通的小路，通向另一扇石门。你看到`term在对面的类似小路上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c21.405": {
+      "target": "\"小心点，`name。试炼有很多陷阱。会考验技能。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "在另一边，宁芙正在看你的情况。看到你从坑里出来，他似乎松了口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "那如释重负的表情很快变成了决心。你看到他走到自己那边小路上的某个位置。他低头看着自己的脚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c19.405": {
+      "target": "然后，他向前迈出一步，踏上前方的空间。你立刻听到瓷砖碎裂的声音！他掉进了地面，消失了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c22.405": {
+      "target": "你听到他在坑里与什么东西搏斗……某种湿漉漉的、听起来很熟悉的东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c31.405": {
+      "target": "不过，他最终还是重新浮出水面，看起来和你一样浑身黏糊糊的，但其他方面还好。他没有对自己的行为做出任何解释，你想他大概也没法解释。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c33.405": {
+      "target": "不过，他似乎并不是真的想这么做，更像是不得不做。这就是尼莫萨所说的“一人遭遇，另一人也会遭遇”的意思吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c40.405": {
+      "target": "在另一边，尼莫萨正在看你的情况。她看起来很担心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c42.405": {
+      "target": "\"没事吧，`name？一定要更小心。陷阱到处都是。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c47.405": {
+      "target": "然后她犹豫着，也开始穿过。一步接一步，她的大脚踩在泥土地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c55.405": {
+      "target": "突然，她从视野中消失了！你听到她惊叫着跌入一个陷阱坑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c58.405": {
+      "target": "从那里，可以听到尼莫莎挣扎的咕哝声，以及某种湿漉漉的吸吮声……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c68.405": {
+      "target": "过了一会儿，尼莫莎从洞里爬了出来。她浑身沾满黏液，看起来疲惫不堪，但还是设法走到了出口。你问她是否还好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c70.405": {
+      "target": "“还好……成功逃脱了触手。现在`name和我都掉进了坑里。平衡得以维持。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c72.405": {
+      "target": "平衡？她是什么意思？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c76.405": {
+      "target": "“……记住我的话。发生在一个身上的事，也必须发生在另一个身上。这就是意义所在。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c78.405": {
+      "target": "……所以她经历的任何事，你也必须经历，反之亦然？如果你或她没有遵守这个规则，会发生什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c82.405": {
+      "target": "“无法继续。可能会被困住。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c84.405": {
+      "target": "“……抱歉，`name。这非常危险，但`name必须去见波尔科波拉。这是唯一的方法。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c86.405": {
+      "target": "看来你和尼莫莎的命运在这个地方是交织在一起的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "继续前进？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c3.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c3.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c9.405": {
+      "target": "你走到另一侧的石门前。看到你穿过了房间，尼姆夫也开始穿过。他小心翼翼地走着，用训练有素的眼睛观察地面，沿途避开任何陷阱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "他也毫发无损地到达了另一侧！当你们两人站在石门前时，石门开始轰鸣，移开让你们通过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c19.405": {
+      "target": "尼姆夫继续前进进入下一个房间。你也跟了进去。当你们穿过到另一侧时，石门在你们身后关闭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "到达门口后，你转身看向尼莫莎。她开始穿过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "……她毫无问题地通过了！当你们两人站在石门前时，石门打开，让你们通过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c36.405": {
+      "target": "尼莫莎继续前进进入下一个房间。你也跟了进去。当你们穿过到另一侧时，石门在你们身后关闭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c44.405": {
+      "target": "你和尼莫莎站在石门前。石门开始轰鸣，移开让你们通过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c46.405": {
+      "target": "尼莫莎继续前进进入下一个房间。你也跟了进去。当你们穿过到另一侧时，石门在你们身后关闭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "也许你该更小心一点，毕竟知道下面有什么。触手缠绕着你，对你的到来充满好奇，很想和这位新访客玩耍。事实上，它们好奇到不愿放你走，反而想强行邀请你去它们的私人巢穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c12.405": {
+      "target": "当你被拖入深渊时，脑海中回响起尼莫萨对你说的话。一人遭遇之事，另一人也必遭遇。如今你被困在这里……那她会怎样呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "宁芙？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.405": {
+      "target": "尼莫萨？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "这里有个坑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c6.102.0": {
+      "target": "跳进去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c6.102.1": {
+      "target": "后退",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c14.405": {
+      "target": "你又跳进了同一个洞！与此同时，你看到宁芙一脸震惊和难以置信地望着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "你又跳进了同一个洞！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "坑底，触手很快就涌了上来，迫不及待地再次开始骚扰你！你落入它们等待的怀抱，享受着黏滑的触手在你身体上下移动的感觉。它们在你全身蠕动，缠绕住你的手臂和腿，在敏感处紧紧挤压！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c39.405": {
+      "target": "你在下面玩了一会儿，和坑底的触手嬉戏。虽然有趣，但开始感觉有点危险了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c41.102.0": {
+      "target": "战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c41.102.1": {
+      "target": "放弃",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c53.405": {
+      "target": "肾上腺素在你体内激增！你扯掉尽可能多的触手，迅速爬起，迫使其他触手松开！你灵巧地攀爬，把自己拉回安全的地面。真刺激！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c59.405": {
+      "target": "宁芙对你的行为看起来很不高兴。这也不奇怪。他默默地走到之前的洞口，向下看了看，然后也跳了进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c64.405": {
+      "target": "你听到宁芙在下面和更多的触手搏斗的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c71.405": {
+      "target": "不过，他最终还是从洞里重新出现了，浑身黏糊糊的，一脸恼火。他什么也没说，只是默默地开始擦掉身上的黏液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c82.405": {
+      "target": "不幸的是，就算你受够了触手，也不意味着它们受够了你！你试图挣脱，但它们不断重新缠住你，不肯放你走！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.405": {
+      "target": "突然，你感到脚下的地面塌陷了！你在坠落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c16.405": {
+      "target": "你又掉进了坑里！下面传来触手蠕动上来迎接你的声音！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c25.405": {
+      "target": "你很快就被包围了！触手从你下方的各处涌来，抓扯着你，在你身体和四肢上滑来滑去！你必须逃脱，否则它们会把你拖入深渊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c30.405": {
+      "target": "你翻滚着掉进了坑里，直到坑道变窄才止住下坠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c34.405": {
+      "target": "上方传来宁芙的呼喊声。你听不懂他在说什么，但大概能猜到意思。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c38.405": {
+      "target": "上方传来尼莫萨的呼喊声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c40.405": {
+      "target": "\"快 `name，爬上来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c45.405": {
+      "target": "你抬头望去。爬出去有点距离，但你应该能做到。你开始攀爬岩壁，缓慢但坚定地向上移动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c47.405": {
+      "target": "就在这时，你听到下方传来……湿漉漉的声音？你低头看去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c55.405": {
+      "target": "从黑暗的坑底，有什么东西猛地窜出，瞬间将你包围！触手！黏糊糊的绿色触手，滴着粘液！你挣扎着想爬上去，但它们迅速缠住你，把你往下拖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c59.405": {
+      "target": "你与缠绕的触手搏斗，挣扎着想要逃脱，但它们缠绕着你的四肢和身体，挤压拉扯，试图把你拖进洞里！它们滑腻的液体渗入你的皮肤，让你的神经都竖了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c61.405": {
+      "target": "触手在你身上滑动扭动时，你感到自己的性欲在回应。它们在触碰你的敏感部位，摩擦并钻进你的缝隙。实际上感觉还挺舒服的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c63.405": {
+      "target": "……你在想什么扭曲的东西？你得在来不及之前逃出这个触手坑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c3.405": {
+      "target": "你无法反抗。四肢完全使不上力。触手仿佛在吸走你手臂和腿部的力气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c5.405": {
+      "target": "你感到虚弱无力。渗入体内的液体刺激着你的神经。你清晰地意识到所有触手在你皮肤上上下摩擦，挤压爱抚你的全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c7.405": {
+      "target": "尽管疲惫不堪，你却发现自己变得……非常兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.405": {
+      "target": "不过你无需忍受太久。仿佛感应到你高涨的需求，触手开始涌向你的下身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c14.405": {
+      "target": "你感到一大团触手压在你的阴茎上！它们摩擦缠绕着你坚硬的肉棒，尽管技巧笨拙，却让你兴奋不已！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c19.405": {
+      "target": "几条触手滑进你的双腿之间，向上插入你的小穴！许多触手只是从阴唇上滑过，但不少触手精准命中，挤开阴唇钻进你的肉洞！它们进进出出，用凹凸不平的脊状突起摩擦你的肉壁，带来快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c23.405": {
+      "target": "它们也向上推进你的肛门，决心要进入你体内。那里很紧，但这丝毫不能阻止它们。一条机灵的触手设法钻了进去。你立刻感到它深深压入体内，摩擦着你的直肠内壁",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c26.405": {
+      "target": "并刺激着你的前列腺",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c30.405": {
+      "target": "来回抽插！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c32.405": {
+      "target": "它们抽动、顶入、拉扯你的快感点，迫使你越来越接近高潮！你毫无机会；这么多触手在你如此敏感的部位玩弄你，无论如何你都会射精！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c36.405": {
+      "target": "你弓起身体，挺出臀部，在射入攻击你的触手群时高声喊叫！你的体液溅满它们，与它们黏滑的分泌物混合在一起。在高潮时，这么多触手摩擦你的全身，将快感淹没你身体的每一部分，感觉太棒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c47.405": {
+      "target": "你无力抵抗。你屈服于触手，任由它们将你拉入黑暗。你最后瞥见一丝光亮，抬头望向坑洞的开口，然后触手完全覆盖了你，将你拖得越来越深，直到真的无路可逃……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c49.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c2.102.0": {
+      "target": "战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c2.102.1": {
+      "target": "放弃",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c10.405": {
+      "target": "你鼓起所有力气，拼尽全力战斗！触手抓不住你！你挣脱出来，沿着墙壁向上爬，直到到达顶部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c17.405": {
+      "target": "你猛地一使劲，把自己拉了上去！你在那里坐了一会儿，喘着粗气。在你下方，你看到触手滑回了黑暗中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c32.405": {
+      "target": "你挣扎着，拼命想挣脱出来！它们太多了！每次你刚弄掉一条触手，就有两条缠住你其他地方！没完没了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c6.405": {
+      "target": "……看来宁芙看到你又掉进去并不怎么兴奋。他再次走向他那边的洞口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c13.405": {
+      "target": "犹豫片刻后，他也跳进了坑里。你听到他在下面与触手搏斗的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c22.405": {
+      "target": "他爬出洞口。看起来非常憔悴，浑身沾满黏液，他看了你一眼，那眼神意味深长。也许你在这个地方走路应该更小心一点……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c8.405": {
+      "target": "尼莫萨注意到了发生的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c10.405": {
+      "target": "“你又掉进洞里了？……我明白了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "她回到她之前掉进去的那个洞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c14.405": {
+      "target": "“我会恢复平衡。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c20.405": {
+      "target": "尼莫萨跳进了洞里！很快，你听到下面传来微弱但熟悉的湿滑触手滑动的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c28.405": {
+      "target": "……她在下面待了明显更长的时间。当她爬出来时，看起来很疲惫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c30.405": {
+      "target": "“完成了……哈……哈……请小心。逃出洞……很费力……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c4.405": {
+      "target": "“……又掉进去了？……好吧……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c6.405": {
+      "target": "尼莫萨看起来相当疲惫，回到她那边的洞口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c12.405": {
+      "target": "尽管她明显无精打采，她还是俯下身，跳了进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c15.405": {
+      "target": "到现在，你已经很熟悉洞里发生的事了。你等着尼莫萨挣脱触手爬上来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c20.405": {
+      "target": "……但她没有。你等了一会儿。湿漉漉的触手声最终停止了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c22.405": {
+      "target": "但即使在那之后，你也没有看到尼莫萨。发生了什么？她是太累了爬不出来吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c25.405": {
+      "target": "你向她呼喊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c27.405": {
+      "target": "……没有回应。难道……她被触手拉下去了？你一遍又一遍地呼喊，但毫无结果。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c29.405": {
+      "target": "距离太远，你无法跳过裂缝去看她发生了什么。你唯一能做的就是等她回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c33.405": {
+      "target": "时间流逝。太久了。现在毫无疑问了。尼莫萨出不来了。她一定被拉进了深渊。她现在被困在下面，再也无法靠自己出来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c36.405": {
+      "target": "那样的话，你怎么办？她告诉过你，一人遭遇的事必须同样发生在另一人身上，否则双子试炼无法继续。没有她，你无法前进。你也无法后退。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c38.405": {
+      "target": "你看着石门，冰冷而静止。你俯视深坑。你环顾这条小径的四周。这里什么都没有。没有任何东西能帮你逃脱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c41.405": {
+      "target": "很快，你意识到了现实的处境。只剩下漆黑的洞穴。就像尼莫萨遭遇的那样，现在你也必须跳下去，作为双子试炼规则的一部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c43.405": {
+      "target": "你准备把自己降入深坑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c45.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

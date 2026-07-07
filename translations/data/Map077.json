@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map077.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.289Z",
+    "formattedAt": "2026-07-06T18:34:59.772Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "王牌美发沙龙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.108t": {
+      "target": "劳森服装店",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

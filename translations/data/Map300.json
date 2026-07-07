@@ -1,0 +1,935 @@
+{
+  "_meta": {
+    "sourceFile": "Map300.json",
+    "entryCount": 132,
+    "translatedCount": 132,
+    "updatedAt": "2026-07-06T18:34:19.018Z",
+    "formattedAt": "2026-07-06T18:35:00.991Z"
+  },
+  "entries": {
+    "e3.p1.c0.108t": {
+      "target": "美纪？",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p1.c0.108t": {
+      "target": "纱奈？",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c6.405": {
+      "target": "\"我几乎没怎么玩到那个史莱姆……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "至少这周我不用换尿布了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c17.405": {
+      "target": "\"真是太有趣了~。你不能怪我们玩过头，对吧？你根本没办法~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c24.405": {
+      "target": "\"你确定要把那只可爱的小史莱姆带进来吗？它可能会趁你不注意就消失不见哦~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c33.405": {
+      "target": "\"哎呀，你要留下来对吧？我肯定能为你安排一场小小的'意外'~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c40.405": {
+      "target": "\"哦嚯~，护士小姐，你要给我打一针吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c47.405": {
+      "target": "\"哈哈，你想让我们照顾你吗？我肯定能调点毒药让你再住进来……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c54.405": {
+      "target": "\"嗨，`name！你是来探病的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c60.405": {
+      "target": "\"希望哪天能有个可爱的人住进来。我一定会好好捉弄……呃，是好好照顾他们~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "这里有一座供奉护士纱奈的神社。或者说是美纪？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "纱奈和美纪应该是什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.102.0": {
+      "target": "狐女",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.102.1": {
+      "target": "毛茸茸的狐娘",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c32.405": {
+      "target": "你感到整个世界都在共鸣变化。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "纱奈和美纪现在变成了毛茸茸的狐娘。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "你感到整个世界都在共鸣变化。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "纱奈和美纪现在变成了狐娘。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "\"把你的史莱姆球给我们！至少借我们玩玩？求求你啦~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "\"你的乳头感觉怎么样？想让我和姐姐再逗弄它们一下吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c25.405": {
+      "target": "\"哦，你懂的，对吧~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c32.405": {
+      "target": "\"哦？好可爱的史莱姆生物！你会让我玩它的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c39.405": {
+      "target": "\"嘻嘻，我的旧制服你穿起来意外地合身！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c46.405": {
+      "target": "\"哎呀……看到你穿成这样，我又想宠你了……你确定不想再多待一两天吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c53.405": {
+      "target": "\"你会再来陪我们的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c59.405": {
+      "target": "\"这个病房按政府标准算作'住所'。你知道这意味着什么吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c61.405": {
+      "target": "……其实什么也不意味，因为我们从来没人长住！……好吧，我想这是好事。但这也太无聊了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "你朝病房里偷看。床上有双胞胎护士纱奈和美纪。她们在那里做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c35.405": {
+      "target": "\"啊嗯~……好舒服..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c37.405": {
+      "target": "\"快点姐姐……`name随时会发现的..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c39.405": {
+      "target": "等等……那是你的史莱姆球！它正紧贴着护士的胯部，在那里吸吮她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c41.102.0": {
+      "target": "继续看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c41.102.1": {
+      "target": "进入房间",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c46.405": {
+      "target": "你躲着继续看，那个变态护士正用史莱姆球自娱自乐。她快感连连，无法自控地呻吟着，史莱姆球正在舔舐她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c48.405": {
+      "target": "\"嗯~……我受不了了..！太舒服了……嗯嗯..！我要高潮了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c53.405": {
+      "target": "护士纱奈（？）向后弓起身体，猛烈高潮，史莱姆球继续用力吸吮着她暴露的阴蒂和阴户！美纪（？）在一旁看着，羡慕地望着姐姐毫无顾忌的快乐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c55.405": {
+      "target": "\"快点，下一个是我。我也想试试！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c61.405": {
+      "target": "她拉扯着史莱姆球，急切地想和姐姐交换位置。纱奈（？）幸福地叹息着，妹妹撬开史莱姆球，把它按在自己赤裸的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c63.405": {
+      "target": "\"天哪，`name是从哪里找到这个可爱的小东西的？它好可爱，还知道怎么取悦女士~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c70.405": {
+      "target": "\"嗯……我不知道，但我们得自己弄一个。或者运气好的话，也许`they不会发现它不见了，我们就能留下这个……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c72.405": {
+      "target": "萨娜(?)爬过来，用手指逗弄着史莱姆球，而它正在她姐姐身上工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c75.405": {
+      "target": "\"那不是很棒吗？是啊，你会喜欢的，对吧，小家伙？从现在起你跟我们一起住怎么样？我们会好好照顾你的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c77.405": {
+      "target": "这可不行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c87.405": {
+      "target": "你走进房间，表明你的存在。两名护士同时倒吸一口气！其中一个可爱地吐了吐舌头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c89.405": {
+      "target": "\"哎呀！我们被发现了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c91.405": {
+      "target": "\"啊，不公平！我还没",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c94.405": {
+      "target": "玩完呢！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c98.405": {
+      "target": "玩够呢！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c104.405": {
+      "target": "那个目前没有被'占用'的护士凑到你身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c106.405": {
+      "target": "\"我们很抱歉拿走了你的史莱姆球。但你能不能让我们再玩一会儿？我们保证不会对它太粗暴！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c108.102.0": {
+      "target": "惩罚她们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c108.102.1": {
+      "target": "让她们玩完",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c116.405": {
+      "target": "你告诉她们快点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c118.405": {
+      "target": "\"耶！你最棒了，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c122.405": {
+      "target": "你等到她们玩完你的史莱姆球。她们结束后，你收回了它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "你把护士推回床上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "\"呀！`n-name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "她们偷了你的史莱姆球后还敢这么问你。也许你应该向医院投诉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"不不！请不要！我们错了！请别举报我们！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "一个护士爬过来跪在你脚边。另一个还在被史莱姆球吸着裸露的下体。你走过去一把夺走史莱姆球，她也加入姐姐的行列，匍匐在你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c20.405": {
+      "target": "也许你可以放过她们……如果她们服从你的话。毕竟，你在这里休养期间，她们和你玩得很开心……你也该自己找点乐子，这才公平~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "“好、好吧！我们听你的！你想让我们做什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c26.405": {
+      "target": "你让她们俩都四肢着地趴在床上，把她们那偷东西的调皮屁股撅起来。这些坏女孩需要被打屁股~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c28.405": {
+      "target": "“什、什么？你不能这样！万一有人进来怎么办？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "她们玩你的史莱姆球的时候，可没在乎这个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "两个女孩羞耻地呻吟着，抬起赤裸的屁股，呈现在你面前，也呈现在任何可能走进病房的人面前。你把史莱姆球放在旁边观看，然后转向面前的屁股。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c37.405": {
+      "target": "“我们真的很抱歉，`name……真的！请原谅我们……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c42.405": {
+      "target": "你一巴掌打在求饶的护士屁股上，她尖叫起来！你迅速转向她的姐妹，也打了她的屁股！两人痛得大叫，火辣辣的疼痛在她们丰满的臀瓣上蔓延！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c44.405": {
+      "target": "你会原谅她们……但前提是她们接受应有的惩罚！你抓住两人的屁股，一手一个，用力揉捏。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "然后，你松开手，同时打她们的屁股，让她们扭动哭喊！红手印开始在她们的臀瓣上浮现，血液涌来安抚受罚的部位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "史莱姆球好奇地旁观着这对双胞胎的惩罚。它大概不明白现在发生了什么。不过它也不需要明白。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c51.405": {
+      "target": "不过，也许该让它也参与进来，免得它只是干坐着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c57.405": {
+      "target": "你让双胞胎坐起来。她们犹豫地照做，浑身湿透，沾满情动的汁液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c59.405": {
+      "target": "既然她们这么喜欢你的史莱姆球，你打算让其中一人尽情享受它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c61.405": {
+      "target": "“好、好吧，有什么条件？不可能没有条件。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c65.405": {
+      "target": "真是个聪明的小家伙。当然有条件~。在享受的同时，另一个人要接受你的惩罚。她们大概已经知道惩罚是什么了……双胞胎同时咽了口唾沫。她们紧张地互相看了看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c67.405": {
+      "target": "那么，谁来玩史莱姆，谁又要被打可爱的小屁股呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c72.405": {
+      "target": "“……你、你该被打屁股，妹妹。你玩史莱姆的时间比我长。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c74.405": {
+      "target": "“什么？凭什么我该受罚，就因为我先玩？你是姐姐。你来！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c76.405": {
+      "target": "“什么意思？我以为你才是姐姐！再说了，只差几秒钟谁在乎啊？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c81.405": {
+      "target": "\"随便啦。我知道你其实超爱被打屁股！看看你现在湿成什么样了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c83.405": {
+      "target": "\"你也湿透了好吗！要是我喜欢被打屁股，那你也一样！我们可是双胞胎啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c85.405": {
+      "target": "\"闭嘴！才不是这样！就因为我们是双胞胎，不代表我们喜欢的东西就一样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c90.405": {
+      "target": "两人争吵不休，无法决定谁该得到什么。起初还挺有趣，慢慢就变得烦人了。再过一会儿，她们俩谁都别想玩史莱姆了，你打算回去继续打她们俩的屁股。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c92.405": {
+      "target": "\"等、等等！好吧。我来做。但前提是你得负责这周的尿布！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c94.405": {
+      "target": "\"……好，成交。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c99.405": {
+      "target": "一个双胞胎慷慨地把第一次玩史莱姆的机会让给了姐姐。她爬上床，把史莱姆放在自己胯部。史莱姆立刻开始工作，专注地吮吸着她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c101.405": {
+      "target": "\"你没事吧？那个又大又凶的`name`会在我享受的时候一直拍你肥嘟嘟的大屁股哦~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c103.405": {
+      "target": "\"闭嘴！我希望它直接咬你的小豆豆！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c107.405": {
+      "target": "你们两个够了。你把另一个带到另一张床上，把她按下去。你命令她再次在你面前撅起屁股。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c109.405": {
+      "target": "\"好啦好啦……你不用这么粗暴吧..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c111.405": {
+      "target": "\"她撒谎。她其实喜欢被粗暴对待。那会让她兴奋！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c113.405": {
+      "target": "\"闭嘴，老姐！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c116.405": {
+      "target": "不过，没有姐姐在身边，她显然紧张多了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c118.405": {
+      "target": "你沿着她的臀瓣抚摸，顺着她屁股的曲线。她呻吟着，撑在床上。她的屁股因即将到来的惩罚而颤抖。最好别让她久等~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c124.405": {
+      "target": "你收回手，朝她的臀瓣狠狠拍了一巴掌！她整个身体弓起，因疼痛和惊讶而倒吸一口凉气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c126.405": {
+      "target": "她顺从地重新趴下，再次向你撅起屁股。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c133.405": {
+      "target": "你又打了她一巴掌！再来一巴掌！她的臀瓣因你施加的惩罚而泛红！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c135.405": {
+      "target": "\"好、好痛……求你了，别打了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c137.405": {
+      "target": "护士向你求饶，她的屁股因你的击打而颤抖。你再次抚摸它们，感受到她皮肤散发的热度。你抚摸时她畏缩了一下，液体从她双腿间滴落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c140.405": {
+      "target": "她的姐姐插嘴道，尽管她正被史莱姆球舔着下面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c142.405": {
+      "target": "\"你真该再好好惩罚她……嗯……她那肥屁股……受得了的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c144.405": {
+      "target": "护士瞪了她一眼。好吧，她听到了那位女士的话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c146.405": {
+      "target": "……反正你也没打算这么快放过她~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c151.405": {
+      "target": "你继续打她的屁股，直到你的掌印在她臀瓣上泛出鲜红。她躺在那儿，喘着气，赤裸的大腿间流下一道液体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c153.405": {
+      "target": "……好了，对她的屁股惩罚够了。你会用这个来原谅它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c155.405": {
+      "target": "\"哦——哦……谢谢……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c157.405": {
+      "target": "她站起来，揉着非常酸痛的屁股。是时候去拿你的史莱姆球了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c163.405": {
+      "target": "等等，她姐姐去哪儿了？你哪儿都看不到她，也看不到你的史莱姆球。她是不是趁你不注意溜出去了？你不可能没注意到。这可是二楼，而且房间只有一个出口……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c165.405": {
+      "target": "\"咦？`Sana？她不在这儿？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c167.405": {
+      "target": "`Miki环顾房间，似乎和你一样困惑。……该死，这对双胞胎还要给你惹多少麻烦？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c171.405": {
+      "target": "……等等。浴室门关着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c173.405": {
+      "target": "你走过去，把耳朵贴在门上，仔细听……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c176.405": {
+      "target": "\"哦……嗯……啊嗯~……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c178.405": {
+      "target": "*吸溜吸溜。咕噜。*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c181.405": {
+      "target": "你敲了敲门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c183.405": {
+      "target": "\"呃……有人！我可能还要一会儿，去这层楼别的厕所吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c185.405": {
+      "target": "真会开玩笑。她还有5秒钟时间出来，否则你就要考虑再来一轮打屁股了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c187.405": {
+      "target": "\"休想！这个史莱姆球是我的！你不能把他从我这儿抢走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c192.405": {
+      "target": "`Miki走了过来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c194.405": {
+      "target": "\"让我来。我有钥匙。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c200.405": {
+      "target": "她打开了浴室门！`Sana 试图把门关上，但你和 `Miki 强行推开了门！你冲进去抓住史莱姆球，从她沾满粘液的胯部夺了过来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c206.405": {
+      "target": "\"不——！我的宝贝！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c208.405": {
+      "target": "`Sana 哭喊着，伸手去够史莱姆球。你把它举到她够不到的地方，把她推开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c210.405": {
+      "target": "\"把它给我！我用我姐姐的屁股付钱！你想的话可以打她屁股一整晚！求你了，我需要它！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c212.405": {
+      "target": "不可能。如果她想哭，`Miki 的肩膀可以让她靠着哭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c216.405": {
+      "target": "\"嗯？但我是 `Miki。她是 `Sana。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c218.405": {
+      "target": "等等，什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c223.405": {
+      "target": "\"哦，我今天当 `Sana 吗？我还以为我是 `Miki。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c225.405": {
+      "target": "`Sana(?) 调皮地吐了吐舌头。你对这对双胞胎已经受够了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

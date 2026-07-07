@@ -1,0 +1,130 @@
+{
+  "_meta": {
+    "sourceFile": "Map335.json",
+    "entryCount": 17,
+    "translatedCount": 17,
+    "updatedAt": "2026-07-06T18:34:19.139Z",
+    "formattedAt": "2026-07-06T18:35:01.207Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "金",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c10.405": {
+      "target": "\"咕——呜..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c17.405": {
+      "target": "\"呃...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "他注意到你在盯着他看的那一刻，金的某个部位开始抬起了头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.405": {
+      "target": "\"别——别看了！不许看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c35.405": {
+      "target": "\"呃...你穿着我的...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c37.405": {
+      "target": "...没——没什么！当我没说！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c43.405": {
+      "target": "\"这里的树好奇怪！连个能让我跳的树枝都没有！没有树枝可跳的树有什么用？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c45.102.0": {
+      "target": "夸他的泳装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c45.102.1": {
+      "target": "跟他玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c52.405": {
+      "target": "\"你——你在说什么啊？别取笑我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c63.405": {
+      "target": "\"我...呃...谢——谢谢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c76.405": {
+      "target": "\"嘿——嘿，等等！我现在这样怎么玩啊？你怎么会提出这种建议？..嘿——嘿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c78.405": {
+      "target": "你强迫金陪你玩了一会儿，尽管他现在的状况不太合适。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c83.405": {
+      "target": "\"啥！？...哦——哦，你是说那种'玩'啊。我可没想别的，真的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c85.405": {
+      "target": "你跟金玩了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c90.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

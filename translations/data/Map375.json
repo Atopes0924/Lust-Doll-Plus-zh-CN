@@ -1,0 +1,312 @@
+{
+  "_meta": {
+    "sourceFile": "Map375.json",
+    "entryCount": 43,
+    "translatedCount": 43,
+    "updatedAt": "2026-07-06T18:34:19.254Z",
+    "formattedAt": "2026-07-06T18:35:01.472Z"
+  },
+  "entries": {
+    "e3.p1.c2.405": {
+      "target": "这个肉球已经被激活了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c18.405": {
+      "target": "这里有一个奇怪的发光肉球。你没有任何操作它的方法。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.405": {
+      "target": "这里有一个奇怪的发光肉球。它能激活什么东西吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c25.102.0": {
+      "target": "触摸它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c25.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c30.405": {
+      "target": "这个也抗拒你的抓握。你看向米斯蒂拉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "“什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c36.405": {
+      "target": "她能操作这个吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c38.405": {
+      "target": "“我可以……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c42.405": {
+      "target": "“……但我觉得我不会。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "为什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.405": {
+      "target": "“我凭什么要？就因为我之前做过？你为什么不靠自己，而要依赖我的力量？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "说得容易。你可不是那个拥有疯狂肉寄生虫能力的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c52.405": {
+      "target": "如果米斯蒂拉不打算帮你，你得另找办法操作这些肉球……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "又是一个肉球。不过琳达也许不该这么快就碰它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "“你在说什么？如果我不打开更多通道，我们怎么出去？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c9.405": {
+      "target": "但尽管这么说，她还是犹豫了一下，然后伸手去碰肉球。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "突然，琳达倒吸一口气，猛地缩回手！你冲过去，问她是否还好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "“我……我没事。我只是……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c20.405": {
+      "target": "你问她发生了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c22.405": {
+      "target": "\"我呃，看到了……什么东西。那是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.405": {
+      "target": "她站起身来，额头上沁出汗珠。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c28.405": {
+      "target": "\"不，算了。我没事，真的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c30.405": {
+      "target": "你对她挑了挑眉。她看起来可不像没事，但似乎现在也不想谈这个。你该让她一个人待着吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c38.405": {
+      "target": "又是一个球体。没等你提示，琳达走上前碰了碰它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c42.405": {
+      "target": "它被激活后，你开始走开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c47.405": {
+      "target": "但琳达没有跟上来。你转过身，发现她还站在球体旁。她正抓着胸口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c49.405": {
+      "target": "\"……抱歉，只是突然觉得有点热。……别担心我。我没事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c53.405": {
+      "target": "你走到她身边，但她甩开你，继续自己走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c55.405": {
+      "target": "她真的没事吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c63.405": {
+      "target": "又是一个发光的肉球。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c65.405": {
+      "target": "\"这个也是，嗯？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c67.405": {
+      "target": "琳达靠近它。你提醒她小心，但奇怪的是，她似乎……对它很有把握？她把手掌贴上去，抚摸着它，几乎带着爱意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c72.405": {
+      "target": "球体激活了。她退开一步，转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c74.405": {
+      "target": "\"好了。走吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c79.405": {
+      "target": "这里有一个奇怪的发光肉球。你没办法操作它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c84.405": {
+      "target": "\"嗯，让我试试。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c86.405": {
+      "target": "琳达走上前碰了碰球体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c88.405": {
+      "target": "\"呃，真恶心……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c94.405": {
+      "target": "它激活了。你疑惑地盯着她，她擦了擦手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c96.405": {
+      "target": "\"奇怪，是吧？对我有用，但对你没用。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c98.405": {
+      "target": "也许你就是没有那种魔力触感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c100.405": {
+      "target": "\"也许吧。那打开什么东西了吗？我们四处看看。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

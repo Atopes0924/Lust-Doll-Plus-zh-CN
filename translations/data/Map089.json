@@ -1,0 +1,3770 @@
+{
+  "_meta": {
+    "sourceFile": "Map089.json",
+    "entryCount": 537,
+    "translatedCount": 537,
+    "updatedAt": "2026-07-06T18:34:18.317Z",
+    "formattedAt": "2026-07-06T18:34:59.844Z"
+  },
+  "entries": {
+    "e1.p1.c0.108t": {
+      "target": "萨米",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c31.102.0": {
+      "target": "泡澡",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c46.405": {
+      "target": "你在放松的浴池中泡了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c55.102.0": {
+      "target": "要求特殊服务",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c73.405": {
+      "target": "“得了吧，想都别想，哥们！你先清醒清醒，我们再谈！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c88.102.0": {
+      "target": "对话",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c93.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c0.108t": {
+      "target": "女宾区",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c3.405": {
+      "target": "这是一间更衣室。一边是长凳，另一边是一排木质储物柜，用来存放你的衣物和物品。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "男宾区",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c3.405": {
+      "target": "这是一间更衣室。一边是长凳，另一边是一排木质储物柜，用来存放你的衣物和物品。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "门锁着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "这里有一座神龛，供奉着澡堂女孩萨米。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "萨米应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.102.0": {
+      "target": "女牛仔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c11.102.1": {
+      "target": "奶牛兽娘",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c32.405": {
+      "target": "你感到变化在全世界回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "萨米现在变成了兽娘。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "你感到变化在全世界回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "萨米现在不那么毛茸茸了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "自动售货机",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c2.405": {
+      "target": "“啊哈哈哈，热澡后没什么比一瓶冰镇的恶魔牛奶更美味了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "……然后我现在欲火焚身！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "你想到可以问问她关于唐的手下的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "\"嗯？楼下那些混混？他们怎么了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "你问她有没有人经常来这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c14.405": {
+      "target": "\"你这是在搞什么危险的事，`name？……唉，算了，我告诉你吧。我知道你是个好人。但你可别做傻事，听见没？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "你了解了唐的手下的排班！这应该能帮你计划潜入时间，减少需要对付的人数。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c28.405": {
+      "target": "\"说实话，干那种事其实还挺好玩的。我猜你也从中得到了不少乐子，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "但这不代表我会放过你。你等着，总有一天我会报复回来的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "\"嗯？后面那个锁着的房间？那是专门为某些常客准备的特别淋浴间。不是谁都能体验到的，但至于你嘛……谁知道呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c49.405": {
+      "target": "\"对了，你喜欢摔跤吗，`name？这条路往前有家不错的健身房。如果你想切磋一下，我下午通常都在那里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c59.405": {
+      "target": "\"你可能会觉得，在澡堂工作，应该会听到更多关于男人偷看我们洗澡的故事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "你还真说对了！一群色鬼，全都是！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "\"哎呀呀，这不是`name吗，镇上最大的恶作剧大王。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c17.405": {
+      "target": "柜台后的女孩笑着向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "\"嗨！欢迎来到澡堂！好像没见过你。第一次来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c21.405": {
+      "target": "你点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.405": {
+      "target": "\"我叫萨米，你呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "\"`name啊？太好了，很高兴认识你！需要洗澡的时候随时来。我们的浴池对皮肤特别好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c35.405": {
+      "target": "\"哈哈，那个小史莱姆球是怎么回事？只要它乖乖的，你可以带它进浴池！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c45.405": {
+      "target": "\"哇！呃，需要帮忙擦背吗？像你这么大的……嗯，'胸器'，恐怕有些地方很难够到吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c55.405": {
+      "target": "\"这身打扮是怎么回事？好吧，只要别打扰其他客人就行。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c63.405": {
+      "target": "\"啊！那个眼神……你喝醉了吧？你最好别想着在浴池里撒尿，要是你识相的话！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c71.405": {
+      "target": "\"哇，你看起来不太好，`name。我不知道洗澡是不是治疗宿醉的好方法，但你可以试试。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c81.405": {
+      "target": "\"嘿，辣妹！在更衣室里待着，别出来，行不行？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c91.405": {
+      "target": "萨米在你进来时向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c93.405": {
+      "target": "\"嗨，`name！我注意到你最近经常来。你一定很喜欢我们的浴池吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c95.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c95.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c99.405": {
+      "target": "\"那你最好懂得感激！我在这里打扫和管理，可是累死累活的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c104.405": {
+      "target": "\"哦？但你来得这么频繁……所以你是说有其他原因？我很好奇会是什么呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c110.405": {
+      "target": "\"总之，既然你这么照顾我们的生意，我在想或许可以让你享受我们的特别VIP洗浴特权。这是一对一的私密浴池服务，由我亲自把你的身体洗得干干净净，还会按摩你酸痛肌肉和疲惫骨骼中的任何僵硬。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c118.405": {
+      "target": "她探过柜台，低声细语，气息拂过你的耳朵。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c120.405": {
+      "target": "（“……另外，我得提一下，这还包括附赠的……‘快乐结局’，我们行内是这么叫的。”）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c124.405": {
+      "target": "她坐回原位，脸上带着狡黠的微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c126.405": {
+      "target": "\"当然价格会贵一点，但嘿，我跟你说，这很值得。我不是随便什么人都提供这种服务的。所以如果你感兴趣就告诉我，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c128.405": {
+      "target": "她朝你眨了眨眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c133.405": {
+      "target": "\"总之，既然你这么照顾我们的生意，我在想或许可以让你享受我们的特别VIP洗浴特权。这是一对一的私密浴池服务，由我们训练有素的员工把你的身体洗得干干净净，还会按摩你酸痛肌肉和疲惫骨骼中的任何僵硬。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c135.405": {
+      "target": "\"当然价格会贵一点，但嘿，我跟你说，这很值得。我们不是随便什么人都提供这种服务的。所以如果你感兴趣就告诉我，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c146.405": {
+      "target": "萨米笑容满面地迎接你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c148.405": {
+      "target": "\"嗨，`name！有什么需要帮忙的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "\"太好了！是的，现在正是好时机。到后面的房间来。我找个人替我看前台。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c18.405": {
+      "target": "几分钟后，萨米在休息室与你碰面。她打开那里的一扇门，领你进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "你站在一个小房间里，装饰与更衣室相似，但更小。在你面前是一个巨大的腔室，形状像一颗巨大的蛋。内壁布满了许多孔洞，各种闪亮的金属管从天花板垂下来，是可以移动并固定住的那种。它们的末端似乎是……淋浴喷头？分配器？其中一些形状不同，无疑是为了实现不同的功能。此外，你不由自主地注意到淋浴喷头旁边以及蛋形地板中央的底座上，看起来像是金属束缚装置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c28.405": {
+      "target": "萨米开始脱下她紧身的上衣和短裤，把它们放在附近的木质隔间里。她的皮肤看起来确实如此柔软白皙。你忍不住盯着看，入了迷。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c36.405": {
+      "target": "“别光站着。脱衣服！”她注意到你的目光，说道。“还是你想让我帮你脱？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c38.405": {
+      "target": "没等你的回应，她就向你走来，丰满的白色臀部来回摆动。你慌乱地坚持说自己能脱，但她扑上来就开始扯你的衣服，还趁机在你身上摸了好几把。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c43.405": {
+      "target": "很快，你们俩都赤身裸体地站在巨大的淋浴蛋前。看到里面各种奇怪的接头，你不由得感到有些紧张。萨米悄悄溜到你身后，双手放在你的屁股上，轻轻把你往前推。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c45.405": {
+      "target": "“来吧，辣妹。里面有个绝妙的体验在等着你呢，”她在你耳边低语。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c47.405": {
+      "target": "你犹豫着踏进蛋里。它比衣柜稍大一点，你可以站直并伸手碰到两边。地板是某种橡胶做的，在你的重量下会压缩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c49.405": {
+      "target": "萨米跟着你进来，握住你的手臂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c51.405": {
+      "target": "“想用手铐吗？”她用一种性感的声音问道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c53.102.0": {
+      "target": "洗澡（戴手铐）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c53.102.1": {
+      "target": "洗澡（不戴手铐）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c71.405": {
+      "target": "萨米给你彻底清洗并按摩，放松你的肌肉，促进血液循环。你离开时感到精神焕发、充满活力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c73.405": {
+      "target": "“嗯，真有趣。随时再来，我们可以再玩一次！”萨米挥手告别。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c77.405": {
+      "target": "“太好了！到后面的房间来。我会找人在那里等你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c92.405": {
+      "target": "几分钟后，一名员工在休息室与你碰面。他打开一扇门，带你进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c94.405": {
+      "target": "后面的房间里有一个水压清洗室。你脱光衣服进去，让员工给你擦洗，同时温暖的水流从四面八方喷向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c100.405": {
+      "target": "最后，他给你彻底按摩，放松你的肌肉，促进血液循环。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c102.405": {
+      "target": "你感到精神焕发！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.405": {
+      "target": "金属手铐锁住你的手腕，让你的手臂抬起来。她对你的腿也做了同样的事，把它们分开并锁在坚固的脚镣里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c8.405": {
+      "target": "一种脆弱感涌上心头，让你突然变得敏感许多。你咽了口唾沫，感觉额头冒汗，而且不只是因为潮湿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c10.405": {
+      "target": "“嗯，这模样很适合你，”她舔着嘴唇说。“准备好享受了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c12.405": {
+      "target": "她按下墙上的一个按钮。流水声在你周围回荡，片刻后，温暖的水流从墙壁上的孔洞中喷出，喷洒在你赤裸的身体上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c14.405": {
+      "target": "\"水温怎么样？水压合适吗？\"她问道，一边调整喷头到你舒适的程度。一旦调整好，她慢悠悠地走到你身边，手里拿着海绵。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.405": {
+      "target": "\"好了，让我们把你洗得干干净净~\"她说着，开始擦洗你的手臂和上半身，用旁边的一个小装置挤出液体肥皂涂在你身上。她不会错过用她丰满的乳房摩擦你身体的机会，很快，她的皮肤和你的都变得闪闪发亮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c20.405": {
+      "target": "\"嗯，你的身体真是美味，\"她说着，紧贴着你，舔舐你的后颈。\"如果我不是要工作，其实我不介意随时为你做这个。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c23.405": {
+      "target": "她往手里挤了一把肥皂，然后从你身后环抱过来，开始按摩你的乳房。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c25.405": {
+      "target": "\"哦，滑溜溜的，\"她一边玩弄一边咯咯笑，把它们挤成肥皂泡堆，然后用拇指和食指揉搓你的乳头。你颤抖着，在她的触碰下叹息，感觉比平时敏感得多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c30.405": {
+      "target": "她的手顺着你的前身向下滑动，一路揉捏按摩。当她的手滑向你的胯部时，你期待地绷紧了身体，但随后它们滑向两侧，在清洗和按摩你的大腿时挑逗着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c32.405": {
+      "target": "\"哦，抱歉，你是在期待那个快乐结局吗？\"她注意到你的沮丧，咯咯笑道。\"来吧，耐心点。相信我，如果你现在忍耐一下，感觉会好得多。\"她轻轻捏了捏你的臀部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c34.405": {
+      "target": "\"不过，我想你也没有选择。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c38.405": {
+      "target": "她顺着你的大腿向下，清洗并按摩你的膝后，然后是小腿和脚踝。她擦洗了你蹄子的上下两面，把它们清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c42.405": {
+      "target": "她顺着你的大腿向下，清洁并按摩你的膝盖后侧，然后是小腿和脚踝。她仔细擦洗你的脚背和脚底，并清理你的`toes之间的缝隙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c46.405": {
+      "target": "最后，她回到上面。双手握住你的屁股，她诱惑地在你耳边低语：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c48.405": {
+      "target": "\"重头戏时间到了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c50.405": {
+      "target": "她的手在你的臀部周围踮步，极其缓慢地移向你的胯部。你的神经紧绷，焦急地等待着她越来越近。你发誓她故意放慢动作就是为了折磨你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c54.405": {
+      "target": "她的手滑下去，开始用沾满肥皂的手指挤压和揉搓你的`balls。淋浴喷头也放低了，水柱正好对准你的两腿之间。她调整水压，直到刚好能让你扭动身体。然后她用喷头逗弄你的`balls好一会儿，看着你在她手中挣扎，可爱地咯咯笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c56.405": {
+      "target": "她的手又上来，握住了你的阴茎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c58.405": {
+      "target": "\"现在别射，不然会弄脏，我就得全部重来一遍了~\"她挑逗着你，明知你肯定忍不住。她开始上下套弄，沾满肥皂的手掌轻松滑过你整根阴茎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c62.405": {
+      "target": "在她的手掌和你龟头上的水流冲击下，你连一分钟都没撑住。随着一声轻叫，你释放了，将精液喷在墙上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c64.405": {
+      "target": "她对你没能忍住而得意地笑，你抗议说是因为她之前的爱抚让你已经兴奋起来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c66.405": {
+      "target": "\"哦，没关系，你不需要找借口。我惊讶的是你居然能坚持这么久，\"她说。\"不管怎样，这意味着我可以和你的这个小脏东西多玩一会儿。你知道射完之后它会变得敏感得多，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c68.405": {
+      "target": "她邪恶地咯咯笑着，将淋浴喷头直接对准你刚变得敏感的龟头，让你再次扭动挣扎。看来在她满意之前，她是不会放你走的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c73.405": {
+      "target": "然后她的手指分开你的花瓣，开始在你入口处挑逗。她的触碰让你弓起背贴向她，大声呻吟。感觉太爽了，尤其是在她对你做了那么多按摩前戏之后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c75.405": {
+      "target": "“哦哦，看来你已经准备好了，迫不及待了呢，”她在你耳边轻声说。她伸手拿过一个淋浴头，打开开关，将水压对准你的小穴上方。她用手指分开你的花瓣，露出肿胀的阴蒂，此刻它正从包皮中探出。她调整水压，直到刚好让你扭动。然后她用水流逗弄你的小豆豆，看着你在她怀里扭动，可爱地咯咯笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c77.405": {
+      "target": "“感觉不错吧？那么，准备好迎接高潮了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c79.405": {
+      "target": "她的手指向下探入，进入你的身体，快速抽插，按摩你小穴入口内的嫩肉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c83.405": {
+      "target": "没过多久你就高潮了，弓起背贴向她，发出淫荡的呻吟，快感流遍全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c85.405": {
+      "target": "当你从高潮中平复时，她微笑着吻了你的脸颊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c87.405": {
+      "target": "“嗯，这是第一次。想看看我们还能从你身上榨出多少次吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c89.405": {
+      "target": "不等你回答，她就开始再次摆弄你的身体，为下一次高潮做准备。看来你一时半会儿是走不了了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "“害怕了？没关系。如果你不想用，我们就不用了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c4.405": {
+      "target": "她按下墙上的一个按钮。流水声在你周围回荡，片刻后，温暖的水流从墙上的孔洞中喷出，喷洒在你赤裸的身体上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c6.405": {
+      "target": "“水温怎么样？水压合适吗？”她一边问，一边调整喷头让你舒适。一旦调好，她拿着海绵慢慢走向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c13.405": {
+      "target": "“好了，举起胳膊，别放下来。你能控制住自己，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c15.405": {
+      "target": "你照她说的做，把胳膊举过头顶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "“好`girl。现在，让我们把你洗得干干净净~，”她说着，开始擦洗你的手臂和上半身，用旁边的喷头将沐浴露挤到你身上。她不会错过用自己丰满的乳房蹭你身体的机会，很快，她的皮肤和你的都变得闪闪发亮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c19.405": {
+      "target": "“嗯，你的身体真美味，”她说着，紧贴着你，舔舐你的后颈。“如果我不是要经营生意，其实我不介意随时为你做这个。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c22.405": {
+      "target": "她往手里挤了一把沐浴露，然后从你身后环抱过来，开始按摩你的乳房。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c24.405": {
+      "target": "“哦，滑溜溜的，”她一边玩弄一边轻笑，把它们挤成肥皂泡堆，然后用拇指和食指揉搓你的乳头。你在她的触碰下颤抖叹息，感觉比平时敏感得多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c29.405": {
+      "target": "她的手顺着你的前身向下滑，一路揉捏按摩。当她的手滑向你的胯部时，你期待地绷紧身体，但她们却滑向两侧，一边清洗按摩你的大腿一边挑逗你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c31.405": {
+      "target": "“哦抱歉，你是在期待那个快乐结局吗？”她注意到你的沮丧，咯咯笑道。“别急，耐心点。相信我，现在忍着点，之后会更爽的。”她轻轻捏了捏你的臀部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "她顺着你的大腿向下，清洁并按摩你的膝盖后侧，然后是小腿和脚踝。她仔细擦洗你的脚背和脚底，并清理你的`toes之间的缝隙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c36.405": {
+      "target": "最后，她回到上方。双手捏着你的屁股，她凑到你耳边，诱人地低语道：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c38.405": {
+      "target": "“重头戏的时间到了~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c40.405": {
+      "target": "她的手像跳舞一样绕过你的臀部，极其缓慢地移向你的胯部。你神经紧绷，焦急地等待着她越来越近。你发誓她绝对是故意放慢动作来折磨你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c44.405": {
+      "target": "她的手滑下去，开始用沾满肥皂的手指挤压和揉搓你的`balls。淋浴喷头也放低了，水柱正好对准你的两腿之间。她调整水压，直到刚好能让你扭动身体。然后她用喷头逗弄你的`balls好一会儿，看着你在她手中挣扎，可爱地咯咯笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c46.405": {
+      "target": "她的手又抬起来，握住了你的阴茎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c48.405": {
+      "target": "“现在可别射，不然会弄脏，我就得从头再来了~，”她逗弄着你，明知你根本撑不住。她开始上下套弄，沾满肥皂的手掌轻松滑过你整根肉棒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c52.405": {
+      "target": "在她的手掌和喷向龟头的水流夹击下，你连一分钟都没撑住。随着一声轻叫，你释放了，精液喷溅在墙上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c54.405": {
+      "target": "她对你没能忍住而露出得意的笑容，你抗议说是因为她之前的爱抚让你已经兴奋起来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c56.405": {
+      "target": "“哦，没关系，你不用找借口。你能撑这么久我已经很惊讶了，”她说。“总之，这意味着我可以和你的小脏家伙多玩一会儿了。你知道射完之后它会变得更敏感吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c58.405": {
+      "target": "她邪恶地咯咯笑着，把花洒水流直接对准你刚变得敏感的龟头，让你再次扭动挣扎。看来在她满意之前，她是不会放过你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c63.405": {
+      "target": "然后她的手指分开你的阴唇，开始在你的入口处挑逗。她的触碰让你弓起背贴向她，并大声呻吟。感觉太爽了，尤其是在她对你做了那么多按摩前戏之后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c65.405": {
+      "target": "“哦哦，看来你已经准备好了，迫不及待了呢，”她在你耳边柔声说。她伸手拿过一个花洒，打开水，将水压对准你的阴部上方。她用指头分开你的阴唇，露出你肿胀的阴蒂，此刻它已经从包皮中探出头来。她调整水压，直到刚好能让你扭动。然后她用花洒逗弄你的小豆豆好一会儿，看着你在她手中挣扎，可爱地咯咯笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c67.405": {
+      "target": "“感觉不错吧？那么，准备好迎接大高潮了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c69.405": {
+      "target": "她的手指向下探入，进入你的身体，快速进出，按摩你阴道口内的嫩肉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c73.405": {
+      "target": "没过多久你就高潮了，背弓起贴向她，发出淫荡的呻吟，快感传遍全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c75.405": {
+      "target": "当你从高潮中平复时，她微笑着亲吻了你的脸颊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c77.405": {
+      "target": "“嗯，这是第一次。想看看我们还能从你身上榨出多少次吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c79.405": {
+      "target": "没等回答，她就开始再次摆弄你的身体，为下一次高潮做准备。看来你一时半会儿是走不了了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c13.405": {
+      "target": "你起了顽皮之心，溜过萨米的高脚凳，藏在吧台下面，跪在她腿边。这里没人能看到你，除了吧台后面的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "\"哇，嘿，`name！你快从下面出来！我这正忙着呢！\"萨米抗议道，脸上愤愤不平的笑容变成了困惑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c17.405": {
+      "target": "你把一根手指放在嘴唇上，做出一个全世界都懂的‘嘘’的手势。萨米困惑地看了你一会儿。然后，走近的顾客声迫使她把目光从你身上移开，去招呼他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "\"嗨！欢迎光临澡堂！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "她用一贯欢快的语气说道。她不再盯着你，你有了片刻自由行动的时间。萨米坐在她的凳子上，穿着紧身热裤，以及所有顾客都能穿到的标志性澡堂人字拖。她裸露的双腿看起来结实有力，又柔韧。这么近距离地看着它们，你几乎忍不住想去触摸。好在下面没人拦着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c31.405": {
+      "target": "在她和顾客说话时，你用一根手指划过她裸露大腿的内侧。她立刻震惊地跳了一下，但努力没有尖叫得太大声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c33.405": {
+      "target": "\"啊，没事没事！只是有点抽筋！\"她解释道，同时伸手拍开你的手。她继续说话时，你把手伸进她的短裤里，抚摸她的大腿内侧。值得称赞的是，她努力没有过多扭动，直到顾客离开，尽管他们可能一直在纳闷她为什么不停地拍自己的腿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c37.405": {
+      "target": "他们一走，她的上半身又回到柜台下方。她愤怒地对你低语：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "（\"好了，真够好笑的，小子。你现在立刻从下面出来。说真的，快到晚间高峰时间了！马上会有很多人来！\"）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c41.405": {
+      "target": "你告诉她，这正是你现在待在下面的原因。她看着你，似乎在考虑直接把你拖出来是不是更好。然后又有脚步声靠近，她不情愿地把目光从你身上移开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "你决定在下面待一会儿，等着顾客开始涌入洗晚间澡。每隔一会儿，萨米就会担忧地朝你这边瞥一眼。你只是向上对她微笑挥手。最终，她不再检查你，专注于招呼顾客。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "……这意味着现在正是开始捉弄她的完美时机。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c61.102.0": {
+      "target": "舔她的裆部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c61.102.1": {
+      "target": "玩她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c61.102.2": {
+      "target": "用羽毛",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c61.102.3": {
+      "target": "用黏滑球",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c75.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c90.405": {
+      "target": "终于，晚上的顾客潮结束了，她可以处理你的事了。她立刻把你从柜台下面拉出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c92.405": {
+      "target": "\"好了，小子，托你的福，今晚好几个老顾客都对我投来奇怪的目光。希望你对自己很满意。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c94.405": {
+      "target": "她看起来还想说更多，但就在这时，另一个顾客来到柜台前。你趁机溜之大吉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c96.405": {
+      "target": "\"嗨，5信用点……嘿！你给我回来，我还没跟你算完呢！哦哦哦你给我小心点！\"她在你身后喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "你抓住萨米的凳子，把她拉过来，让她的胸口紧贴着柜台。你再也看不到她的脸，但她身体的反应应该能告诉你一切。比如……她现在很惊讶，从她身体突然僵硬就能看出来；她也在反抗，因为她试图用腿蹬柜台后面来挣脱。你抓住她的腿，夹在腋下，双手托住她的膝盖下方，费了些力气才把她的腿放回原本弯曲的坐姿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.405": {
+      "target": "你把她按在那里，她试图把腿从你的掌握中抽出来。幸运的是，她不敢太用力，以免引起骚动。最终，她停止挣扎了一会儿。你抓住这个机会，猛地拉下她短裤的前面。然后你开始隔着内裤布料轻轻挑逗她的胯部。她又僵住了，但有趣的是，她并没有试图阻止你。至少目前还没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "你交替着，手指在她的阴唇上蠕动，然后用一只手的大拇指和食指向上揉搓她的阴蒂，另一只手抚摸她的大腿内侧。起初，她很好地掩饰了对你的刺激的反应。但在接下来的几分钟里，你开始注意到她动作的变化：轻微的臀部前挺，双腿的颤抖，正常声音中音调的细微变化。当然，还有她逐渐 arousal 的最明显迹象：内裤中央迅速扩大的湿痕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c16.405": {
+      "target": "是时候进行下一步了。你伸手捏住她内裤的边缘，往下拉，或者至少试图这么做。她的手立刻下来抓住你的手，阻止你完全拉下来。从她颤抖的手能看出，她还有一点理智，但正在迅速流失。你摆动手指，沿着她部分裸露的胯部皮肤挑逗，她抽搐了一下，但她的手仍然控制着你的手，阻止你进一步行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c22.405": {
+      "target": "然后她的声音传来，焦虑而缺乏自信。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c24.405": {
+      "target": "\"什、什么？……找、找零？哦，对对！抱歉抱歉，稍等一下！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c26.405": {
+      "target": "你暗自微笑。她需要双手操作收银机，否则会显得可疑。不情愿地，她的手离开了你的手，消失在柜台上面，让你为所欲为。你把她的内裤完全拉下来，用一只手按住。她的阴部湿漉漉的，充满了她的汁液。气味令人陶醉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "你把空着的手放在她屁股后面防止她逃跑，把头凑过去，开始舔舐她的胯部，喝下她的花蜜。她还没数完零钱，听起来，你突然的舌击让她手里的硬币掉在了柜台上，更加拖延了时间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c31.405": {
+      "target": "\"我、我很抱歉！我不知道为什么我今天这么……这么笨手笨脚……啊……请、请再次光临……嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "终于摆脱了顾客，她的手再次落下，抓住你的头两侧。但是，如果她想把你推开，那她做得可真糟糕。事实上，很明显她现在极度矛盾，不知道该推开你保住尊严，还是把你拉得更近，沉溺于欲望之中。结果就是她的手只是放在那里，抓着你的`hair，明显在颤抖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c36.405": {
+      "target": "好吧，既然她无法决定，那你就替她决定。你用舌头绕着阴蒂打转，用力舔舐。你抓着内裤的手开始用手指插入她体内。到这时，她已经湿透了，手指毫不费力地滑了进去。没过多久，她的臀部向前挺，身体抽搐，剧烈颤抖，高潮席卷全身。幸运的是，那时顾客数量正好减少，她得以相对平静地达到高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c5.405": {
+      "target": "萨米带着半是好笑半是轻蔑的表情看着你，交叉双腿，似乎是为了保护她的胯部和大腿免受你的进一步攻击。然而，这让她的一只脚悬在空中，凉鞋松松地挂在脚趾上。看到这个，你有了个好主意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "你轻轻握住她的脚踝，尽量不吓到她。起初，她似乎没有注意到，但随后她的脚开始踢动，试图挣脱。作为回应，你收紧 grip，用另一只手把她的凉鞋完全推掉，让它掉到地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c21.405": {
+      "target": "这引起了她的注意。她低头看着你，脸上带着困惑。当她看到你 mischievously 微笑，手指在她裸露的脚底下方威胁性地蠕动时，她睁大了眼睛。不幸的是，一个顾客问她问题，她别无选择，只能把注意力从你身上移开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c26.405": {
+      "target": "你开始用手指在她的脚底上滑动，从脚跟开始，沿着她长长的足弓向上，更多是挑逗而不是挠痒。作为回应，她重新努力挣脱，甚至用另一条腿踢你。看来她需要明白自己处于什么境地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c34.405": {
+      "target": "你抓住她踢人的腿，把两条腿都夹在胳膊下（或者在这种情况下，是脚踝锁）。用另一只手，你迅速像蜘蛛一样手指在她脚底挠痒，让她陷入疯狂。她立刻开始扭动和挣扎，仍然徒劳地试图显得自控，尽管声音中突然不断出现高音尖叫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c36.405": {
+      "target": "\"不，不，我没事！我只是……呀！真的，没什么问题。抱歉，能、能重复一遍吗？我……嗯！\" 她结结巴巴地说，同时在柜台下拼命做手势让你停下。你这样挠了她几分钟，然后觉得她得到了教训，于是放开她的腿，回到用手指轻轻挑逗她的脚底。这次，她明智地没有踢你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c40.405": {
+      "target": "你决定测试她，看她能承受多少挑逗而不移动。你增加手指在她脚上的压力，从挑逗过渡到轻柔的挠痒，慢慢加强。当她开始无法控制地扭动时，你退后并降低强度，保持在她能忍受而不太扭动的水平。她试图保持若无其事的焦虑表情，以及她不断向下投来的死亡凝视，绝对是无价的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c42.405": {
+      "target": "\"我没事，真的！别担心我！什么，我流汗很厉害？那是因为这里太热了。我是说，这可是澡堂，哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c46.405": {
+      "target": "然后你把她的脚趾放进嘴里，开始轻咬。味道和气味都有点怪，但看到她话说到一半僵住，这很值得。你开始吮吸她的每个脚趾，同时用指尖轻轻挑逗和挠她柔软的脚底，对她徒劳地试图隐藏反应感到非常有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c48.405": {
+      "target": "\"哦，……那、那是5 credits……谢、谢谢..！……对、对不起，什么？找、找零？哦！对对，让我拿、拿那那那！啊哈哈抱歉，嗯，喉咙痉挛。嗯.. 嗯嗯……嗯？哦，对，找零！非常抱歉。稍、稍等！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c52.405": {
+      "target": "你当晚剩下的时间都在逗弄萨米的脚，观察她的反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c3.405": {
+      "target": "\"啊？当然可以，我们这就开始。到后面房间来。我找个人替我看前台。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c18.405": {
+      "target": "今晚感觉有些不同。她没有像往常那样推搡你，反而显得更加安静和矜持。她的行为让你有些不安，你问她是不是出了什么事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c20.405": {
+      "target": "\"没什么。来吧，脱掉。你不脱我们就没法开始。\"她微微笑着说。你对她敷衍的态度挑了挑眉，但还是照她说的做，脱下衣服放到一边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c29.405": {
+      "target": "就在你踏进高压清洗室时，事情发生了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c31.405": {
+      "target": "萨米走进来，从背后抓住你。你还没来得及反应，她一根手指戳进你的脖子。然后一切都陷入黑暗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c49.405": {
+      "target": "接下来你意识到自己处在一个奇特的境地。世界翻转了——不，是你自己被倒吊着，脚踝被绑住，手脚都被熟悉的金属镣铐锁住。镣铐衬垫很好，所以不太难受，但确实让人晕头转向。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c51.405": {
+      "target": "一双雪白的脚踝映入眼帘。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c53.405": {
+      "target": "\"早上好，`name。你醒过来了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c60.405": {
+      "target": "你歪头看到萨米赤裸的身体站在你面前。她俯下身看着你的眼睛，脸上带着狡黠的微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c62.405": {
+      "target": "\"我按了你脖子上的一个穴位。只会让你昏迷几分钟，但足够我把你安置好了。哦，顺便一提……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c64.405": {
+      "target": "她伸手又戳了一下你的脖子，这次是另一个位置。几秒钟后，你的头脑清醒过来，四肢恢复了知觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c66.405": {
+      "target": "\"这只是为了让你长时间倒吊时舒服点。我可不想你不舒服，分心忽略了我接下来要对你做的事。\"她说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c68.405": {
+      "target": "你问她从哪里学会这种手法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c70.405": {
+      "target": "\"哦，你想知道？这么说吧，学习按摩会让你对人体运作有所了解。不过现在不是想这个的时候。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c72.405": {
+      "target": "她伸出手，往你鼻孔里塞了什么东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c74.405": {
+      "target": "\"鼻塞。\"她解释道。\"总不能让你进水坏了体验，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c76.405": {
+      "target": "你问她是什么体验。作为回应，她笑着用食指戳了戳你的鼻子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c78.405": {
+      "target": "\"你马上就知道了。还记得你躲在柜台下面折腾了我一晚上吗？我可一直没机会报复回来，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c81.405": {
+      "target": "她转过身，启动了水枪。加压温水喷射到你倒吊的身体上，水流顺着流到你的脸上，逼得你闭上眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c83.405": {
+      "target": "\"好了，舒服吗？我倒是挺舒服的。\"你听到她边说边朝你走来。在哗哗的水流声中，你感觉到她绕到你身后，停在你的后方。她的手沿着你的会阴抚摸，让你惊讶地一颤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c85.405": {
+      "target": "\"那么，我们来回忆一下那天晚上你玩弄我的事。你当时做了什么来着？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c87.405": {
+      "target": "她用手指在你的胯部敲击着，假装在思考。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c90.405": {
+      "target": "\"没错，你好好享用了我的女孩部位呢。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c116.405": {
+      "target": "\"希望你吸取了教训，`name。也就是说，当你招惹了别人，然后又把自己置于对方的怜悯之下，那你基本上就是在自找麻烦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c118.405": {
+      "target": "总之，这是你的钱，还给你。今晚玩弄你已经足够作为报酬了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c7.405": {
+      "target": "当你进入蛋室时，萨米开始给你戴上手铐。你问她是不是有点太急了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c9.405": {
+      "target": "\"哦，你不想吗？你要拒绝？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c11.405": {
+      "target": "她语气中的某种东西告诉你，你最好还是顺着她……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c23.405": {
+      "target": "手铐戴好后，萨米后退一步，得意地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c25.405": {
+      "target": "\"谢谢合作，`name。现在，让我们开始你的特别疗程吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c27.405": {
+      "target": "她开始设置淋浴喷头，确保水温合适，然后调整好位置。这本身没什么问题，但你不得不怀疑为什么它们似乎都对准了你的胯部、会阴和屁股。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c29.405": {
+      "target": "\"哦，今天会是一个特别特别的疗程~，别担心。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c33.405": {
+      "target": "然后，她打开了所有喷头。你最私密的部位立刻被无数道水流冲击！真是太敏感了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c35.405": {
+      "target": "\"太过了吗？别担心，很快就会变得舒服又愉悦的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c37.405": {
+      "target": "你扭动着身体，忍受着持续不断的水压冲击你的胯部各处。她有三个喷头对准你的屁股，两个从下方冲你的会阴，还有五个集中在你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c40.405": {
+      "target": "鸡巴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c44.405": {
+      "target": "阴蒂和小穴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c48.405": {
+      "target": "什么样的淋浴需要这么多喷头！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c51.405": {
+      "target": "不过就像她说的，开始感觉相当不错了。而且，萨米看着你时那得意的笑容，让你更加兴奋了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c56.405": {
+      "target": "在敏感私处被水柱持续冲击下，你很快就高潮了。此刻，那里对不断袭来的刺激已经有些麻木。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c59.405": {
+      "target": "就在这时，萨米决定行动。她款步走向你，手指挑逗地沿着你的髋部滑动，然后在你的胯部某处按下指尖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c62.405": {
+      "target": "起初，你不确定她做了什么。接着，你的胯部开始恢复知觉……不，现在甚至更敏感了！你再次扭动起来，私处受到的刺激越来越强烈！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c64.405": {
+      "target": "“我希望你没觉得爽完就完了。毕竟，你之前可没少玩弄我——你躲在柜台下面，趁我招呼顾客时捣乱。我很想给你更合适的报复，但看在你怀孕的份上，还是温柔点吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c66.405": {
+      "target": "她抚摸着你圆滚滚的肚子，像在爱抚宠物，同时她的淋浴喷头继续喷射你的下体，持续的刺激再次将你推向高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c71.405": {
+      "target": "你又高潮了，快感比第一次更加强烈！当你从高潮中平复时，萨米再次用指尖挑逗地划过你的髋部。她脸上的表情告诉你，这还没完……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c85.405": {
+      "target": "“好吧，我希望你吸取了教训，`name。也就是说，当你招惹了别人，然后又把自己置于对方的怜悯之下时，你基本上就是在自找麻烦！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c87.405": {
+      "target": "“总之，这是退给你的钱。今晚玩弄你，就当是报酬了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "“哦不，想都别想！`name不准到后面来！出去，出去！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c17.405": {
+      "target": "“哇，把屁股挪开！天哪，你那样站在我身后，看得我浑身燥热！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c25.405": {
+      "target": "“嘿！你在后面干什么？顾客应该待在柜台那边！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c32.102.0": {
+      "target": "躲在柜台下面",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c32.102.1": {
+      "target": "握住她的手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c40.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c9.405": {
+      "target": "你漫步走到萨米身边，让她特别注意到你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c11.405": {
+      "target": "“说真的，`name，我知道我一直对你很宽容，但你能不能稍微尊重一下界限？你在后面捣乱真的很让我分心，你知道吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c13.405": {
+      "target": "你无视她的话，反而抬起手，将掌心展示给她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c15.405": {
+      "target": "“呃，什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c20.405": {
+      "target": "她一脸困惑，模仿你的动作，抬起另一只手与你相对。你靠近她，掌心相贴，手指交扣，将她的手锁在你的手中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c22.405": {
+      "target": "“……这算什么，`name？我现在没时间陪你玩这种无聊的游戏。放手！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c24.405": {
+      "target": "她试图挣脱，但无济于事；她的手柔软而温暖，你决心继续握着不放。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c28.405": {
+      "target": "\"好了，你闹够了。我真的得回去工作了，这意味着我需要两只手都空着。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c30.405": {
+      "target": "你告诉她，如果她需要另一只手，你有一只……‘顺手’的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c32.405": {
+      "target": "\"哦，什么，你是在建议我们联手吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c34.405": {
+      "target": "正是。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c40.405": {
+      "target": "你靠得更近，跨坐在她腿上，用空着的手臂搂住她的肩膀。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c42.405": {
+      "target": "\"嘿！哦，你是在开玩笑吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c44.405": {
+      "target": "她对这一切真的不觉得好笑。不过房间里其他人可不一定。有些人甚至吹口哨为你加油。萨米的红晕更深了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c46.405": {
+      "target": "“别鼓励`them！听着，这根本行不通。你不能就这样——。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c50.405": {
+      "target": "这时，一位顾客走进来，来到柜台前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c52.405": {
+      "target": "\"嗨，欢迎来到澡堂！抱歉这里有点乱。稍等一下——\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c54.405": {
+      "target": "\"哦，萨米。别担心我。我知道东西都在哪，我自己进去就行。你慢慢来~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c56.405": {
+      "target": "萨米的脸更红了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c58.405": {
+      "target": "另一位顾客来到柜台，要一条备用毛巾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c60.405": {
+      "target": "\"没事，我去拿，\"附近的一个员工立刻回答，打断了萨米想站起来脱身的借口。萨米狠狠地瞪了她一眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c63.405": {
+      "target": "多亏了你，萨米今晚什么也没干成。幸运的是，这没关系；其他人都很乐意分担她的工作，这样她整个班次都不用站起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c65.405": {
+      "target": "\"你真是我见过的最大的麻烦精！\"她终于让你放开后说道。\"最糟的是，我甚至没法生你的气！因为你那么做，大家都跑来看热闹，我们今天的顾客比平时多了一倍还多！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c67.405": {
+      "target": "所以到头来，你确实帮了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c69.405": {
+      "target": "\"那可不是让你再干一次的理由！天哪，我的手因为握了你一整晚又热又湿。我觉得我自己都需要洗个澡。听着，这次我就放过你，但别再干了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c71.405": {
+      "target": "她抱怨个不停，但似乎暗自高兴……也许吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c2.405": {
+      "target": "\"天哪，澡堂的经理萨米是不是美得绝伦？那完美的白皙皮肤……那双耀眼的紫眸和闪亮的绿发……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c4.405": {
+      "target": "我真想躲在柜台下面，整晚一边招待顾客一边舔她。那简直是美梦成真……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c5.405": {
+      "target": "\"嗯……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c7.405": {
+      "target": "她好奇地打量着你，审视着你的动机。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c9.405": {
+      "target": "\"你不会在里面尿在我身上吧，是不是？那可得加钱，我告诉你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c12.405": {
+      "target": "希望她能刷卡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c14.405": {
+      "target": "\"哈！好吧，玩笑归玩笑，我想也没什么不行的。好嘞，特制浴汤马上就来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c27.405": {
+      "target": "萨米在休息室等你。她打开蛋形淋浴间的门，你们俩走了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c38.405": {
+      "target": "没过多久，你们俩就赤身裸体地站在淋浴间里了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c40.405": {
+      "target": "\"那么，这次你想用手铐吗？你喜欢哪种？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c42.405": {
+      "target": "不用手铐~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c46.405": {
+      "target": "\"那就不要手铐。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c48.405": {
+      "target": "她启动淋浴喷头，让两人沐浴在放松的热水流中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c52.405": {
+      "target": "趁她分神，你悄悄走到她身后。双手环过去，开始揉捏她那对丰满的乳房！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c54.405": {
+      "target": "\"搞什么？嘿！你这家伙，我就知道你今天要闹事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c58.405": {
+      "target": "萨米抓住你的手，把它们从她身上掰开！你反抗着，到处又捏又挠，能碰到的地方都不放过！你调皮地笑着告诉她，只有她能碰你太不公平了，所以这次换你来给她清洗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c60.405": {
+      "target": "\"想得美！你知道不是这样的！别动，你这捣蛋鬼！看来还是得用手铐吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c64.405": {
+      "target": "她和你扭打在一起，试图制服你！两人打斗时，一点水溅进你的眼睛！你猛地后退，敏感地捂住眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c66.405": {
+      "target": "\"哦！对、对不起，你没事吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c68.405": {
+      "target": "萨米停止打斗，担心起你来。就在那一刻，她放松了警惕，仅仅一秒钟……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c73.405": {
+      "target": "她还没来得及反应，你抓住她的胳膊，锁进了头顶的手铐里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c75.405": {
+      "target": "\"嘿——嘿！搞什么！？这招也太阴险了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c77.405": {
+      "target": "萨米试图用她剩下的那只自由手臂把你推开！当然，现在她不是你的对手，你的两只手臂都自由得很。你锁住她的另一只手臂，然后是她的双腿，让她在你面前呈大字型站着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c83.405": {
+      "target": "\"好了，非常好笑啊，小子。我给你五秒钟放我出来，不然有你好看。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c85.405": {
+      "target": "不然怎样？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c87.405": {
+      "target": "\"我会大喊大叫，把人引过来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c91.405": {
+      "target": "那可就糟了。如果那样的话，你很可能会被列入黑名单，被这里禁止进入。甚至可能被逮捕，关进监狱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c93.405": {
+      "target": "\"对吧？所以赶紧——\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c97.405": {
+      "target": "……看来你最好趁现在好好享受一下~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c99.405": {
+      "target": "\"什么？喂！你不是认真的吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c103.405": {
+      "target": "你问她怎么了。她不是要喊人吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c105.405": {
+      "target": "\"呃，算你走运，我喜欢你！好吧，你赢了。尽管玩你的小把戏吧，随便你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c107.405": {
+      "target": "很高兴看到她配合了~。这一定会很有趣！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c109.405": {
+      "target": "\"等我挣脱出来，还是要扇你耳光！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c114.102.0": {
+      "target": "按摩她的身体",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c114.102.1": {
+      "target": "挠她的身体",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c137.405": {
+      "target": "花了一些时间清理之后，你放开了萨米。她瞪着你，一脸愤慨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c139.405": {
+      "target": "\"在我工作的时候玩弄我，让我高潮……你真是个麻烦精，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c141.405": {
+      "target": "她举起拳头要揍你！你退缩了一下，准备挨打！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c145.405": {
+      "target": "然而，她却凑了过来，你感觉到她柔软的嘴唇贴上了你的脸颊。那个短暂的吻之后，她退了回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c147.405": {
+      "target": "\"……不过，我确实很喜欢你这一点。你真的很懂得怎么让女孩子兴奋起来~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c149.405": {
+      "target": "她调皮地笑了笑，穿好衣服回到自己的岗位。你也该走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c3.405": {
+      "target": "是时候把萨米洗得干干净净了~。你拿起海绵和毛巾，浸入液体沐浴皂中，然后朝她走去。她瞪着你，对事态的发展显得很不高兴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c5.405": {
+      "target": "\"跟你说，我现在严格来说还在上班。如果过了一定时间我没回去，其他人会想知道我在哪里的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c7.405": {
+      "target": "你告诉她别担心。你不会留她太久的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c9.405": {
+      "target": "……大概吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c14.405": {
+      "target": "你开始擦洗她的身体，用工具将肥皂彻底揉进她的皮肤。与此同时，你忍不住注意到她的身材是多么性感健美。她苍白的皮肤紧致而富有弹性，沾满肥皂和水后闪闪发光的样子……你完全被这景象迷住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c16.405": {
+      "target": "\"……喜欢你所看到的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c20.405": {
+      "target": "也许吧~。不过你还有工作要做。你继续擦洗她的身体，很快就把工具扔到一边，直接用手上阵。她柔软细嫩的皮肤在你的指尖下轻轻凹陷，触感令人兴奋。萨米似乎也很享受，尽管她最初表示反对。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c22.405": {
+      "target": "\"嗯哼……哈……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c26.405": {
+      "target": "……喜欢她所感受到的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c28.405": {
+      "target": "\"哈哈。说实话，确实喜欢。继续这样，之后我或许会对你手下留情哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c30.405": {
+      "target": "听起来不错。那你不会失望的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c33.405": {
+      "target": "你的双手开始工作，揉捏按摩她光滑健美的身体。你的手指沿着她湿漉漉、闪闪发光的大腿摩擦，爱抚她紧实的小腹，然后向上挑逗她丰满挺拔的乳头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c35.405": {
+      "target": "\"嘿，这到底是什么按摩啊？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c37.405": {
+      "target": "很快就会让她感觉舒服的那种~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c41.405": {
+      "target": "你拿起一个花洒，对准她的阴蒂。又拿起另一个，直接放在她双腿之间，向上喷水。你一个接一个地把剩下的悬挂花洒拉下来，全部对准她的胯部、会阴下方和臀缝之间，让它们持续喷射水流。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c43.405": {
+      "target": "\"啊……嗯..！不公平，我躲不开..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c45.405": {
+      "target": "萨米敏感地扭动着身体，感受着她最敏感的部位被源源不断的水流刺激着。无论她如何辗转反侧，几个花洒喷出的水柱始终冲击着她的下半身，让她越来越兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c49.405": {
+      "target": "与此同时，你来到她身后，揉捏她硕大的乳房，挑逗她肿胀的乳头。由于你的位置，一些水柱也开始打在你身上，刺激着你的私处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c52.405": {
+      "target": "你的阴茎勃起，渴望行动！你抓住萨米的臀部，将灼热的肉棒插入她丰满的臀缝之间，推进她紧致的肛门！在水流的刺激下，你在她体内抽插，同时继续玩弄她惊人的乳房，轻咬她的后颈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c54.405": {
+      "target": "“啊... `n-name... 要... 去了..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c60.405": {
+      "target": "萨米身体紧绷，在强烈的刺激下高潮了！她的肛门紧紧夹住你插入的肉棒，迫使你立刻射精！随着一声低吼，你将精液射入她体内，用你浓稠滚烫的精液填满她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c62.405": {
+      "target": "你继续向她体内射精，直到精疲力竭，然后拔出来。你的精液从她体内缓缓滴落，随即被仍对准她屁股的淋浴喷头迅速冲洗干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c66.405": {
+      "target": "在玩弄萨米火辣身体的同时，水柱也在刺激着你们两人，你很快感到体内涌起一股射精的冲动。同时，你注意到萨米的臀部剧烈颤抖，仿佛无法停止扭动..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c68.405": {
+      "target": "“啊... `n-name... 要... 去了..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c74.405": {
+      "target": "萨米身体紧绷，在强烈的刺激下高潮了！看到她喘息着、呻吟着陷入狂喜，迅速触发了你自己的高潮！你对着她射精，感受到无与伦比的快感从头顶涌遍全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c76.405": {
+      "target": "你和她一起继续高潮，直到两人都筋疲力尽。然后，你与她分开，兴奋得头晕目眩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c3.405": {
+      "target": "是时候把萨米洗得干干净净了~。你拿起一块海绵和毛巾，浸入沐浴液，然后朝她走去。她瞪着你，对事态的发展显得非常不悦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c5.405": {
+      "target": "\"跟你说，严格来说我现在还在上班。如果到点我不回去，其他人会想知道我在哪里的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c7.405": {
+      "target": "你告诉她别担心。你不会留她太久的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c9.405": {
+      "target": "...大概吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c14.405": {
+      "target": "你开始给她擦洗身体，用工具将肥皂彻底揉进她的皮肤。与此同时，你忍不住注意到她仍然皱着眉头。你告诉她，微笑会大大改善她的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c16.405": {
+      "target": "\"哼，我现在有什么好笑的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c18.405": {
+      "target": "...你可以解决这个问题。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c22.405": {
+      "target": "你丢下工具，然后举起双手，手指朝她扭动，露出非常邪恶的笑容。萨米意识到你的意图，眼睛睁大，脸立刻更红了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c24.405": {
+      "target": "\"等等，等等！你敢，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c26.405": {
+      "target": "哦，你当然敢~。她全身伸展，无助的身体赤裸着完全暴露，你怎么能不好好利用这个机会把她挠得笑成一团呢？她躲开你，当你慢慢靠近，手指威胁性地弯曲时，她已经开始微笑和大笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c30.405": {
+      "target": "\"拜托了，求你了！喊叫是一回事，但你现在挠我，我真的忍不住笑出声来！肯定会有人听到的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c32.405": {
+      "target": "没关系。他们只会以为你在笑什么非常好笑的事情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c34.405": {
+      "target": "\"要是我像个疯子一样笑个不停，那可就不一样了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c36.405": {
+      "target": "那她最好尽力忍住别出声~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c40.405": {
+      "target": "\"你-你不能！别- 咿！哈哈哈嗯嗯-！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c42.405": {
+      "target": "没等她说完，你就开始在她敞开的腋窝里扭动你那恶魔般的指甲！她迅速忍住笑声，摇着头，扭动上半身想摆脱你的指尖！你轻声逗弄着，追着她，挠遍她的侧腰和腋窝，让她扭动挣扎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c44.405": {
+      "target": "\"不！呵呵呵...求-求你了，暂停！*喘气* 哈哈哈！求你了，`name..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c48.405": {
+      "target": "你退开，让她喘口气。她厚实的胸膛随着呼吸上下起伏，努力平复下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c50.405": {
+      "target": "\"哈...哈...我想...我能不能说服你...对我温柔点？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c54.405": {
+      "target": "但看她扭动挣扎的样子太有趣了~。她狠狠瞪了你一眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c56.405": {
+      "target": "不过话说回来，那样也许也很有趣。你们俩可以看看她能忍住不笑出声来，承受多强烈的挠痒。从某些方面来说，这可能比直接的挠痒折磨更难忍受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c60.405": {
+      "target": "萨米惊恐地睁大了眼睛，意识到自己惹上了什么麻烦。但现在反悔已经太迟了~。你绕到她身后，紧紧抱住她，把她固定住。你的手指伸上去，开始在她无助的腋窝外侧极其轻柔地挑逗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c62.405": {
+      "target": "\"不！哼嗯-！嗯..！嗯噗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c64.405": {
+      "target": "看来她已经失控了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c67.405": {
+      "target": "你的指尖沿着那些光滑的凹陷来回游走，每绕一圈都轻轻向内靠近。萨米在你怀里挣扎，拼命想甩开你！但你牢牢抱住，继续用指尖游走，迫使她忍受双腋下那轻柔而令人抓狂的痒感，直到她再也受不了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c69.405": {
+      "target": "\"...饶命！饶命！求你了！我收回，这更糟！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c73.405": {
+      "target": "你笑了，告诉她她刚才忍得挺好的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c75.405": {
+      "target": "\"你这该死的捣蛋鬼！你以为我忍住笑是为了谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c77.405": {
+      "target": "如果她不忍住，会有人听到的~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c85.405": {
+      "target": "那么，你想知道她两腿之间有没有什么动静？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c87.405": {
+      "target": "\"呃-呃？你现在又在说什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c89.405": {
+      "target": "你从她身后出来，蹲在她胯部旁边。啊，她这里可真湿~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c91.405": {
+      "target": "\"当然湿了！我们在淋浴间，不是吗！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c95.405": {
+      "target": "啊，这倒是真的。那里面呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c97.405": {
+      "target": "\"哇？嘿！别看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c99.405": {
+      "target": "你用手指拨开她下面的唇瓣，往里面窥视。嗯，看起来这里面也挺湿的。真奇怪~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c101.405": {
+      "target": "\"不、不是！一定是水刚刚进去了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c103.405": {
+      "target": "...真~的~吗？你有一种有趣的感觉，她现在不太诚实。也许你可以……'哄'她说出真实想法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c108.405": {
+      "target": "你弯下腰，用双手轻轻搔她的脚底。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c110.405": {
+      "target": "\"啊！？嘿，住手！你敢！别碰我的脚丫子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c112.405": {
+      "target": "多亏了手铐，萨米只能用脚尖站立，脚跟无法完全着地。这意味着你的手指刚好可以伸进她修长敏感的脚底搔痒，而她完全无法保护它们~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c116.405": {
+      "target": "她的腿部肌肉反复抽搐，徒劳地想从脚镣中抽出腿来。很快，她忍不住大笑起来，无助地任由你的指尖搔弄她的脚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c118.405": {
+      "target": "\"啊哈哈哈哈哈！住、住手，求你了 `name！真的，我的脚受不了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c120.405": {
+      "target": "她随时可以让你停下。她只需要说出那句魔咒~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c124.405": {
+      "target": "\"求、求你了！请停下！拜托了，上面加颗樱桃！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c126.405": {
+      "target": "...那些确实是魔咒，但不是你要找的那句。既然她没说，你就继续搔她可爱怕痒的小脚丫~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c128.405": {
+      "target": "\"不不！啊..！呀！嘻嘻等等，好了，我知道了！我湿了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c130.405": {
+      "target": "这我看得见。毕竟你们俩都在淋浴间里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c132.405": {
+      "target": "\"啊，不是！我是说，我兴奋了，行了吧？我现在超级欲火焚身！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c134.405": {
+      "target": "真的吗？但你只是在搔她痒。她不可能因此兴奋起来吧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c138.405": {
+      "target": "\"啊啊啊你最坏了，`name！对，我兴奋是因为你在我被绑住无助的时候搔我痒！你有意见吗！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c140.405": {
+      "target": "没有~。不过既然她这么喜欢，也许你不该停下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c142.405": {
+      "target": "\"不，停下，求你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c144.405": {
+      "target": "她确定吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c146.405": {
+      "target": "\"咿！是的，我确定！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c148.405": {
+      "target": "你暗自嘲笑她的绝望，停止了挠痒，把手从她脚边移开，让她好好休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c152.405": {
+      "target": "你伸出手，用双手轻轻挠她的大腿内侧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c154.405": {
+      "target": "\"哇，不要！别碰那里！停、停下，`name！咿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c156.405": {
+      "target": "萨米从你的手指前退缩！你追着后退的大腿，迫使她淫荡地扭动和摇摆臀部，试图摆脱你。幸运的是，手铐让她跑不远，最终总是把她带回你的范围~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c160.405": {
+      "target": "没过多久，她就忍不住咯咯笑起来，无助地无法逃脱你挠痒的手指！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c162.405": {
+      "target": "\"天哪！停下，`name！我的大腿真的很怕痒！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c164.405": {
+      "target": "她随时可以让你停下。她只需要说出那句魔法咒语~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c168.405": {
+      "target": "\"请停下！拜托了，上面再加颗樱桃！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c170.405": {
+      "target": "...那些确实是魔法咒语，但不是你要找的。既然她没说，你就继续挠她痒~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c172.405": {
+      "target": "\"不不！啊..！咿！嘻嘻等等，好吧，我知道了！我湿了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c174.405": {
+      "target": "你当然看得出来。毕竟你们俩在淋浴间里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c176.405": {
+      "target": "\"啊，不是！我是说，我兴奋了，行了吧？我现在真的很饥渴！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c178.405": {
+      "target": "真的吗？但你只是在挠她痒。她不可能因为这个就兴奋起来吧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c182.405": {
+      "target": "\"啊啊啊你最坏了，`name！是的，我兴奋是因为你在我被困无助的时候挠我痒！你有意见吗！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c184.405": {
+      "target": "没有~。既然她这么喜欢，也许你不该停下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c186.405": {
+      "target": "\"不，停下，求你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c188.405": {
+      "target": "她确定吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c190.405": {
+      "target": "\"咿！是的，我确定！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c192.405": {
+      "target": "你暗自嘲笑她的绝望，停止了挠痒，把手从她大腿上移开，让她好好休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c198.405": {
+      "target": "嗯，刚才可真有趣~。现在只剩最后一件事要做了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c200.405": {
+      "target": "\"哈啊...什么事..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c204.405": {
+      "target": "把她清理干净，冲洗掉泡沫。然后你就可以放她走了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c206.405": {
+      "target": "\"你是在开玩笑吧，`name。如果你把我撩成这样却不真正满足我，我会非常生你的气。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c208.405": {
+      "target": "...幸好眼神杀不死人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c212.405": {
+      "target": "你当然告诉她你是在开玩笑。用手掌托住她的臀部，你把脸凑过去，开始舔舐她突起的爱豆。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c214.405": {
+      "target": "\"啊！嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c220.405": {
+      "target": "萨米已经湿透了，显然不只是因为淋浴的水。因此，你的舌头只需用力舔几下，她就深深弓起身体，疯狂高潮！她的臀部因强烈的快感而颤抖抽搐，这是她忍受你所有挠痒的回报。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c222.405": {
+      "target": "你继续用舌头侍弄她，持续取悦她，直到她的高潮过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c5.405": {
+      "target": "你拿出羽毛，在指尖旋转。听着她招呼顾客，你等待一个合适的时机，然后向前伸手，用羽毛在她左大腿内侧向上撩拨！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c10.405": {
+      "target": "萨米明显绷紧了身体..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c14.405": {
+      "target": "她还不能停下来处理你，所以你继续用羽毛在她大腿内侧上下刷动。她伸手来抓羽毛！你迅速把它拉回安全距离。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c16.405": {
+      "target": "\"啊哈哈，没事没事！只是腿上有点痒。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c20.405": {
+      "target": "她向当前的顾客解释，尽力掩饰过去。不过她的手仍然放在双腿之间，保护着她敏感的白皙大腿免受进一步攻击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c22.405": {
+      "target": "该换目标了...。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c24.405": {
+      "target": "你的目光顺着她的腿向下移动，落在她漂亮纤细的脚上，她正坐在凳子上。她穿着宽松的人字拖；几乎没什么保护。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c26.405": {
+      "target": "目标锁定~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c39.405": {
+      "target": "你抓住她的脚踝，拉动她的脚。她立刻做出反应，绷紧身体并踢腿，试图挣脱你的抓握，同时又不让动作太明显！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c41.405": {
+      "target": "你紧紧抓住，用另一只手脱下她的人字拖，在她的脚底快速挠了几下，让她真正扭动起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c45.405": {
+      "target": "她终于有机会低头瞪了你一眼。你回以眼神，示意如果她不配合，你真的会让她很难堪……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c47.405": {
+      "target": "她的眼睛回敬了一个‘你敢’的眼神。但看来她明白了你的意思。她的腿放松了些，任你为所欲为。是时候玩玩了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c51.405": {
+      "target": "你抬起她的腿，把她的脚放在你的腿上。拿起羽毛，你轻轻扫过她的足弓，柔软的羽毛拂过她敏感的肌肤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c53.405": {
+      "target": "当你上下滑动羽毛，沿着她脚的轮廓时，她的脚趾蜷缩起来。但她似乎还能忍住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c55.405": {
+      "target": "你的羽毛向上扫过，轻轻逗弄她的脚背。这似乎引起了更强烈的反应。你挠了一会儿那里的皮肤，看着她敏感地扭动，又试图在你逗弄她脚时控制自己，觉得很有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c57.405": {
+      "target": "然后你开始对付她的脚趾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c62.405": {
+      "target": "你刚在脚趾间逗弄，她就夹紧了脚趾，把你的羽毛夹在了中间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c64.405": {
+      "target": "你试图抽出羽毛，但她紧紧夹住不放。你用指尖警告性地挠了她几下。意识到这样下去她可能会更惨，她不情愿地松开了脚趾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c68.405": {
+      "target": "你用羽毛尖在她脚趾间逗弄，瞄准那些敏感的部位。她立刻夹紧了！看来当你欺负她身上这么怕痒的地方时，她根本控制不住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c70.405": {
+      "target": "不过，那可不是你的问题~。你再次用手指挠她的脚底，直到她松开。然后你又回去用羽毛逗弄她的脚趾间，每次她忍不住夹紧时就重复这个模式。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c74.405": {
+      "target": "她的腿不停地抽搐。看来她很难忍住不踢你。你想知道她是否意识到自己现在脸上挂着一个非常傻的笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c76.405": {
+      "target": "你也在想，当她发现你打算对她的另一只脚也这么做时，她会作何反应……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c12.405": {
+      "target": "你尽可能隐蔽地拿出史莱姆球。萨米很快就注意到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c14.405": {
+      "target": "（“你拿那个想干什么，`name`？”）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c16.405": {
+      "target": "她紧张地低声对你说，看起来非常担忧。尽管你拿出来时已经很隐蔽了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c21.405": {
+      "target": "就在这时，几个走近的顾客迫使她把注意力从你身上移开。现在正是动手的最佳时机！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c29.405": {
+      "target": "你把史莱姆球放在萨米的凳子上，正好在她两腿之间，然后轻轻推向她的胯部。没过多久，它就明白了自己该去哪里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c33.405": {
+      "target": "萨米的手迅速向下挡住史莱姆！你从后面托住史莱姆，让它无法被推开。她也不能太用力抵抗，否则别人会看见。你完全掌控了局面！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c35.405": {
+      "target": "史莱姆球紧压着萨米阻挡的手，急切地想碰到她的胯部！有你从后面支撑，萨米几乎无法抵抗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c41.405": {
+      "target": "“对、对不起，我来处理……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c43.405": {
+      "target": "突然，萨米抬起手，显然柜台上面有什么事情需要她用双手去做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c49.405": {
+      "target": "没有了阻碍，史莱姆迅速挤了进去，紧紧贴在她的胯部！她赶紧把手放下来，试图把它撬开，但已经太晚了。这只史莱姆哪儿也不会去了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c51.405": {
+      "target": "它开始振动并吸吮她的胯部，隔着薄薄的短裤和内裤刺激着她。萨米僵住了，然后继续为面前的顾客服务。她尽力不让自己对下面发生的事情做出反应。真是专业~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c57.405": {
+      "target": "一有空闲，她就低头怒视着你们两个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c59.405": {
+      "target": "（“`name！快把这东西从我身上弄下来！你会让我惹上麻烦的！”）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c61.405": {
+      "target": "如果没人发现，她就不会有麻烦。让我们看看她能坚持多久。接下来只会越来越难……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c65.405": {
+      "target": "萨米看起来还想再抗议，但几个走近的顾客迫使她转移了注意力。她必须招待他们，而你的史莱姆伙伴则在下面尽情享用她的胯部。看着真是有趣~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c67.405": {
+      "target": "“好的，这是您的找……找零！毛巾在更衣室。用完后请丢进……合适的垃圾桶。祝您沐浴愉快！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c70.405": {
+      "target": "看来她越来越难保持面无表情了。你注意到她的大腿在颤抖。她的手甚至不再反抗了。相反，她正把史莱姆往自己身上压！你不再支撑史莱姆，放下双手，看着她一边尽力抵抗高潮，一边还要和更多顾客说话！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c72.405": {
+      "target": "“好-好的，两位……成年女性，一共……10信用点。您-您要……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c77.405": {
+      "target": "突然，萨米弯下腰，紧紧压在柜台上，全身紧绷！史莱姆球兴奋地颤动着，它的最新受害者僵在原地，陷入了激烈的高潮之中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c79.405": {
+      "target": "你保持沉默，听着顾客们问萨米是否还好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c82.405": {
+      "target": "“还-还好！就是有点……胃痉挛……热狗嘛，对吧？啊哈哈……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c3.405": {
+      "target": "你确实知道怎么让女孩尖叫，对吧？尤其是当她们拼命不想在工作场所引起骚动的时候。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c5.405": {
+      "target": "你感觉到她的手指触碰你的屁股，掰开你的臀瓣露出你的肛门。一股温水直接喷在上面，冲刷着你敏感的括约肌。你扭动着身体，但她把手放在那里，好好地给你肛门来了一次刺激性的清洗。然后水柱的感觉扩散开来，蔓延到你的会阴，再到你的胯部。她把剩下的悬挂式喷头对准你，调节压力和喷射模式，以你从未想过的方式挑逗你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c7.405": {
+      "target": "“怎么样，我敢打赌那感觉很好，对吧？你喜欢你的‘惩罚’吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c9.405": {
+      "target": "你点点头，叹了口气，整个胯部感到愉悦而兴奋。一股温暖柔和的感觉在你体内慢慢涌起，蔓延到四肢，让你的`toes和手指发麻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c13.405": {
+      "target": "然后她抓住你的阴茎，用力一捏，把你从恍惚中惊醒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c15.405": {
+      "target": "“那可不行，”她说。“如果你只从中得到快感，那怎么能学到东西呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c17.405": {
+      "target": "她把水柱直接集中在你敏感的龟头上，将水压调到最大。你倒吸一口气，挣扎着想要挣脱她的控制，或者至少躲开水柱。水柱的力度不足以伤害你，但这并不意味着它不会让你感到难以忍受的敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c19.405": {
+      "target": "但你毫无办法。她紧紧握住你的阴茎杆，同时身体从后面抵住你的臀部，有效阻止了你的臀部移动。你别无选择，只能忍受猛烈的水流全力冲击你身体最敏感的部位。更糟的是，她不断调整角度，改变最强压力的落点，确保你不会习惯这种感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c22.405": {
+      "target": "持续变化的力道过度刺激了你的龟头，让它痛苦地勃起。这是一种极其敏感的快感，既愉悦又痛苦。不，这绝对是痛苦多于愉悦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c24.405": {
+      "target": "没过多久，你就开始断断续续地求饶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c26.405": {
+      "target": "“哦，你开始有点后悔了？好好好，这才像话。没有眼泪和乞求的惩罚可不完整。那么，你道歉吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c28.405": {
+      "target": "你肯定地呻吟着，紧闭双眼以应对刺激。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c31.405": {
+      "target": "她又折磨了你一会儿，终于拿开了淋浴头。你松了一口气，但几乎立刻就被新的感觉压了下去。她重新调整了水柱的方向，对准你的龟头下方，用手掌压住你的阴茎使其固定。她的手指夹住你龟头的两侧，而水柱在你的阴茎下侧上下冲击，刺激感就像反复的抽插动作。与龟头不同，强烈的压力在阴茎杆上感觉其实很棒。在你已经受到刺激的情况下，没过多久你就射了，将精液喷在隔间的墙壁上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c37.405": {
+      "target": "她的手向下探去，分开你的阴唇，露出你抽搐的阴蒂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c39.405": {
+      "target": "“这可不行，”她说，“如果你只从这当中得到快感，那你怎么能学到教训呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c41.405": {
+      "target": "她将水柱直接对准你敏感的阴蒂头，把水压调到最大。你倒吸一口气，挣扎着想挣脱她的控制，或者至少远离水柱。水压不足以伤害你，但这并不意味着它不会让你感到难以忍受的敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c43.405": {
+      "target": "但你毫无办法。她紧紧抓住你的胯部，同时身体从后面抵住你的臀部，有效阻止了你的臀部移动。你别无选择，只能忍受猛烈的水流全力冲击你身体最敏感的部位。更糟的是，她不断调整角度，改变最强压力的落点，确保你不会习惯这种感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c46.405": {
+      "target": "持续变化的力道过度刺激了你的阴蒂，让它痛苦地勃起。这是一种极其敏感的快感，既愉悦又痛苦。不，这绝对是痛苦多于愉悦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c48.405": {
+      "target": "没过多久，你就开始断断续续地求饶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c50.405": {
+      "target": "“哦，你开始有点后悔了？好好好，这才像话。没有眼泪和乞求的惩罚可不完整。那么，你道歉吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c52.405": {
+      "target": "你肯定地呻吟着，紧闭双眼以应对刺激。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c55.405": {
+      "target": "她又折磨了你一会儿，终于拿开了淋浴头。你松了一口气，但几乎立刻就被新的感觉压了下去。她重新调整了水柱的方向，对准你的阴部，同时用手指刺激你的阴蒂。她上下摆动水柱扫过你的胯部，刺激你的整个区域。与阴蒂不同，强烈的压力在那里感觉其实很棒。在你已经受到刺激的情况下，没过多久你就高潮了，弓起背，喷涌而出，在快感中呼喊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c3.405": {
+      "target": "“没错，你可是好好玩弄了我可怜的小脚丫呢，对吧？天哪，那真是别有一番滋味。挠痒是一回事，但我的脚趾还从没被咬过。我差点以为心脏要停了，太刺激了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c5.405": {
+      "target": "她说着，你突然意识到她的手指正放在你朝天的脚掌上。一阵不安涌上心头，你条件反射地蜷起了脚趾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c7.405": {
+      "target": "“嘻嘻，这反应真可爱，”她轻笑道。“你自己该不会也怕痒吧，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c10.405": {
+      "target": "她的手指划过你的脚掌，又滑回来，让你全身一阵战栗。然后她改用轻柔的抓挠动作，用指甲在你的足弓上划来划去。你抽搐扭动，感觉笑声在喉咙里打转。这种感觉敏感得难以忍受，但你知道最糟的还没来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c12.405": {
+      "target": "“你知道，作为按摩师，我得非常小心，不能把客人弄痒。不过有时候我也挺想试试的，尤其是对那些特别烦人的客人，但生意就是生意。不过，你不会介意的，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c14.405": {
+      "target": "你当然在意。不知怎的，通过滴进你嘴里的水，你向她传达了这一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c16.405": {
+      "target": "“什么，你想让我停下？”她问道。你结结巴巴地说了声是。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c19.405": {
+      "target": "“嗯，好吧，”她说着，让你休息一下。“我打赌你宁愿我吮吸你的脚趾，对吧？你喜欢那样吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c21.405": {
+      "target": "你使劲点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c23.405": {
+      "target": "“好吧！我得回报你，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c25.405": {
+      "target": "你感觉到她在你面前移动。她的呼吸拂过你的脚趾，让它们期待地蜷曲起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c27.405": {
+      "target": "“哦，但首先我得把它们弄干净。抱歉`name，看来你得再忍受几下挠痒，然后才能进入正题。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c29.405": {
+      "target": "她的话让你脊背一颤。你试图抗议，但已经感觉到她把液体肥皂喷在你的脚底上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c31.405": {
+      "target": "“现在闭上眼睛。你不想让肥皂进到眼睛里，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c34.405": {
+      "target": "然后她开始再次快速用手指划过你的脚底。更糟的是，肥皂让你的皮肤变得滑溜，她的指甲更容易滑过，让你的敏感度加倍。这简直难以忍受。你忍不住无助地大笑起来，无法控制自己惊慌的声音，而她则细致地把你被束缚的双脚擦洗得格外干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c36.405": {
+      "target": "挠痒稍一停歇，你就开始恳求她停下。小小的电流穿过你的身体，脚底感到刺痒，让你想揉搓它们。起初，她似乎不会听。当你感觉到她的手指再次逼近你的双脚时，你的恳求升级了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c38.405": {
+      "target": "“哦，好吧好吧，我现在不使坏了。我可能有点得意忘形了。你的反应实在太可爱了，你知道吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c41.405": {
+      "target": "她按摩着你的双脚，驱散了那些电流和余痒。然后如她所承诺的，她的嘴含住你的大脚趾，开始吮吸，同时双手继续按摩你的脚底。感觉简直美妙绝伦，尤其是在她对你施加了那么多挠痒之后。她的舌头舔进你的脚趾缝，舔舐那里敏感的皮肤。当她一路向下到你的小脚趾时，她轻轻啃咬它们，用牙齿滚动着你较小的脚趾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c43.405": {
+      "target": "等她完事放你下来时，你觉得你大概可以原谅她一开始把你捆起来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c3.405": {
+      "target": "“没错，你让你的小蓝色史莱姆来对付我。它一整晚都在折磨我可怜无助的裤裆，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c5.405": {
+      "target": "那样的话，她应该惩罚它，而不是你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c7.405": {
+      "target": "“哈哈，想得美，伙计。那到底是谁指使它干那偷偷摸摸的勾当的？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c9.405": {
+      "target": "不知道……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c14.405": {
+      "target": "“好吧，我们为什么不直接问它呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c16.405": {
+      "target": "她拿出了你的史莱姆球！它在萨米的手掌中咕噜作响，振动着适应新环境。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c25.405": {
+      "target": "萨米走到你面前，毫不犹豫地把史莱姆球啪地放在你暴露的下体上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c27.405": {
+      "target": "你的史莱姆球迅速领会了任务，缠绕在你的下体上，开始吮吸你挺起的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c30.405": {
+      "target": "鸡巴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c34.405": {
+      "target": "阴蒂和屄！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c38.405": {
+      "target": "你扭动臀部，感受着突如其来的快感贯穿身体，你的史莱姆球在萨米面前急切地挤压着你的生殖器！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c42.405": {
+      "target": "“哦，看看这个？看来你的史莱姆朋友在出卖你！它在说‘`name逼我做的！`They才是罪魁祸首！’”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c44.405": {
+      "target": "它根本不可能那么说！它只是喜欢吸人的下体而已！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c46.405": {
+      "target": "“不，它肯定在揭发你。它在说‘你怎么敢把责任推给我，`name！我要教训你这个淘气的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c49.405": {
+      "target": "鸡巴",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c53.405": {
+      "target": "逼",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c57.405": {
+      "target": "家伙！’”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c59.405": {
+      "target": "她说的是真的吗？你的史莱姆球因为你背叛它而生气了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c61.102.0": {
+      "target": "是的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c61.102.1": {
+      "target": "不是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c67.405": {
+      "target": "萨米说得对。你试图把责任推给史莱姆球显然是不怀好意的。它当然会生你的气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c69.405": {
+      "target": "你向史莱姆球道歉，但已经太迟了。它一心要吞噬你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c72.405": {
+      "target": "cock和`balls，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c76.405": {
+      "target": "阴蒂和屄，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c80.405": {
+      "target": "片甲不留..！已经无法阻止它了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c85.405": {
+      "target": "萨米的手指滑过你的大腿，挑逗着你的皮肤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c87.405": {
+      "target": "“你为自己的行为感到抱歉吗，`name？你在好好忏悔吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c89.405": {
+      "target": "你确实在忏悔。下次你躲在萨米的柜台下捉弄她时，一定会和你的史莱姆球平分责任。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c95.405": {
+      "target": "\"嘿，根本不是这样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c97.405": {
+      "target": "萨米拍了拍你的屁股，用攻击你的脸颊来惩罚你的厚脸皮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c103.405": {
+      "target": "当然不是！它只是太喜欢吸吮任何放在它面前的裤裆了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c105.405": {
+      "target": "……不过你也不能因此责怪它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c112.405": {
+      "target": "在萨米的监督下，史莱姆球吸吮着你的裤裆，你很快就被迫高潮了！你的液体直接涌入史莱姆球体内，收集在里面。史莱姆球快乐地咕噜作响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c114.405": {
+      "target": "之后，萨米把史莱姆球从你身上撬开，并把你清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c120.405": {
+      "target": "\"嗯，我碰巧知道是谁干的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

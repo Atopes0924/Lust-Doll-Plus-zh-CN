@@ -1,0 +1,1033 @@
+{
+  "_meta": {
+    "sourceFile": "Map476.json",
+    "entryCount": 146,
+    "translatedCount": 146,
+    "updatedAt": "2026-07-06T18:34:19.568Z",
+    "formattedAt": "2026-07-06T18:35:01.988Z"
+  },
+  "entries": {
+    "e2.p0.c6.405": {
+      "target": "锁着呢。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "米哈伊尔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c5.405": {
+      "target": "\"你还有更重要的事要做，不是吗？去办吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.405": {
+      "target": "\"你准备好讨论金矿任务了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c12.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c16.405": {
+      "target": "米哈伊尔点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c18.405": {
+      "target": "\"我来解释计划。下次车队去矿场时，你也会上车。你会在离矿场不远的地方下车。没有车辆就无法到达或逃离那里，所以安保会松懈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c20.405": {
+      "target": "进去破坏他们的作业。之后我会让我的人准备好处理剩余部分，但你必须尽可能多地破坏。我们没有足够的兵力在他们全盛甚至半盛状态下与他们对抗。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.405": {
+      "target": "看来这里很大程度上依赖信任……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c25.405": {
+      "target": "\"卡西信任你。因此，我也会信任你。至于你是否能信任我，那由你决定。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c30.405": {
+      "target": "卡西开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c32.405": {
+      "target": "\"米哈伊尔……可以信任。虽然过了很久，但内心深处，他还是那个救了我的人。我信任他。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c37.405": {
+      "target": "\"如果有问题，就问吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c47.405": {
+      "target": "\"如果有问题，就问吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c54.102.0": {
+      "target": "询问关于索尼娅的奴隶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c54.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c58.405": {
+      "target": "\"一个奴隶？你打算拿他做什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c60.405": {
+      "target": "你告诉他需要为索尼娅的项目找一个孵化器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c62.405": {
+      "target": "\"……而你打算用一个奴隶，因为他们无法拒绝？你已经忘了我们在金矿里为之奋斗的东西了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c64.405": {
+      "target": "我不会为这个女人提供奴隶。告诉她去找一个自愿的对象。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "卡西",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c6.405": {
+      "target": "\"虽然我知道奴隶贩子不会来打扰我们，但在这里我还是忍不住感到焦虑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.405": {
+      "target": "我并非不理解米哈伊尔的意图。但想到这是他得出的答案，我依然感到痛心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "门锁着。你能听到里面传来说话声……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.102.0": {
+      "target": "偷听",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c4.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c9.405": {
+      "target": "确认周围没人后，你靠近门边偷听。你听到卡西愤怒的声音从房间里传来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "\"为什么，米哈伊尔？你为什么要帮他们？你知道那些奴隶贩子对人们做了什么。我们俩都曾是他们囚犯，饱受折磨。我不明白……经历了这一切之后，你怎么能堕落到这种地步！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "沉默了片刻，然后卡西的声音再次传来，这次柔和了些。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "\"你曾说过要努力在阳光城终结奴隶制。这样就没有人会像我们一样受苦。那只是谎言吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c19.405": {
+      "target": "米哈伊尔回应道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c21.405": {
+      "target": "\"……是的，我曾经有过那样的梦想。那是很久以前的事了，那时我还是个更单纯的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c23.405": {
+      "target": "我们终有一天必须面对现实。认为消灭奴隶贩子就能终结阳光城的奴隶制，这是个错误。他们不过是富人的工具，一种获取本不该拥有的货物的手段，甚至不用弄脏自己的手。而只要有足够高的需求，就没有不可替代的工具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.405": {
+      "target": "因此，问题在于富人。如果你想在这里终结奴隶制，就必须打击需求的源头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c28.405": {
+      "target": "……而这就是我必须划清界限的地方。阳光城的富人太强大了。与他们对抗是愚蠢之举。我只能希望尽量减少伤亡。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c31.405": {
+      "target": "\"米哈伊尔……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c33.405": {
+      "target": "你听到卡西沮丧的声音。房间里再次安静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "\"现在轮到你回答我的问题了。你为什么来这里，卡西？我不知道你是怎么逃脱主人的，但我本以为你会知道要远离这个地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c38.405": {
+      "target": "\"...某个...对我来说很重要的人，来到了这里。我必须去找`them。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c42.405": {
+      "target": "\"重要的人……是那个闯入者吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c44.405": {
+      "target": "\"什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c46.405": {
+      "target": "\"我注意到你刚才回答这个问题时瞥了某人一眼。`They不是我的人。我不知道`they是怎么进来的，但看来我得教训一下门口的守卫了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c48.405": {
+      "target": "……嗯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c52.405": {
+      "target": "\"...我什么都瞒不过你，米哈伊尔。你总是这么敏锐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c54.405": {
+      "target": "...正因如此，看到你为他们效力才更令人失望。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c56.405": {
+      "target": "\"回答我，卡西。你来这里就是为了那个人吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c59.405": {
+      "target": "谈话停止了。你再也听不到任何声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c65.405": {
+      "target": "突然，门猛地打开！你措手不及，向后摔倒，失去平衡！你迅速爬起来，但为时已晚。站在你面前的是奴隶贩子头目米哈伊尔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c71.405": {
+      "target": "米哈伊尔低头瞪着你，一动不动。在他身后，卡西震惊地看着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c83.102.0": {
+      "target": "攻击他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c83.102.1": {
+      "target": "道歉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c83.102.2": {
+      "target": "虚张声势",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c83.102.3": {
+      "target": "诱惑他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c83.102.4": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c87.405": {
+      "target": "你准备好战斗！米哈伊尔眯起眼睛看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c89.405": {
+      "target": "\"省省力气吧，除非你想一路打出去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c94.405": {
+      "target": "你道歉了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c98.405": {
+      "target": "米哈伊尔似乎无视了你的道歉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c103.405": {
+      "target": "你警告他你不是一个人来的。如果你出不去，你的盟友会攻击这个洞穴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c105.405": {
+      "target": "米哈伊尔只是瞪着你。你隐约觉得他并不相信。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c110.405": {
+      "target": "你摆出性感的姿势，向他飞吻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c112.405": {
+      "target": "他看着你，仿佛在看什么肮脏的垃圾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c117.405": {
+      "target": "你转身开始逃跑！你听到他在身后喊你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c119.405": {
+      "target": "\"你在我藏身处深处，你觉得你能逃到哪里去？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c121.405": {
+      "target": "...他说得对。你停下来，走了回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c126.405": {
+      "target": "然后，他回到了房间里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c128.405": {
+      "target": "\"过来。我有事要谈。我们可以在这里私下说。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c131.405": {
+      "target": "你跟着他走了进去。卡西只是盯着看，似乎不知道该如何处理这种情况。米哈伊尔无视她的困惑，示意你关上门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c133.405": {
+      "target": "\"现在，告诉我。你为什么要潜入这个藏身处？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c135.102.0": {
+      "target": "想阻止奴隶制",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c135.102.1": {
+      "target": "好奇",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c135.102.2": {
+      "target": "不知道",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c139.405": {
+      "target": "\"我明白了。天真，加上正义感，存在于你心中。一个危险的组合。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c144.405": {
+      "target": "\"为了满足你的好奇心，你竟敢来到这么危险的地方？真是鲁莽。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c149.405": {
+      "target": "\"你不知道？你是那种随心所欲、不顾后果的混乱实体吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c156.405": {
+      "target": "\"等等，Mikhael！`They不是坏人！请放过`them吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c158.405": {
+      "target": "米哈伊尔无视卡西，再次对你说话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c160.405": {
+      "target": "\"……你听到了我们多少谈话？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c162.405": {
+      "target": "足够了解他目前的立场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c166.405": {
+      "target": "\"那么，你想做出改变吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c168.405": {
+      "target": "他严厉地看着你，评估你的价值。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c176.405": {
+      "target": "出乎意料地，他解开了卡西的束缚，并取下了她的项圈！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c178.405": {
+      "target": "\"米哈伊尔？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c188.405": {
+      "target": "他向你们俩扔了一个小东西！这是什么？某种勋章？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c190.405": {
+      "target": "\"如果你看到我的人，给他们看这个，他们就不会打扰你了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c192.405": {
+      "target": "等等，他刚才是不是给了你们两个什么离谱的东西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c195.405": {
+      "target": "\"……在这片沙漠的偏远地区有一座金矿，归索尔所有，不过这件事并未公之于众。被送到那里的奴隶是最不幸的，他们日复一日地遭受虐待和过度劳作，直到精疲力竭倒下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c197.405": {
+      "target": "\"索尔通过剥削那里的奴隶赚取了巨额利润。他表面上可能看起来是一个公正且值得尊敬的奴隶主，但这就是真相。我曾考虑过破坏那座矿场的运作。这……无法抹去那些矿场已经夺走的生命留下的伤痕。但至少可以暂时阻止未来的奴隶受苦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c200.405": {
+      "target": "他看着你和卡西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c202.405": {
+      "target": "\"作为奴隶贩子的首领，我不能亲自执行这个任务。但如果你们选择去，我可以提供送你们过去的手段。考虑一下吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c207.405": {
+      "target": "\"等等，你想让我们去攻击一座金矿？那不是非常危险吗！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c209.405": {
+      "target": "卡西立刻穿上了衣服。米哈伊尔没有回应，但她没有罢休。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c211.405": {
+      "target": "\"这就是你想出的答案？让别人替你干活？我对你很失望，米哈伊尔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c217.405": {
+      "target": "然后，她转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c219.405": {
+      "target": "\"还有你！你觉得自己在做什么，跑到这么危险的地方来？甚至都没跟我说一声！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c221.405": {
+      "target": "她难道不会直接告诉你别来吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c223.405": {
+      "target": "\"没错！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c230.405": {
+      "target": "对着你们俩吼了一会儿后，卡西终于冷静了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c232.405": {
+      "target": "\"……那么，你真的在考虑去索尔的金矿吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c234.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c234.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c238.405": {
+      "target": "\"我就知道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c243.405": {
+      "target": "\"你不需要有所保留。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c247.405": {
+      "target": "不管我说什么，你都会去的，对吧？如果米哈伊尔说那是个糟糕的地方，那一定真的很糟糕。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c249.405": {
+      "target": "卡西皱起了眉头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c251.405": {
+      "target": "\"准备好了就告诉我。我会留在这里，试着多了解一些米哈伊尔的计划。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.102.0": {
+      "target": "如何破坏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.102.1": {
+      "target": "矿场布局与守卫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.102.2": {
+      "target": "米哈伊尔会做什么",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.102.3": {
+      "target": "奴隶贩子的帮助",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.102.4": {
+      "target": "如果被抓住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.102.5": {
+      "target": "萨乌尔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c6.405": {
+      "target": "有什么破坏矿场的想法吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "\"不会是一次决定性的行动，而是多次小行动。解放奴隶，煽动他们暴动。消灭守卫和哨兵。摧毁他们的机器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "在他们的运作中戳出足够多的洞，矿场就会崩溃。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "矿场有多大？他们有什么安保措施？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c17.405": {
+      "target": "\"我不知道它有多深，但应该比这个藏身处大。入口处是守卫和运输设备所在的地方，奴隶们则在更深处。我估计任何时候都有大约30名奴隶和一半数量的守卫。守卫主要装备刀剑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "然而，最大的威胁是他们的战争机器，'铁处女'。它通常不运作，但如果守卫发现不对劲就会被激活。我没有亲眼见过，但其他人讲述过它的破坏力。最理想的是在它被激活前摧毁它。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "那么你和卡西在里面忙的时候，他会做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "\"等你们的信号。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "真可靠。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "\"我在那里会受到监视。而且我也没有权限进入入口以外的地方。如果我能做些什么，我会做的。应该是我在里面，而不是你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "相反，我只能等你。卡西信任你。证明你值得这份信任。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "他所有的手下都会来帮忙吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "\"不。有些人会愿意，尽管这对自己有风险。其中，少数人可以被视为有能力。我会把他们留作预备队。时机成熟时，我们会袭击矿场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "然而，里面的人越少，你们被抓住的可能性就越小。这次任务的关键落在你们两人身上。如果你们失败了，我们无能为力。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c47.405": {
+      "target": "如果你或卡西被抓住会怎样？他能救你们吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "\"如果他们的运作被足够多地破坏，我和我的人可以完成剩下的。否则，将是徒劳的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "多少才算足够？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c53.405": {
+      "target": "\"至少，你必须除掉他们最大的威胁——'铁处女'。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c55.405": {
+      "target": "即使在那之后，守卫人数仍会超过我们。你能独自解决得越多，我们的胜算就越大。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.405": {
+      "target": "索尔会在矿场那里吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c62.405": {
+      "target": "\"不太可能。除了例行检查，只要矿场正常运行，他没有理由去那里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.102.0": {
+      "target": "（前往矿场）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c65.102.1": {
+      "target": "（先不去）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c69.405": {
+      "target": "你确定吗？\\c[18]在事件结束前你将无法离开。\\c[0]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.102.0": {
+      "target": "前往矿场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c70.102.1": {
+      "target": "先不去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c75.405": {
+      "target": "你和卡西安排与米哈伊尔同行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c77.405": {
+      "target": "终于，到了马车出发前往矿场的时刻。现在已无退路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c86.405": {
+      "target": "行驶了一段时间后，马车缓缓停下。米哈伊尔示意你和卡西下车。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c88.405": {
+      "target": "马车继续前行。你和卡西互相点头示意，然后跟了上去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c92.320": {
+      "target": "金矿",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c101.405": {
+      "target": "你到达了金矿的入口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c103.405": {
+      "target": "\"那是米哈伊尔的马车。正如他所说，守卫不多。进去应该不难。我们尽量避开守卫的视线。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

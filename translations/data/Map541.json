@@ -1,0 +1,2195 @@
+{
+  "_meta": {
+    "sourceFile": "Map541.json",
+    "entryCount": 312,
+    "translatedCount": 312,
+    "updatedAt": "2026-07-06T18:34:19.734Z",
+    "formattedAt": "2026-07-06T18:35:02.269Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "林妮",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p0.c16.405": {
+      "target": "\"我的脑子都被她打懵了，被她干掉了那么多次。如果每次都被她打得满地找牙，那一次又一次地挑战她还有什么意义？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c24.405": {
+      "target": "\"她的魔法屏障很麻烦。但就算我们直接攻击她，她也毫不在意，好像根本不算什么！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c26.405": {
+      "target": "那这屏障到底有什么用？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c34.405": {
+      "target": "\"我们需要再次挑战她。听上去，除非我们能向她证明自己配得上成为真正的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c37.405": {
+      "target": "魅魔和梦魔。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c41.405": {
+      "target": "魅魔。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c57.405": {
+      "target": "\"现在想想，她允许我们两个一起挑战她，有点奇怪。这样不是增加了我们打败她的几率吗？还是说我们有多少人其实无所谓？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c64.405": {
+      "target": "\"你需要挑战女王才能成为真正的魅魔。她是根据我们是否打败她来决定的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c66.405": {
+      "target": "还是说更抽象的东西，比如我们表现得像不像魅魔？我是不是得变得更性感什么的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c73.405": {
+      "target": "\"离开这里可能不是指离开这座塔，而是离开这个梦境。真正的魅魔可以凭自己的力量离开女王的梦境。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c75.405": {
+      "target": "所以离开这里并不能让我成为真正的魅魔。相反，我们必须先成为真正的魅魔才能离开！大概就是这样，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c82.405": {
+      "target": "\"每个离开这里的人都成为了真正的魅魔或梦魔……那是不是意味着我们肯定能成为其中之一？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c84.405": {
+      "target": "还是说……那些失败的魅魔和梦魔学徒……就永远没能离开这里？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "阿莱克斯特里安娜",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c6.405": {
+      "target": "\"这是你们离开这里的唯一途径。如果你们无法击败我的臣子，那就向她臣服吧。我想你们知道那会有什么后果~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c18.405": {
+      "target": "阿莱克斯特里安娜女王什么也没说，但她锐利的眼睛一直注视着你们两个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "那么，有什么办法逃离这个地方吗？你感觉这不像跳下去那么简单。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "\"可能和从监狱入口跳下去一样，对吧？我们只会回到这里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "不过，谁知道呢？她只是假设结果会一样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "\"呃……大概吧？但那你绝对不该尝试跳下去。如果它不能把你带回来，那可就糟透了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "而且，这应该是成为真正魅魔的特殊试炼。我觉得从塔顶跳下去可帮不上忙。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c17.405": {
+      "target": "女王呢？大概你们俩应该和她战斗并击败她？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c19.405": {
+      "target": "\"天哪，你说得这么轻松。我真想象不到能赢过女王。正面打可不行！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c23.405": {
+      "target": "但这是成为真正魅魔的试炼。一定有办法挑战她并获胜！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "你已经试过跳下去了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "\"等等，`name！你不是真要跳下去吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c13.405": {
+      "target": "这是梦，对吧？你们俩之前已经试过跳下去，没事的。这里应该也没事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c15.405": {
+      "target": "\"你刚才自己说了那只是假设！要是这里不一样呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c17.102.0": {
+      "target": "跳跃",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c17.102.1": {
+      "target": "别跳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c25.405": {
+      "target": "你跨过边缘！琳妮发出一声惊恐的尖叫，你从塔上直坠而下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c33.405": {
+      "target": "你睁开眼睛。你回到了塔顶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c41.405": {
+      "target": "琳妮抓住你的肩膀，使劲摇晃你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c43.405": {
+      "target": "\"你为什么那么做！？那真的可能很糟！你不知道会没事！你不知道！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c47.405": {
+      "target": "至少现在你们俩可以排除那种可能性了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c49.405": {
+      "target": "\"那不值得。别再那样做了！你要是再这样我会很生气的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "再次挑战女王？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "琳妮看到你走近女王。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "\"`Name，你有主意了吗？我们现在该挑战女王吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.102.0": {
+      "target": "挑战她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c17.102.1": {
+      "target": "还没",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c27.405": {
+      "target": "\"好，我就在你身后！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c39.405": {
+      "target": "你和琳妮直面阿莱克斯特里安娜女王！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c41.405": {
+      "target": "\"看来你准备好了。让我们开始吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c51.405": {
+      "target": "一瞬间，一道阴影掠过女王的皮肤！你感受到她的魔法噼啪作响，将你周围的空气都电焦了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c53.405": {
+      "target": "\"见证我吧……以我全部的优雅与荣光！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c59.405": {
+      "target": "\"来吧！认清你挣扎的徒劳！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p1.c3.405": {
+      "target": "完成",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "\"哇啊啊！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "琳妮试图保护你，但她无法挡开这一击！你们俩都被击飞了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "你再次前去挑战女王。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "……琳妮没有跟上你。你转向她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"抱歉，`name，但我真的觉得我们再也打不过女王了……我是说，以前我也觉得没戏，但至少还有机会，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "但现在……现在我确信了，打败她是不可能的！她太强了……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "你听出她声音中的认命。她完全放弃了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c23.405": {
+      "target": "\"你能这么快意识到，很好。大多数来到这里的臣民都比你们自信得多。结果，他们需要挣扎更久才能认清现实。从这个意义上说，你已经超越了你的前辈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c25.405": {
+      "target": "现在，过来吧……我最亲爱的琳妮。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "\"我……我的女王！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "在她的召唤下，琳妮投入了阿莱克斯特里安娜的怀抱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c38.405": {
+      "target": "\"嘘，乖孩子。现在你明白了。要成为真正的魅魔，就要懂得女王之爱。把自己交给我。爱我。崇拜我。我也会给你我的爱……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c40.405": {
+      "target": "在女王的臂弯中，琳妮开始哭泣。魔法能量流过她的身体。女王之爱正在生根发芽！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c46.405": {
+      "target": "在你眼前，林妮的翅膀和尾巴生长出来，显露出它们的真实形态。暗色雾气在她眼中翻涌，又迅速消失。这就是……真正的魅魔..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c53.405": {
+      "target": "林妮从女王身边分开。她的眼中闪烁着一种奇异的新光芒。之前笼罩着她的不确定和疑虑已荡然无存。相反，你看到的是焕然一新的自我认知和目标感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c55.102.0": {
+      "target": "恭喜她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c55.102.1": {
+      "target": "问她是否还好",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c60.405": {
+      "target": "\"嘻嘻，谢谢你，`name！我很高兴你喜欢我的这个新形态！或者你爱它~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c66.405": {
+      "target": "\"你这是什么意思？我当然很好！事实上，我不仅仅是好。我棒极了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c70.405": {
+      "target": "她腾空而起，直接落在你面前！她的脸离你只有几英寸！她盯着你的眼睛，咧嘴大笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c81.405": {
+      "target": "\"嘿，`name，我知道我说过我想让你也成为一个真正的`term。但现在想想，这很奇怪，不是吗？我是说，你甚至不是",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c84.405": {
+      "target": "一个梦魔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c88.405": {
+      "target": "一个魅魔",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c92.405": {
+      "target": "从一开始就不是！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c94.405": {
+      "target": "这不是你一开始说的吗？好吧，不管怎样，你现在在这里，所以你不妨试试。你需要做什么，接受女王的爱？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c96.405": {
+      "target": "\"不不不，你不需要！我是说，我现在已经是了，所以我可以直接带你离开这里。你再也不需要做这个了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c99.102.0": {
+      "target": "听林妮的话",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c99.102.1": {
+      "target": "继续尝试",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c102.405": {
+      "target": "听林妮的话然后停下来？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c104.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c104.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c116.405": {
+      "target": "继续尝试成为一个真正的`term？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c118.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c118.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c130.405": {
+      "target": "即便如此，你还是要做。但她为什么现在突然告诉你这些？她不想让你成为其中之一吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c132.405": {
+      "target": "\"嗯……是的。但我有种感觉，如果我把原因告诉你，你就不会想停下来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c136.405": {
+      "target": "好吧，如果她不告诉你，你肯定不会停下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c138.405": {
+      "target": "\"好了，好了..！听着，你不需要成为一个真正的`term。你不需要知道甚至思考任何与那有关的事情！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c140.405": {
+      "target": "你只需要和我在一起~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c144.405": {
+      "target": "暂且不说这突如其来的甜蜜告白，这和你成为一个真正的`term有什么关系？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c146.405": {
+      "target": "\"你只是不需要成为其中之一！就这么简单。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c148.405": {
+      "target": "这让你毫无进展。但是……在成为真正的魅魔之后，Rinny肯定有些变化。有些事她没有告诉你..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c153.405": {
+      "target": "女王注视着，默默观察你们的对话。你问她Rinny怎么了。她对她做了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c155.405": {
+      "target": "\"怎么了？你担心她的想法是否真的是她自己的？我向你保证我没有对她使用精神控制魔法。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c159.405": {
+      "target": "那为什么她突然改变了主意？她没告诉你什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c161.405": {
+      "target": "她轻笑一声，显然很享受你现在的处境。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c163.405": {
+      "target": "\"我当然很清楚她的理由，但告诉你的乐趣何在？你自己想吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c168.405": {
+      "target": "Rinny不想让你成为真正的`term的原因……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c171.102.0": {
+      "target": "她担心这不会成功",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c171.102.1": {
+      "target": "她不想让你受伤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c171.102.2": {
+      "target": "她喜欢你现在的样子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c171.102.3": {
+      "target": "她想把你留在这里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c174.405": {
+      "target": "你原本不是`term，所以如果你试图成为一个真正的`term，可能会出问题。但她之前那么坚持说会成功。她只是为了让你跟她走才给你施压吗？现在她自己成了，就想收回之前的话？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c176.405": {
+      "target": "Rinny真的是那种工于心计的人吗？你无法为她现在的新形态说话，但过去的她总是言出必行。也就是说她肯定相信这能成功。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c180.405": {
+      "target": "也许她只是不想让你在与女王的战斗中受伤？虽然这只是一场梦，但一直被女王的魔法击飞还是很糟糕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c182.405": {
+      "target": "但你已经被击飞了一次又一次。每次你醒来时所有伤都痊愈了。不过你无法确定是否有任何持久的精神损伤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c184.405": {
+      "target": "而且为什么她不能告诉你这个原因？再说，你不再需要被女王轰击了。你只需要……接受她的爱？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c188.405": {
+      "target": "也许她只是更喜欢现在的你？如果你变成真正的`term，也许会长出像她一样的恶魔尾巴和蝙蝠翅膀。也许她觉得那样很奇怪？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c190.405": {
+      "target": "……不，这完全不像琳妮。她不是那种对身体部位挑剔的人。真要说什么，她反而会很高兴能玩弄你的尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c197.405": {
+      "target": "那么……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c204.405": {
+      "target": "她是想确保你无法靠自己逃出这个梦境吗？原本的计划是利用真正魅魔的梦境操控能力逃脱。如果你变成魅魔，就不需要她的帮助也能逃脱了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c206.405": {
+      "target": "……否则，你就需要她的帮助。她将决定是否放你自由。原本就想把你留在这里的琳妮……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c213.405": {
+      "target": "琳妮低下头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c215.405": {
+      "target": "“……我只想为你好！你知道和我待在这里你会幸福得多！外面有什么能比得上？我会让你每天都感受到被爱，用你想要的所有方式取悦你、折磨你、照顾你。你甚至没时间想念外面的世界！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c219.405": {
+      "target": "琳妮低下头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c221.405": {
+      "target": "“……我只想为你好！你知道待在这里你会幸福得多！外面有什么能比得上？你会每天感受到被爱，用你想要的所有方式被取悦、被折磨、被照顾。你甚至没时间想念外面的世界！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c227.405": {
+      "target": "这不该由她替你决定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c229.405": {
+      "target": "“你说得对。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c233.405": {
+      "target": "她转向女王。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c235.405": {
+      "target": "“我的女王！请原谅这个愚蠢的魅魔！`name连普通的`term都算不上，不该有机会成为真正的`term！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c237.405": {
+      "target": "这可不妙……如果女王听她的，那你肯定没法离开这里了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c242.405": {
+      "target": "“哎呀，我该怎么办呢？确实，我是看在你的坚持下才带`them来并给了`them机会。现在你又想反悔？你也太自负了吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c244.405": {
+      "target": "琳妮一言不发，低着头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c248.405": {
+      "target": "“……但`name确实不是我们的一员。如果这是我可爱臣子的愿望，也许我该答应？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c250.405": {
+      "target": "她看着你，为这不同寻常的局面得意地笑着。你站在那里，等待她的裁决。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c254.405": {
+      "target": "紧张的几秒钟过去了，女王在沉思。或者她早就决定了，只是故意让你们俩悬着心。以她的性格，很难说不是这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c263.405": {
+      "target": "终于，她开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c265.405": {
+      "target": "“……我决定了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c267.405": {
+      "target": "她脸上的阴影退去，恢复了正常容貌。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c270.405": {
+      "target": "\"你，实验对象。作为囚犯的负责人，我指派你对抗`them，阻止`their的转化，正如你打算的那样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c272.405": {
+      "target": "“而你，囚犯。如果你想成为真正的`term，就通过战胜我的受试者来证明自己，而她将拥有真正魅魔的新力量。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c274.405": {
+      "target": "“哦，当然，禁止激活囚犯的淫欲烙印。我们想要一场公平的比赛，不是吗~？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c281.405": {
+      "target": "林尼抽搐了一下。她显然原本打算用它来立刻结束战斗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c283.405": {
+      "target": "“当——当然！谢谢您，我的女王！我不会浪费您给我的这个机会！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c285.405": {
+      "target": "你对阵林尼，是吧？很难说她改变了多少，但她确实有了不同的气场。但至少这样，你还有机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "也许不这么做更合理。你告诉她那就由她来决定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "“真——真的吗？太好了！那我们赶紧离开这里吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "假设女王允许的话。她不是说过，每个来这里的人都会变成真正的魅魔或梦魔，无论如何都会吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "女王看着你们俩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "“嗯，你们两个一起来这里确实不寻常……更别说你们中有一个不是我的子民。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "“……好吧，如果林尼带你离开这里，那你可以和她一起走。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c22.405": {
+      "target": "得到女王的许可后，林尼迅速跳过来，张开双臂抱住你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c24.405": {
+      "target": "“好了！闭上眼睛。我们马上就能离开这里！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "你感觉到林尼在施法。一切很快消散……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c40.405": {
+      "target": "你睁开眼睛。你不再站在塔顶。但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "等等，这不是你在魅魔监狱里的牢房吗？而且，你又被绑起来了！这有点不对劲……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c47.405": {
+      "target": "“嘿~，你还好吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.405": {
+      "target": "林尼突然出现，看起来相当高兴。考虑到你目前的处境，这有点令人不安。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "\"所以你可能会想，我们为什么又回到了这里。好吧，我有好消息要告诉你！你其实不用回到那个又脏又旧的外面世界了。呸！恶心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c53.405": {
+      "target": "相反，你要留在这里，和我在一起！从现在开始，我将成为你的爱人和照顾者，直到永远。我们会一起玩得很开心的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c57.405": {
+      "target": "她不是这么承诺的！她说等她成为真正的魅魔后就会带你出去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c59.405": {
+      "target": "\"对不~起~！我本来确实打算那么做的，真的！但后来我意识到那是个多么愚蠢的主意，所以决定不这么做了。你想生我的气也没关系。用不了多久，你就会明白这是正确的选择。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c62.405": {
+      "target": "她不能替你做决定！女王在哪里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c64.405": {
+      "target": "\"女王是个大忙人。我怀疑你还有机会见到她。而且说真的，你最好别再想着从这里逃出去了。每次你那么做的时候……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c74.405": {
+      "target": "她指着你的淫纹！淫纹燃烧起来，强烈的性欲瞬间贯穿你的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c76.405": {
+      "target": "\"……我都会在那里，把你拉回正轨~！放松点，在这里好好享受吧。我会确保你所有的需求都得到满足。我是说所有的需求~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c81.405": {
+      "target": "林尼爬上你的身体，俯下身来，将她的乳房压在你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c84.405": {
+      "target": "乳房上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c88.405": {
+      "target": "胸口上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c92.405": {
+      "target": "她那穿着乳胶衣的炽热身体在你身上摩擦的感觉，瞬间令人兴奋不已……你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c95.405": {
+      "target": "肉棒立刻勃起，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c99.405": {
+      "target": "小穴立刻开始流水，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c103.405": {
+      "target": "暴露了她对你的影响！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c105.405": {
+      "target": "\"哈哈哈，看到了吧？你知道你想要的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c109.405": {
+      "target": "这不公平……是淫纹让你的身体反应如此迅速！但显然林尼已经无法理喻了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c111.405": {
+      "target": "她俯身吻了上来，让你充满她的味道……她的气息……她性感身体的温暖重量……！她的手指挑逗地滑过你的腹肌，所到之处如电流般火花四溅……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c118.405": {
+      "target": "当她握住你的肉棒并开始套弄时，你很快就射了，精液狂喷到空中！她继续套弄着，在你高潮时取悦你的肉棒，她身体与你摩擦的每一处都让你感觉无比美妙……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c122.405": {
+      "target": "当她把手伸进你的小穴并抚摸时，你迅速高潮，猛烈地喷溅到空中！她继续抚摸你，在你高潮时愉悦你的通道，她的身体摩擦着你的每一处都让你感觉良好……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c126.405": {
+      "target": "“别恨我，好吗？我这么做真的是为了你的幸福。我知道你认为这一切都是个大错误，但你肯定会回心转意的。一旦你意识到和我在一起的美妙快乐和愉悦，你就会明白我是对的……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c132.405": {
+      "target": "琳妮起身，把你的头枕在她腿上，用手指逗弄并抚摸你的胸部，同时对你低语着甜蜜、充满爱意的话语。无论你对她的决定有何感受，你都无法抗拒她的魅力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c134.405": {
+      "target": "你闭上眼睛，经历了这一切后，疲惫感涌上心头。也许她是对的。也许她是错的。这都不重要。选择权已不在你手中。剩下的只有你作为琳妮的爱情囚徒的新生活。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c136.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c144.405": {
+      "target": "她对你温暖地微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c146.405": {
+      "target": "“别恨我，好吗？我这么做真的是为了你的幸福。我知道你认为这一切都是个大错误，但你肯定会回心转意的。一旦你意识到和我在一起的美妙快乐和愉悦，你就会明白我是对的……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c152.405": {
+      "target": "琳妮起身，把你的头枕在她腿上，对你低语着甜蜜、充满爱意的话语。无论你对她的决定有何感受，你都无法抗拒她的魅力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c154.405": {
+      "target": "你闭上眼睛，经历了这一切后，疲惫感涌上心头。也许她是对的。也许她是错的。这都不重要。选择权已不在你手中。剩下的只有你作为囚徒的新生活。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c156.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c0.108t": {
+      "target": "琳妮",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c7.405": {
+      "target": "挑战琳妮？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c9.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c9.102.2": {
+      "target": "（跳过战斗）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c14.405": {
+      "target": "你和琳妮对峙。她双脚交替弹跳，活动身体准备与你战斗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "“放弃吧，`name！你不会成为真正的`term！这是为你好！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.405": {
+      "target": "走着瞧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "跳过琳妮战斗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c31.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c31.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c4.405": {
+      "target": "“决定了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "女王宣布你的胜利，结束了战斗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "“等——等等！我的女王，我还能——”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "她瞪了琳妮一眼。琳妮立刻安静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.405": {
+      "target": "“恭喜你，`name。为了表彰你战胜了我的臣民，我授予你成为真正`term的权利。你愿意接受我的爱吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "这不会是什么恶魔契约吧？如果你真的这么做，你会怎么样？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "\"也许你会变，也许不会。我不能说我经常将我的恩赐赐予我的子民之外的人。我也很好奇结果会如何~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c31.405": {
+      "target": "你能不能不做这个，直接放我离开她的梦境？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c33.405": {
+      "target": "\"哎呀，你可真贪心！好吧，如果你真的不想留在这里，也不接受我的爱，那我就把你送回清醒的世界。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c35.405": {
+      "target": "但是，我只给你这一次机会接受我的爱。拒绝的话，你就再也回不来了。好好考虑你的回答……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c42.102.0": {
+      "target": "接受她的爱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c42.102.1": {
+      "target": "拒绝她的爱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c45.405": {
+      "target": "你愿意接受女王陛下的爱吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c46.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c46.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c57.405": {
+      "target": "你愿意拒绝女王陛下的爱吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c58.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c58.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c62.405": {
+      "target": "\"那就没什么好说的了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c66.405": {
+      "target": "一瞬间，你周围的世界消失了！你感觉自己在下坠，下坠……下坠……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c68.405": {
+      "target": "……下坠——",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "你跌倒在地，再也无法抵挡琳妮的攻势。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c6.405": {
+      "target": "“决定了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c8.405": {
+      "target": "女王宣布战斗结束。就这样了。你最后的逃脱机会从指缝间溜走了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.405": {
+      "target": "琳妮走到你身边。她张开双臂抱住你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c15.405": {
+      "target": "\"正因为我爱你，我才必须对你严厉。所以你现在恨我也没关系。我相信你最终会明白，这样做是对的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c17.405": {
+      "target": "她开始吟唱一段陌生的咒语。慢慢地，你周围的世界陷入黑暗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "你回到了你的牢房。瑞妮就在你面前，笑容灿烂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c36.405": {
+      "target": "\"好啦，我们又见面了！今天先让你休息，毕竟我们都经历了不少事。不过从明天开始，我们要一起玩个痛快！我都等不及了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c40.405": {
+      "target": "她怎么了？为什么她现在变成这样了？成为真正的魅魔真的让她改变这么大吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c42.405": {
+      "target": "琳妮皱起眉头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c44.405": {
+      "target": "“哼，你还真是耿耿于怀啊，是吧？好吧，你说得对。它确实改变了我。它让我意识到我们犯了一个可怕的错误。我之前也有过疑虑，但为了你想要的，我把它们搁置了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c48.405": {
+      "target": "现在我明白了，如果你爱一个人，有时候你必须违背他们的意愿，这样你们俩才能一起幸福。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c50.405": {
+      "target": "从你看来，那种幸福显然是一厢情愿的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c54.405": {
+      "target": "琳妮走到你面前，直视着你的眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c56.405": {
+      "target": "“你一定会幸福的。我保证。必要时我甚至会用武力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c58.405": {
+      "target": "你现在很生气，我明白。但这不会永远持续下去。用不了多久，你就会奇怪自己当初为什么想离开。我会确保这一点的~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c62.405": {
+      "target": "说完这些不祥的话，琳妮吻了你一下，然后离开让你休息。逃跑的希望已经荡然无存。你只能接受你在魅魔挤奶监狱的新生活，作为这里的囚犯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c64.405": {
+      "target": "……好吧，至少琳妮会好好照顾你，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c66.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "女王微微一笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "“到我的怀抱里来。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c9.405": {
+      "target": "你走向女王。她张开双臂环抱住你，将你笼罩在她的气息中。你感到温暖、舒适，仿佛世间的严酷正在消散。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "你体内有什么东西正在改变……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c17.405": {
+      "target": "“真是奇特……你到底是什么东西，竟然能承受我们的力量？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c36.405": {
+      "target": "你睁开眼睛。魔力在你的体内奔涌。恶魔般的黑色翅膀从你背后伸出。你的尾巴轻快地甩动着，柔韧而诱人。原来这就是真正的`term！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c38.405": {
+      "target": "你学会了梦境操控、欲望汲取和催眠之眼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c49.405": {
+      "target": "“要成为真正的`term，就必须知晓女王之爱。终有一天，在你的旅途尽头，你会回到我身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c51.405": {
+      "target": "现在，去吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c53.405": {
+      "target": "你感受到了梦境的存在。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c55.102.0": {
+      "target": "离开梦境",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c62.405": {
+      "target": "集中精神，你用意念将自己带离这里，回到现实世界。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c64.405": {
+      "target": "你感到周围的环境逐渐消退。魅魔监狱消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c66.405": {
+      "target": "然后……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c13.405": {
+      "target": "你猛然惊醒！这里是……魅魔塔！你成功回到了现实世界！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "正当你思考时，她突然继续开口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "“但在那之前，我有一件事必须处理。这关系到我们最近直到此刻的活动。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c13.405": {
+      "target": "……所以，你对我的额头特别感兴趣，是吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "她走到你面前，弯下腰，将她的额头赫然展示在你面前！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "“你对我的额头说了几次粗鲁的话，甚至胆敢拍打它。对于像我这样身份的女人，这理应受到最严厉的惩罚，你说呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "阿莱克斯特里安娜女王用她的额头向你压来！你感到一股巨大的压力，几乎要将你碾入地下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "“也许你知道这一点，所以才想利用这个策略，但我对自己的额头相当在意。我不欣赏任何关于它大小的粗鲁言论或手势。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "你的双腿发软！你跪倒在地，在她强大的太阳穴惊人的重压下崩溃！如果不快点做点什么，你就会被压成肉饼……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.102.0": {
+      "target": "说你喜欢她的额头",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c34.102.1": {
+      "target": "为你的侮辱道歉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c34.102.2": {
+      "target": "说她的额头很臭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c38.405": {
+      "target": "你脱口而出，你取笑她的额头只是因为喜欢它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c40.405": {
+      "target": "“哦？哎呀，什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c48.405": {
+      "target": "你感到压力减轻了。阿莱克斯特里安娜女王后退了几步。她看起来是不是有些尴尬？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c50.405": {
+      "target": "“是这样吗？我都没意识到。所以你那些残酷的嘲弄背后是这个意思……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c54.405": {
+      "target": "“……那么……你肯定准备好用行动来证明你的话了吧？你会爱抚我的额头，对吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c56.102.0": {
+      "target": "解释清楚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c56.102.1": {
+      "target": "爱抚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c61.405": {
+      "target": "你试图解释你并不是那个意思。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c63.405": {
+      "target": "“你当然不是。显然我的问题只是开玩笑而已。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c65.405": {
+      "target": "她移开视线，似乎有些失望。还是说这只是你的想象？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c71.405": {
+      "target": "你走上前，准备兑现你的豪言壮语。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c73.405": {
+      "target": "“哦？真令人愉快～。那么，来吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c75.405": {
+      "target": "她跪下来，把额头凑到你面前。该你大显身手了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c80.405": {
+      "target": "你凑上前，开始亲吻并用舌头舔舐她的额头！你的嘴唇在她光滑的皮肤上滑动，感受着温暖，品尝着女王的滋味。你的手指抚过她的太阳穴，轻轻按摩，同时想着她的额头是多么火热，让你多么兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c85.405": {
+      "target": "渐渐地，你的欲望高涨，让你勃起！那额头真是又大又美，镶嵌在午夜黑色的头冠中。你站起来，阴茎挺出，准备操女王的额头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c90.405": {
+      "target": "渐渐地，你的欲望高涨，让你变得湿润！那额头真是又大又美，镶嵌在午夜黑色的头冠中。你站起来，阴茎挺出，准备在女王的额头上摩擦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c100.405": {
+      "target": "突然，女王站了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c102.405": {
+      "target": "“好了，够了。我确实没想到你会如此认真地对待我的问题。但你显然已经准备好用我的额头达到高潮。我低估你了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c104.405": {
+      "target": "这是否意味着你无法爱抚她的额头了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c106.405": {
+      "target": "“是的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c113.405": {
+      "target": "你为冒犯女王陛下的皇家额头而拼命道歉。你再也不会这样做了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c121.405": {
+      "target": "过了一会儿，压力缓解了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c123.405": {
+      "target": "“哼，很好。我还不至于幼稚到为这种小事记仇。我会原谅你的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c125.405": {
+      "target": "尽管一秒钟前她还差点用额头把你压扁……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c130.405": {
+      "target": "\"我明白了。很抱歉我额头的味道不合你意。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c139.405": {
+      "target": "压力瞬间增加百倍！阿莱克斯翠安娜女王的额头将你碾碎在原地，世间再无你的痕迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c141.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c154.405": {
+      "target": "\"那么，你愿意接受我的爱吗？还是拒绝？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "你回过神来。你回到了塔顶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c20.405": {
+      "target": "\"呃啊...你还好吗，`name？抱歉，她的魔法对我来说太强了。真不敢相信我们居然是同一个物种...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c24.405": {
+      "target": "现在怎么办？你们俩要再试一次吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c26.405": {
+      "target": "\"我想...这次我们得换个方法，不然结果还是一样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c35.405": {
+      "target": "\"她又得手了...我们一定做错了什么。会是什么呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c44.405": {
+      "target": "\"...我们该怎么办，`name？什么都对她没用！虽然她说我们有的是时间，但如果只是像乒乓球一样被扔来扔去，那又有什么用！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c46.405": {
+      "target": "我们真的能打败她吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c55.405": {
+      "target": "\"难怪她是女王。和她打得越多，我就越明白反抗她是多么徒劳...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c57.405": {
+      "target": "对不起`name，我把你拖进了我们赢不了的事情里，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.405": {
+      "target": "你无法抵挡女王引发情欲的魔法！你跪倒在地，无法抗拒燃烧的欲望。琳妮也一样，只能屈服...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c15.405": {
+      "target": "女王眼中闪过光芒！你被温暖的粉色海洋包围，从塔顶被卷走。你哪里都看不到琳妮。现在只有你和女王了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c17.405": {
+      "target": "\"很少有人能体验女王的欢愉。把这当作一种荣幸吧...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "她开始向你靠近。一股强烈的感觉在你体内涌起！不知怎的，你明白如果她抓住你，如果她用那双手碰到你，那么你将无可救药..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c26.405": {
+      "target": "你试图后退，四肢着地往后爬，不敢把目光从女王身上移开！周围的粉色海洋感觉如此沉重...它在抵抗你的动作，阻碍你的逃跑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c29.405": {
+      "target": "相比之下，女王轻松地向前移动，缓慢而稳定地缩短你们之间的距离..！她微笑着，一边靠近一边嘲弄你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c31.405": {
+      "target": "\"你为什么要躲开？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c33.405": {
+      "target": "你害怕我会...碰你吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c35.405": {
+      "target": "……抚摸你？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c37.405": {
+      "target": "……让你感觉……舒服？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c40.405": {
+      "target": "她的每一个字都刺穿你的灵魂。她会做到的。她会让你高潮。她会让你高潮得如此猛烈，以至于摧毁你的心智。你会变得堕落……破碎……沦为仅仅比性奴好一点的存在，渴望着女王的拥抱..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c43.405": {
+      "target": "高潮……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c45.405": {
+      "target": "高潮…………",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c47.405": {
+      "target": "高潮………………",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c51.405": {
+      "target": "\\c[18]高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮高潮\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c54.405": {
+      "target": "她的低语不断地滑入你的耳朵，用催情剂淹没你的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c57.405": {
+      "target": "你的鸡巴硬得能碎钻石。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c61.405": {
+      "target": "你的小穴湿得简直能在自己的体液里游泳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c65.405": {
+      "target": "她在侵蚀你的感官，一点一点地削去它们..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c67.405": {
+      "target": "无处可逃。她现在几乎压在你身上。她站在那里，微笑着俯视你，近得危险。只要她愿意，她随时可以结束这一切。只需伸出手触碰你..！她就能——。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c70.405": {
+      "target": "\"高潮。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c79.405": {
+      "target": "你的心智崩溃，像火山一样爆发，只留下一滩黏液和精液，曾经的心智荡然无存。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

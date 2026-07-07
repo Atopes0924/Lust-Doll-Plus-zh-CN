@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map216.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.759Z",
+    "formattedAt": "2026-07-06T18:35:00.567Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "门锁着。在眼睛高度有一个小矩形槽，上面有一个滑动面板，你可以用它往里面看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c3.102.0": {
+      "target": "往里面看",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c3.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c6.405": {
+      "target": "太暗了，什么也看不见。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

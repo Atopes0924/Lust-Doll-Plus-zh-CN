@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map404.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:19.386Z",
+    "formattedAt": "2026-07-06T18:35:01.681Z"
+  },
+  "entries": {
+    "e8.p0.c9.405": {
+      "target": "看到你靠近，猎人向南走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "看到你靠近，猎人向东走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

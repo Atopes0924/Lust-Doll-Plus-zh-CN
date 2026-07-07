@@ -1,0 +1,207 @@
+{
+  "_meta": {
+    "sourceFile": "Map507.json",
+    "entryCount": 28,
+    "translatedCount": 28,
+    "updatedAt": "2026-07-06T18:34:19.649Z",
+    "formattedAt": "2026-07-06T18:35:02.127Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p1.c2.405": {
+      "target": "守卫昏迷不醒。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "奴隶被脚镣和铁球束缚在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "\"把我们运到这鸟不拉屎的地方为主人做牛做马，这主意真是歹毒又高明。就算想逃，也只会死在沙漠的酷热中。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "奴隶被脚镣和铁球束缚在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "\"住在这么干旱的地方，我以前真的很讨厌毒辣的太阳。现在却几乎记不起上次见到它是什么时候了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p1.c2.405": {
+      "target": "守卫昏迷不醒。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c5.405": {
+      "target": "这里有守卫。他们正在警戒。你似乎无法偷偷溜过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.102.0": {
+      "target": "偷袭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c8.102.1": {
+      "target": "正面迎战",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c8.102.2": {
+      "target": "偷偷溜过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c8.102.3": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c18.405": {
+      "target": "你和卡西各自潜到一个守卫身后。你勒晕了你的目标，而卡西缠住了另一个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "等他倒下后，你加入她一起对付剩下的守卫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c27.405": {
+      "target": "你和卡西试图潜行靠近守卫，但……其中一个发现了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c29.405": {
+      "target": "\"嘿！你在那儿干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c31.405": {
+      "target": "卡西冲向一个守卫，而你对付另一个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c41.405": {
+      "target": "你直面守卫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c43.405": {
+      "target": "\"嘿！你在那儿干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c45.405": {
+      "target": "你对付一个，卡西对付另一个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c53.405": {
+      "target": "你和卡西试图偷偷溜过守卫，但是……他们发现了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c55.405": {
+      "target": "\"站住！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c57.102.0": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c57.102.1": {
+      "target": "被抓住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c67.405": {
+      "target": "你和卡西逃跑了！你们躲起来直到守卫失去你们的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c74.405": {
+      "target": "你和卡西试图逃跑，但守卫抓住了你们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你击败了守卫并将他们打晕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

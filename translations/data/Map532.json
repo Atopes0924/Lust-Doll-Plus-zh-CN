@@ -1,0 +1,221 @@
+{
+  "_meta": {
+    "sourceFile": "Map532.json",
+    "entryCount": 30,
+    "translatedCount": 30,
+    "updatedAt": "2026-07-06T18:34:19.707Z",
+    "formattedAt": "2026-07-06T18:35:02.228Z"
+  },
+  "entries": {
+    "e7.p0.c9.405": {
+      "target": "墙上有一块石板，上面刻着一个故事。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "墙上有一块石板，上面刻着一个故事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.102.0": {
+      "target": "阅读故事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c27.102.1": {
+      "target": "向艾琳询问此事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c27.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c45.405": {
+      "target": "\\c[8][一个男人早上醒来去上班。他干了一天的活，傍晚回家。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c47.405": {
+      "target": "第二天，他睡过头了，下午才醒来。他赶紧跑去上班，显然迟到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c50.405": {
+      "target": "\\c[8]匆忙中，他意识到自己忘了带工具，于是回家去取。直到太阳落山后，这个男人才赶到工作地点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c52.405": {
+      "target": "沿着这个男人的路走吧。]\\c[0]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c5.405": {
+      "target": "你手中的水杯消失了！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "这里有一个装满水的水盆。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "这里有一个装满水的水盆。盆里漂浮着一个杯子。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.102.0": {
+      "target": "喝一口",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c22.102.1": {
+      "target": "装满杯子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c22.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c26.405": {
+      "target": "你试图喝一口。你手中的水消失了，重新出现在水盆里！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c31.405": {
+      "target": "你把杯子放回水中。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "你拿起杯子，装满了水。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "\"我明白了！我们应该把北边的门从左到右视为早晨、下午和夜晚。要做的工作是把水从这个水盆运到北边房间的那个水盆。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "现在，剩下的就是沿着那个男人的路走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"等等，我还需要一点时间再想想……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c20.405": {
+      "target": "\"这个可怜的家伙遇到的真是倒霉事！我相信我们都能感同身受，对吧 `name？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "无论如何，我确信这是个狡猾的谜题，我们必须推断出答案。让我们仔细检查这些雕刻，找出隐藏其中的线索！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "\"嗯……最后这部分‘走男人的路’，肯定指的是我们需要做的事。但真的打算让我们睡在这里，醒来工作吗？工作两天？我们到底要做什么工作？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c38.405": {
+      "target": "\"故事里提到了三个明显的时间段：早晨、下午和夜晚。你注意到北边的房间有三个入口吗？可能两者之间有联系！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c46.405": {
+      "target": "\"需要做的工作……你觉得是指我们身后的这个水盆吗？北边的房间也有一个类似但空着的水盆，对吧？也许我们得从这里打水把它装满？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c1.405": {
+      "target": "\\c[8][一个男人早晨醒来去工作。他干了一天的活，傍晚回家。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "第二天，他睡过头了，下午才醒来。他匆匆赶去上班，显然迟到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "\\c[8]匆忙中，他意识到忘了带工具，于是回家去取。直到太阳落山后，男人才赶到工作地点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "走男人的路。]\\c[0]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "_meta": {
+    "sourceFile": "Map448.json",
+    "entryCount": 111,
+    "translatedCount": 111,
+    "updatedAt": "2026-07-06T18:34:19.488Z",
+    "formattedAt": "2026-07-06T18:35:01.850Z"
+  },
+  "entries": {
+    "e2.p0.c4.405": {
+      "target": "\"呃？你是……？不，你当然不是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c6.405": {
+      "target": "你最好把脸上的纹身遮起来。如果'他们'看到你带着它，谁知道他们会对你做什么……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c12.405": {
+      "target": "\"你胆子不小啊，是吧？小心别做出让自己后悔的事！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c16.405": {
+      "target": "\"你有没有注意到奴隶贩子总是遮住脸？这是有原因的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"那么！你觉得你有当肚皮舞娘的本事吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c10.405": {
+      "target": "\"哼，好吧，至少你看起来像那么回事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "……但是，等等！光看起来像舞娘，不代表你跳得好！不如你展示一下？让我看看你的本事！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c14.102.0": {
+      "target": "跳一段肚皮舞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c14.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c19.405": {
+      "target": "你扭动身体，展示了你高超的臀部舞动技巧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c21.405": {
+      "target": "\"哇！……好吧，没错。我想你大概能跳一两支舞。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.405": {
+      "target": "她离开房间一会儿，然后回来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c26.405": {
+      "target": "\"好吧，你通过了。那么我来解释一下我们这里的规矩。你一开始在台上跳舞。那样能赚点小钱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c28.405": {
+      "target": "但真正的大钱来自于和顾客套近乎。如果有人点名要你，或者你符合客户的口味，你就有机会赚大钱。让他们买酒，付钱看膝上舞，总之就是让他们掏钱，宝贝！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c30.405": {
+      "target": "另外，顾客可能不介意随便找个姑娘，但在这里待得久的女孩有优先权，所以别抱太大希望。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c32.405": {
+      "target": "最后，如果客户真的很喜欢你，他们可能想和你上床。楼上有房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "嗯，大概就这些吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c36.405": {
+      "target": "你现在可以在妓院工作了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c43.405": {
+      "target": "\"哈，我就知道！没那么容易吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "\"哼！荒谬！你连样子都不像，怎么能这么说？你至少应该戴上纱巾面具、纱巾上衣、纱巾下装和纱巾袖套，还要露出脚！在那之前，别指望别人把你当膝上舞娘认真对待！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c56.405": {
+      "target": "\"没错，别小看了膝上舞的世界！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c0.108t": {
+      "target": "工作",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p1.c4.405": {
+      "target": "\"你今晚已经跳得够多了！改天再来吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c8.405": {
+      "target": "\"你想来点膝上舞还是别的？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c9.102.0": {
+      "target": "在妓院工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p1.c9.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p1.c19.405": {
+      "target": "\"你的服装呢？除非你戴上遮面面具、穿上遮面上衣、遮面下装和遮面袖套，并且露出双脚，否则别想出去！等你把一切都准备好再来吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"大部分女孩都睡在妓院里。而那些真正受欢迎的姑娘，基本上每晚都睡在不同的床上。有些人甚至嫁给了有钱人，离开了这里。不知道她们现在是不是更幸福呢？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"我其实特别喜欢那些年纪大、身材走样的男人。他们不像其他男人那么自负，而且很忠诚，不会为了别人背叛你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "又老又胖的男人也需要爱！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"取悦那些品质可疑的男人，换来稳定的食物和住所？当然！我完全可以过得更糟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "有时候甚至还挺有趣的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"好心提醒你，别离我太近。我有个常客特别喜欢气味。每次他想见我，就让我不洗澡，还要跳舞跳到浑身是汗，然后他把我全身闻个遍，一边训斥我，叫我他的‘臭小姑娘’。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "不过他付钱很大方，说实话，我自己也开始喜欢上了……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"我绝不回那地方了。这个马桶坑就是我的家，我属于这里。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "一名舞者拦住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c6.405": {
+      "target": "\"等等，如果你脸上带着那个纹身出去，\\c[18]可能会惹上麻烦\\c[0]，你知道吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c8.405": {
+      "target": "你还要出去吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.102.0": {
+      "target": "出去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c9.102.1": {
+      "target": "不出去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c24.405": {
+      "target": "你准备好出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c31.405": {
+      "target": "轮到你了。你走向舞台，开始跳舞。跳舞时，你感觉到某些目光正盯着你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "你跳完舞，领了报酬，然后离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c40.405": {
+      "target": "当你离开大楼时，突然被几个穿斗篷的男人包围了！他们把你拖出城，带到城外等候的大篷车旁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c47.405": {
+      "target": "轮到你了！你醉醺醺地跌跌撞撞走上舞台，准备使出浑身解数！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c59.405": {
+      "target": "……好吧，没人能说你没试过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c66.405": {
+      "target": "令人惊讶的是，你竟然赚了不少钱！难道这里的人更喜欢醉舞，还是怎么回事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c73.405": {
+      "target": "轮到你了！你走上舞台！开始跳舞时，你扫视人群，寻找那些似乎主要盯着你看的人。你看到几个可能是潜在目标的人。你应该吸引谁？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c99.102.0": {
+      "target": "一个肥胖的老年男人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c99.102.1": {
+      "target": "一个年轻男人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c99.102.2": {
+      "target": "一个看起来成熟的女士",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c99.102.3": {
+      "target": "一个戴头巾的男人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c99.102.4": {
+      "target": "谁也不吸引",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c115.405": {
+      "target": "你决定好好享受，不刻意讨好任何人。最终，舞蹈结束，你带着收入回到后台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "你特别关注其中一个身材走样的老年男人，用你诱人的肚皮舞挑逗他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.122": {
+      "target": "年长男性",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 218,
+      "rawScript": "\"older man\""
+    },
+    "e15.p0.c19.405": {
+      "target": "看起来`he喜欢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.405": {
+      "target": "`He似乎非常投入！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c35.405": {
+      "target": "不幸的是，`he似乎没那么投入。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c3.405": {
+      "target": "你试图吸引其中一个年轻男人，扭动臀部，用手指向他做出挑逗的姿态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c6.122": {
+      "target": "年轻男性",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 218,
+      "rawScript": "\"younger man\""
+    },
+    "e16.p0.c18.405": {
+      "target": "`He似乎非常投入！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "不幸的是，`he似乎没那么投入。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "看起来`he喜欢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "你聚焦于观众中为数不多的几位女性之一，在舞台上跳舞时向她挑逗地眨了眨眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.122": {
+      "target": "成熟女性",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 218,
+      "rawScript": "\"mature woman\""
+    },
+    "e17.p0.c18.405": {
+      "target": "不幸的是，`he似乎没那么投入。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "看起来`he喜欢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "`He似乎非常投入！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "你锁定人群中一个戴着沙漠头巾的男人，随着音乐扭动臀部，羞涩地微笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c6.122": {
+      "target": "头巾男",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 218,
+      "rawScript": "\"man in headwraps\""
+    },
+    "e18.p0.c18.405": {
+      "target": "很难说，但`he似乎还算喜欢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c26.405": {
+      "target": "很难说，但`he似乎还算喜欢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "很难说，但`he似乎还算喜欢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c55.405": {
+      "target": "你接受了`manA的请求，带`him上楼到一间空卧室。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c60.405": {
+      "target": "男人脱了衣服。你注意到他脸颊上有个特别的纹身……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c64.405": {
+      "target": "你整晚满足`his的欲望，赚了一笔可观的收入！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c2.405": {
+      "target": "不幸的是，`he似乎没那么感兴趣。最终，你的时间到了。你领取报酬，回到后台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c2.405": {
+      "target": "最终，你跳完舞回到后台。过了一会儿，一个服务员来通知你，有客人点名要你作陪。正是你之前挑中并试图吸引的`manA！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c5.102.0": {
+      "target": "接受",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c5.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c9.405": {
+      "target": "你接受了请求，稍作整理后，出发去见`him。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "你决定不回应这个请求，今晚只跳舞就好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c3.405": {
+      "target": "还有时间再做一件事。你想做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c8.405": {
+      "target": "你向`term打招呼。你打算如何招待`him？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c32.102.0": {
+      "target": "膝上舞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c32.102.1": {
+      "target": "聊天",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c32.102.2": {
+      "target": "表演小把戏",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c1.405": {
+      "target": "你坐到`term的腿上，扭动臀部，用舞蹈挑逗`him。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c11.405": {
+      "target": "不过你的表演相当笨拙，靠`him这么近让你觉得有点尴尬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c1.405": {
+      "target": "你和`term聊天，听`his的故事，并和`him嬉戏打趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c11.405": {
+      "target": "不过你有点提不起兴趣，有几次实在找不到话题可聊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c1.405": {
+      "target": "你表演了一些派对把戏来逗`term开心，一边抛接水果，一边在背后翻转酒瓶为`him倒酒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "但你失手了几次，不小心打翻了一个瓶子，弄得一团糟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c4.405": {
+      "target": "规定时间到了，但`term对你欲罢不能！`He请求与你共枕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c6.102.0": {
+      "target": "接受",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c6.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c13.405": {
+      "target": "你决定这次不这么做。你道别后回到后台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c20.405": {
+      "target": "规定时间到了。你道别后返回。片刻后侍者过来给你报酬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c2.405": {
+      "target": "你接受了`manA的请求，带`him上楼到一间空卧室。你整晚满足`his的欲望，赚了一大笔钱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c7.405": {
+      "target": "这里有一座描绘鳞片舞者的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c9.405": {
+      "target": "`term应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c32.405": {
+      "target": "你感到变化在全世界回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c34.405": {
+      "target": "`term现在长出了鳞片。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c38.405": {
+      "target": "你感到变化在全世界回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c40.405": {
+      "target": "`term现在变成了人类。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

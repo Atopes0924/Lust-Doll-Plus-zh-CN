@@ -1,0 +1,452 @@
+{
+  "_meta": {
+    "sourceFile": "Map097.json",
+    "entryCount": 63,
+    "translatedCount": 63,
+    "updatedAt": "2026-07-06T18:34:18.343Z",
+    "formattedAt": "2026-07-06T18:34:59.889Z"
+  },
+  "entries": {
+    "e3.p0.c6.405": {
+      "target": "这看起来是个脱衣舞俱乐部。闪烁的灯光和性感的节拍轰鸣着，散发出情色氛围。你能听到俱乐部顾客的欢呼声，就在拐角处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.405": {
+      "target": "保安上下打量着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.405": {
+      "target": "\"入场费20信用点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.102.0": {
+      "target": "说来这里工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c12.102.1": {
+      "target": "付入场费",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c12.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c15.405": {
+      "target": "他让开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "他让开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.405": {
+      "target": "\"享受表演吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "保安气势汹汹地站着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"我男朋友坐在那边远处的桌子旁。他不知道我在这里看着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "现在的问题是，我该怎么惩罚他背着我到这里来？也许我应该打他屁股，直到他屁股紫青。或者把他绑起来，挠他肋骨直到他尿裤子。其实，我会让他选择他更愿意忍受哪种惩罚，然后实施另一种。哦，这会非常非常令人满足~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"怎么了，宝贝？忍不住要上台和我一起？你要是不规矩点，会被赶出去的~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"来吧，甜心，我保证不会咬得太狠。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"嘿！你不该上这里来！好吧，既然你这么可爱，但别碰！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"哦，宝贝女孩，脱给我看，宝贝女孩，对，做对了今晚你就是我的，宝贝女孩，嗯哼。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"搞什么鬼，哥们，找你自己的座位去！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"虽然叫绅士俱乐部，但我们女士也有自己的帅哥表演哦~。这里脱衣表演机会均等！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "...他完全专注于女孩们，根本没注意到你。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"我在考虑当脱衣舞娘，所以来这里看看是什么样子。但看到这个后我失去了信心。也许我该放弃。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "\"糟了，我的1元钞票用完了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "“……那就5个。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "“我女朋友要是知道我在这儿，非杀了我不可。我想好好看表演，可眼睛总往门口瞟，担心她突然探头进来抓我。我确定她不知道，但实在太紧张了。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "“再近一点，求你了！我求你了！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "这里有个空位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.102.0": {
+      "target": "看表演",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c3.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c8.405": {
+      "target": "你坐下来看下一场表演。你看到穿着紧身暴露服装的色情男孩们登上舞台，为大家表演脱衣舞！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c12.405": {
+      "target": "你坐下来看下一场表演。你看到穿着暴露服装的色情女孩们登上舞台，为大家表演脱衣舞！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c0.108t": {
+      "target": "牛仔女",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e18.p0.c4.405": {
+      "target": "“你好！还需要驱虫喷雾吗？你知道我卖得超便宜！别处可找不到这么划算的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "“哈啊……怎么会这样？因为真的卖光了那些耐力饮料，我就得意忘形了……现在囤了一堆没人要的驱虫喷雾，又欠了一笔还不起的巨款！我是不是傻？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c10.405": {
+      "target": "呃……再也不干了！这次要是能脱身，我就老老实实找份正常工作！再也不搞这些把戏了！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.102.0": {
+      "target": "和她说话",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c11.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c15.405": {
+      "target": "“嘿，来点驱虫喷雾怎么样？这东西可好用了！比如说，你在炎热汗湿的沙漠里赶路，鹰身女妖缠着你不放。只要喷一下这玩意儿，它们就会全跑开！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "来嘛，考虑一下？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "她睁着水汪汪的大眼睛盯着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c50.102.0": {
+      "target": "买1个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c50.102.1": {
+      "target": "买5个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c50.102.2": {
+      "target": "买10个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c50.102.3": {
+      "target": "买20个",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c50.102.4": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c53.405": {
+      "target": "“谢谢！这是您的订单！请享用！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c60.405": {
+      "target": "\"谢谢！这是您的订单！请享用！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c67.405": {
+      "target": "\"谢谢！这是您的订单！请享用！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c74.405": {
+      "target": "\"谢谢！这是您的订单！请享用！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c87.405": {
+      "target": "\"太感谢了！哇，又卖光了！又一次！啊……当然会这样。它们既方便又便宜！真的，你一定觉得自己很幸运，花这么点钱就得到了这么多东西！（好了！现在我可以还清债务，摆脱这种愚蠢的生活了！就这样。这次我一定要找份正经工作！）\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c89.405": {
+      "target": "牛仔女郎看起来兴奋极了，离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c0.108t": {
+      "target": "流浪汉",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e19.p0.c5.405": {
+      "target": "你找到了之前那个流浪汉代表。他在这里似乎玩得很开心。你好奇他是从哪里弄到钱进来的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c8.405": {
+      "target": "你拍了拍他的肩膀。他似乎没注意到。你更'用力'地拍了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c10.405": {
+      "target": "\"嘿，别碰我！我可是花了钱才——\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "他一看到你，脸色立刻来了个一百八十度大转弯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "你把他押出俱乐部，推到路边。你问他那边的事情办得怎么样了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c21.405": {
+      "target": "\"我——我本来要告诉其他人的，我发誓！我只是想先找点乐子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c23.405": {
+      "target": "有个无辜的猫娘被关在一个很糟糕的地方。用你的钱寻欢作乐应该是他最不该想的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c25.405": {
+      "target": "\"拜托，饶了我吧！又穷又没钱压力很大啊！而且那个唐老大是个可怕的人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c28.405": {
+      "target": "看来你找错人了。你让他把钱还给你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c30.405": {
+      "target": "\"我呃……已经全花光了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c32.405": {
+      "target": "听起来有人想被倒吊起来晾上几天。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c34.405": {
+      "target": "\"等等，等等！好吧，我还剩500信用点。给——给你！其他的我都花掉了。真的！求你别伤害我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c36.405": {
+      "target": "他瘫软下来，趴在地上哭哭啼啼；一个成年男人做出这副样子真是可悲。你拿回剩下的钱，让他滚出你的视线。看来如果你想办成这件事，只能自己去问其他流浪汉了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

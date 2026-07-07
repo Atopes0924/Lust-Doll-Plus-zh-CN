@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map360.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:19.207Z",
+    "formattedAt": "2026-07-06T18:35:01.336Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "旅馆",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c2.405": {
+      "target": "\"我们以前有不少冒险者去寻找失落的金字塔。有些人确实回来了，但总是空手而归。其余的人消失在沙漠中，再也没有出现过。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"据说金字塔的法老下葬时陪葬了大量黄金和珠宝。但如果你偷走任何一件，就会受到诅咒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "被诅咒了会怎样？我不知道，也许你的屁股会变得很痒之类的？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "理发师",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

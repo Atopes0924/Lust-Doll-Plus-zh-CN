@@ -1,0 +1,718 @@
+{
+  "_meta": {
+    "sourceFile": "Map154.json",
+    "entryCount": 101,
+    "translatedCount": 101,
+    "updatedAt": "2026-07-06T18:34:18.544Z",
+    "formattedAt": "2026-07-06T18:35:00.229Z"
+  },
+  "entries": {
+    "e1.p0.c3.405": {
+      "target": "\"现在塔楼开始重新能用了，我在想有没有什么工作可以接手？也许我应该找个人带我入门。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c7.405": {
+      "target": "\"我其实只是个穿上白大褂溜进来的路人。大家都太专注于工作，没注意到我根本不是他们那样的科学家。他们的专注程度还挺令人敬佩的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "移除肉块",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c12.405": {
+      "target": "你把自己绑在科学家的机器上，屏住呼吸。机器的终端嗡嗡作响……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c43.405": {
+      "target": "一道光扫过你，你感觉到寄生虫慢慢脱落，伴随着湿漉漉的吸吮般的*啵*声，从你的皮肤上松开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c50.405": {
+      "target": "一道光扫过你，你感觉到寄生虫慢慢脱落，伴随着湿漉漉的吸吮般的*啵*声，从你的皮肤上松开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "\"完成了。理论上应该不会有什么永久性损伤……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c89.405": {
+      "target": "你从桌子上起身穿好衣服。这时你注意到琳达把你之前的寄生虫装进瓶子，放在柜台上。她拿起电话拨号。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c91.405": {
+      "target": "\"嘿，你绝对想不到我刚弄到了什么奇怪的标本！赶紧派人下来，尽快。把孵化器准备好。我们需要——\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c96.405": {
+      "target": "她注意到你在盯着看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c98.405": {
+      "target": "\"我、我们完事了！如果没别的事，你可以走了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c109.405": {
+      "target": "你可以在这里移除寄生虫，但你现在没有被任何寄生虫感染。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"我很高兴琳达回来了，但她现在更吓人了。不过，奇怪的是她也更不严格了，所以我想这算是变好了？至少我现在可以偷懒，不用被她盯着了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.405": {
+      "target": "\"在你问之前，先告诉你，我们没有逆转这个过程的方法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "另外，我能说一句吗……作为女孩，你挺火辣的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c14.405": {
+      "target": "\"你是测试病人吗？请脱掉衣服，躺到桌子上。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "实验",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c4.405": {
+      "target": "接受实验？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c17.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c17.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c28.405": {
+      "target": "你脱掉衣服，爬上桌子，让自己被锁住。固定好后，实验开始了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c30.405": {
+      "target": "一道光照在你身上，你听到机器运转的嗡嗡声，正在做……不管它做什么。现在想想，也许你不该接受这种听起来就很可疑的提议……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c32.405": {
+      "target": "你身上正发生着奇怪的事。你突然注意到一种怪异的感觉，就像你的阴茎……不是兴奋起来，而是相反……好像变得更软了？有些困惑，你低头看向下面发生了什么。一个令人震惊的景象正等着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c39.405": {
+      "target": "你的阴茎在你眼前缩小。缓慢而稳定地，它缩回长度，仿佛被重新吸收进你的腹股沟。你的睾丸也一样，向上收起，吸入你的会阴。同时，你的胸部重量增加，变得更沉。两个小肉块似乎在那里积聚，随时间增长。你的乳头也在变大。一股刺痛感流遍全身，那里的肉变得更加敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c41.405": {
+      "target": "在你的身体内部，你感到内脏在扭曲。你因骨骼移位而痛苦地喘气，感觉整个身体都在分解并重组。是你的错觉，还是你的声音比以前更尖了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c53.405": {
+      "target": "这持续了折磨人的漫长一段时间，但最终疼痛和移位平息了。你慢慢睁开眼睛，向下瞥了一眼。两个肉质的隆起出现在你的胸口，推挤着你的乳头，它们变得肿胀而巨大。你的阴茎和睾丸消失了，取而代之的是一个阴户和阴蒂。连你的声音也变得更悦耳了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c63.405": {
+      "target": "手铐松开，放你走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c65.405": {
+      "target": "\"嗯……恭喜，看来你现在是个女孩了！感谢参与，你可以去前台领取报酬。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "电梯现在不工作。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "\"老实说，我更感兴趣的是弄清楚如何变成琳达那样，而不是如何让她恢复正常。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "这不好吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "\"就你我知道，我完全不知道自己在做什么。我只是把随机液体混合在烧杯里，每当发生点什么就‘嗯，这个反应很有趣。’\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "\"你觉得那些厕所里的人还活着吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.405": {
+      "target": "\"哈，还真别说。这台机器总算派上用场了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "\"如果我们实际上没有人可以测试，那造一台肉寄生虫提取机有什么意义？谁一直在批准这些项目？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.108t": {
+      "target": "科学家",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c6.405": {
+      "target": "站在这一层的是一个你以前没见过的科学家。你走近时，她转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "\"你就是前台提到的那个人？我是琳达，在这里工作的科学家之一。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你做了自我介绍。嗯，她看起来出奇地年轻。也很可爱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "\"那么，我相信你有东西要给我？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "如果她说的东西是指这些要他们处理的肉寄生虫，那么是的。她仔细检查它们，戳了戳，记下笔记，同时点头自言自语。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.405": {
+      "target": "然后她对你说，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c20.405": {
+      "target": "“脱光衣服，躺到那边去。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c27.405": {
+      "target": "你把在废弃基地找到的肉触须交给她。她仔细检查，戳了戳，一边点头一边自言自语地记着笔记。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c29.405": {
+      "target": "然后她对你说，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c31.405": {
+      "target": "“谢谢，这个正好有用。我们就收下了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "琳达把你之前的寄生虫装进瓶子，放在柜台上。她拿起电话拨号。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c37.405": {
+      "target": "“嘿，你绝对想不到我刚弄到了什么奇怪的标本！马上派人下来。把孵化器准备好。我们需要——”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "她注意到你在盯着看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c44.405": {
+      "target": "“我、我们谈完了！如果没有别的事，你可以走了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.405": {
+      "target": "你正要离开，她叫住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "“哦，等等。以后如果你被这种生物感染了，就到这里来，我们会把它从你体内取出。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c53.405": {
+      "target": "总之，就这样吧。谢谢。这个标本应该能带来一些有趣的结果……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c62.405": {
+      "target": "结果发现，你并没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c64.405": {
+      "target": "“……肉寄生虫呢？我听说你有一个要给我们。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c66.405": {
+      "target": "你大概在跟前台说完话到现在之间‘不小心’把它处理掉了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c68.405": {
+      "target": "“你到底在搞什么？这次会面的目的就是为了拿到这个寄生虫！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c70.405": {
+      "target": "……也许你可以再去弄一个来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c0.108t": {
+      "target": "琳达",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p1.c7.405": {
+      "target": "“你在干什么？快躺到台子上去。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c14.405": {
+      "target": "“嗯，看来你已经被它们感染了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c16.405": {
+      "target": "她仔细打量着它们，戳了戳，一边点头一边自言自语地记着笔记。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c18.405": {
+      "target": "然后她对你说，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c20.405": {
+      "target": "“脱掉衣服，躺到那边去。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c29.405": {
+      "target": "你将在废弃基地找到的肉触须递给她。她仔细打量着它们，戳了戳，一边点头一边自言自语地记着笔记。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c31.405": {
+      "target": "然后她对你说，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c33.405": {
+      "target": "“谢谢，这个很好用。我们就收下了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c37.405": {
+      "target": "琳达把你之前的寄生虫装进瓶子里，放在柜台上。她拿起电话拨号。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c39.405": {
+      "target": "“嘿，你绝对想不到我刚弄到了什么奇怪的标本！赶紧派人下来。把孵化器准备好。我们需要——”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c44.405": {
+      "target": "她注意到你在盯着看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c46.405": {
+      "target": "“我、我们完事了！如果没别的事，你可以走了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c51.405": {
+      "target": "当你正要离开时，她叫住了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c53.405": {
+      "target": "“哦，等等。以后如果你被这种生物感染了，就来这里，我们会把它从你体内提取出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c55.405": {
+      "target": "总之，就这样吧。谢谢。这个标本应该能得出一些相当有趣的结果……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c64.405": {
+      "target": "“你到底在搞什么？这次会面的重点就是拿到这个寄生虫！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c66.405": {
+      "target": "……也许你可以再去弄一个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p2.c0.108t": {
+      "target": "琳达",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p3.c0.108t": {
+      "target": "琳达",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c7.405": {
+      "target": "这里有一座供奉科学家琳达的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "琳达应该以什么形态出现？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c32.405": {
+      "target": "你感到整个世界都产生了共鸣的变化。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "琳达现在变成毛茸茸的了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "你感到变化在世界各地回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "琳达现在变回人类了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "\"你被感染了？很好，进机器里把它们去掉。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "\"……我该问吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "\"这里是研究所，不是你的公寓或任何你喜欢穿着如此骇人衣物走动的地方！遮好你自己，否则我只能请你离开！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "\"顺便说一句，这应该不用多说，但别碰任何设备。如果你干扰了它们，可能会破坏实验，还需要宝贵的时间重新校准。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "还有，不，你不能去楼上。那里正在进行特别敏感的实验，因此对公众禁止开放。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c0.108t": {
+      "target": "路线跳过",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e15.p0.c3.405": {
+      "target": "跳过琳达的路线？将跳过至科学实验室塔收复开始。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c7.405": {
+      "target": "你确定要跳过吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c8.102.0": {
+      "target": "跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c8.102.1": {
+      "target": "不跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c64.405": {
+      "target": "你感到变化在世界各地回荡……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

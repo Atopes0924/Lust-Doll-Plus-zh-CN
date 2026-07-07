@@ -1,0 +1,613 @@
+{
+  "_meta": {
+    "sourceFile": "Map312.json",
+    "entryCount": 86,
+    "translatedCount": 86,
+    "updatedAt": "2026-07-06T18:34:19.057Z",
+    "formattedAt": "2026-07-06T18:35:01.061Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "这里陈列的装饰品摆放得相当不稳。考虑到你甚至不该出现在这里，也许不该靠太近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c3.102.0": {
+      "target": "靠太近",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c3.102.1": {
+      "target": "退后",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c8.405": {
+      "target": "*砰*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.405": {
+      "target": "哎呀。你不小心撞到了一个装饰品，它摔碎在地上！保安被声音惊动，迅速赶来调查。他们当场逮捕了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c18.405": {
+      "target": "你被带到一个小房间。被拘留数小时后，一位画廊官员前来与你谈话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c20.405": {
+      "target": "\"你打破的那件艺术品价值10,000信用点。你打算怎么赔偿我们？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c22.102.0": {
+      "target": "付钱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c22.102.1": {
+      "target": "不付钱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.405": {
+      "target": "你给了他们10,000信用点修理装饰品后，他们放你走了，并严厉警告你不能再犯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c40.405": {
+      "target": "你告诉他们你没有10,000信用点给他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c42.405": {
+      "target": "\"那就有麻烦了。我们该怎么处理`them？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.405": {
+      "target": "其中一人打量着你。这让你有点不自在……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c46.405": {
+      "target": "\"幸运的是，有一个很好的解决办法……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "他们带你回到破碎的展品前。封锁区域并清理碎片后，他们告诉你要如何偿还债务。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c54.405": {
+      "target": "\"简单来说，你只需要站在这里，代替那件装饰品。很简单，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c56.405": {
+      "target": "不过，你得裸体站着。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c60.405": {
+      "target": "但上纽瓦克不允许这种猥亵行为！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c62.405": {
+      "target": "\"没关系。你将是展出的艺术品，而不是什么让人兴奋的肮脏淫秽之物。既然是艺术，就没问题。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c64.405": {
+      "target": "这真的说得通吗？不管怎样，你似乎没有太多抗议的余地……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c68.405": {
+      "target": "……不过，你现在还不能随意脱掉衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c70.405": {
+      "target": "“你什么意思？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c72.405": {
+      "target": "就是你刚才说的那样。你现在穿的衣服，没那么容易脱掉。你演示着，拉扯着衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c75.405": {
+      "target": "“好吧，那你能脱多少就脱多少。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c77.405": {
+      "target": "等等，什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c79.405": {
+      "target": "“你听到了。把你能脱的衣服脱掉。必要的话我们会随机应变。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c81.405": {
+      "target": "……这可不太妙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c97.405": {
+      "target": "不知怎么的，你就这样撑过了一整天。即使你的班次结束了，工人们还是花了一些时间才驱散人群，让他们回家。但至少你可以放下疲惫的手臂，把自己遮起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c99.405": {
+      "target": "不幸的是，你现在对那令人痛苦的性奋无能为力，但既然债务已清，你可以自由离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "“嗯哼哼嗯……我明白了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "是的是的是的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.405": {
+      "target": "那确实是……一对奶子。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "“你觉得呢，那是我们吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "“……也许少点芭蕾舞裙。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "“你觉得呢，那是我们吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "“……也许少点芭蕾舞裙。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "保安带着一副痛苦警觉的表情看着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p2.c2.405": {
+      "target": "保安带着一副痛苦警觉的表情看着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "保安朝你喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "“嘿，你以为你在干什么？别越过屏障！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c2.405": {
+      "target": "当他们重新开放画廊的这一部分时，你试图让自己怦怦直跳的心脏平静下来。你能听到隔壁房间里传来许多人的喧闹声，就是那幅岛屿画所在的房间。你知道那里有多少人。随时都会有人厌倦了看那幅画，想要离开。他们必须穿过这个房间才能离开，而这样一来，他们肯定会看到你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c4.405": {
+      "target": "而且，任何进入画廊观看《岛屿》的人，都可能经过这个房间，看到你站在那里。离画廊关门还有几个小时。无论如何，你几乎不可能不被看到——你双臂高举、双腿分开地站在这里，身体暴露在世人面前……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c6.405": {
+      "target": "你听到微弱的脚步声越来越近。你的心提到了嗓子眼。你绝对会被看到。绝对会。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c31.405": {
+      "target": "你的活体内衣偏偏在这时活了过来！……不过，它们当然会这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c38.405": {
+      "target": "一个可爱的男孩走进房间。他看到你时停顿了一下，很快注意到了你的……“装饰品”。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c40.405": {
+      "target": "他匆忙沿原路返回。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c43.405": {
+      "target": "……结果他带着朋友们回来了！他们满眼好奇地看着这难得的景象！他们可不是每天都能合法地在公共场合看到一个裸体`human，更别说是一个穿着活体内衣的了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c47.405": {
+      "target": "一个可爱的女孩走进房间。她看到你时停顿了一下，很快注意到了你的……“装饰品”。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c49.405": {
+      "target": "她匆忙沿原路返回。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c52.405": {
+      "target": "……结果她带着朋友们回来了！她们满眼好奇地看着这难得的景象！她们可不是每天都能合法地在公共场合看到一个裸体`human，更别说是一个穿着活体内衣的了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c61.405": {
+      "target": "而且不只是她们。关于这个奇怪新展品的消息迅速传开。起初只是少数围观者，很快就变成了一大群人！人太多了，不久后画廊其他区域的警卫都被叫来维持这里的秩序。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c67.405": {
+      "target": "转眼间，房间里挤满了人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c69.405": {
+      "target": "所有人都看着你，你赤身裸体，身上穿着活体内衣！无论你转向哪里，都能看到别人盯着你，目光只聚焦在你身上！就连你的屁股和后背也完全可见，多亏了你身后墙上的镜子。无处可逃，无处可藏。即使闭上眼睛，你仍能感受到他们灼热的目光，听到他们难以置信的窃窃私语，尽情地打量着你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c72.405": {
+      "target": "当然，别人的目光对你的活体内衣来说毫无意义。它们似乎只关心在任何情况下都猥亵你的私处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c75.405": {
+      "target": "你的胸罩在你的皮肤上挤压扭动，毫不犹豫地摩擦你的乳头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c80.405": {
+      "target": "你的长袜在你的脚底和脚趾间无情地挑逗，让你恨不得动一动它们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c84.405": {
+      "target": "你的内裤在你的`cock上吮吸再吮吸，它的触手不停地抚摸着你的会阴和肛环！这肯定违反了UNA的猥亵法吧？但没人来阻止这个……你真的能通过在画廊展览中这样做并称之为艺术来逃脱如此淫秽的展示吗？显然，你可以！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c87.405": {
+      "target": "无论如何，你几乎无能为力，只能站在那里，越来越兴奋！在这么多人面前被挑逗敏感部位……为什么这让你如此兴奋？尽管你试图保持不动，但你的身体对每一次抚摸和摩擦都做出反应，不由自主地扭动！有些人甚至在看着你时偷偷自慰。就连UNA的警卫机器人都无法管理如此庞大的人群，所以他们轻易地逃脱了公共猥亵的罪名！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c89.405": {
+      "target": "……糟了，你也想摸自己……你真的很想摸自己！即使你在数百双眼睛面前……！你真的能堕落到现在就自慰吗？如果你这么做……肯定会触发UNA的警卫吧？而且，即使你尝试，你的活体内衣也会阻止你。你只能待在这里，忍受直到时间结束！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c91.405": {
+      "target": "……只剩几个小时了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c7.405": {
+      "target": "片刻之后，你被剥去衣物，安置在房间中央。你试图遮掩自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c9.405": {
+      "target": "\"举起手臂，双手放在脑后。双腿分开。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c11.405": {
+      "target": "你不情愿地照做了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c13.405": {
+      "target": "\"你就这样站着，不许动。站完今天剩下的时间，我们就当这事没发生过。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c15.405": {
+      "target": "画廊官员走开了，留下一个保安确保你站好岗位，不离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c23.405": {
+      "target": "当画廊的这一部分重新开放时，你试图让自己狂跳的心脏平静下来。你能听到隔壁房间里嘈杂的人声，那间挂着《岛屿》画作的房间。你知道里面有多少人。随时都会有人厌倦了看那幅画，想要离开。他们必须穿过这个房间才能离开，这样一来，他们肯定会看到你，赤身裸体……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c25.405": {
+      "target": "而且，任何进入画廊看《岛屿》的人，也可能穿过这个房间，看到你站在那里。距离画廊关门还有几个小时。无论如何，你几乎不可能不被看到，就这样双臂举过头顶，双腿分开站着，赤裸的身体完全暴露在世人面前……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c27.405": {
+      "target": "你听到微弱的脚步声越来越近。你的心提到了嗓子眼。你不可能不被看到。绝无可能。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c32.405": {
+      "target": "一个可爱的男孩走进房间。他看到你时停顿了一下，然后立刻对墙上的画作表现出兴趣。你时不时地发现他偷瞄你，他的脸越来越红，同时稳步向你靠近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c34.405": {
+      "target": "你们目光相遇，他迅速移开视线。然后他……低头看向你的胯部……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c36.405": {
+      "target": "……然后得意地笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c40.405": {
+      "target": "一个可爱的女孩走进房间。她看到你时停顿了一下，然后立刻对墙上的画作表现出兴趣。你时不时地发现她偷瞄你，她的脸越来越红，同时稳步向你靠近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c42.405": {
+      "target": "你们目光相遇，她迅速移开视线。然后她……低头看向你的胯部……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c44.405": {
+      "target": "……然后咯咯地笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c51.405": {
+      "target": "你的鸡巴立刻开始勃起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c53.405": {
+      "target": "操……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c57.405": {
+      "target": "你的小穴立刻开始流水。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c59.405": {
+      "target": "操……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c69.405": {
+      "target": "但这只是开始。很快，更多人开始陆续涌入，有些是偶然，有些则是听说这里有个全新的展览后急切地赶来。没过多久，房间里挤满了人，从四面八方将你包围。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c71.405": {
+      "target": "你目光所及之处，都是别人的注视。因为这里是上纽瓦克，这里的人不习惯在公共场合看到裸体，所以你吸引了很多好奇的围观者。你对此无能为力，完全无处可藏。就连你的屁股和后背也完全可见，多亏了你身后墙上的镜子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c76.405": {
+      "target": "最糟糕的是，由于这种令人难堪的关注，你的鸡巴完全勃起，在所有人面前兴奋地抽动。你不知道为什么这种可怕又屈辱的经历会让你如此兴奋，但出于某种扭曲的原因……它确实让你兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c78.405": {
+      "target": "尽管你内心抗议，但被这么多人看着，你的身体还是轻易地兴奋起来。一道闪亮的预精液痕迹缓缓从你的阴茎渗出，从顶端滴落，流到下方光滑的大理石地板上汇聚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c80.405": {
+      "target": "……只剩几个小时了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c84.405": {
+      "target": "最糟糕的是，由于这令人难堪的关注，你的小穴已经湿了，现在正在所有人面前兴奋地抽动。你不知道为什么这种可怕又屈辱的经历会让你如此兴奋，但出于某种扭曲的原因……它确实如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c86.405": {
+      "target": "尽管你内心抗议，但被这么多人看着，你的身体还是轻易地兴奋起来。一道闪亮的液体痕迹从你的阴唇滴落，痒痒地顺着大腿流下，在脚边汇聚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c88.405": {
+      "target": "……只剩几个小时了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

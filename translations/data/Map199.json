@@ -1,0 +1,410 @@
+{
+  "_meta": {
+    "sourceFile": "Map199.json",
+    "entryCount": 57,
+    "translatedCount": 57,
+    "updatedAt": "2026-07-06T18:34:18.679Z",
+    "formattedAt": "2026-07-06T18:35:00.449Z"
+  },
+  "entries": {
+    "e3.p0.c17.405": {
+      "target": "当你经过楼梯时，什么东西吸引了你的目光，你转身走了下去。你弯腰钻进一个壁龛，里面空无一物，只有一面大镜子放在房间的远端。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c19.405": {
+      "target": "“怎么了？你发现什么了吗？”林尼在你身后问道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "你走到镜子前，凝视着镜中的倒影。并没有什么异常，然而……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.102.0": {
+      "target": "触摸镜子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c23.102.1": {
+      "target": "抵抗冲动",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c5.405": {
+      "target": "你几乎没多想，就把手放在了镜面上。触感光滑冰冷，和其他镜子没什么两样。你转身想告诉林尼你的发现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "有什么东西抓住了你的手腕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "“`n-name！小心！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "你猛地转过身。你的倒影已穿过镜面，正要把你连同`them一起拽进镜中！你的手臂和大半个肩膀已被强行拖入，你才稳住身形。琳妮瞬间赶到，抓住你另一只胳膊，不让你整个人被吸进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c17.405": {
+      "target": "更多的倒影从两侧出现，抓住了你，数量多到你和林尼无法应付！意识到这一点后，你甩开林尼，把她推开，以免她也被一起拖进去。随着一阵猛烈的拉扯感，你被拉过镜面，跌入一堆倒影之中——它们全都长得像你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c27.405": {
+      "target": "不，等等，它们像你，但你很快发现了明显的差异。更柔软、更圆润的脸颊。宽大的臀部和隆起的胸部。你猛然意识到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c29.405": {
+      "target": "……它们是性感的女版你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c37.405": {
+      "target": "不，等等，它们像你，但你很快发现了明显的差异。棱角分明、突出的脸颊。强壮的胸膛和宽阔的肩膀。你猛然意识到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c39.405": {
+      "target": "……它们是性感的男版你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c56.405": {
+      "target": "它们迅速抓住你，撕掉你的衣服，然后把你按在地上，露出奇怪而诱人的微笑。一个把你抱在腿上，一只手臂环住你的躯干，另一只手向下伸去，用指尖挑逗你的胯部。两个把你的手臂夹在它们的躯干上，引导你的手掌直接按在它们的乳房上。还有两个跨坐在你的大腿上，它们柔软丰满的臀部把你的腿压在地板上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c58.405": {
+      "target": "你挣扎着想挣脱，但毫无用处。它们只是按住你，直到你筋疲力尽。然后，当你精疲力竭、无助时，它们开始挑逗你的身体。从背后抱住你的那个",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c61.405": {
+      "target": "按摩你的乳房，捏弄你的乳头直到变硬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c65.405": {
+      "target": "捏弄你的乳头，双手在你的胸口游走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c69.405": {
+      "target": "抓住你手臂的那两个把你的手按在它们的胸口上，让你清楚地感受到温热坚挺的凸起摩擦着你的掌心。你腿上的那两个用手轻轻抚摸你的胯部和大腿内侧，同时刻意避开你的生殖器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c75.405": {
+      "target": "它们迅速抓住你，撕掉你的衣服，然后把你按在地上，露出奇怪而诱人的微笑。一个把你抱在腿上，一只手臂环住你的躯干，另一只手向下伸去，用指尖挑逗你的胯部。两个把你的手臂夹在它们的躯干上，挑逗和抚摸你的皮肤，激起一片鸡皮疙瘩。还有两个跨坐在你的大腿上，它们结实的臀部把你的腿压在地板上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c77.405": {
+      "target": "你挣扎着想挣脱，但毫无用处。她们只是按住你，直到你精疲力竭。然后，趁你疲惫无力时，她们开始挑逗你的身体。从后面抱住你的人",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c80.405": {
+      "target": "揉搓你的乳房，捏弄你的乳头直到变硬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c84.405": {
+      "target": "捏弄你的乳头，双手在你胸前游走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c88.405": {
+      "target": "抓住你手臂的人用指尖轻抚它们，温柔的挑逗让你的皮肤一阵酥麻。你腿上的两个人用手轻轻抚摸你的胯部和内侧大腿，却刻意避开你的私处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c95.405": {
+      "target": "当她们挑逗你、让你兴奋起来时，你透过镜子看到了林妮。她一边看着你，一边抚摸自己。当她发现你在回望她时，她脸红了，羞愧地低下了目光。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c97.405": {
+      "target": "不过你无暇顾及她。她们对你身体充满爱意的挑逗很快让你渴望更多。你的呼吸变得急促，每当她们触碰抚摸你时，你都感到胯部在颤抖。你感觉体内有什么东西快要爆发了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c99.405": {
+      "target": "这种感觉越来越强烈，让你兴奋地挺起臀部，仰起头。这时她们开始触碰你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c102.405": {
+      "target": "阴茎。好几双手和手指落在上面，挑逗、挤压、用掌心摩擦龟头、爱抚根部、不停地撸动、撸动、撸动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c106.405": {
+      "target": "你根本无法坚持。一阵突如其来的快感让你绷紧身体，然后射在爱抚你的那堆手中，在她们挑逗下无法停止地喷射出你的精液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c110.405": {
+      "target": "阴部。好几双手和手指落在上面，挑逗、挤压、用掌心摩擦你的阴蒂、爱抚敏感的内壁、不停地抚摸、抚摸、抚摸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c114.405": {
+      "target": "你根本无法坚持。一阵突如其来的快感让你绷紧身体，然后高潮在爱抚你的那堆手中，在她们挑逗下无法停止地喷出你的体液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c122.405": {
+      "target": "你筋疲力尽。你的镜像们从你身上起来，然后把你夹在中间，开始带你去某个地方。当你被带走时，你从镜子里看到林妮，她一脸惊慌，朝你喊着什么。但你没听清她在说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c124.405": {
+      "target": "然后你转过拐角，她就从视线中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "奇怪。不知为何，你感到一股冲动想去触摸镜面，而且几乎想都没想就要这么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "你转身告诉林妮你的发现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "她脸上好奇的笑容消失了，变成了惊慌。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c13.405": {
+      "target": "\"小心，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c17.405": {
+      "target": "你转过身，看到你的倒影正从镜子里向你伸出手来！`They露出阴险的笑容，`their脸上带着邪恶的喜悦，`they张开手掌向你伸来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c19.405": {
+      "target": "就在`they抓住你的前一瞬间，你感到侧面被猛地一推，把你撞开了！你回头看到林尼正在与镜子怪物搏斗，那怪物现在已经变成了她的模样。你挣扎着站起来，朝它们冲去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "……镜子里现在什么也没有显示。连你自己的倒影也没有。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "你晚了一秒，没能救到她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "\"`name，救救我！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.405": {
+      "target": "倒影将她拉进镜子，如同穿透水面般泛起涟漪，仿佛打破了水池的表面。你慌忙跟上去，但镜子对你却毫不留情，冰冷而坚硬，拒绝你的进入。你只能无助地透过镜子/窗户看着，更多的倒影扑向林妮，她们脸上带着挑逗的笑容，按住她，一件件剥去她的衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "\"咿！哦天哪，我这是要和自己做爱吗？我、我倒是想过会是什么样，但……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "你大喊着让她逃出来，但无济于事。按住她的倒影太多了，她根本挣脱不开。她的每条肢体都被一个倒影按住，一个肢体一个。两个跪在她身侧，抓住林妮的手腕按在那里。另外两个躺在林妮脚前，双手抓住她的脚踝，分开她的双腿。还有一个跪在林妮头边，将她的头抱在膝上。最后一个爱抚着她的尾巴，紧紧握住尾巴球状末端下方，确保它无法逃脱。你不知道这是否有意为之，但她们摆出的姿势让你能看清她们对她所做的一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "她们开始抚摸林妮的身体，纤细的手指轻柔地滑过她的肌肤。头边的那个用轻挑的抚弄搔着她的腋窝，而身侧的两个则玩弄着她的乳房，用手指捻弄她挺立的乳头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c25.405": {
+      "target": "脚边的两个轻轻啃咬她的脚，用舌头舔舐她敏感的脚底，让她的脚趾蜷缩起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "握着尾巴的那个彻底地自慰着她的尾巴，用手圈住尾巴的周长，紧紧握住，从根部到尖端来回抽动。另一只手则抓住尾巴球状末端下方，用嘴无情地挑逗它，吮吸和轻咬那橡胶般的附肢，这方式即使没有其他倒影刺激她的身体，也足以让林妮疯狂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "你目不转睛地看着，林妮在每一次爱抚中呻吟喘息，她的阴部变得湿润，开始流淌出欲望。她的挣扎变得有气无力，很快，她无法控制地屈服于她们。她闭上眼睛，在倒影的膝上来回摇头，胸口随着每次呼吸剧烈起伏。就连你，透过镜子看着这一幕，也不禁感到兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c35.405": {
+      "target": "她身侧的两个放开了她的手腕，开始用双手在她身上动作。她现在甚至不再试图反抗，完全沉浸在快感中。两人各握住她的一只乳房，继续用手按摩。另一只空着的手则瞄准她的胯部，那里正因渴望关注而颤抖。一只手开始捻弄和抚摸她的阴蒂。另一只手将手指探入她的通道，开始摩擦肉壁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c37.405": {
+      "target": "林妮很快就高潮了，一声慌乱的哭喊从她唇间逸出，身体弓起，肌肉在高潮的释放中抽搐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c41.405": {
+      "target": "结束后，她们把她抱起来，抬上楼梯，消失在视野中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c43.405": {
+      "target": "……镜子里现在什么也没有了。连你自己的倒影都不见了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"嗯？那边是什么？有一面好大的镜子……我去看看，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "你听到林妮离开你的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c12.405": {
+      "target": "突然，你听到她的尖叫！你一把扯下眼罩。就在那面提到的镜子前，林妮正在挣扎，她的倒影似乎正从镜子里出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c14.405": {
+      "target": "你冲过去帮忙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

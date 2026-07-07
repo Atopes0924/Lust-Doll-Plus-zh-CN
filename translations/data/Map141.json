@@ -1,0 +1,2363 @@
+{
+  "_meta": {
+    "sourceFile": "Map141.json",
+    "entryCount": 336,
+    "translatedCount": 336,
+    "updatedAt": "2026-07-06T18:34:18.480Z",
+    "formattedAt": "2026-07-06T18:35:00.134Z"
+  },
+  "entries": {
+    "e3.p0.c3.405": {
+      "target": "你和福恩坐在她的沙发上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c5.405": {
+      "target": "\"你是新来的吗？来这儿之前你在哪儿，不介意我问吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "现在……最好还是含糊一点。你告诉她你从外面来，省略了你在一个不知名的地方醒来、失去记忆的部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.405": {
+      "target": "你问起她自己的情况。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.405": {
+      "target": "\"我在上纽阿克读大学课程，同时做兼职。其实我自己在这儿住得也不久。下面和上面差别这么大，挺有意思的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c20.405": {
+      "target": "你和福恩聊了很久。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c22.405": {
+      "target": "\"天哪，已经这么晚了吗？时间过得真快，是吧？很高兴你人不错，`name。下次再来找我玩啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.405": {
+      "target": "道别后，你离开了她的公寓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "你和福恩聊天。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "\"说出来你可能不信，我以前特别害羞。总是一个人待着，大家老得让我重复说过的话，因为我说话声音太小他们听不见。看看现在的我，你肯定猜不到吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.102.0": {
+      "target": "你相信",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c7.102.1": {
+      "target": "你不相信",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.405": {
+      "target": "\"嘻嘻，我就知道吧？其实我为自己从害羞笨拙的日子走到今天感到特别自豪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c16.405": {
+      "target": "\"那只是因为你只认识现在外向的福恩，没见过害羞笨拙的福恩。相信我，我以前的情况可糟糕了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "想知道诀窍吗？其实更像是一堆诀窍，每天练习。首先……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "你和福恩待了一会儿，然后在天色渐晚时离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "你和福恩聊天。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "\"嘿，你说'我很不设防'是什么意思？我完全可以保护自己！告诉你，我以前对付过不少混混！……啊，你不信是吧？要不要我用防身课上学的东西给你演示一下？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c9.102.0": {
+      "target": "让她放马过来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c9.102.1": {
+      "target": "请她原谅你",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.405": {
+      "target": "\"哦，这么自信。好吧，我就跟你比划比划！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "小鹿想跟你摔跤……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.102.0": {
+      "target": "制服她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c18.102.1": {
+      "target": "不怎么用力",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c26.405": {
+      "target": "她不知道自己在跟谁打交道。你迅速将她按倒在地，然后跨坐在她脸上，用膝盖压住她的双臂。她甚至来不及为你的身手感到惊讶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c31.405": {
+      "target": "你得意地戳了戳她的脸颊，问她是否认输。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c33.405": {
+      "target": "\"休、想！\"她回应道，眼中闪烁着自信的光芒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c34.102.0": {
+      "target": "挠她痒痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c34.102.1": {
+      "target": "揉她的胸",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c34.102.2": {
+      "target": "朝她流口水",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c38.405": {
+      "target": "你把手指挤进她的手臂之间，毫不留情地挠她痒痒，直到她投降。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c40.405": {
+      "target": "\"哇啊！？等等别——啊哈哈哈哈哈！好了好了，认输认输！停下，求你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c45.405": {
+      "target": "你隔着衣服揉捏她毫无防备的胸部！又大又软又挺，手感好舒服~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c47.405": {
+      "target": "\"啊，嘿！哇，真的假的，`name？你一定很受女生欢迎吧……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c52.405": {
+      "target": "你把脸凑到她上方，开始让一滴口水滑落……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c54.405": {
+      "target": "\"什……！好、好恶心！好了好了，我投降，快把口水吸回去！天哪，你能不能再幼稚点？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c62.405": {
+      "target": "你放她起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c64.405": {
+      "target": "\"天哪，你还真不手下留情啊？好吧，既然我口气那么大，也没什么好抱怨的。行，我承认打架我不如你。也许你能教我两招？……好让我哪天报仇……开玩笑的，别用那种眼神看我！呀！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c71.405": {
+      "target": "你竭尽全力想让她屈服。结果却是你脸朝下趴在地上，胳膊被反剪到背后。小鹿跨坐在你身上，虽然有点喘，但显然是胜利者。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c75.405": {
+      "target": "\"呼……呼……不错嘛，`name。你比我想象的厉害。不过你现在乖乖认输好不好？还是非要我用强？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c77.405": {
+      "target": "她威胁性地活动了一下手指。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c86.405": {
+      "target": "你决定不对她太认真。然而，她显然是在动真格。最后，你脸朝下趴在地上，手臂被反扭到背后。小鹿跨坐在你身上，自信地微笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c89.405": {
+      "target": "\"嘻嘻，那算什么？我可不是那种因为你放水就会手下留情的人哦？现在，乖乖认输吧。除非你想让我用强的~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c91.405": {
+      "target": "她威胁性地活动了一下手指。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c99.405": {
+      "target": "\"啊哈哈，那是什么表情？来吧，我教你几招简单的技巧。学点防身术总是好的，对吧？交给小鹿姐姐就好啦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c107.405": {
+      "target": "你和小鹿练习了一些防身技巧。不知不觉天色已晚，你们便回去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "小鹿",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "\"嘿 `name，你饿了吗？我们出去吃点东西吧。我请客~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "你们两个去了罗克茜的小餐馆吃了午饭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "\"那么你过得怎么样？喜欢城市生活吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c18.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c22.405": {
+      "target": "\"听你这么说我很高兴！这里好像总有事情发生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "\"我想这里可能有点热闹。你更喜欢安静的环境，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "我也花了一段时间才习惯住在这里，但现在我真的很喜欢这里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "这是个好机会，可以问她一些事情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c37.102.0": {
+      "target": "询问居住情况",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.1": {
+      "target": "询问兼职工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.2": {
+      "target": "询问如何进入上纽阿克",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.3": {
+      "target": "询问她的衣服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c37.102.4": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c41.405": {
+      "target": "你问她为什么住在下纽阿克，而她却在纽阿克上城区上课。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c43.405": {
+      "target": "\"嗯，我想要一些独立。我以前和父母住在纽阿克上城区，虽然那样省钱，但其他方面确实很压抑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c45.405": {
+      "target": "话虽如此，在UNA弄个住处还是远远超出我的预算。不过我想就算能住上去我也不想待。UNA对规矩管得很严。那里可不是个能宽容……‘表达你的自由’的地方，我想你可以这么说。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c47.405": {
+      "target": "你问她是什么意思。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "“那里的一切都很拘谨。规矩很多，还有安保机器人不断巡逻，让市民守规矩。当然，环境很安全，但也因此无聊得要命。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c54.405": {
+      "target": "你问她做的是什么兼职。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.405": {
+      "target": "“我在一家高级俱乐部工作，为客户提供压力缓解服务。就是……按摩、呵护之类的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "想不想什么时候来我工作的地方看看？哈哈，开玩笑的~。我不能说太多；毕竟是‘高级俱乐部’。抱歉啦`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c63.405": {
+      "target": "你问她有没有办法让你进入上纽瓦克。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.405": {
+      "target": "“嗯，你需要一张许可证，就像进出城市用的那种。但UNA的许可证难搞得多……他们只允许一定数量的人参观，能住上去的人更少。我听说等候名单长得离谱，大多数人永远没机会亲眼看到。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c67.405": {
+      "target": "你想上去做什么？只是好奇？如果可以的话我会带你去，但他们真的不允许没有许可证的人进入。不过要我说，也没什么特别的。就是一群假正经的人炫耀他们的声望和社会地位。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "你问她那身独特的衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c74.405": {
+      "target": "“嘻嘻，你喜欢吗？这叫水手服！过去，学生们上学时都穿这个。当然，现在可没这种东西了，所以只是个新奇玩意儿。不过，你可能想不到找一件有多难。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c76.405": {
+      "target": "你知道吗，感觉它好像有点特殊能力，比如穿上它学习效果更好。是不是很有趣？可能只是安慰剂效应，但我真的觉得穿什么会影响精神状态和能力……而且我指的不只是裸体和穿衣服的区别！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c81.405": {
+      "target": "问题问完了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c82.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c82.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c97.405": {
+      "target": "你和Fawn又待了一会儿，然后两人决定出发。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c99.405": {
+      "target": "“我去一下洗手间。能等我一下吗？我马上就好。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c103.405": {
+      "target": "Fawn走开了。你决定在外面等她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c108.405": {
+      "target": "“啊！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c110.405": {
+      "target": "……？有人撞到了你。你转身看到一个男人倒在地上。他的两个同伴扶他起来。他们看起来不像你愿意在暗巷里遇到的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c112.405": {
+      "target": "“嘿！你对我兄弟做了什么！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c114.405": {
+      "target": "\"`They rammed into me on purpose! Ahh shit! It hurts! I think my arm might be broken!\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c116.405": {
+      "target": "\"你听到了吗！？你打算怎么赔偿他，嗯！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c118.405": {
+      "target": "看起来他们想讹你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c119.102.0": {
+      "target": "揍他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c119.102.1": {
+      "target": "说服他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c119.102.2": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c119.102.3": {
+      "target": "道歉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c123.405": {
+      "target": "也许你真该让他们哭一场。你捏响指关节，威胁地走向他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c128.405": {
+      "target": "你试图说服他们放弃计划。和福恩在一起时，不值得闹大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c133.405": {
+      "target": "你考虑逃跑，但福恩还在这里。你不能丢下她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c138.405": {
+      "target": "你道了歉，同意了他们的要求。和福恩在一起时，不值得闹大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c145.405": {
+      "target": "\"`Name`？你在干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c147.405": {
+      "target": "糟了，福恩会被卷进来。你试图催她回餐厅。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c149.405": {
+      "target": "\"哈！？那是谁，你的女朋——\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c153.405": {
+      "target": "混混们话说到一半停住了。你回头看他们。他们脸色苍白。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c155.405": {
+      "target": "\"嗯……我大概明白怎么回事了，\"她眯起眼睛说。她走到你和混混之间，用冰冷的眼神盯着他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c158.405": {
+      "target": "\"……这些好心的先生一定是想问路。我说得对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c160.405": {
+      "target": "\"是、是的，没错！我们已经得到想要的了！所以快走吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c164.405": {
+      "target": "混混们匆忙抓住福恩给的台阶，迅速撤退。你问她这是怎么回事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c166.405": {
+      "target": "\"只能说我的兼职有些不错的‘福利’。别担心，那些家伙不会再烦你了，如果他们识相的话……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c170.405": {
+      "target": "回去后，你们决定今天到此为止。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.102.0": {
+      "target": "放弃",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c0.102.1": {
+      "target": "不给",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c5.405": {
+      "target": "你告诉她你投降了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "\"啊，真的吗？说实话，我本来还希望你多反抗一下呢。不过好吧，我放你起来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "你坚定地表示拒绝！作为回应，她天使般地微笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "\"好吧，是你自找的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "她的手伸下来，挠你的腋窝和腰侧！你尖叫着挣扎，很快便投降了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "\"Hee hee, good `girl~. Alright, I'll let you up.\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "你和福恩一起玩，在她的沙发上看电影。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "……也许你应该问问她关于看到她离开刑架俱乐部的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.102.0": {
+      "target": "询问",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c9.102.1": {
+      "target": "不问",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c23.405": {
+      "target": "……也许你应该问问她关于在她房间找到的那张卡的事。不过，那也会暴露你翻过她的房间，除非你问得小心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.102.0": {
+      "target": "委婉地问",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c25.102.1": {
+      "target": "直接问",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c25.102.2": {
+      "target": "不问",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c32.405": {
+      "target": "想想看，你应该能唬住她，让她以为你看见她进了刑架俱乐部……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c44.405": {
+      "target": "你问福恩以前是否去过贫民窟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c46.405": {
+      "target": "\"嗯？是的，我去过。怎么了，有什么事？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c48.405": {
+      "target": "你只是想知道她是否见过或去过那里的刑架俱乐部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c50.405": {
+      "target": "她疑惑地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c52.405": {
+      "target": "\"你为什么会好奇这种事？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "糟了，这太明显了。你赶紧转移话题。她怀疑地眯起眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "\"`Name，你是不是有什么事要告诉我？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c62.405": {
+      "target": "现在躲不掉了。你坦白自己进了她的房间，发现了她的会员卡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c64.405": {
+      "target": "\"我明白了……你知道吗，我确实想过，如果我不在，你会不会在我这里翻找。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c67.405": {
+      "target": "你道歉说并无恶意，只是担心那些暴徒为什么那么怕她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c69.405": {
+      "target": "*叹气……* \"我想也是。我确实没好好解释过那件事。不过，进我房间，然后拿找到的东西来质问我？你胆子不小啊，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c72.405": {
+      "target": "\"……好吧，我们出去走走，我给你看看是怎么回事？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c84.405": {
+      "target": "你决定不拐弯抹角。你向她道歉，说自己趁她不在时进了她的房间，然后在抽屉里找到了酷刑架会员卡，想问问她这是怎么回事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c86.405": {
+      "target": "芳显然吃了一惊，看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c88.405": {
+      "target": "\"哇，`name，说实话，我确实想过，如果我不在，你会不会在我这里翻找。但你连掩饰都不掩饰一下。你就这么不尊重我的隐私吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c90.405": {
+      "target": "还有，如果不介意的话，请把卡还给我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c96.405": {
+      "target": "你再次道歉，说并无恶意，只是担心那些暴徒为什么那么怕她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c98.405": {
+      "target": "*叹气……* \"我想也是。我确实没好好解释过那件事。不过，进我房间，然后拿找到的东西来质问我？你胆子不小啊，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c102.405": {
+      "target": "你再次道歉，说并无恶意，而且她的卡不在你身上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c104.405": {
+      "target": "\"嗯，那算了，我再办一张新的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c106.405": {
+      "target": "总之，你担心那些暴徒为什么那么怕她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c108.405": {
+      "target": "*叹气……* \"我想也是。我确实没好好解释过那件事。不过，进我房间，然后拿找到的东西来质问我？你胆子不小啊，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c116.405": {
+      "target": "你其实没拿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c118.405": {
+      "target": "\"哦。好吧，你在里面翻找还是不对的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c120.405": {
+      "target": "你只是担心那些暴徒为什么那么怕她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c122.405": {
+      "target": "*叹气……* “我想你说得对。我确实从未好好解释过那件事。不过，擅自进入我的房间，然后拿你在那里发现的东西来质问我？你胆子可真不小，`name。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c127.405": {
+      "target": "“好吧，不如我们出去散散步，我来告诉你到底是怎么回事？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c142.405": {
+      "target": "时间在你们两人的专注中流逝，直到她突然跳起来，脸上露出震惊的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c144.405": {
+      "target": "“哦不，我忘了今晚还要上班！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c146.405": {
+      "target": "她迅速抓起自己的东西，朝门口走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c148.405": {
+      "target": "“抱歉`name，你慢慢来，想待多久都行。回头见！”她离开时朝身后喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c154.405": {
+      "target": "她的这份兼职，难道……？也许你应该跟上她，看看她去哪里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c156.102.0": {
+      "target": "跟上她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c156.102.1": {
+      "target": "不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c162.405": {
+      "target": "你决定不跟上去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c168.405": {
+      "target": "……现在你独自一人在福恩的公寓里。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "福恩",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c2.405": {
+      "target": "福恩的浴室。空气中弥漫着草莓的香气，到处散落着许多发夹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "还有头发。很多很多长长的棕色头发。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "福恩的食品柜里堆满了看起来很健康的食物，还有几包方便面。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "福恩的书桌。上面有很多教科书和文件。她大概不会喜欢你乱动这些东西。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "福恩的衣柜。她有很多少女风格的衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "……？衣柜的一边锁着。里面有什么特别的东西吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "福恩的床。床垫很有弹性，闻起来有她的味道。你短暂地考虑过钻进去，但不知怎的克制住了冲动。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.405": {
+      "target": "福恩的床。床垫很有弹性，闻起来有她的味道。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "福恩的床头柜。你在这里找到了她的“刑架”会员卡。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c9.405": {
+      "target": "小鹿的床头柜。抽屉微微敞开，你能看到里面有什么闪闪发光的东西。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c10.102.0": {
+      "target": "打开它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c10.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c15.405": {
+      "target": "里面是一些抽屉里常见的杂物。其中一件物品格外显眼：一张闪亮的白金卡片被留在外面。上面刻着精美的漩涡图案。这显然是一件高价值物品。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "上面写着：“刑架俱乐部 - 小鹿”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.102.0": {
+      "target": "拿走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c18.102.1": {
+      "target": "不拿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c7.405": {
+      "target": "你迅速追了上去。幸运的是，她没走远。而且，你大致猜到了她的去向。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c9.405": {
+      "target": "你远远地跟着她，走下地下商场，来到通往贫民区的通道。嗯，看来唐的手下今天没来收过路费。他在休息吗？不管怎样，这是你的机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "你走进贫民区，跟随着小鹿，正好看到她走进刑架俱乐部后门！原来她就是这么进出……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.405": {
+      "target": "至少你是这么想的。等你到了贫民区，已经看不到小鹿的身影了。不过，她很可能去了刑架俱乐部。也许你去那里能找到她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c25.320": {
+      "target": "新方舟贫民窟",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e18.p0.c6.320": {
+      "target": "新方舟贫民窟",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e18.p0.c9.405": {
+      "target": "你们俩离开了小鹿的公寓。你走下地下商场，然后来到贫民区。不出所料，你们要去刑架俱乐部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "小鹿带你从正门进去。她跟前台服务员说了几句话，服务员点点头，叫来了一名保安。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c16.405": {
+      "target": "“跟着他，`name。我马上就来。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c18.405": {
+      "target": "那人带你走进里面，走下台阶……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c23.405": {
+      "target": "你走进一个光线昏暗、火把照明的房间。呻吟声在房间里回荡，夹杂着鞭子呼啸而过的声音和赤裸肌肤被抽打的声音。你周围到处都是刑具：束缚架、夹子、打屁股板、锁链和手铐、口塞和眼罩，还有一些你完全猜不出用途的器具。影子在墙上舞动，投射出穿着皮革的人、被束缚的人、施虐和受虐的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "你感觉自己踏入了另一个世界……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c28.405": {
+      "target": "你被带进后面的走廊。一侧墙壁上排列着几扇阴森的门。你被带进其中一扇门，来到一个房间，里面有一张奇特的长凳。高度大约到桌面。上面有黑色皮革软垫。四个角上各有一个手铐，用来束缚躺在上面的人的四肢。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c30.405": {
+      "target": "这是一张束缚凳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c32.405": {
+      "target": "“在这里等着。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "男人离开了，随手关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "过了一会儿，门再次打开，芳恩走进了房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c42.405": {
+      "target": "……不过，她的穿着完全不像芳恩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c49.405": {
+      "target": "“呵呵，惊讶吗？你应该猜到会是这样的吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c51.405": {
+      "target": "她挥舞着一根马鞭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c53.405": {
+      "target": "“那么，`name，是时候接受惩罚了~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c61.405": {
+      "target": "她把马鞭放到一边，脸上邪恶的表情变成了你所熟悉的那副天真模样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c63.405": {
+      "target": "“放松~，我不会对你做什么的。只是想逗逗你而已。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c67.405": {
+      "target": "“对了，我的会员卡在你身上吗？我想拿回来。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c71.102.0": {
+      "target": "还给她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c71.102.1": {
+      "target": "说你卖掉了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c76.405": {
+      "target": "你把她的会员卡还给了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c78.405": {
+      "target": "“谢谢你~。总之，你刚才很担心吧？来吧，我来给你解释一下这到底是什么地方。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c83.405": {
+      "target": "你做不到。你已经把它卖掉了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c91.405": {
+      "target": "你大概不应该在这件事上撒谎。如果你撒谎，芳恩可能会生气。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c97.405": {
+      "target": "不过你并没有拿走它。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c106.405": {
+      "target": "你感到脸涨得通红，告诉她你把它卖掉换成了信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c108.405": {
+      "target": "“哈？什么……真的吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c111.405": {
+      "target": "芳恩的表情阴沉下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c113.405": {
+      "target": "“那……确实让我有点生气。我不介意你偷看，因为我想如果我把你一个人留在那里，你可能会忍不住。但我确实相信你至少会尊重我的财产。我看错你了吗？你真的那么缺钱吗？你没从我这里拿走别的东西吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c115.102.0": {
+      "target": "道歉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c115.102.1": {
+      "target": "提出偿还她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c119.405": {
+      "target": "你拼命道歉。你告诉她，你也不确定自己当时怎么了。但你只拿了卡，别的什么都没拿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c121.405": {
+      "target": "她看着你，然后叹了口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c123.405": {
+      "target": "\"嗯，我得说，我真没想到你会做出这种事。不过算了，这次我就不追究了。我想从某种意义上说，这也让我看清了你的为人。而且，你不需要为此补偿我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c125.405": {
+      "target": "总之，你之前很担心对吧？来吧，我来给你解释一下这到底是个什么样的地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c130.405": {
+      "target": "你提出要赔偿她那张卡的钱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c132.405": {
+      "target": "\"让我难过的不是钱。真的，如果你需要钱，我不介意帮你。但我在意的是，不管出于什么原因，你觉得可以偷我的东西。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c134.405": {
+      "target": "她看着你，然后叹了口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c136.405": {
+      "target": "\"这次我就不追究了。我想从某种意义上说，这也让我看清了你的为人。而且，你不需要为此补偿我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c138.405": {
+      "target": "总之，你之前很担心对吧？来吧，我来给你解释一下这到底是个什么样的地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c151.405": {
+      "target": "\"总之，你之前很担心对吧？来吧，我来给你解释一下这到底是个什么样的地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.405": {
+      "target": "你问芳恩关于看到她去了贫民区的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c6.405": {
+      "target": "\"嗯？你看到我了？什么时候？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c8.405": {
+      "target": "走进了酷刑架俱乐部。目的明确。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c10.405": {
+      "target": "\"真、真的吗？你确定不是别人？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "你绝对没看错。不可能有别人像她这么漂亮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c15.405": {
+      "target": "\"什么，你这是在讨好我吗？……好吧好吧。对，是我。看来我大意了……不过，你碰巧在那里看到我的几率有多大？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c17.405": {
+      "target": "这跟那些暴徒为什么那么怕她有关吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "\"嗯……我好像确实从没好好解释过那件事，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c21.405": {
+      "target": "……好吧，不如我们出去走走，我让你看看是怎么回事？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c7.405": {
+      "target": "你和Fawn一起坐在她的沙发上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c9.405": {
+      "target": "\"你想聊什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c48.102.0": {
+      "target": "询问关于支配的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c48.102.1": {
+      "target": "请求成为她的顺从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c48.102.2": {
+      "target": "询问关于Don的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c48.102.3": {
+      "target": "询问更激烈的玩法",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c48.102.4": {
+      "target": "询问同居的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c70.405": {
+      "target": "你问Fawn是否愿意搬来一起住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c72.405": {
+      "target": "\"你知道吗，我也一直在想这件事。如果我们一起找个地方住该多好？这个小区里有一些双人套间，我们可以看看能不能把各自的单人间换成一套。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c73.102.0": {
+      "target": "搬来一起住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c73.102.1": {
+      "target": "暂时不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c78.405": {
+      "target": "你和Fawn决定搬来一起住！你们俩下楼去大厅，安排搬进双人套间的事宜……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c97.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c112.405": {
+      "target": "你和Fawn一起消磨时光，直到天色渐晚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c7.102.0": {
+      "target": "询问Don手下人的日程",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c11.405": {
+      "target": "你问她Don的手下是否有人定期去俱乐部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c13.405": {
+      "target": "\"是的，他们确实经常来。其中一个人对他的女主人极其忠诚。我在想我们能不能利用这一点？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c15.405": {
+      "target": "你了解了Don手下人的日程！这应该能帮你计划好潜入的时间，以减少需要对付的人数。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c20.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c30.405": {
+      "target": "\"所以，我四处打听了一下，动用了些人情；我弄到了一些你可能用得上的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c32.405": {
+      "target": "据我了解，Cassie一直跟着Don。唯一不在的时候就是他上厕所的时候，还有……很可能是在他和警察局长开会的时候。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c34.405": {
+      "target": "等等，警察局长？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c37.405": {
+      "target": "\"没错。他们之间有协议。只要唐维持贫民窟的秩序，不让下层市民进入主城，警方就会对他在那里的任何非法活动睁一只眼闭一只眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c39.405": {
+      "target": "当然，这并不意味着他可以在他们面前为所欲为。新方舟城禁止奴隶制，所以如果警方给他施压，他就得把她藏起来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c41.405": {
+      "target": "那可能是你让她离开他的机会。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c44.405": {
+      "target": "\"没错。至少，这是一个主意，除非比如说，在他的食物里下泻药。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c46.405": {
+      "target": "顺便说一句，不是要转移话题，但如果你真的把她救出来了，你打算怎么办？她有地方可去吗？而且，我很确定唐会怀疑是你帮了她。除非你和她一起逃离这座城市，否则问题不会仅仅因为救出凯西就结束。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c48.405": {
+      "target": "……意思是你要让唐忘记凯西，而不仅仅是救她。这似乎不太可能。能做什么呢……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c52.102.0": {
+      "target": "让唐卖掉或交换她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c52.102.1": {
+      "target": "和唐交朋友",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c52.102.2": {
+      "target": "杀了唐",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c52.102.3": {
+      "target": "让唐爱上别人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c52.102.4": {
+      "target": "和凯西一起离开城市",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c56.405": {
+      "target": "\"嗯，我觉得他不会为了钱卖掉她。除非她变得太危险或太麻烦。还有没有他真正想要的东西？……如果有的话，你应该小心，别让他直接武力抢走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c58.405": {
+      "target": "这至少是个想法。也许有他想要的东西，你可以用它来换取凯西的自由。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c63.405": {
+      "target": "\"让他足够喜欢你，以至于愿意听你的请求？我想这有可能。但你觉得需要多久？可能是几周、几个月，甚至几年。想巴结他的人可不少。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c65.405": {
+      "target": "也许如果你有他真正想要的东西，你可以用它作为敲门砖。不过，如果有这么方便的东西，也许直接用它来交换凯西更好。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c70.405": {
+      "target": "\"……抛开道德问题不谈，如果唐死了，整个贫民窟会陷入混乱。你会给所有人带来巨大的麻烦，包括我和俱乐部的其他人。而且，他和警方有联系。你会同时被唐的帮派和警方追捕。别忘了，如果凯西逃跑，你是首要嫌疑人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c72.405": {
+      "target": "我也想救她出来，但不想采取如此极端的措施。我们想别的办法，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c77.405": {
+      "target": "\"嗯，我明白你的意思。但唐真的爱凯西吗？他把她当宠物对待，所以我怀疑即使他有别人，他也不会放她走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c79.405": {
+      "target": "除非你想让他爱的人叫他放了凯西。或者干脆让他对她完全失去兴趣。不知道有没有什么方便的办法能实现这一点？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c84.405": {
+      "target": "\"你想之后逃离这座城市？我是说，你当然可以。外面还有其他文明，你也许可以去，但我怀疑不会像新方舟城这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c86.405": {
+      "target": "不过谁知道唐会不会还是来找你？你得跑得够远才行。远到我们……再也见不到彼此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c88.405": {
+      "target": "不过，如果你想救卡西，也许这是必要的。如果你想这么做，我不会拦你。但我真的希望我们能找到更好的办法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c91.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c101.405": {
+      "target": "你和福恩详细讨论了一番。最终，你们想出了几个可行的营救卡西的方案：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c103.405": {
+      "target": "- 让卡西远离唐",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c104.405": {
+      "target": "- 给唐施加压力，让他想摆脱卡西",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c105.405": {
+      "target": "- 找到唐想要的东西作为交换",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c106.405": {
+      "target": "- 让唐对卡西失去兴趣",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c108.405": {
+      "target": "\"嗯，'可行'是往宽了说。如果你想到别的办法，告诉我。我也会再想想。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c116.405": {
+      "target": "\"抱歉，我还没机会问。给我一天时间，我会弄清楚情况。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c123.405": {
+      "target": "福恩困惑地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c125.405": {
+      "target": "\"唐？你为什么问这个？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c127.405": {
+      "target": "你向她解释了卡西和唐之间发生的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c136.405": {
+      "target": "\"……我很抱歉，`name。唐虽然可能那样行事，但他是个有权势的人。如果他抓了你的朋友，我看没什么办法能把她弄出来……说实话，这真的很危险。如果你不小心，他也会把你抓走的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c138.405": {
+      "target": "即便如此，你还是打算救回卡西。但你需要帮助才能做到。任何帮助都行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c142.405": {
+      "target": "\"……好吧。你有计划吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c144.405": {
+      "target": "你还在想。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c146.405": {
+      "target": "\"我看看能不能帮你打听到更多信息。他的一些手下是我们的客户，你知道吗？给我点时间四处问问。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "你问她现在对刚才的事感觉还好吗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "\"我现在没事了。抱歉，也许我刚才对你有点严厉。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "没关系，不过看到她那样的反应还是让人惊讶。她确实对BDSM的实践方式有很强烈的看法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c10.405": {
+      "target": "\"是啊，我真的受不了。BDSM 是关于培养主奴之间信任关系的。我讨厌看到它被像阿琳那样的人扭曲，他们只是把它当作一种以伤害他人取乐的方式。这是错的。就是这样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "即便如此，她也不得不承认，确实有很多人正是因此才觉得 BDSM 有吸引力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c16.405": {
+      "target": "\"那些人误解了 BDSM 应有的样子。正因为他们在传播这种想法，现在人们就以为 BDSM 只是那样。但它远不止于此！它关乎信任，将身体的控制权交给一个能帮助你成长、获得你无法通过其他方式获得的体验的人，而不是美化痛苦和暴力！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c18.405": {
+      "target": "她这么想没问题，但如果两个或更多自愿的成年人乐在其中，那又有什么问题呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c22.405": {
+      "target": "\"问题在于他们管自己做的事叫 BDSM！然后所有人都以为 BDSM 就只是那样！以为它只是一群变态的、被绑起来的受虐狂在挨鞭子时获得快感！说真的，你怎么会看不出那是个问题？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c24.405": {
+      "target": "她难道不是在把自己的信仰强加给别人吗？他们把自己做的事称为 BDSM 并没有错。她不能因为自己的 BDSM 版本不那么流行就抱怨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c27.405": {
+      "target": "\"我真不敢相信我听到的……你真的被她影响了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c31.405": {
+      "target": "\"……好吧。你真的认为他们做的是 BDSM？你想让我不再哄着你，变得更粗暴？那你不如来俱乐部，我会为你演示他们实践的那种 BDSM 到底是什么样的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c33.405": {
+      "target": "在你与福恩意见不合后，你离开了她的公寓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c2.405": {
+      "target": "你请求成为她的下属。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c4.405": {
+      "target": "\"嗯。你明白那意味着什么吗？你真的想放弃控制权，让我决定你身上发生什么吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c5.102.0": {
+      "target": "同意",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c5.102.1": {
+      "target": "再考虑一下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c10.405": {
+      "target": "\"回答得好，但是……俱乐部费用也不便宜，你知道吗？你付得起吗？入门费是 1200 信用点。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c26.102.0": {
+      "target": "你付得起",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c26.102.1": {
+      "target": "你付得起，很容易",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c26.102.2": {
+      "target": "你付不起",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c31.405": {
+      "target": "\"哈哈，别那副表情。没关系，我来付你的费用。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c39.405": {
+      "target": "\"哦，你真可靠！那好，我就接受你的好意了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c45.405": {
+      "target": "\"哈哈，别担心。我会付你的费用。交给我吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c51.405": {
+      "target": "\"说实话，我正希望你会问。很难说清楚是什么，但你……和别人不一样，我也不太确定哪里不一样。也许我们可以一起找到答案？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c53.405": {
+      "target": "小鹿已同意成为你的女主人！你现在可以在折磨架俱乐部见到她了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c0.102.0": {
+      "target": "她是怎么开始的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c0.102.1": {
+      "target": "她为什么开始",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c0.102.2": {
+      "target": "她做这行多久了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c0.102.3": {
+      "target": "为什么不在外面也做女主人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c0.102.4": {
+      "target": "她以前做过顺从者吗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c4.405": {
+      "target": "你问她是怎么开始做女主人的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c6.405": {
+      "target": "\"其实是UNA的一位前教授推荐了我，并给了我推荐信。一旦入行，我就跟着其他人训练，直到能独立胜任。据我所知，通常都是这样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c8.405": {
+      "target": "\"顺便一提，那位前教授自然成了我的客户。当然，我们在俱乐部外从不谈论这事。后来他惹了些麻烦，辞了职，搬走了。从那以后我就没他的消息了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c13.405": {
+      "target": "你问她当初为什么选择做女主人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c15.405": {
+      "target": "\"嗯，有几个原因：自由、金钱、对这种生活方式感兴趣。没多少工作能既付学费又付房租，还不耗尽我所有时间和精力。而做女主人让我轻松搬出去有了自己的住处，同时还有很多空闲时间。另外，我喜欢帮助别人体验和了解他们自己以及身体，那些他们通常无法独自发现的东西。抛开社会偏见不谈，这其实很有趣~！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c20.405": {
+      "target": "你问她做女主人多久了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c22.405": {
+      "target": "\"差不多一年半了吧？比起其他大多数女孩，我开始得相当早。毕竟没有关系很难入行。嘿，我的机会纯粹是偶然。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c24.405": {
+      "target": "\"总之，边做边学，费了不少功夫。我搞砸了很多次，也容易害羞，直到终于掌握了窍门。幸运的是，那种‘没经验’的类型也有不少粉丝，嘿嘿...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c29.405": {
+      "target": "你问她为什么不把那种生活方式带到日常生活中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c31.405": {
+      "target": "\"因为我喜欢现在这样的人际关系。穿着平常衣服时，我就是普通的小鹿。但一旦走进俱乐部，穿上皮衣，就像踏入了另一个世界。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c33.405": {
+      "target": "\"我喜欢这种分离。我不想把它带入日常生活而搞混。再说，大多数人发现我做这种事都会很震惊。我的意思是，你当时也很震惊，对吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c38.405": {
+      "target": "你问她以前是否做过顺从者。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c40.405": {
+      "target": "\"做过，不过更多是为了训练目的。毕竟，理解顺从者的心理状态和经历对工作至关重要。实际上还挺刺激的。我能理解为什么有人会上瘾。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c42.405": {
+      "target": "\"...嘻嘻，你希望我详细描述训练中的一些经历吗？可惜~！就留给你想象吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c45.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

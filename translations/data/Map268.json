@@ -1,0 +1,221 @@
+{
+  "_meta": {
+    "sourceFile": "Map268.json",
+    "entryCount": 30,
+    "translatedCount": 30,
+    "updatedAt": "2026-07-06T18:34:18.915Z",
+    "formattedAt": "2026-07-06T18:35:00.815Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "骚扰他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c4.405": {
+      "target": "你凑近并挑逗那个被感染的男性的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "……他似乎毫无反应！难道是他身上的那些寄生虫在作祟？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.405": {
+      "target": "你将魔力注入双眼，试图催眠`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "`eThey似乎没有眼睛可以让你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "`enemy看起来吓了一跳！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.320": {
+      "target": "被感染的男性",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c5.405": {
+      "target": "你听到脚步声靠近。一个男人站在那里，头和身体覆盖着那种奇怪的、活生生的红色肉块。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "他拖着脚，慢慢地向你挪动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了`enemy的寄生虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你无法挣脱`enemy的寄生虫！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "`enemy站着一动不动，然后剧烈地颤抖起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "`enemy似乎陷入了恍惚状态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "`enemy四处徘徊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "`enemy陷入狂暴的愤怒！他正到处挥舞着拳头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c47.405": {
+      "target": "`enemy疯狂挥舞！你后退避开，保持距离！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c54.405": {
+      "target": "`enemy疯狂挥舞！他的拳头击中了你，感觉就像被一吨砖头砸中！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c64.405": {
+      "target": "`Enemy似乎平静了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而不知所措。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公——公平战斗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子猛击你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c1.405": {
+      "target": "被感染的男性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "被感染的男性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c12.405": {
+      "target": "被感染的男性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c24.405": {
+      "target": "被感染的男性倒在你身上，用体重把你压倒在地板上！他的双手压住你的手腕，用惊人的力量将它们按在地上。当他跪在你身上时，他那红色的肉块向下延伸，发出令人作呕的湿漉漉的咕啾声。它触碰到你的胸口，然后慢慢开始向外渗出，迅速生长覆盖住你的上半身。当湿漉漉的肉包裹住你的身体，可怕地摩擦并吸吮着你的皮肤时，你心中涌起一阵恶心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c27.405": {
+      "target": "红色肉块的一部分从被感染的男性身上分离，只附着在你身上。完成任务后，他从你身上爬下来，蹒跚着走开了。你坐起来抓住肉块，试图把它扯下来。它松动了一点，但只有一点点。你一松手，它就啪的一声弹回你的胸口，几乎与你的皮肤融为一体。你必须找到其他方法把它弄下来，而且要快..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c32.405": {
+      "target": "被感染的男性蹒跚着走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`enemy的寄生虫让你窒息！你喘不过气来！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

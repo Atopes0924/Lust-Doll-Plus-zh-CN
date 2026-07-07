@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map168.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.596Z",
+    "formattedAt": "2026-07-06T18:35:00.309Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "商店",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "图书馆",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c3.405": {
+      "target": "这个房间有许多书架，摆满了各种题材的书籍，既有虚构类也有非虚构类。几个魅魔和梦魔在这里，靠在沙发上悠闲地阅读。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "身体工坊",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c3.405": {
+      "target": "你进入了一个看起来像是工坊的地方。中央是一个X形架，架在一个魔法阵上方。靠墙的桌子和架子上摆放着各种用于魅魔法术的物品。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "私人房间",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

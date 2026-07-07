@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map219.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.765Z",
+    "formattedAt": "2026-07-06T18:35:00.576Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "这里有装着各种标本的玻璃管。你问琳达它们是做什么用的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "\"没、没什么！别管了！请专注于手头的任务！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "看来她不想回答。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c15.405": {
+      "target": "这里有装着各种标本的玻璃管。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c3.405": {
+      "target": "\"哦不，别吃我！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "等等，你没被感染？我可以下去？好吧，我这就走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

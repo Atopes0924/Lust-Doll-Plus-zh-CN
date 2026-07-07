@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map224.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:18.777Z",
+    "formattedAt": "2026-07-06T18:35:00.604Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "仆人制服",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c4.405": {
+      "target": "\"想要一件我们的制服吗？我打赌你穿上一定很好看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "你打开柜子，找到一双合脚的鞋子（如果你没有蹄子的话，应该会合脚）。你花了一会儿时间决定是拿女仆鞋还是管家鞋，直到你意识到可以两双都拿走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "你打开柜子，找到一双合脚的鞋子。你花了一会儿时间决定是拿女仆鞋还是管家鞋，直到你意识到可以两双都拿走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "\"必须确保一切一尘不染。如果做不到绝对完美，我会受到惩罚。而且不是那种有趣的惩罚。\" *唉……*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

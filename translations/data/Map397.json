@@ -1,0 +1,5982 @@
+{
+  "_meta": {
+    "sourceFile": "Map397.json",
+    "entryCount": 853,
+    "translatedCount": 853,
+    "updatedAt": "2026-07-06T18:34:19.365Z",
+    "formattedAt": "2026-07-06T18:35:01.639Z"
+  },
+  "entries": {
+    "e1.p0.c16.102.0": {
+      "target": "和她玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c16.102.1": {
+      "target": "对她使用物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c16.102.2": {
+      "target": "对她使用技能",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c16.102.3": {
+      "target": "移除物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c16.102.4": {
+      "target": "释放她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c16.102.5": {
+      "target": "不释放她直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c39.405": {
+      "target": "解开阿莉莎的绳子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c40.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c40.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c52.405": {
+      "target": "把阿莉莎留在这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c53.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c53.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c58.405": {
+      "target": "\"哇！你要去哪儿！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c60.405": {
+      "target": "只是离开一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c64.405": {
+      "target": "\"不不不！别丢下我一个人！嗷呜！！！嗷呜！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c66.405": {
+      "target": "……她正在大发脾气。也许你不该把她一个人留在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c13.102.0": {
+      "target": "挑逗她的身体",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c13.102.1": {
+      "target": "玩她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c13.102.2": {
+      "target": "玩她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c13.102.3": {
+      "target": "用你的鸡巴对付她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c13.102.4": {
+      "target": "挤她的乳房",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c40.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c19.405": {
+      "target": "你用怪鱼威胁阿莉莎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "\"哈哈哈！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c25.405": {
+      "target": "……啊哈哈哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.405": {
+      "target": "你对艾莉莎施了一个法术，让她的阴茎缩回了体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c26.405": {
+      "target": "“哇哈哈哈！它不见了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c39.405": {
+      "target": "你对艾莉莎施了一个法术，让她长出了一根阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c41.405": {
+      "target": "“哇哈！你真的非得这样折腾我的身体吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.102.0": {
+      "target": "移除自动假阳具",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c8.102.1": {
+      "target": "移除自动阴茎套",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c15.405": {
+      "target": "你关掉了装置，把它从艾莉莎的双腿间取了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c23.405": {
+      "target": "你关掉了装置，把它从艾莉莎的阴茎上滑了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c3.405": {
+      "target": "你俯身压在艾莉莎身上，看着她在你身下缩小，露出了微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "“没、没用的！啊，我是说……没用的！我……我不会被打败的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "她这结巴装得可真像。你很快就会知道她到底有多容易被击败了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "你双手下探，按在她挺拔的乳房上！艾莉莎想继续缩小躲开，但她已经无处可逃了~。你揉捏着它们，感受着那柔软又富有弹性的触感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "“不——要——动我的软软包！嗷呜嗷呜！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c15.405": {
+      "target": "艾莉莎在你身下挣扎，抗议你对她软软包的做法。但没用~。不管她愿不愿意，你都要玩个够！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.405": {
+      "target": "她的乳头在你掌心下挺立起来。她兴奋了！而且根本藏不住！你问她，你用指尖挑逗她的乳头感觉如何。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c19.405": {
+      "target": "“我……我觉得我喜欢……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c24.405": {
+      "target": "很好，因为接下来你要用嘴了。你俯下身，含住她的乳头，一边吮吸，一边用手玩弄另一只。你用舌尖品尝着那深色的肉粒，在嘴里来回滚动。她发出一声尖叫，感觉到你的牙齿磨蹭着她那颗粒状的皮肤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c26.405": {
+      "target": "你玩弄了一会儿她的胸部，享受着它们在掌心的触感、她皮肤在舌尖的味道，看着她随着你的动作呻吟扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "是时候进入下一道菜了。她怀孕的肚子！你伸出舌头，沿着她美丽圆润的腹部舔舐，陶醉于它看起来那么大、摸起来那么温暖。她汗水的味道在你口中刺痒。你把鼻子埋进她的肚脐，用脸挠她痒痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "“哈——哈哈！嘿，就算它变大了，也不代表你能钻进来！我的肚子已经有主了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "这并不能阻止你尝试~。一路舔舐轻咬而下，你尽情地取悦她，用嘴唇、舌头和指尖挑逗她的身体，直到她彻底兴奋起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c39.405": {
+      "target": "是时候进入菜单上的下一道菜了。她那美味可口的肚子！你沿着她光滑紧绷的小腹舔舐，尽情品尝她汗湿的肌肤和紧张的颤抖。一路舔舐轻咬而下，你尽情地取悦她，用嘴唇、舌头和指尖挑逗她的身体，直到她彻底兴奋起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c45.405": {
+      "target": "然后来到她的胯部。她那非常非常湿润的胯部。此时，艾莉莎已经停止了抗议，转而选择轻轻摩擦大腿，低声呜咽。她现在看起来相当挫败。她那些自称不可战胜的豪言壮语去哪了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c47.405": {
+      "target": "“库呜呜……这只是暂时的挫折！你还没打败我呢！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c49.405": {
+      "target": "没错。既然如此，那就没必要手下留情了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c65.102.0": {
+      "target": "舔她下面",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c65.102.1": {
+      "target": "干她的小穴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c65.102.2": {
+      "target": "干她的鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c65.102.3": {
+      "target": "做点别的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c79.405": {
+      "target": "其实，你腻了。该做点别的了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c81.405": {
+      "target": "“哇！？嘿！嗷呜呜！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "“我要用这个让你认输！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "艾莉莎跳到你身上！她凑近你的脸，近得让你吃了一惊！看到她的脸就在眼前，正专注地盯着你，你脸红了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "然后..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "*嗅嗅* *嗅嗅*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "……嗯？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c17.405": {
+      "target": "艾莉莎开始在你的脖子上上下嗅闻！你感觉到她温热的呼吸一阵阵拂过你的皮肤，痒痒的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c21.405": {
+      "target": "“呵呵呵……你身上的味道真好闻！让我看看你还有什么别的味道……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.405": {
+      "target": "她开始顺着你的胸口往下，靠近你大开的腋窝！你的手臂被绑着，根本阻止不了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c25.405": {
+      "target": "*嗅嗅嗅嗅！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c30.405": {
+      "target": "“呃！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "阿莉莎退缩了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c36.405": {
+      "target": "然后，她又凑近了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "*嗅嗅嗅！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c43.405": {
+      "target": "“呃！哇！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c45.405": {
+      "target": "这对她来说不是更难受吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "“嘻嘻嘻……随你怎么说，但我要把你全身都闻个遍！我要把你身体上所有羞耻的气味都收集起来！很尴尬吧？你是不是羞耻得想死！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "“……是吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.405": {
+      "target": "显然阿莉莎确信自己正在对你造成巨大的精神伤害，她一边嗅着你，一边沿着你的前胸往下移动！她的脸和鼻子离你的身体这么近，感觉真的很痒。她的呼吸和发丝撩拨着你的皮肤。你感受到她的温暖流入你体内，她丰满的乳房如此柔软地压着你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "尽管她的计划很荒谬，但你发现自己竟然真的兴奋起来了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c62.405": {
+      "target": "你的阴茎弹了起来，蹭到了阿莉莎的腿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c64.405": {
+      "target": "“啊哈！羞耻勃起！被你那些羞耻、有臭味的地方闻得兴奋起来……真是太尴尬了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c66.405": {
+      "target": "嗯，如果是别人这么做的话可能确实如此。但是……她不需要知道这一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "“呵呵呵，我要闻闻你那羞耻的勃起！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "她蹲在你的胯部，深深地吸了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c76.405": {
+      "target": "“……哇！好臭！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c78.405": {
+      "target": "……好吧，这确实有点羞耻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c85.405": {
+      "target": "尽管如此，她还是继续埋头苦干，把鼻子紧贴你的阴茎，上下嗅闻！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c88.405": {
+      "target": "她甚至深入你的阴囊，深深地吸气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c93.405": {
+      "target": "她甚至深入你的小穴，深深地吸气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c99.405": {
+      "target": "她完全没有放松的意思！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c101.405": {
+      "target": "\"诶嘿嘿……好浓的味道……诶嘿嘿~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c106.405": {
+      "target": "等等，她是在自慰吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c108.405": {
+      "target": "\"诶？啊！这是……我只是……！等等，该害羞的是你才对，不是我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c115.405": {
+      "target": "她爬到你身上，跨坐在你的胯部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c117.405": {
+      "target": "\"看，你那臭鸡巴要被我的小穴吸进去了！是不是很羞耻？你的臭味要沾满我的骚逼了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c119.405": {
+      "target": "你肯定在为什么事情感到羞耻……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c124.405": {
+      "target": "她把你的硬鸡巴塞进她湿漉漉的小穴里！在你身上上下弹动，一次又一次地挤压你的肉棒，猛烈地抽插！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c127.405": {
+      "target": "她自己的鸡巴随着她的弹动上下摇摆，每次她压下来时都会拍打在你的肚子上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c131.405": {
+      "target": "她的乳房随着她的弹动上下摇摆，看起来无比迷人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c135.405": {
+      "target": "\"对！把你的臭精液给我！我要全部吸出来，这样我也能闻到那个味道，让你更加羞辱！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c137.405": {
+      "target": "说着这种荒唐的话，她继续上下骑乘你的鸡巴，扭动臀部，用她那出人意料紧致的小穴取悦你！她怎么这么有精力！？你……你完全忍不住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c142.405": {
+      "target": "你射进了阿莉莎紧致的小穴里！她兴奋地尖叫，感受着你滚烫的精液涌入她体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c144.405": {
+      "target": "\"对！对！给我那滚烫黏稠的精液！我在这里都能闻到味道了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c148.405": {
+      "target": "她从你身上下来，伸手从自己的洞里掏出一团你新鲜的精液！凑到鼻子前，深深吸了一口气，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c151.405": {
+      "target": "同时给自己打手枪！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c153.405": {
+      "target": "\"……嗯哈……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c158.405": {
+      "target": "就这样，她闻着你的精液达到了高潮！她向后弓起身体，瘫倒在床上，脸上沾满了你的精液！她自己的精液狂野地喷向空中，把一切都弄得一团糟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c162.405": {
+      "target": "自慰！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c164.405": {
+      "target": "\"……嗯哈……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c169.405": {
+      "target": "就这样，她闻到你精液的味道就高潮了！她弓起背，瘫倒在床上，脸上沾满了你的精液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c181.405": {
+      "target": "你的小穴滴着水，弄湿了阿莉莎的腿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c183.405": {
+      "target": "\"啊哈！羞耻滴液！被你羞耻、有臭味的地方嗅闻而发情……真是丢人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c185.405": {
+      "target": "嗯，如果是别人可能会觉得丢人。但……她不需要知道这点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c189.405": {
+      "target": "\"嘿嘿嘿，我要闻你羞耻的湿穴！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c191.405": {
+      "target": "她趴到你的胯部，深深吸了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c195.405": {
+      "target": "\"……哇！好臭！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c197.405": {
+      "target": "……好吧，这确实有点丢人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c204.405": {
+      "target": "但她还是继续埋头，把鼻子紧贴你的会阴，上下嗅闻！她完全没有停下来的意思！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c206.405": {
+      "target": "\"诶嘿嘿……味道好重……诶嘿嘿~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c211.405": {
+      "target": "等等，她是在自慰吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c213.405": {
+      "target": "\"呃？啊！这是……我只是……！等等，应该是你感到丢人才对，不是我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c218.405": {
+      "target": "她抚摸着你的阴蒂，揉搓着那敏感的小豆豆！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c220.405": {
+      "target": "\"看着吧，我要让你的小穴溢出臭烘烘的汁液！这难道不丢人吗？你的臭味会沾满整张床！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c222.405": {
+      "target": "你肯定在为什么事感到丢人……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c227.405": {
+      "target": "她把手指插入你湿漉漉的小穴！进进出出地抽插着，用探索的手指摩擦你的内壁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c229.405": {
+      "target": "\"对！把你的臭液给我！我要全部吸出来，这样我也能闻到，让你更丢人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c231.405": {
+      "target": "说着这种荒唐话，她低下头，开始吸吮你的阴唇！湿滑的舌头探入你体内，扭动翻转，用惊人的灵活性取悦你！她怎么这么有精力！？你……你完全忍不住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c236.405": {
+      "target": "你高潮在阿莉莎嘴里！她兴奋地尖叫，感受着你的体液喷溅到她身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c238.405": {
+      "target": "\"对！对！给我那肮脏的滴液！我已经能闻到味道了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c242.405": {
+      "target": "她把鼻子凑到你的会阴处，深深吸了一口气，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c245.405": {
+      "target": "同时自慰着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c247.405": {
+      "target": "\"……嗯哈……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c252.405": {
+      "target": "就这样，她闻着你体液的味道达到了高潮！她向后弓起身体，瘫倒在床上，脸上沾满了湿痕！她的淫液疯狂地喷溅到空中，把一切都弄得一团糟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c256.405": {
+      "target": "抚摸着自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c258.405": {
+      "target": "\"……嗯哈……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c263.405": {
+      "target": "就这样，她闻着你体液的味道达到了高潮！她向后弓起身体，瘫倒在床上，脸上沾满了湿痕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c272.405": {
+      "target": "最后，她平静了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c274.405": {
+      "target": "\"呃……感觉不错……我说到哪了？哦，对了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c278.405": {
+      "target": "她站起身来，擦了擦脸，得意洋洋地说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c280.405": {
+      "target": "\"嘿嘿，让你好好记住这个教训！这就是招惹我的下场！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c282.405": {
+      "target": "……记住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "你把艾丽莎的胳膊绑在身后，把她按倒在床上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "\"哇！哇！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "她紧张地叫了一声，抬头看着你，眼神既害怕又兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c25.405": {
+      "target": "你解开了艾丽莎。她迅速站了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c27.405": {
+      "target": "\"啊哈！你解开了我！你这个傻瓜！现在我自由了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "\"哼，让我长出这么个玩意儿……我会让你后悔给我这个荒唐的东西！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "她绕到床头。她想干什么……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c13.405": {
+      "target": "她蹲下来，用她那肉棒拍打你的额头！搞什么！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "\"接招！头上顶着这么大一根的感觉如何？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "这……确实很羞辱！她甚至扭动着腰，用肉棒根部在你的脸上来回摩擦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c24.405": {
+      "target": "她的蛋蛋也在你脸上蹭来蹭去！那可爱又软乎乎的蛋蛋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "搞什么鬼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c30.405": {
+      "target": "\"哇哈哈哈！是你给了我这份力量！现在好好受着吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c32.405": {
+      "target": "她继续把鸡巴压在你脸上，转着圈地摩擦！它在跳动！气味怪怪的！那味道沾到了你身上！你正在受苦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c34.102.0": {
+      "target": "舔她的鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c34.102.1": {
+      "target": "忍下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c40.405": {
+      "target": "当她的鸡巴再次甩到你嘴边时，你伸出舌头，舔过它的根部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "\"哇！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c44.405": {
+      "target": "艾莉莎向后一缩，显然没料到这一下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c48.405": {
+      "target": "你伸出舌头晃了晃，威胁她要是再把鸡巴凑到你嘴边，你就再舔一次！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c50.405": {
+      "target": "\"库——！你这滑头！就算被绑着也要坏我好事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c54.405": {
+      "target": "艾莉莎警惕地绕着你走，让她的鸡巴远离你那威胁性的舌头！她试着用鸡巴碰你身体其他被绑住的部位，比如手臂或大腿。但羞辱感完全不一样。你得意地朝她笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c58.405": {
+      "target": "\"啊！真让人火大！我想戳你的脸！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c60.405": {
+      "target": "她大可以试试，只要她准备好承受舌头和鸡巴的激烈交锋就行~。你威胁性地晃了晃舌头，决心说到做到！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c64.405": {
+      "target": "她站在那里，权衡着选择。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c71.405": {
+      "target": "然后，她跳到你身上，直接把鸡巴对准你的嘴插了进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c73.405": {
+      "target": "\"既然我的鸡巴免不了被舔，那我就只好习惯了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c80.405": {
+      "target": "你立刻把她的鸡巴含进嘴里，开始用舌头舔遍那粗壮的柱身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c82.405": {
+      "target": "\"哇！哇！哇啊啊啊！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c84.405": {
+      "target": "每次你的舌头划过她的皮肤，艾丽莎都会瑟缩紧绷！看来那里真的很敏感！你继续吮吸她的肉棒，用牙齿紧紧咬住根部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c88.405": {
+      "target": "\"咿咿咿！救命！对不起，请原谅我咿咿咿！我受不了了了了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c90.405": {
+      "target": "她乞求着，弯着腰，肉棒在你嘴里！可惜对她来说，你这无情的口腔里找不到一丝怜悯！只有一条滚烫滑溜的舌头，决心要狠狠惩罚这根胆敢如此鲁莽闯入的肉棒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c92.405": {
+      "target": "\"不！太舒服了！我甚至无法！啊啊啊！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c98.405": {
+      "target": "艾丽莎在你嘴里爆发，尖叫着狂泄而出！你的嘴里充满了她炽热的精液，满溢出来，顺着你的下巴滴落！你继续吮吸她的肉棒，看着她在你上方因快感而弓起身体，直到她的高潮过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c103.405": {
+      "target": "她从你嘴里滑出，瘫倒在你身边的床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c105.405": {
+      "target": "\"哈……哈……就算被绑着，你怎么还能占上风？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c109.405": {
+      "target": "嗯，大概只有她才会遇到这种事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c111.405": {
+      "target": "\"……啊！下一个！下一个活动，现在！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c117.405": {
+      "target": "还是忍忍吧。她总会有腻的时候，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c119.405": {
+      "target": "*蹭蹭*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c121.405": {
+      "target": "\"嘻嘻嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c130.405": {
+      "target": "过了一会儿……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c132.405": {
+      "target": "*蹭蹭*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c134.405": {
+      "target": "\"嘻嘻嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c138.405": {
+      "target": "看来你低估了艾丽莎的执拗。她真的用她的肉棒在你的脸上戳蹭了比普通肉棒主人更久的时间，全程傻笑着。而且她似乎不打算很快停下来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c140.405": {
+      "target": "*蹭蹭*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c142.405": {
+      "target": "\"嘻嘻嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c146.405": {
+      "target": "最后，你问她是不是就打算做这个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c148.405": {
+      "target": "\"嗯？哦！看来我有点得意忘形了……不过还是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c153.405": {
+      "target": "*揉揉*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c155.405": {
+      "target": "\"嘻嘻嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c159.405": {
+      "target": "终于，她让步了，后退一步！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c161.405": {
+      "target": "\"好了，回到正事！该让你付出代价了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "你把艾丽莎翻过来趴着，把她的屁股强行抬到空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "\"呃！我的少女地带暴露了！库……我、我不会输给你的欺凌的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "很好。因为你肯定要在这里好好欺负她一番~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "你直接把手放在她的屁股上，吓了她一跳。她试图扭过头来看你在做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "*啪！*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "\"哇哦！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "艾丽莎发出一声惊讶的尖叫，因为你打了她裸露的屁股蛋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "你告诉她别偷看！而且，如果她一直那样回头看，脖子会抽筋的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "艾丽莎顺从地直视前方，让你在后面自由发挥。你揉着她的臀瓣，感受掌心下圆润温暖的肌肤。你可以看到刚才打她时留下的淡淡手印。真可爱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "你开始掰开她的臀瓣，想更清楚地看看她的屁眼。艾丽莎立刻缩了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c36.405": {
+      "target": "\"哇哦哇哦！？你在干什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "掰开她的臀瓣，更清楚地看看她的屁眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c42.405": {
+      "target": "\"为什——么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.405": {
+      "target": "……好问题。一个你目前没有答案的问题，所以你干脆不回答。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c46.405": {
+      "target": "你掰开她的臀瓣，露出她皱缩的菊穴。它不停地收缩又放松，看起来就像某种外星生物的嘴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "你伸手戳了戳它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "“嘎哦！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c55.405": {
+      "target": "阿莉莎像被电到一样跳开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c59.405": {
+      "target": "“别戳它！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "为什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c63.405": {
+      "target": "“呃……因为……呃……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c68.405": {
+      "target": "你又戳了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c70.405": {
+      "target": "“呜哇！？因、因为感觉很奇怪！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c74.102.0": {
+      "target": "继续逗弄她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c74.102.1": {
+      "target": "玩弄她的鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c13.405": {
+      "target": "你躺在床上，让阿莉莎把你绑起来。看到自己占了上风，她得意地大笑起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "“哈哈！我不知道你在想什么，但让我掌控局面绝对会是你这辈子最大的错误！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c33.102.0": {
+      "target": "闻身体",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c33.102.1": {
+      "target": "用鸡巴戳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c45.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c8.405": {
+      "target": "你把阿莉莎翻过来，让她面朝下，迫使她露出双脚！你坐在她的脚踝上，用体重压住她，她在你身下挣扎着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c10.405": {
+      "target": "“哇！你在干什么！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.405": {
+      "target": "嗯，她这双脚还真是形状优美，不是吗？让人忍不住想玩弄一下~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c14.405": {
+      "target": "“等、等等，别碰脚！我还要靠它们走路呢！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c18.405": {
+      "target": "不行，你肯定要玩。尤其是她像这样可爱地蜷缩着脚趾的时候~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "“什！？我、我才没有蜷缩呢！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "她立刻试着不再绷紧它们，放松下来。尽管她努力了，它们还是有点抽搐和蜷缩，显得更加可爱了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c26.405": {
+      "target": "你用一根手指划过她的脚底，让她尖叫着跳了起来！她的脚趾立刻蜷缩起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c28.405": {
+      "target": "\"咿！哇哇哇！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c30.405": {
+      "target": "那是蜷缩吗？如果是的话，那就意味着它们想要被玩弄！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c32.405": {
+      "target": "\"不不，我没有！我没有！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c35.405": {
+      "target": "艾丽莎赶紧试着放松。你邪恶地暗自窃笑，轻轻挑逗和搔弄她脚底柔软的肉垫，每次经过都增加手指的数量。她无法控制地做出反应，每次你的手指擦过她的脚，她都会蜷缩和尖叫，然后她又拼命想让它们平静下来，这样你就不会玩弄它们了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c37.405": {
+      "target": "\"*倒吸一口气！* ……等、等等，你不是已经在玩它们了吗！？我被骗了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c39.405": {
+      "target": "没错~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c46.102.0": {
+      "target": "继续挠痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c46.102.1": {
+      "target": "膜拜它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c52.405": {
+      "target": "好吧，既然把戏被揭穿了，看来你不需要再克制了。你开始用指甲更用力地划过她柔软的脚底，不给她任何反抗的机会！她的尖叫声越来越高亢，在床上上下扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c54.405": {
+      "target": "\"不要不要！我受不了了！咿！啊哈哈哈哈哈！！！求你了，别挠了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c56.405": {
+      "target": "但还是要挠~。毕竟，她笑得那么开心。如果她想让你停下，她现在就不会笑或挣扎了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c60.405": {
+      "target": "\"哇！等等等等，你之前说那是关于玩我的脚！然后你还是玩了！咿！哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c62.405": {
+      "target": "平心而论，她当时并没有很好地保持脚不蜷缩。就像她现在也没有很好地忍住不笑一样~。这意味着她想让你继续挠她的脚底，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c64.405": {
+      "target": "\"不不不！啊……别反应！别反应！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c68.405": {
+      "target": "你停顿了几秒钟，让她控制住自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c74.405": {
+      "target": "然后你的手指在她的脚底上轻轻拂过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c76.405": {
+      "target": "\"噗哈哈哈！我受不了了！太痒了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c78.405": {
+      "target": "她立刻崩溃了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c82.405": {
+      "target": "你告诉她你收到了信息，清清楚楚~。继续挠她痒痒吧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c84.405": {
+      "target": "\"不——！咿！啊哈哈哈哈哈！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c92.405": {
+      "target": "自娱自乐了一会儿，挠着她光着的脚丫，你停了下来。艾莉莎在床上呻吟着，看起来非常疲惫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c94.405": {
+      "target": "\"哇哈哈哈……嘻嘻……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c100.405": {
+      "target": "好吧，既然被你看穿了，那就该进行下一步了~。你俯下身，把脸埋进艾莉莎朝上的脚底，用脸颊蹭着它们。哦~，又软又暖~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c102.405": {
+      "target": "\"啊！你为什么把干净的脸往我脏脚上蹭？应该反过来才对！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c106.405": {
+      "target": "不，这才是正确的方式。不仅如此，你还要尝尝它们的味道~。你伸出舌头，在她的脚底上用力一舔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c108.405": {
+      "target": "\"哇！别尝我的脚！它们是用来走路的，不是给你吃的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c112.405": {
+      "target": "不，你绝对要吃掉它们~。你把艾莉莎的脚趾塞进嘴里，又吸又舔，她尖叫呻吟着，不知道该如何应对自己陷入的处境！你感觉到她的脚趾在你嘴里蜷缩，她的脚颤抖着，因为成了你舌头爱抚的目标！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c119.405": {
+      "target": "你享受了一会儿艾莉莎的脚，又舔又揉，让她颤抖成一团。多谢款待~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.102.0": {
+      "target": "和她玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c13.102.1": {
+      "target": "对她使用物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c13.102.2": {
+      "target": "对她使用技能",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c13.102.3": {
+      "target": "移除物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c13.102.4": {
+      "target": "释放她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c13.102.5": {
+      "target": "不释放她就离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c32.405": {
+      "target": "解开艾莉莎？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c33.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c33.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c47.405": {
+      "target": "把艾莉莎留在这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c48.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c48.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c53.405": {
+      "target": "\"哇！你要去哪儿！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c55.405": {
+      "target": "只是离开一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c59.405": {
+      "target": "\"不不不！别丢下我一个人！嗷呜！！！嗷呜！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c61.405": {
+      "target": "……她正在大发脾气。也许你不该把她一个人留在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.405": {
+      "target": "尽管艾丽莎反抗，你还是把眼罩系在了她头上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.405": {
+      "target": "\"嗷呜！我不喜欢眼罩！它不让我看东西！嗷呜！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c23.405": {
+      "target": "她已经戴着眼罩了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c45.405": {
+      "target": "你绑住艾丽莎的脚趾，让她的脚无法动弹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c47.405": {
+      "target": "\"你绑了我的脚趾！现在我连蜷缩它们都做不到了！真讨厌！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.405": {
+      "target": "你对艾丽莎施了一个法术，让她的阴茎缩回体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "\"哇哈哈！不见了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "你对艾丽莎施了一个法术，让她长出了阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c36.405": {
+      "target": "\"哇哈！你真的非要这样折腾我的身体吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.102.0": {
+      "target": "取下眼罩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.102.1": {
+      "target": "解开脚趾绳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c12.102.2": {
+      "target": "取下自动挠痒器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c19.405": {
+      "target": "你取下了她的眼罩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c27.405": {
+      "target": "你解开了她的脚趾绳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c36.405": {
+      "target": "你关掉并取下了自动挠痒器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c41.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c2.405": {
+      "target": "你把艾丽莎带到脚踝枷前，把她锁了进去！她的粉色脚掌从木板之间伸出，准备好被逗弄和玩耍。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.405": {
+      "target": "\"你——你不能这样对我！我还得用这双脚走路呢！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c19.405": {
+      "target": "你把艾丽莎从枷中放了出来。她站了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c21.405": {
+      "target": "\"咕呜……在你身边我得小心脚下……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c15.405": {
+      "target": "你进入脚镣，双脚被锁在身前。很快意识到自己处于劣势，艾莉莎接着把你的双手绑在背后，然后站在你面前，得意洋洋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c17.405": {
+      "target": "\"这是什么这是什么？你把你宝贵的脚露出来让我玩弄？你之后还得用它们走路，知道吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c23.102.0": {
+      "target": "崇拜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c30.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c40.405": {
+      "target": "你告诉艾莉莎你想出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c42.405": {
+      "target": "\"哈哈，没门！你就困在里面吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c52.405": {
+      "target": "你告诉艾莉莎你不想出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c54.405": {
+      "target": "\"哈哈，可惜！我现在就放你出来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c56.405": {
+      "target": "那么好吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "\"这可不是什么有说服力的理由，\"你一边说，一边用指尖逗弄她的敏感环，沿着她的裂缝内侧描画！艾莉莎扭动挣扎，无助地抵抗着你沿着她股沟抚摸，然后用掌心揉捏她的双臀！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "她的屁股确实很漂亮，不是吗？如此丰满圆润，简直是完美的打屁股对象~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "你向后一甩手，啪地打下去，留下一个漂亮的掌印，也让她再次向前跳起！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c16.405": {
+      "target": "\"哇哦哇哦哇哦..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c18.405": {
+      "target": "艾莉莎哭喊着，试图用被绑住的双手保护她成熟蜜桃般的屁股。这其实有点可怜，也许你应该对她温柔点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c22.405": {
+      "target": "你揉搓着她的屁股，用手掌按摩揉捏那肉感的球体。从她轻柔的呻吟和微微扭动来看，她似乎很喜欢这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c29.405": {
+      "target": "不久，她在空中扭动屁股，看起来准备好让你占有她。作为回应，你掏出你的阴茎。它坚硬如石，挺立在那里，准备进入艾莉莎紧致的肛门！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c34.405": {
+      "target": "在润滑了她的肛门和你的肉棒后，你缓慢而稳定地插入她体内。你感觉到她紧紧包裹着你，收紧，像老虎钳一样夹住你的阴茎！太爽了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c36.405": {
+      "target": "你进进出出地抽插，她的括约肌放松开来，拉伸以适应你的粗度！一次又一次，你猛干艾莉莎的屁股，让她的臀瓣随着你的冲刺来回弹跳！你听到她大声呻吟，发出奇怪的狗叫声。考虑到你们现在的姿势，这其实很完美..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c41.405": {
+      "target": "艾莉莎的紧致和她汗湿火热的臀瓣让你无法抗拒！你射了，将你的精液直接喷入她体内！她叫出声来，感受着你黏糊糊的种子射入她的肛腔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c44.405": {
+      "target": "她自己的阴茎也喷出精液，溅落在双腿之间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c48.405": {
+      "target": "你一次又一次地抽插她，直到筋疲力尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c52.405": {
+      "target": "你从她体内抽出，一股白色精液顺着阿莉莎的臀缝滴落。她躺在那儿，兴奋地喘息着。最好让她休息一会儿再继续。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c59.405": {
+      "target": "总之，挺有趣的。该干点别的了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c20.102.0": {
+      "target": "崇拜她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c20.102.1": {
+      "target": "挠她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c3.405": {
+      "target": "你把阿莉莎放了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c5.405": {
+      "target": "\"啊？你不打算对我做什么？你只是想吓唬我！这、这没用的，你知道！我是无敌的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c4.405": {
+      "target": "是时候报复一下了~。你让阿莉莎闭上眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c6.405": {
+      "target": "\"嗯？为什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c8.405": {
+      "target": "这样就不会那么吓人了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c10.405": {
+      "target": "\"什！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c16.405": {
+      "target": "她迅速闭上了眼睛。确认她没有在看之后，你摆好姿势，来到她头顶上方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c18.405": {
+      "target": "\"你、你打算干什么！？不管是什么，对我都没用！我是无敌的！无敌的，我告诉你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c20.405": {
+      "target": "你告诉她现在别睁开眼睛，否则她会后悔的~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c22.405": {
+      "target": "\"唔唔..！无、无敌..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c27.405": {
+      "target": "……时机成熟了！你俯下身去！一寸一寸地，你的肉棒稳稳地朝着目标前进！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c33.405": {
+      "target": "你的睾丸先落下，啪地砸在她的额头上！你的肉棒紧随其后，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c37.405": {
+      "target": "你的肉棒落下，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c41.405": {
+      "target": "啪地拍在她的脸上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c43.405": {
+      "target": "\"呀！那是什么！？怎么回事！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c45.405": {
+      "target": "她睁开了眼睛！你迅速移动臀部，在她反应过来之前，把你的家伙在她的鼻子和脸颊上蹭来蹭去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c49.405": {
+      "target": "然后你赶紧从咬得到的距离撤退！任务成功！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c51.405": {
+      "target": "\"嘎啊啊！你抓到我了！不——！嗷呜！嗷呜！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c5.405": {
+      "target": "就这样。她那淫荡抽搐的鸡巴已经诱惑你一阵子了。是时候给它点教训了！你爬到她身上，把她的肉棒对准自己。她睁大眼睛看着你的一举一动。你问她准备好了没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c7.405": {
+      "target": "\"我——我想是吧——咦！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c12.405": {
+      "target": "她回答的那一刻，你猛地坐下去，把她的鸡巴深深插进你体内！你感觉它钻进去，在你的阴道壁上摩擦，上下抽动，把你的小穴撑开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c14.405": {
+      "target": "\"哇！哇！哇！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c16.405": {
+      "target": "艾莉莎像坏掉的唱片一样尖叫着，似乎无法停止重复同一个声音。她双眼圆睁，嘴巴大张，仿佛不敢相信此刻她的鸡巴正在被你的小穴操！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c20.405": {
+      "target": "你告诉她最好相信，同时收紧你的胯部肌肉，夹住她那无助的肉棒！艾莉莎随着你的夹紧动作明显绷紧了身体，你听到她肺里的空气随着短促的喘息泄出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c22.405": {
+      "target": "\"啊……啊……！感觉真好，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c24.405": {
+      "target": "你知道的~。而且还会更爽！你把她夹在体内，扭动臀部，从各个角度压着她！艾莉莎猛地仰头，快感中喘息着！她自己的臀部向上顶入你！她怎么都不够！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c29.405": {
+      "target": "就这样，艾莉莎在你体内高潮了，狂喜地大声喊叫！你感觉到她滚烫的白浆涌入你体内，填满你甬道里的空间！等你榨干她所有的精液后，你站起来，把她的鸡巴从你体内拔出。白色粘稠的精液从你双腿间滴落，弄脏你的大腿，溅到艾莉莎的胯部。真是一团糟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c34.405": {
+      "target": "艾莉莎躺在那里，看起来筋疲力尽。你自娱自乐地戳着她沾满精液的鸡巴，看着她抽搐回应，直到她恢复过来能做别的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c40.405": {
+      "target": "你感觉有点不一样……刚才她射在你里面的时候……难道她……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c7.405": {
+      "target": "\"首先，我先放了你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c9.405": {
+      "target": "艾莉莎解开你。你从床上起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c11.405": {
+      "target": "\"然后……！呃……嗯。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c15.405": {
+      "target": "该做点别的事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c17.405": {
+      "target": "\"哇啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c4.405": {
+      "target": "\"姆哈哈哈，现在你见识到我无限的力量了！在我面前颤抖吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c6.405": {
+      "target": "被绑着可做不到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c8.405": {
+      "target": "\"哦，对哦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c17.405": {
+      "target": "艾莉莎解开了你的束缚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c19.405": {
+      "target": "\"现在在我面前颤抖吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c21.405": {
+      "target": "……才不要。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c23.405": {
+      "target": "\"那我就……！……哦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c5.405": {
+      "target": "说实话，你也快撑不住了。你自己的那根早就硬得发胀，一直跳个不停，完全没有消停的意思！你把它掏了出来，在艾莉莎瞪大的双眼注视下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c7.405": {
+      "target": "\"你、你打算拿那个做什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c9.405": {
+      "target": "正是她所想的那样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c13.405": {
+      "target": "\"你、你要尿在我身上……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c15.405": {
+      "target": "不完全是她想的那样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c19.405": {
+      "target": "别再浪费时间了！你挤进她的双腿之间，分开它们，露出她的私处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c21.405": {
+      "target": "\"哦，哦哦……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c26.405": {
+      "target": "看来她现在明白了。她兴奋地看着你分开她的阴唇，然后……一插而入！你的肉棒被她温暖紧致的小穴紧紧包裹，瞬间让你兴奋不已，直冲高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c28.405": {
+      "target": "你来回抽插，一次又一次地在她的唇间进出！艾莉莎的臀部随着你冲刺的力道有节奏地上下弹动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c31.405": {
+      "target": "她自己的肉棒来回拍打着你的肉棒和两人的肚子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c35.405": {
+      "target": "她愉悦地向后弓起身体，张大嘴巴，发出像狗一样的响亮叫声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c37.405": {
+      "target": "\"嗷呜嗷呜！啊呜……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c39.405": {
+      "target": "虽然有点奇怪，但你不在乎！你感到体内压力积聚，从胯部直冲而上，涌入你的肉棒，直到……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c44.405": {
+      "target": "你在艾莉莎火热紧致的小穴里射精，将你那又浓又腥的精液深深注入她体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c47.405": {
+      "target": "她自己的肉棒也喷出了她的那一股，将两人的胸膛和肚子都涂满了黏糊糊的白色液体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c51.405": {
+      "target": "你的臀部不停挺动，一次又一次地射入她体内，直到弹药耗尽，再也射不出任何东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c55.405": {
+      "target": "艾丽莎深深呼吸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c57.405": {
+      "target": "\"哈啊……哈啊……感觉好温暖好湿……你确定没尿在我身上？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c59.405": {
+      "target": "你本想否认，但转念一想还是算了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c7.405": {
+      "target": "好吧，她一直很有耐心。是时候让她尖叫了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c10.405": {
+      "target": "你趴到她双腿之间。她粗大、抽搐的肉棒正对着你的脸，看起来就像一道诱人的点心。你只好把这淫荡的东西吸进去，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c14.405": {
+      "target": "你张大嘴巴，把眼前的巨物含了进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c16.405": {
+      "target": "\"哇！别、别咬！我、我感觉到了牙齿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c18.405": {
+      "target": "你故意用牙齿在她的肉棒上磨蹭，想再折磨她一下。她畏缩着绷紧身体，活像一只大狗——明明正被一排可能很危险的牙齿威胁着勃起的肉棒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c20.405": {
+      "target": "\"不，不要！碰到我了！你的牙齿碰到我了！嗷呜！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c23.405": {
+      "target": "好了，逗她逗够了。你收起牙齿，开始好好吮吸她，用柔软的嘴唇和湿滑的舌头取悦她口中那根下流的肉棒！艾丽莎的表情迅速变化，随着快感在她胯下积聚，她变得越来越兴奋。她的肉棒在你的舌头上急切地搏动，早已忘记你刚才用牙齿轻咬它的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c25.405": {
+      "target": "\"哦..！哦..！汪汪汪..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c30.405": {
+      "target": "发出几声奇怪的狗叫后，艾丽莎突然挺起臀部，撞向你的脸！你的嘴里开始充满苦涩咸腥的白色液体！她射在你嘴里了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c32.405": {
+      "target": "你继续享受，不断吸出她的白色种子，直到全部流出。然后她瘫倒在床上，看起来非常满足。你把肉棒从嘴里抽出来时，忍住了用牙齿磨蹭它的冲动。没必要那么刻薄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c36.405": {
+      "target": "你趴到她双腿之间，面对着她湿漉漉的胯部。你看到艾丽莎正看着你，显得非常紧张。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c40.405": {
+      "target": "你问她担心什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c42.405": {
+      "target": "\"你不会……咬它吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c44.405": {
+      "target": "你看起来像是会做那种事的人吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c49.405": {
+      "target": "\"呃……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c51.405": {
+      "target": "也许你应该咬它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c55.405": {
+      "target": "你俯下身，将嘴凑近目标。她畏缩着，害怕即将发生的事。你朝她咧嘴一笑，露出牙齿。她试图合拢双腿，但你的身体挡住了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c57.405": {
+      "target": "你张开嘴，准备发起致命一击！艾莉莎发出一声惊叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c59.405": {
+      "target": "\"哇哦！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c64.405": {
+      "target": "不，开个玩笑。你其实不会咬她，至少这次不会。相反，你吮吸她的阴蒂，用嘴唇和舌头玩弄那个小小的爱之按钮。艾莉莎发出一声困惑的呻吟，本以为会痛，却感受到了快感。你继续攻击那里，用舌头舔舐按压，同时手指在她下方探索，感受她海绵般的内壁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c66.405": {
+      "target": "她大声呻吟，明显放松下来。既然知道你不会真的咬她，她变得配合多了，扭动臀部，随着你的触碰移动。你注意到她的蜜道渗出越来越多的液体，暴露了她高涨的性欲！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c68.405": {
+      "target": "\"啊嗯...嗯..！太舒服了..！比被咬...好多了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c73.405": {
+      "target": "艾莉莎在你的舌头和手指的刺激下高潮了！她弓起身体，将臀部压向你的脸，湿润的蜜道喷出爱液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c75.405": {
+      "target": "你继续取悦她，直到她瘫倒在床上，气喘吁吁，汗流浃背。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c80.405": {
+      "target": "好了，现在该咬她了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c82.405": {
+      "target": "\"...啊哇吧哇呜啊！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c86.405": {
+      "target": "艾莉莎惊慌失措，赶紧再次试图合拢双腿。开玩笑的~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c88.405": {
+      "target": "\"啊！真坏！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c3.405": {
+      "target": "你觉得她说得有道理。好吧，你不再玩弄她的屁眼了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c5.405": {
+      "target": "艾莉莎松了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c10.405": {
+      "target": "...相反，你要玩弄她双腿间那根淫荡的鸡巴！你用一根手指沿着暴露的底部挑逗，让她再次跳起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c12.405": {
+      "target": "\"吧哇发啊吼！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c14.405": {
+      "target": "你永远听不腻她每次被触碰时发出的这些声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c18.405": {
+      "target": "你问艾莉莎有没有奶给你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c20.405": {
+      "target": "\"呃...没有..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c22.405": {
+      "target": "你不太相信。毕竟，你面前就有一根看起来快要喷出泡沫牛奶的挤奶器官~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c26.405": {
+      "target": "\"哇哦！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c28.405": {
+      "target": "阿莉莎发出一声惊叫，感觉到你抓住了她两腿间的肉棒！你开始套弄它，感受它在你的手掌中温暖而沉重地搏动！老实说，这淫秽的东西到底是什么？她怎么能声称自己是少女，而两腿间却悬着这个？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c32.405": {
+      "target": "\"是、是你给我装上的！在这之前我完全是少女之身！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c34.405": {
+      "target": "好吧，她现在有了这个，意味着她不能声称自己是少女了，只要它还挂在她身上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c36.405": {
+      "target": "\"呜……我的少女身份！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c41.405": {
+      "target": "你搔弄她卵蛋的底部，让她扭动和跳起来。你知道她这些大卵蛋里储存着一些特殊的奶水。然后，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c45.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c49.405": {
+      "target": "用指尖挑逗她的屁眼，嘲弄她。如果她不给你她的奶水，你就得伸进去，强行把它弄出来~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c51.405": {
+      "target": "\"啊嗯~……我、我控制不了那样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c53.405": {
+      "target": "是吗？那只有一件事可做了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c56.405": {
+      "target": "你开始用力套弄阿莉莎两腿间的肉棒！你的另一只手偷偷将一根手指伸进她的屁眼！你在她体内探索，直到找到目标：她随着肉棒一起长出来的前列腺！你用指尖反复刺激它，立刻得到了回报——阿莉莎的臀部弓起，一股强烈的快感冲击着她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c58.405": {
+      "target": "\"嗷嗷嗷嗷哇啊！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c63.405": {
+      "target": "阿莉莎高潮了，奶水直接喷溅到大腿上！你感觉到她的屁眼夹紧了你的手指，高潮席卷了她，从她搏动的硬挺肉棒中挤出大量精液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c67.405": {
+      "target": "你继续套弄，直到再也挤不出东西。她瘫倒在床上，双腿彻底沾满了“奶水”。你把她清理干净，让她休息一会儿，直到她能继续行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c7.405": {
+      "target": "你爬上床，躺在阿莉莎身边，把手放在她圆滚滚的肚子上。你告诉她你渴了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c9.405": {
+      "target": "\"所以呢？去喝杯水。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c11.405": {
+      "target": "不，太远了。尤其是你身边就有更美味的液体来源~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c16.405": {
+      "target": "你俯身趴在阿莉莎的乳房上，用嘴唇含住她的一颗乳头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c18.405": {
+      "target": "\"哇！？我的乳头！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c20.405": {
+      "target": "你用牙齿摩擦敏感的乳头，用舌尖挑逗它的顶端！你的另一只手抓住她另一只乳房，揉捏那肉感的乳丘！你几乎能感觉到里面充盈的奶水！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c23.405": {
+      "target": "\"嗯……别用牙..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c25.405": {
+      "target": "阿莉莎哀求着，在你手中敏感地颤抖。看来怀孕让她的乳房更丰满、更敏感了！你继续挤压和吮吸她受制的乳头，催促它们释放出你知道其中蕴含的乳汁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c30.405": {
+      "target": "\"咿呀！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c32.405": {
+      "target": "阿莉莎叫出声来，感觉乳房喷出大股乳汁！你感到乳汁充满口腔，打湿手掌，弄脏你们两人的身体和床单！嗯，奶香浓郁~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c36.405": {
+      "target": "你稳定地喝着，喝够了她的乳汁。满足后，你擦擦嘴唇，站起身来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c38.405": {
+      "target": "\"唔……我的奶被`name偷走了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c3.405": {
+      "target": "她已经装了一个了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c15.405": {
+      "target": "你把自动假阳具装在阿莉莎身上，放在她双腿之间。它嗡嗡作响地启动，开始在她的阴道里进进出出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c3.405": {
+      "target": "她已经装了一个了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c15.405": {
+      "target": "你把自动阴茎套筒套在阿莉莎坚挺的肉棒上，锁紧固定。你打开开关，它开始自动抽插她的阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c6.405": {
+      "target": "阿莉莎在束缚中扭动，同时被你的自动假阳具和自动阴茎套筒攻击！你站在那里，看着她挣扎忍受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c8.405": {
+      "target": "\"嗷呜！太多了！太爽了！嗷呜呜呜！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c12.405": {
+      "target": "没过多久，她叫出声来，身体弓起离开床面，同时从阴茎和阴道高潮！她的脸因被迫的快感而扭曲，眼睛翻白，身体的每一处都感到愉悦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c14.405": {
+      "target": "然后她躺回床上，两台机器重新开始新一轮……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c22.405": {
+      "target": "你站在阿莉莎身边，看着她被自动假阳具继续操弄。她勇敢地回瞪着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c24.405": {
+      "target": "\"你、你别想用这个打败我！想都别想！你只是在浪费精力！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c28.405": {
+      "target": "不过，这件事的美妙之处在于，你什么都不用做。你只需等待和观看，假阳具一次又一次地挤入她的身体……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c30.405": {
+      "target": "\"唔……好可怕的玩具！那、那我要是被玩坏了也不算数！是玩具打败了我，不是你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c34.405": {
+      "target": "有道理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c36.405": {
+      "target": "\"你记住就好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c38.405": {
+      "target": "阿莉莎得意地扬起鼻子，好像她刚刚提出了一个绝妙的论点。也许你应该声称对打败她拥有部分所有权。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c42.405": {
+      "target": "\"等等，你不能这样！你根本什么都没做！全是这个玩具的功劳！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c44.405": {
+      "target": "但确实是你把它放在她身上的。再说了，如果说是做点什么的话……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c49.405": {
+      "target": "你伸手开始抚摸她的手臂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c51.405": {
+      "target": "\"什！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c53.405": {
+      "target": "你看，现在你也在做点什么了，所以等她崩溃的时候，你也能分到一点功劳~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c55.405": {
+      "target": "\"这、这不公平！你光摸我的手臂怎么可能让我崩溃！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c59.405": {
+      "target": "你等着瞧吧~。你继续抚摸她的手臂，同时看着假阳具在她体内进进出出。没过多久，你开始看到效果了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c61.405": {
+      "target": "\"呜噜噜……我居然要被摸手臂摸到崩溃……好丢人……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c63.405": {
+      "target": "她最好反抗一下，如果不想那样的话~。当然，这是徒劳的。假阳具不停地抽插，推动着她，直到……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c68.405": {
+      "target": "阿莉莎被摸手臂摸到高潮了！……还有自动假阳具在她体内来回抽插。她可怜地呻吟着，臀部抽搐，在快感和渗透全身的羞辱感之间挣扎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c70.405": {
+      "target": "\"啊呜呜……下次，不会让你得逞的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c77.405": {
+      "target": "你站在那里，看着自动飞机杯一次又一次地套弄着阿莉莎的肉棒……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c79.405": {
+      "target": "\"咕……！它要夹断我了！它要夹断我这根又大又蠢的鸡巴了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c81.405": {
+      "target": "她在床上扭动着身体，无法逃脱那台机器，它正强行抽送着她，让她越来越接近高潮……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c85.405": {
+      "target": "阿莉莎高潮了，喷出浓稠滚烫的精液！她弓起背，臀部剧烈颤抖，自动飞机杯继续取悦着她，榨干她每一滴精华！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c87.405": {
+      "target": "然后，即使在那之后，它还在继续榨取她……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c4.405": {
+      "target": "你把手伸下去，调皮地挠她的脚底。阿莉莎像被闪电击中一样猛地一颤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c6.405": {
+      "target": "\"哇哈哈哈哈哈！停、停下！我怕痒！你好大的胆子！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c8.405": {
+      "target": "哦？她被这样绑着，光脚无助地暴露着，又能怎么办呢~？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c12.405": {
+      "target": "\"呃呃……！我、我撒谎了！我其实脚不怕痒！你挠我是白费功夫！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c14.405": {
+      "target": "真的？所以她刚才是在演戏？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c16.405": {
+      "target": "\"没错！把你骗得团团转吧？相信我，没用的，所以你最好现在就放弃！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c20.405": {
+      "target": "哇，真让人失望，你自言自语道，同时偷偷将手指滑下去挑逗她的脚弓。艾丽莎立刻绷紧了身体，嘴角勉强挤出一丝笑容。你继续轻轻挑逗她，指尖懒洋洋地在她脚底上下摩挲，让她一直处于紧张状态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c22.405": {
+      "target": "\"住、住手..！真、真的，`name，你得听我说……呀！听我说……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c26.405": {
+      "target": "你心想也是。毕竟，尽管你如此玩弄她的脚趾，她似乎完全不受影响。你挑逗并轻捏她每根纤细脚趾的下方，看着她抽搐扭动，努力保持不动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c28.405": {
+      "target": "\"没、没用的..！一点用都没有！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c32.405": {
+      "target": "说真的。如果是你，绝对不可能在这种情况下一声不吭。这么多手指在她脚趾下反复抚摸、挑逗、挠痒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c34.405": {
+      "target": "\"嗯……库..！……呵呵……\" *噗嗤*..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c36.405": {
+      "target": "话说回来，有什么好笑的？要不是知道真相，你几乎会以为她是在对你的挠脚趾有反应呢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c41.405": {
+      "target": "\"不、不是！我只是在笑你可怜兮兮地试图挠我痒……呀！哈哈哈嗷呜！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c43.405": {
+      "target": "当艾丽莎拼命否认她的脚怕痒时，你开始认真地挠她痒，指甲抠进她的脚底，反复画圈。她立刻大笑嚎叫起来，挣扎着想把脚从你挠痒的手指中挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c47.405": {
+      "target": "你问她怎么了。她不是说自己不怕痒吗？在你看来，她对你指尖在她脚底舞动的反应倒是相当怕痒呢~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c49.405": {
+      "target": "\"不不不！我、我、我不怕痒！我不怕痒！我不怕哇哈哈哈啊！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c54.405": {
+      "target": "看来她连假装否认都做不到了。你的指尖一按压摩挲她的脚底，她就弓身求饶，忍不住立刻失控大笑起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c56.405": {
+      "target": "\"嗷呜！对不起！其实我很怕痒，所以求你别再弄了！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c61.405": {
+      "target": "之后你又继续挠她的脚好一会儿，才让她休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c3.405": {
+      "target": "艾丽莎弯下腰，把脸凑向你的脚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c5.405": {
+      "target": "*嗅嗅*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c10.405": {
+      "target": "她向后缩去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c12.405": {
+      "target": "\"哇！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c16.405": {
+      "target": "……*嗅嗅*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c21.405": {
+      "target": "“哇！哇！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c23.405": {
+      "target": "她知道她没必要一直这么做，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c27.405": {
+      "target": "“呵呵呵，很丢人吧？但如果你觉得被闻脚就糟了，那等着瞧接下来是什么吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c31.405": {
+      "target": "然后你感到又热又湿的东西舔着你的脚底！她在舔你的脚！感觉还挺舒服的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c33.405": {
+      "target": "*吧唧吧唧*……“接招吧！我在舔你的臭脚！你咸咸的、汗津津的味道沾满了我的舌头！多恶心！多丢人！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c35.405": {
+      "target": "你打算怎么办？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c39.405": {
+      "target": "她继续进攻，上下舔着你柔软的脚底，还绕着每个脚趾舔来舔去！她黏糊糊、温热的舌头压在你脚上敏感的部位，感觉很舒服。她的呼吸轻轻拂过你的皮肤，带来一阵痒意。你放松地坐在座位上，享受着她施加给你的“丢人惩罚”。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c45.405": {
+      "target": "……她已经舔了好一会儿了。她是不是喜欢这个味道？你觉得应该说点什么，但又有点不想说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c47.405": {
+      "target": "*吧唧吧唧*……“嗯……好咸……好好吃……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c49.405": {
+      "target": "……也许再多一会儿也无妨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c55.405": {
+      "target": "过了好一阵子，艾莉莎停了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c57.405": {
+      "target": "*吧唧吧唧*……“好多汗……哦！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c61.405": {
+      "target": "她站起身来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c63.405": {
+      "target": "“对了，这应该是给你的惩罚！怎么样？受够羞辱了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c65.405": {
+      "target": "……你或许还能再忍受一会儿羞辱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c69.405": {
+      "target": "“真有胆量！你会后悔说这话的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c71.405": {
+      "target": "她弯下腰，又开始舔你的脚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c76.405": {
+      "target": "然后突然，她缩了回去，捂着嘴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c78.405": {
+      "target": "“呃啊！……我舌头抽筋了..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c80.405": {
+      "target": "哎呀，看来就这样了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c3.405": {
+      "target": "选择阿莉莎的衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c5.405": {
+      "target": "注意：某些衣服可能无法搭配穿着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c94.102.0": {
+      "target": "手套已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c94.102.1": {
+      "target": "短裤已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c94.102.2": {
+      "target": "强盗上衣已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c94.102.3": {
+      "target": "头巾已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c94.102.4": {
+      "target": "狗项圈已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c94.102.5": {
+      "target": "帽子已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c124.102.0": {
+      "target": "颈链已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c124.102.1": {
+      "target": "绿色上衣已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c124.102.2": {
+      "target": "绑腿已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c124.102.3": {
+      "target": "腕带已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c124.102.4": {
+      "target": "遮阳帽已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c124.102.5": {
+      "target": "比基尼下装已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c154.102.0": {
+      "target": "比基尼上装已穿戴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c161.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e39.p0.c3.405": {
+      "target": "你跪在阿莉莎的脚前。嗯~，看起来真美味~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c5.405": {
+      "target": "\"你、你不能吃我的脚！住手！别那样盯着它们看！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c9.405": {
+      "target": "没门。它们如此无助地暴露着，你不可能现在停下。你要用舌头给它们来一次彻底的味觉测试。然后，等她一放松警惕，你就要狠狠咬一口她的脚！你为了戏剧效果在她面前咬牙切齿。阿莉莎畏缩着，害怕地蜷起脚趾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c11.405": {
+      "target": "\"不、不要！别咬脚！哎哟！好痛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c13.405": {
+      "target": "你还没咬她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c17.405": {
+      "target": "你弯下腰，抓住她的右脚。凑上嘴，开始舔舐她敏感的脚底。阿莉莎脚趾蜷缩，因可能被咬而颤抖。但当你用舌头取悦她的皮肤时，她放松下来，平静地享受这个过程。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c22.405": {
+      "target": "该咬她了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c24.405": {
+      "target": "\"咿！不——不要！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c26.405": {
+      "target": "阿莉莎从放松状态中惊醒，再次紧绷起来，吓得发抖！好险，她最好小心点，别放松警惕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c30.405": {
+      "target": "你继续挑逗舔舐她的脚底，换到左脚。阿莉莎保持紧张，但没过多久，她又放松了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c35.405": {
+      "target": "要咬她了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c37.405": {
+      "target": "\"哇！救命救命！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c39.405": {
+      "target": "阿莉莎放松的脚再次紧绷，因为她感觉到你的牙齿在轻轻啃咬它们！你上下轻咬，用牙齿磨蹭她的皮肤来激怒她！多美味的脚底~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c41.405": {
+      "target": "\"别吃它们！不——要——！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c45.405": {
+      "target": "你继续啃咬她的脚，还吮吸她每一根多汁的脚趾。阿莉莎试图不放松，但在你熟练的舌头技巧面前，她实在无法长久保持警惕。你这样挑逗了她一会儿，然后继续下一步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c3.405": {
+      "target": "阿莉莎的脚趾蜷曲起来，她不时抽搐惊叫，也许是在想象你看不见时戳她的脚。你观察了她一会儿，直到她开始慌乱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c5.405": {
+      "target": "\"你——你在那儿，对吧，`name？别走！但——但也别对我使坏！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c9.405": {
+      "target": "你还在这儿。不能保证不使坏。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c11.405": {
+      "target": "\"唔——！你已经够坏了！马上摘下这眼罩！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c13.405": {
+      "target": "不行~。你得先跟她玩玩……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c18.405": {
+      "target": "你伸手短暂地挠了挠她的脚底，让她跳起来尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c20.405": {
+      "target": "\"哇！？停——停下！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c22.405": {
+      "target": "你什么都没做啊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c26.405": {
+      "target": "\"你做了！你刚才挠了我的脚！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c28.405": {
+      "target": "不，你没有。如果你做了，她肯定能察觉。说着，你伸手又挠了她一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c33.405": {
+      "target": "“哇哈哈！？你又挠我了！我知道是你！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c35.405": {
+      "target": "你不知道她在说什么。自从给她戴上眼罩后，你根本没碰过她。她确定不是自己想象出来的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c39.405": {
+      "target": "“真、真的吗？我、我不知道……嗯？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c41.405": {
+      "target": "艾丽莎的脚可爱地蜷缩起来，眼罩下的她露出担忧的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c46.405": {
+      "target": "你再次开始挠她，她尖叫着试图把脚抽走！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c48.405": {
+      "target": "“哇！？又来了！`Name`，救命！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c52.405": {
+      "target": "其实，一直都是你在挠她。她并没有凭空想象~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c54.405": {
+      "target": "“嗯？嘿！原来是你！哇哈哈！住手！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c58.405": {
+      "target": "不。趁她看不见的时候捉弄她太有趣了~。你继续用手指逗弄她的脚弓，让她尖叫挣扎。艾丽莎无助地咯咯笑，因为看不见你而沮丧地扭动着身体，而你还在挠她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c60.405": {
+      "target": "过了一会儿，你放过了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c4.405": {
+      "target": "你拔开一瓶催情药水的瓶塞，将它倒在艾丽莎的左脚上，让玫瑰色的粉红液体流到她的脚趾尖上。她感觉到液体顺着脚流下，脚趾蜷缩起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c6.405": {
+      "target": "“咿——！好冷！我不喜欢脚冷！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c8.405": {
+      "target": "别担心，它们很快就会暖和起来~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c12.405": {
+      "target": "你把瓶子放到一边，开始用手把催情药水揉进她的脚里。不久，药水的效力开始显现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c14.405": {
+      "target": "“怎、怎么回事？我的脚感觉有点奇怪又舒服……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c16.405": {
+      "target": "艾丽莎的脸变得通红，呼吸也开始变得急促。你继续抚摸和揉搓她的左脚，让药水充分渗入她的皮肤。随着你的动作，她对你触摸的反应越来越强烈，脚趾扭动紧绷，发出越来越兴奋的呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c21.405": {
+      "target": "你俯身将她的脚趾含入口中，专注地吮吸起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c23.405": {
+      "target": "“呋啊~..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c25.405": {
+      "target": "艾丽莎在座位上绷紧身体，发出愉悦的叹息。你用指尖轻轻挠着她的脚后跟，同时舔舐吮吸，取悦她的脚趾，让她在兴奋中扭动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c27.405": {
+      "target": "你继续下去，将全部注意力集中在她那只浸满催情药水的脚上。轻咬、吮吸、爱抚，你膜拜着阿莉莎的脚底和脚趾，仅仅通过吸吮和取悦一只脚，就把她变成了一团沸腾的烂泥。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c32.405": {
+      "target": "最终，你停了下来，留下她气喘吁吁，一团糟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c34.405": {
+      "target": "“哇——哇哦……那还挺……酷的。我下面，真的，好麻。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c36.405": {
+      "target": "很高兴她喜欢。尤其是还剩半瓶催情药水。而且你知道吗，这里还有另一只可爱的脚，正渴望着同样的待遇~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c40.405": {
+      "target": "当你拿起瓶子时，阿莉莎的脚趾期待地蜷曲起来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c42.405": {
+      "target": "“哦——哦哦..!?”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c48.405": {
+      "target": "在同样彻底爱抚了她的右脚之后，你暂时就此打住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c4.405": {
+      "target": "阿莉莎的双脚被牢牢固定住，现在是时候给它们来一次彻底的挠痒挑逗了~。你的手指在她紧绷的脚底划过，立竿见影！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c6.405": {
+      "target": "“哇啊！？住手！你怎么敢！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c8.405": {
+      "target": "阿莉莎尖叫着，拉扯着她的脚。你继续挑逗她柔软粉嫩的脚底，让她在座位上又跳又蹦。相比之下，她的脚却相对静止。你能看到她脚趾用力，试图挣脱脚趾上的绳子把脚移开，但绳子牢牢固定着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c12.405": {
+      "target": "你邪恶地笑着，嘲弄她。当她无法把脚移开时，是不是更加难以忍受？你只是在她非常怕痒的脚底上下摆动手指，而她根本无法逃脱~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c14.405": {
+      "target": "“你这个恶魔！停哈哈哈下来！你是想弄死我吗！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c18.405": {
+      "target": "没错~。而且你要通过她可爱小脚的柔软脚底来做到这一点。你用折磨人的指甲快速划过她被束缚的足弓，让她爆发出无助的笑声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c20.405": {
+      "target": "“你这畜生！你这白痴！你要把我的脚弄断啦！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c24.405": {
+      "target": "当阿莉莎抗议地嚎叫时，你的手指继续在她的脚底上游走，在敏感的皮肤上上下舞动。她没能挣脱束缚，但这似乎并没有阻止她继续拼命尝试。幸运的是，她的脚仍然被困在你面前，让你很容易继续挠啊挠，把脚的主人送进歇斯底里的状态！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c26.405": {
+      "target": "“不不哈哈哈哈哈啊！我的脚已经废啦啊啊啊！！！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c32.405": {
+      "target": "在挠了阿莉莎的脚底好一阵子后，你停下来让她休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c34.405": {
+      "target": "“嗷呜……我可怜的小脚脚……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c4.405": {
+      "target": "你拿出自动挠痒器，把它放在阿莉莎裸露的脚边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c6.405": {
+      "target": "“你——你尽管试！我不会屈服的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c14.405": {
+      "target": "你打开了它！自动挠痒机开始前后摆动它的手臂，用羽毛在她的脚上拂来拂去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c16.405": {
+      "target": "\"呃！啊..！它..！它..！其实感觉没那么糟？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c21.405": {
+      "target": "她已经在用着一个了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c5.405": {
+      "target": "你问她自动挠痒机的羽毛感觉如何。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c7.405": {
+      "target": "\"它-它们挠痒痒！真的会！我的脚上好痒啊！啊哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c11.405": {
+      "target": "她没在撒谎，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c13.405": {
+      "target": "\"没-没有！它们真的很痒！我没撒谎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c17.405": {
+      "target": "...真——的——吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c19.405": {
+      "target": "\"呃...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c21.405": {
+      "target": "阿莉莎看起来非常纠结。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c25.405": {
+      "target": "看来还不够。是时候给她更多挠痒痒了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c27.405": {
+      "target": "\"不——！为什么！？我什么都没说！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c34.405": {
+      "target": "阿莉莎好奇地盯着自己正在被羽毛拂弄的光脚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c38.405": {
+      "target": "阿莉莎坐在那里，神情有些恍惚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c42.405": {
+      "target": "\"嗯..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c44.405": {
+      "target": "你问她怎么了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c46.405": {
+      "target": "\"我...呃...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c48.405": {
+      "target": "她看起来想说些什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c52.405": {
+      "target": "\"嗯...也许我什么都不该说。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c54.405": {
+      "target": "不用憋着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c56.405": {
+      "target": "\"嗯，呃……我真的不该说！我可能会后悔的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c58.405": {
+      "target": "现在她让你好奇她在想什么。把事情憋在心里可不好。如果她有话要告诉你，她应该直接说出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c60.405": {
+      "target": "\"嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c64.405": {
+      "target": "阿莉莎低下头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c66.405": {
+      "target": "\"……好吧，我说。这些羽毛……其实没那么痒。反而感觉有点舒服？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c68.405": {
+      "target": "是这样吗？你感谢她让你知道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c70.405": {
+      "target": "\"呃，是啊……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c74.405": {
+      "target": "所以这意味着她需要更用力的挠痒痒~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c76.405": {
+      "target": "\"什么？等、等等等等！为什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c78.405": {
+      "target": "她自己刚才说的。这些羽毛挠她的脚挠得不够。所以你得……'帮帮'它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c80.405": {
+      "target": "\"啊！我就知道我不该说！嚯嚯嚯嚯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c88.405": {
+      "target": "当你用手指在她的脚底上下刮擦，跟在自动挠痒器的羽毛后面时，阿莉莎笑得前仰后合。幸好她这么诚实~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c93.405": {
+      "target": "你这样挠了她的脚一会儿，然后放过了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c95.405": {
+      "target": "\"哈……哈……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c99.405": {
+      "target": "以后如果她的惩罚不够，就指望她告诉你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c101.405": {
+      "target": "\"我不会说的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c15.102.0": {
+      "target": "和她玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c15.102.1": {
+      "target": "对她使用物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c15.102.2": {
+      "target": "对她使用技能",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c15.102.3": {
+      "target": "移除物品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c15.102.4": {
+      "target": "释放她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c15.102.5": {
+      "target": "不释放她，直接离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c40.405": {
+      "target": "解开艾莉莎的绳子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c41.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c41.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c53.405": {
+      "target": "把艾莉莎留在这里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c54.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c54.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c59.405": {
+      "target": "“哇！你要去哪儿！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c61.405": {
+      "target": "只是离开一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c65.405": {
+      "target": "“不不不！别把我一个人丢下！嗷呜！！！嗷呜！！！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c67.405": {
+      "target": "……她正在大发脾气。也许你不该把她一个人留在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c13.405": {
+      "target": "你躺在床上，让艾莉莎把你绑起来。看到现在她占了上风，她傲慢地大笑起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c15.405": {
+      "target": "“哈哈！我不知道你在想什么，但让我掌控局面将会是你一生中最大的错误！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c33.102.0": {
+      "target": "闻身体",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e46.p0.c33.102.1": {
+      "target": "用鸡巴戳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e46.p0.c45.102.0": {
+      "target": "(完成)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e47.p0.c2.405": {
+      "target": "你把艾莉莎锁进颈手枷里！她挣扎着对抗坚固的木制枷板，试图把头抽出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c4.405": {
+      "target": "“呃啊啊！我出不来！哼嗯！真可恶！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c9.405": {
+      "target": "你把艾莉莎从颈手枷里放了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c11.405": {
+      "target": "“哈哈！终于自由了！老娘再也不用挨揍了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c3.405": {
+      "target": "你走到艾莉莎身后。她尽力扭着脖子想让你保持在视线内，直到再也看不见你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c5.405": {
+      "target": "“你、你、你以为你在后面干什么！？你是要打我的屁股吗！？这就是你的目的吗！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c9.405": {
+      "target": "你告诉她你可能会这么做。她迅速绷紧身体，显然在戒备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c11.405": {
+      "target": "“你、你在浪费时间！你打不垮我的！我的屁股绝对坚不可摧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c13.405": {
+      "target": "你对此毫不怀疑。但这并不意味着你不会去尝试~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c19.405": {
+      "target": "你用手指沿着她臀部的曲线轻轻滑下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c21.405": {
+      "target": "“咿呀啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c25.405": {
+      "target": "她惊叫一声。屁股迅速绷紧，在原地扭动起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c27.405": {
+      "target": "你等了一会儿，等她再次放松下来，然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c33.405": {
+      "target": "“哈哇啊啊啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c35.405": {
+      "target": "你再次挑逗她翘臀的肌肤，手指轻轻滑过。她的屁股因恐惧而颤抖，拼命想要维持住虚张声势的姿态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c39.405": {
+      "target": "这么夸张的反应真有趣~。照这样下去，还没等你开始打她屁股，她自己就先累垮了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c41.405": {
+      "target": "“闭、闭嘴！你这个懦夫！要打就打，别、别磨蹭！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c45.405": {
+      "target": "哦，这是不是意味着她想让你打她屁股？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c47.405": {
+      "target": "“啊等等不，我——呀！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c54.405": {
+      "target": "就在她试图收回自己轻率的言语时，你迅速而突然地朝她裸露的臀瓣扇了一巴掌！她惊讶地跳起来，拼命向前弓身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c56.405": {
+      "target": "“啊不不不！要裂了！要裂了！我的屁股要裂了！！！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c58.405": {
+      "target": "这也太夸张了。那一下根本算不上打。如果她真想挨一顿像样的打……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c64.405": {
+      "target": "“啊！你这畜生！淑女屁股的敌人！屁股破坏者！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c66.405": {
+      "target": "你让她别再用那些花哨的骂人话。她不是说过自己的屁股坚不可摧吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c68.405": {
+      "target": "“对、对啊！刚才只是侥幸！你再也别想听到我出声了……啊啊啊哇啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c74.405": {
+      "target": "你立刻又让她出了声——双手抓满她圆润的臀瓣，用力狠狠地捏了一把！她再次绷紧屁股，尽管嘴上强硬，却恐惧地颤抖着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c76.405": {
+      "target": "你花了一段时间按摩她的屁股。起初她一直紧绷着，完全不信任你的意图。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c80.405": {
+      "target": "但几分钟后，她的肌肉慢慢放松，不再紧绷。你甚至听到她开始满足地叹息……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c87.405": {
+      "target": "“……哇啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c89.405": {
+      "target": "你迅速拍了她一下，把她从恍惚中唤醒。她放松了警惕~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c91.405": {
+      "target": "“你、你这恶魔！真是卑鄙的伎俩！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c95.405": {
+      "target": "没错。她最好别再上当了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c97.405": {
+      "target": "“我不会的！你休想再得逞！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c101.405": {
+      "target": "你再次开始按摩她紧绷的脸颊。她拼命抵抗，但没过多久……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c103.405": {
+      "target": "“嗯……唔嗯……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c110.405": {
+      "target": "“啊！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c112.405": {
+      "target": "你笑了。她果然撑不了多久~。你又开始抚摸她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c114.405": {
+      "target": "“闭、闭嘴！……嗯嗯……嘎哈！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c121.405": {
+      "target": "你玩弄她的屁股好一阵子，直到她筋疲力尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c123.405": {
+      "target": "“咕……你这坏蛋……我可怜的屁股……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c127.405": {
+      "target": "看向她两腿之间，你忍不住注意到一条湿滑的痕迹……你用指尖拂过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c129.405": {
+      "target": "“咿呀！你摸哪里呢！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c131.405": {
+      "target": "嗯，因为屁股被这样关注而湿了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c133.405": {
+      "target": "“那、那只是汗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c138.405": {
+      "target": "她这汗还真是又滑又黏。你舔了舔手指。味道也不太像汗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c140.405": {
+      "target": "“别、别尝！咕……我被欺负了……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c142.405": {
+      "target": "当你挑逗艾莉莎双腿之间时，她露出不自在的表情。每次你的指尖擦过她腿间，她的大腿就会颤抖、绷紧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c147.102.0": {
+      "target": "干她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e49.p0.c147.102.1": {
+      "target": "舔她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e49.p0.c147.102.2": {
+      "target": "别管她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e49.p0.c158.405": {
+      "target": "……嗯，真有趣~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c160.405": {
+      "target": "“哈！？你就停在这里了！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c164.405": {
+      "target": "嗯？她还想做点什么吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c166.405": {
+      "target": "“不……不是……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c170.405": {
+      "target": "那你就这样吧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c172.405": {
+      "target": "“呜呜……我被欺负了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c19.405": {
+      "target": "你对艾莉莎施了法术，让她的阴茎缩回了体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c21.405": {
+      "target": "“哇哈哈！不见了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c34.405": {
+      "target": "你对艾莉莎施了法术，让她长出了一根阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c36.405": {
+      "target": "“哇哈！你真的非要这样折腾我的身体吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c0.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e53.p0.c3.405": {
+      "target": "你走到艾莉莎面前。手里拿着一根长长的羽毛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c5.405": {
+      "target": "“那、那是什么？你想用那根羽毛做什么坏事！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c9.405": {
+      "target": "是什么呢~？你用指尖捻着柔软的羽毛尖，恶狠狠地俯视着她。她缩了缩身子，尽量让自己看起来小一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c11.405": {
+      "target": "“我、我不会屈服的！不管你想做什么，对我都没用！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c13.405": {
+      "target": "好吧，那就试试看~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c17.405": {
+      "target": "你举起羽毛，将尖端对准艾莉莎的脸。她睁大眼睛，向后缩得更紧，紧贴着木板。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c19.405": {
+      "target": "“住手！你这个恶魔！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c21.405": {
+      "target": "但你还没做什么呢。不过，这根羽毛就快要碰到她了~。你慢慢靠近。艾莉莎的眼睛对在一起，努力盯着羽毛。她拼命向上吹气，似乎想把它从脸上吹走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c26.405": {
+      "target": "你用羽毛尖碰了碰她的鼻子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c28.405": {
+      "target": "\"嘎啊！哼嗯嗯嗯嗯！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c30.405": {
+      "target": "艾丽莎皱起脸，紧张地等待着什么可怕的事情发生！你看着她，觉得她的反应很有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c36.405": {
+      "target": "\"……没……没什么事发生？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c38.405": {
+      "target": "当然，什么事也没发生。这只是一根普通的羽毛。光是用它碰她不会有什么大不了的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c40.405": {
+      "target": "她松了一口气，明显放松了下来。看来她还没意识到危险还在后头……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c45.405": {
+      "target": "你轻轻扭动羽毛，用尖端逗弄她的鼻子。她不安地动了动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c47.405": {
+      "target": "\"嘿，别闹了！好痒！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c51.405": {
+      "target": "确实很痒，对吧？你又扭动了几下。她皱起了鼻子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c53.405": {
+      "target": "\"停下！啊，好痒！你是故意的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c57.405": {
+      "target": "艾丽莎试图躲开你的羽毛，摇头晃脑地躲避。你轻松地跟上她，让羽毛始终对准她的鼻尖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c59.405": {
+      "target": "如果她求你，你可以帮她挠一挠哦～。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c61.405": {
+      "target": "\"我……我绝不会求你的！你在浪费时间！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c66.405": {
+      "target": "那你只好再浪费点时间了～。你用羽毛在她的鼻子上上下逗弄，刺激着敏感的皮肤，从她嘴里引出各种有趣的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c68.405": {
+      "target": "\"嗯啊啊！哼嗯嗯！不——不要……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c70.405": {
+      "target": "她眼睛湿润，一遍又一遍地皱起鼻子，拼命想抵御这种痒感。她随时可以停止这一切。她只需要求饶～。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c74.405": {
+      "target": "\"请……请帮我挠一下！我受不了了！太痒了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c76.405": {
+      "target": "真快。她不是说不放弃吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c80.405": {
+      "target": "\"我认输！我认输！请帮我挠！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c82.405": {
+      "target": "好吧，既然她坚持～。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c84.405": {
+      "target": "你伸出手指，伸向她发痒的鼻子，然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c89.405": {
+      "target": "*嘟*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c91.405": {
+      "target": "“啊..！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c93.405": {
+      "target": "你轻轻戳了一下她的鼻子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c97.405": {
+      "target": "“嘿——嘿！搞什么鬼？别光戳啊！挠它！用力挠！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c99.405": {
+      "target": "你没有听从她的要求，而是又戳了她一下。这就是她能从你这里得到的全部了~。或者，如果她愿意，你可以回去用羽毛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c101.405": {
+      "target": "“你太狠心了！哼嗯嗯嗯！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c105.405": {
+      "target": "别无选择之下，艾莉莎勉强接受了你的轻戳，发痒的鼻子得到了些许缓解。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c113.405": {
+      "target": "终于，在你玩够之后，你好好地挠了挠她的鼻子。她的尾巴因纯粹的喜悦而摇摆。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c116.405": {
+      "target": "“别——别看了！嗯嗯嗯~！好难为情！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c120.405": {
+      "target": "“别——别这样！嗯嗯嗯~！我没有尾巴！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c8.405": {
+      "target": "你站在艾莉莎身后，双手抓住她的脸颊，然后……向两边掰开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c10.405": {
+      "target": "“哇！？哇！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c12.405": {
+      "target": "她紧缩的菊穴向你打招呼。它一张一合，准备好迎接你的到来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c16.405": {
+      "target": "你挺身上前，将坚硬的阴茎抵在她的菊穴上！它立刻紧紧闭合！你用力顶她的后门，试图挤进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c18.405": {
+      "target": "“休想！我不会让你得逞的！你永远别想进去！永远！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c20.405": {
+      "target": "该死，她真固执……这需要战略性的操作！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c24.405": {
+      "target": "你告诉她，如果她让你进去，你就给她一块饼干。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c26.405": {
+      "target": "“成交！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c31.405": {
+      "target": "立刻，她的括约肌放松下来，为你打开了通道！你将阴茎缓缓插入艾莉莎的肛门，抽送着，直到深深进入她体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c33.405": {
+      "target": "“嗯……嗯嗯..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c38.405": {
+      "target": "插入她体内，你的肉棒在她橡胶般的肛壁里摩擦！里面好热……这感觉让你欲火焚身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c40.405": {
+      "target": "你来回抽插，一次又一次，猛干阿莉莎的屁眼！她紧致的开口夹住你的肉棒，在你进出时紧紧箍住它！你的性欲飙升，越来越高，准备爆发..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c45.405": {
+      "target": "你射在阿莉莎的屁眼里！你把胯部压向她的臀瓣，将精液深深注入她体内！感觉太棒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c50.405": {
+      "target": "完事后，你从她体内拔出。她期待地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c52.405": {
+      "target": "\"我的饼干呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c56.405": {
+      "target": "你撒谎了。根本没有饼干。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c58.405": {
+      "target": "\"哇啊！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c3.405": {
+      "target": "你走向阿莉莎，露出施虐般的笑容！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c5.405": {
+      "target": "\"什！？你、你要干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c7.405": {
+      "target": "当然是同时玩弄她的肉棒和脚丫啦~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c9.405": {
+      "target": "\"这、这是犯罪！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c14.405": {
+      "target": "你蹲在她腿边，一只手伸过去逗弄她的脚底。另一只手慢慢握住她搏动的肉棒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c16.405": {
+      "target": "\"我……违法！这是非法虐待！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c18.405": {
+      "target": "那就报警啊~。你开始慢慢套弄她的肉棒，同时轻轻挠她的脚。阿莉莎绷紧了身体，既舒服又痒得发抖。她的脚趾蜷缩起来。肉棒抽搐着。她继续小声抱怨你的罪行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c22.405": {
+      "target": "她是想让你多套弄肉棒呢？还是多挠脚呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c24.405": {
+      "target": "\"套……套弄……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c30.405": {
+      "target": "那就挠脚吧~。你的手指在她脚底更用力地扭动，让她猛地一抽，尖叫起来！你的另一只手继续慢慢套弄她的肉棒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c32.405": {
+      "target": "\"等等等等！我说的是'套弄'！不是继续挠我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c34.405": {
+      "target": "再挠她更多？好吧~。你用指甲在她脚趾下划来划去，让她疯狂扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c39.405": {
+      "target": "\"啊！咿！好吧好吧，既然要求套弄却得到挠痒，那要求挠痒应该能得到套弄！请挠我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c41.405": {
+      "target": "实际上，要求挠痒只会让她被挠得更厉害。她早该知道这一点，因为之前就发生过同样的事。不过，没理由拒绝她更多的脚底挠痒~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c43.405": {
+      "target": "\"不——！停下停下停——！啊哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c48.405": {
+      "target": "阿莉莎在座位上上下跳动，无法忍受你狡猾的手指挠着她无助的小脚丫。与此同时，似乎她没注意到，你继续慢慢抚弄她抽搐的硬挺阴茎。龟头不断滴下前液，暴露了她尽管脚底受着挠痒折磨，却依然兴奋不已——或者正因为如此~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c54.405": {
+      "target": "不久，她的笑声渐少，呻吟渐多，快感慢慢压过了痒感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c56.405": {
+      "target": "\"嘻嘻……不——……嗯~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c58.405": {
+      "target": "她的阴茎在你掌中剧烈搏动，随时准备爆发。你放慢挠痒的手，转而用指尖轻轻撩拨她的脚底。另一只手继续抚弄她坚硬的柱身，让她越来越接近高潮..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c64.405": {
+      "target": "阿莉莎在你手中高潮了！她炽热的白色精液喷溅而出，洒满你的手指。她大声呻吟，毫不掩饰愉悦的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c68.405": {
+      "target": "终于，她平静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c70.405": {
+      "target": "\"哈……哈……你这个野蛮人……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c72.405": {
+      "target": "她的阴茎在你手中抽搐着，失去活力，开始变软。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c78.405": {
+      "target": "你再次开始挠她的脚底。她惊叫一声，缩起脚，被吓了一跳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c80.405": {
+      "target": "\"啊！不——不要！太痒了！停下！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c82.405": {
+      "target": "有趣的是，她疲软的阴茎又开始勃起了！看来她其实很享受脚底被挠~。第二轮时间到~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c84.405": {
+      "target": "\"不！这——这是犯规..！犯规——！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c92.405": {
+      "target": "在挠她并让她又高潮了几次后，你放过了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c3.405": {
+      "target": "阿莉莎的阴茎垂在那里，悬在两腿之间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c5.405": {
+      "target": "\"你——你对我这个纯洁少女做了什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c7.405": {
+      "target": "让她变成一个挂着大甩屌的纯洁少女~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c9.405": {
+      "target": "\"不——！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c11.405": {
+      "target": "但这还没完……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c15.405": {
+      "target": "接下来是催乳剂。你往她胸口扎了一针！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c17.405": {
+      "target": "“嘎！你、你现在在对我这个甩着大鸡巴的纯洁少女做什么！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c19.405": {
+      "target": "让她的乳房也泌乳~。她现在成了你的甩着大鸡巴、奶水横流的纯洁少女。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c21.405": {
+      "target": "“这也太长了吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c25.405": {
+      "target": "确实，所以干脆就叫她你的奶牛~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c27.405": {
+      "target": "“咕……我的纯洁少女身份被换成了这么淫秽的称号..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c29.405": {
+      "target": "一切准备就绪，该挤这头奶牛的奶了~。你蹲在她身边观察情况。她的鸡巴来回晃动。她的乳房沉甸甸的。她的神态看起来好淫荡~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c31.405": {
+      "target": "“才没有！那词到底什么意思！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c35.405": {
+      "target": "你看着，她的胸部越来越胀。里面正充满她滚烫的乳汁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c37.405": {
+      "target": "“嗯！嗯嗯……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c39.405": {
+      "target": "艾丽莎敏感地呻吟着，感受着乳房内部不断积聚的压力。她看起来像在渴求什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c43.405": {
+      "target": "“才、才没有！我什么都不想求！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c45.405": {
+      "target": "艾丽莎否认了你的说法。那你们两个就等着吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c52.405": {
+      "target": "几分钟过去了。她紧张地左右挪动。乳房里充满了乳汁，从内部向外挤压着。她一定相当难受。以至于她看起来真的非常想求点什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c54.405": {
+      "target": "“咕……我……我不..！我不……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c56.405": {
+      "target": "她确定吗？你用指尖在她垂下的乳房下撩拨。她猛地一颤，大声呻吟。你轻轻搔弄那敏感发黑的皮肤，让她不安地扭动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c61.405": {
+      "target": "“不、不要……你在玩弄我的乳头..！嗯..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c63.405": {
+      "target": "这么饱满肿胀~。再不挤奶，她就要爆了~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c65.405": {
+      "target": "这话引起了她的注意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c70.405": {
+      "target": "“啊！求、求你了！快挤我的奶！胀得好痛！要爆了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c72.405": {
+      "target": "所以她想让你欺负她的奶子？你的手指在她的乳头下轻拂，恶魔般地挑逗着她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c74.405": {
+      "target": "\"是-是的，求你了！请欺负它们！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c76.405": {
+      "target": "或者……她其实是想让你欺负她的鸡巴？你用一根手指在她勃起的鸡巴下面挑逗，让它急切地抽动起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c80.405": {
+      "target": "\"呃……我-我想是吧！？我不知道..！我只需要有人捏我的乳房！求你了！这让我快疯了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c82.405": {
+      "target": "你的手指在她明显跳动的乳头上摩擦。乳头在你的触碰下膨胀起来！阿莉莎绝望地呜咽着，乞求更用力的动作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c88.405": {
+      "target": "好吧，你想你可以捏它们一两下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c90.405": {
+      "target": "\"嗯啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c92.405": {
+      "target": "当你捏她的奶子时，阿莉莎发出一声奇怪的叫喊，喷出一股白色的乳汁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c94.405": {
+      "target": "\"再-再来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c98.405": {
+      "target": "不，你宁愿玩她的鸡巴。你开始在她的阴茎下方挑逗手指，在给了她一点挤奶的滋味后残忍地拒绝她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c100.405": {
+      "target": "\"不-不！我是说好-好！我是说呃呃呃？？？？？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c102.405": {
+      "target": "你抓住她下面的鸡巴，上下揉搓！同时你的另一只手玩弄着她悬垂的乳头，不停地挑逗和戏弄。阿莉莎呻吟扭动着，在她愉悦的鸡巴和急需被挤奶的乳房之间挣扎。你能感觉到她的乳头因渴望而跳动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c107.405": {
+      "target": "\"求你了！捏我！摸我！我不在乎，做点什么吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c109.405": {
+      "target": "她变得好饥渴~。好吧，既然她现在这么真诚地请求，你可以为她做这件事，如果……她像一头真正的奶牛那样哞叫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c111.405": {
+      "target": "\"哞……哞！哞！哞哞哞哞哞！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c113.405": {
+      "target": "看来她连自尊都放下了。阿莉莎呜咽着，每过一秒精神都在退化。你最好别再挑逗她，开始真正给她挤奶，免得她永久变傻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c117.405": {
+      "target": "一只手放在她的鸡巴上，另一只手放在她的奶子上，你开始热情地挤压和挤弄这两个部位！阿莉莎迅速绷紧身体，在你取悦和挤奶时毫不掩饰地快乐地哞叫，直到她高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c119.405": {
+      "target": "\"哞-哞哞哞..！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c125.405": {
+      "target": "阿莉莎高潮了，鸡巴精液和乳汁四处喷溅！她继续哞叫着，没有意识到她不再需要当一头奶牛了。没关系，只要她感觉舒服就好~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c127.405": {
+      "target": "\"哞-哞……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c9.405": {
+      "target": "是时候尝尝这只发情的小母狗了。你伸入手指，揉搓着她温热的入口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c11.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c16.405": {
+      "target": "阿莉莎一惊，突然感到下身被侵入。你另一只手的手指分开她的臀瓣，玩弄着她的屁眼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c18.405": {
+      "target": "\"你、你在欺负我的洞..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c23.405": {
+      "target": "阿莉莎抗议着，感到你在她最敏感的地方揉搓。她毫无办法，只能任由你用指尖挑逗她的洞，激起她的羞耻与情欲。她的淫穴滴着水，无法不回应你的爱抚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c25.405": {
+      "target": "等她准备好后，你弯下腰分开她的臀瓣，把脸凑过去。她的香气淹没了你的感官..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c27.405": {
+      "target": "\"唔... 住手..！别闻我...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c32.405": {
+      "target": "你还要做更多。你伸出舌头舔舐她的洞！面前的阿莉莎绷紧身体，扭动着。你把脸整个埋进去，舔舐她的穴，用胳膊抱住她的大腿让她动弹不得。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c34.405": {
+      "target": "\"嗯... 啊嗯~..！好奇怪..！我... 我甚至..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c40.405": {
+      "target": "阿莉莎话还没说完，就在你舔她屁眼时高潮了！你继续舔弄她的穴，直到她平静下来...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

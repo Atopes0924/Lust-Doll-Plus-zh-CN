@@ -1,0 +1,186 @@
+{
+  "_meta": {
+    "sourceFile": "Map359.json",
+    "entryCount": 25,
+    "translatedCount": 25,
+    "updatedAt": "2026-07-06T18:34:19.206Z",
+    "formattedAt": "2026-07-06T18:35:01.332Z"
+  },
+  "entries": {
+    "e3.p0.c10.405": {
+      "target": "\"啊，`name，如果我们要去金字塔，应该从北门出发。除非你想先去别的地方？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"欢迎来到阳光沙漠镇。在绿洲喝水要五信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "...开玩笑的。别在里面尿尿就行。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"别惹麻烦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "你知道什么算麻烦吗？在绿洲里尿尿。别那么做。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.320": {
+      "target": "阳光沙漠镇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c9.405": {
+      "target": "你走近时，听到远处竞技场播音员的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.405": {
+      "target": "\"你听到了吗？竞技场好像正在举行一场新的锦标赛。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "你知道的。你就在其中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c17.405": {
+      "target": "\"哇！你要参赛吗，`name？太激动了！我会为你加油的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "艾琳朝竞技场走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c5.405": {
+      "target": "\"我们还在找人帮忙……你愿意考虑一下吗？你是唯一一个愿意听我说话的人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "\"呃——打扰一下！你好，嗯……你、你愿意加入我们的实验吗？我是说作为志愿者！啊，不过你会得到报酬的，所以我觉得这更像是一份工作？或者像合同工，但谁都能做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c12.405": {
+      "target": "...总、总之，你不需要任何特殊技能！基本上很安全！……大概吧。拜托了，我们真的很需要人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c14.102.0": {
+      "target": "询问详情",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c14.102.1": {
+      "target": "忽略",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c18.405": {
+      "target": "是什么样的工作？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "\"哦！我们在研究沙……呃，沙、沙……三明治！……三明治？嗯，我呃……被指示不要透露太多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.405": {
+      "target": "我、我们不是可疑的人！我们真的只是在做研究，需要有人帮忙做一些……‘测试’。我们在远处有个营地，如果你想知道更多信息可以去那里！而且你会得到丰厚的报酬！真的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c24.405": {
+      "target": "你……还有兴趣吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.102.0": {
+      "target": "愿意",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c0.102.1": {
+      "target": "不愿意",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c3.405": {
+      "target": "\"等等，你愿意帮我们？太……太好了！我来告诉你怎么去我们的营地！我会通知他们你要来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "研究员递给你一张地图，然后匆匆离开了。你把它加入了你的沙漠地图集。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "\"哦……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

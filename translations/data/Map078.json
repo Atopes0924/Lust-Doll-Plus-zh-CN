@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map078.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.291Z",
+    "formattedAt": "2026-07-06T18:34:59.776Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "蒂芙尼的宝石",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "枪炮换金钱",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

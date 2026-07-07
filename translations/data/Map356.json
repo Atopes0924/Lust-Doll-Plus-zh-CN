@@ -1,0 +1,193 @@
+{
+  "_meta": {
+    "sourceFile": "Map356.json",
+    "entryCount": 26,
+    "translatedCount": 26,
+    "updatedAt": "2026-07-06T18:34:19.197Z",
+    "formattedAt": "2026-07-06T18:35:01.316Z"
+  },
+  "entries": {
+    "e5.p0.c0.108t": {
+      "target": "服装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "金属制品",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "药品",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c4.405": {
+      "target": "\"概不退换！交易一经完成，概不负责！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "\"100信用点！只要100信用点，你所有的梦想都能成真！这张地图保证能带你找到隐藏的金字塔！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.102.0": {
+      "target": "买下它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c10.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.405": {
+      "target": "你买了一张金字塔地图！你把它加入了你的沙漠地图集。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "\"嘘，就咱俩说，其他那些卖金字塔地图的都是骗子。只有我的是真货。而且只要区区100信用点就是你的了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.102.0": {
+      "target": "买下它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c5.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c8.405": {
+      "target": "\"好好好给你祝你享受一生的财富和梦想成真再见！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "那人递给你一张地图，然后一溜烟跑掉了，消失在远方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "你买了一张金字塔地图！你把它加入了你的沙漠地图集。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"蛇罐！卖蛇罐啦！买一个就送一颗抗蛇毒药丸！药效不保证！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "\"救、救命！有人偷我东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c4.405": {
+      "target": "……等等，你不是来偷东西的？为什么？是我不值得偷吗？你是说我穿这身衣服看起来像穷鬼？到底是哪个？嗯？嗯！？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"我要这个！还有这个！还有那个！还有那个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "但我最后会空手回家！因为我破产了，该死的！破产了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "\"有没有治腋窝出汗热的药？当……当然是帮朋友问的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "\"哇，别靠太近！这可能会传染……呃，如果我有的话。但我没有！不过如果我有的话……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "\"你穿这个会很好看，你不觉得吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "\"我的身材确实像黄鼠狼……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "\"你穿这个会很好看，你不觉得吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c4.405": {
+      "target": "\"我的身材确实像黄鼠狼……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c0.108t": {
+      "target": "竞技场",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

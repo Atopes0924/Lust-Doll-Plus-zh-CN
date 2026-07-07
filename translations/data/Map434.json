@@ -1,0 +1,333 @@
+{
+  "_meta": {
+    "sourceFile": "Map434.json",
+    "entryCount": 46,
+    "translatedCount": 46,
+    "updatedAt": "2026-07-06T18:34:19.461Z",
+    "formattedAt": "2026-07-06T18:35:01.822Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "不知为何，你决定往回走，尽管身后有数百只蜘蛛在追赶你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c8.405": {
+      "target": "蜂拥而至的蜘蛛没有错过这个机会。它们立刻从上方跳到你身上，从头到脚把你覆盖！你全身都是蜘蛛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.102.0": {
+      "target": "拍掉它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c2.102.1": {
+      "target": "忍受它们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c2.102.2": {
+      "target": "恐慌！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c7.405": {
+      "target": "你疯狂地用手扫过身体，擦洗胳膊和腿以摆脱蜘蛛！它们不断涌来！你的皮肤瘙痒难耐！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c12.405": {
+      "target": "你总算把它们全部拍掉了！蜘蛛们四散奔逃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c18.405": {
+      "target": "你尽力保持冷静，即使它们在你身上成群结队！这感觉太毛骨悚然了……你的每一根神经都绷紧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c23.405": {
+      "target": "令人惊讶的是，过了一会儿，蜘蛛们从你身上跳了下来。你看着它们匆匆离去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c28.405": {
+      "target": "到处都是蜘蛛！到处都是！！！它们在",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c31.405": {
+      "target": "你的头上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c35.405": {
+      "target": "你的头发里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c39.405": {
+      "target": "它们在你的脸上！它们在你的嘴里！它们在你美味柔软的身体上爬来爬去！蜘蛛！蜘蛛！！！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c41.405": {
+      "target": "你陷入绝望的恐慌状态，疯狂地挣扎，直到滑倒摔跤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c47.405": {
+      "target": "当你在地上打滚，疯狂拍打身体时，你终于意识到……蜘蛛不见了。你身上什么都没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c52.405": {
+      "target": "突然，你注意到周围一片寂静。你呼唤`term。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c54.405": {
+      "target": "……没有回应。你听不到`his",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.405": {
+      "target": "下一个房间长满了植物！到处是藤蔓和草木，行走困难。你甚至看不到`term在哪里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c20.405": {
+      "target": "你向`him",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c22.405": {
+      "target": "你并没有立刻注意到附近有什么威胁。但尽管如此，最好还是保持警惕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "当你穿过灌木丛时，周围的藤蔓似乎向你合拢。找到一条路变得越来越困难。你还能隐约听到`term。你想知道`he在`his那边怎么样了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "你劈开荆棘，缓慢但稳步地向大门前进。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "突然，你听到一阵熟悉且不祥的吱吱声……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c15.405": {
+      "target": "蜘蛛回来了！它们从后面追来，在头顶的藤蔓上爬行！你必须快跑，否则它们会追上你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "蜘蛛回来了！它们从后面追来，在头顶的藤蔓上爬行！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c21.405": {
+      "target": "\"Kyaa!!?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.405": {
+      "target": "你听到尼莫萨的尖叫声和她逃跑时沉重的脚步声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "你也必须跑，否则它们会追上你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c8.405": {
+      "target": "一团乱麻般的藤蔓挡住了你的去路！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.102.0": {
+      "target": "强行冲过去！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c11.102.1": {
+      "target": "灵巧穿过去！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c8.405": {
+      "target": "虽然还有更多藤蔓，但大门已经近在眼前！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.102.0": {
+      "target": "强行冲过去！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c11.102.1": {
+      "target": "灵巧穿过去！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c2.405": {
+      "target": "你猛冲过藤蔓，用蛮力撕开它们！它们挡不住你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c2.405": {
+      "target": "你试图冲过藤蔓，但它们比预想的更坚韧！等你穿过去时，蜘蛛已经追了上来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c8.405": {
+      "target": "它们从上方扑向你，把你从头到脚覆盖住！你浑身都是蜘蛛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c2.405": {
+      "target": "你弯腰灵巧地穿梭在藤蔓间，寻找缝隙通过！你顺利穿到了另一边！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c2.405": {
+      "target": "你试图在藤蔓间穿行……但找不到任何通路！蜘蛛很快就追上了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c8.405": {
+      "target": "它们从上方扑向你，把你从头到脚盖住了！你浑身都是蜘蛛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c5.405": {
+      "target": "你走到大门前。`term 也到达了 `his 大门吗？你听不到 `his 那边有任何声音……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "大门滑开了！你穿了过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c16.405": {
+      "target": "你到达了大门！`term 也到达了 `his 大门吗？你听不到 `his 那边有任何声音……而且蜘蛛快到了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c22.405": {
+      "target": "大门滑开了！你迅速挤了过去，把蜘蛛甩在身后！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map565.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:19.788Z",
+    "formattedAt": "2026-07-06T18:35:02.348Z"
+  },
+  "entries": {
+    "e3.p0.c7.405": {
+      "target": "\\c[1][我得知触手生物房间里的额外钥匙被拿走了。还好它派上了用场。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.405": {
+      "target": "\\c[1][我不小心多配了一把钥匙。它存放在触手生物的房间里。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.405": {
+      "target": "\\c[1][移动很重要。外星人移动。奶牛移动。不移动的奶牛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.405": {
+      "target": "但我现在不移动。因为我现在下班了。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "\\c[1][我还在下班时间。我们必须充分享受下班休息时间，以确保重返工作岗位时发挥最大效能。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "\\c[1][你不在我们希望你在的地方。不过，我现在下班了。这里的每个人都下班了。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "\\c[1][触手生物的分泌物能让奶牛产奶。让奶牛受触手生物摆布太可怕了。因此，触手生物的分泌物被收集起来，制成奶牛的营养品。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

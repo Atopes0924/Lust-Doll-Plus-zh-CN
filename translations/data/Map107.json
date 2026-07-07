@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map107.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:18.363Z",
+    "formattedAt": "2026-07-06T18:34:59.934Z"
+  },
+  "entries": {
+    "e4.p0.c2.405": {
+      "target": "\"别跟我说话。别站在我旁边。甚至别看我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "是不是很有趣，告诉某人别做某事反而让他们更想做？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"哦天哪，请别说了！有人跟我说话我尿不出来！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"提问！你周围看到了什么？开放隔间？如果有，请随意占用一个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "否则……排队等着！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

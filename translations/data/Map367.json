@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map367.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:19.231Z",
+    "formattedAt": "2026-07-06T18:35:01.371Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "传送",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c1.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c14.405": {
+      "target": "\"等等，看那边，`name！我想那就是它！那就是金字塔！太棒了！我们找到了，`name！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "\"啊，那就是……金字塔！太棒了！你真的知道它在哪！当然，我并不是怀疑你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.405": {
+      "target": "……但是，它是不是比传说中要小得多？里面真的藏有巨大的财富吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

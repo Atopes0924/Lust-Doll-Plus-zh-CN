@@ -1,0 +1,571 @@
+{
+  "_meta": {
+    "sourceFile": "Map364.json",
+    "entryCount": 80,
+    "translatedCount": 80,
+    "updatedAt": "2026-07-06T18:34:19.216Z",
+    "formattedAt": "2026-07-06T18:35:01.353Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "\"`name，等等！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "卡西停下来，伸出手臂拦住你。一个高大威严的身影从岩石后走出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.405": {
+      "target": "是……米哈伊尔，奴隶贩子团伙的头目！他挡住了去路！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c14.405": {
+      "target": "\"好久不见，卡西。你已经变得相当能干了，不是吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c16.405": {
+      "target": "等等，卡西认识米哈伊尔？她脸上的怒容说明了一切……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c19.405": {
+      "target": "正当你思考对策时，米哈伊尔突然靠近！你和卡西摆好架势。他在离你们几步远的地方站定，伸手进口袋……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.405": {
+      "target": "他向你们俩扔了个小东西！这是什么？某种勋章？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c26.405": {
+      "target": "\"如果你见到我的人，给他们看这个，他们就不会找你们麻烦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c28.405": {
+      "target": "等等，他刚才是不是给了你们什么不得了的东西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c33.405": {
+      "target": "\"等、等等，米哈伊尔！你要放我们走？我可是袭击了你的人，你知道吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c35.405": {
+      "target": "\"这对他们来说是个好教训。没有重大威胁，他们就变得自满了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c37.405": {
+      "target": "不过……这其实不是你想问我的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c40.405": {
+      "target": "卡西停顿了一秒，然后开口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c42.405": {
+      "target": "\"为什么，米哈伊尔？你为什么要帮他们？你知道那些奴隶贩子对人们做了什么。我们俩都曾是他们囚犯的痛苦经历。我不明白……经历了这一切，你怎么能堕落到这种地步！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.405": {
+      "target": "卡西愤怒地对他喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c47.405": {
+      "target": "然后，她用更轻柔的声音说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c49.405": {
+      "target": "\"你曾说过要在阳光城努力制止奴隶制。这样就没有人会像我们一样受苦了。那只是谎言吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c53.405": {
+      "target": "米哈伊尔沉思片刻，然后转向卡西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c55.405": {
+      "target": "\"……是的，我曾经有过那样的梦想。那是很久以前的事了，那时我还是个更单纯的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c57.405": {
+      "target": "我们总有一天都必须面对现实。认为消灭奴隶贩子就能终结阳光城的奴隶制，这是个错误。他们不过是富人的工具，是获取本不该拥有的商品的手段，甚至不用弄脏自己的手。而只要有足够高的需求，没有工具是不可替代的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c60.405": {
+      "target": "因此，问题在于富人。如果你想在这里结束奴隶制，就必须打击需求的源头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c62.405": {
+      "target": "“……而这就是我必须划清界限的地方。阳光城的富人太强大了。与他们对抗是愚蠢的。我只能希望尽量减少伤亡。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c66.405": {
+      "target": "“米哈伊尔……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c68.405": {
+      "target": "卡西垂头丧气，理解了他的意图，尽管她不愿接受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c73.405": {
+      "target": "米哈伊尔转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c75.405": {
+      "target": "“你不是来和他们战斗的，对吧？你的意图是什么？你想做出改变吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c77.405": {
+      "target": "他严厉地看着你，评估你的价值。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c80.405": {
+      "target": "“……在这片沙漠的偏远地区有一座金矿，归萨乌尔所有，但这个事实不为公众所知。被送到那里的奴隶是最不幸的，日复一日地遭受虐待和过度劳动，直到精疲力竭倒下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c82.405": {
+      "target": "萨乌尔通过剥削那里的奴隶获取巨额利润。他可能看起来是一个公正而有价值的奴隶主的典范，但这就是真相。我曾考虑过破坏那个矿场的运作。这……无法抹去那些矿场已经夺走的生命留下的伤痕。但至少可以暂时防止未来的奴隶受苦。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c85.405": {
+      "target": "他看着你和卡西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c87.405": {
+      "target": "“作为奴隶贩子的首领，我不能承担这个任务。但我可以为你提供前往那里的手段，如果你选择去的话。考虑一下吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c89.405": {
+      "target": "说完，那个魁梧的男人回到了洞穴里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c97.405": {
+      "target": "“米哈伊尔……我不知道他在这里做这种工作。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c99.405": {
+      "target": "看起来她仍然不太接受他的所作所为。你保持沉默。希望她会太分心而忘了骂你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c103.405": {
+      "target": "然后，她转向你。看来你没那么容易脱身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c105.405": {
+      "target": "“还有你！你觉得自己在做什么，跑到这么危险的地方来？连一句话都不跟我说！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c107.405": {
+      "target": "她难道不会直接告诉你别来这里吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c109.405": {
+      "target": "“没错！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c119.405": {
+      "target": "在教训了你一顿关于你粗心大意和疏忽的态度之后，卡西终于平静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c121.405": {
+      "target": "“……那么，你真的在考虑去萨乌尔的金矿吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c123.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c123.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c127.405": {
+      "target": "\"我就知道是这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c132.405": {
+      "target": "\"你不需要有所保留。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c136.405": {
+      "target": "不管我说什么，你都要去，对吧？如果米哈伊尔说那是个危险的地方，那一定真的很危险。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c138.405": {
+      "target": "卡西皱起了眉头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c140.405": {
+      "target": "\"我去跟米哈伊尔谈谈，看看他到底在计划什么。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.320": {
+      "target": "奴隶贩子藏身处",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e7.p0.c7.405": {
+      "target": "\"自从你来了之后，一切都乱了套。我知道事情不会一成不变，但这不代表我准备好了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "看看我这黑眼圈！我紧张得晚上都睡不着！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "\"我不知道米哈伊尔为什么让你们为所欲为。但这不是我该质疑他的决定的时候。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "\"在入口处安排守卫很重要，这样可以防止奴隶逃跑，也能阻止外人闯入。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "对了，你是新来的吧？你可能也得担任守卫，做好准备吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "那里有个人……是个奴隶贩子！他还没注意到你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "\\c[18]如果你在这里被发现，可能会有危险……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.102.0": {
+      "target": "试图虚张声势",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.102.1": {
+      "target": "悄悄溜过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.102.2": {
+      "target": "不要靠近",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c18.405": {
+      "target": "当你开始靠近时，突然听到身后传来声响。是奴隶贩子的车队！它追上你了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c21.405": {
+      "target": "奴隶贩子们涌进洞穴，迅速包围了你！他们很快抓住了你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c33.405": {
+      "target": "当你开始靠近时，突然听到身后传来声响。是奴隶贩子的车队！它追上你了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "奴隶贩子们涌进洞穴，迅速包围了你！他们很快抓住了你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "你平静地走向奴隶贩子。他看到你时吓了一跳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "\"嗯？你他妈从哪儿冒出来的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c13.405": {
+      "target": "你成功说服奴隶贩子，让他们以为你是自己人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "\"好吧，你大概不是可疑的人。进去吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c22.405": {
+      "target": "你试图说服奴隶贩子，但失败了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c24.405": {
+      "target": "\"怎么，你以为我是三岁小孩？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "他一边和你扭打，一边大喊着叫其他人！很快，你被包围了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c34.405": {
+      "target": "你试图说服奴隶贩子，但失败了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c36.405": {
+      "target": "\"怎么，你以为我是三岁小孩？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c38.405": {
+      "target": "他一边和你扭打，一边大喊着叫其他人！很快，你被包围了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "他们剥光你的衣服，把你的双臂反绑在身后，还锁住了你的脖子。然后他们带你深入地下，穿过好几个房间，其中有一个看起来像是刑讯室……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "你来到一间牢房。在那里，你看到几个被关在笼子里的俘虏。他们看起来很不高兴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "你被押进笼子。奴隶贩子锁上门，把你一个人留在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "你试图偷偷溜过奴隶守卫……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "你成功通过了！你走下楼梯，没人注意到你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "然而，就在你这么做的时候，你撞上了洞穴里的其他奴隶贩子。他们立刻认出你是入侵者，把你抓住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c31.405": {
+      "target": "\"嘿，你在那儿干什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c33.405": {
+      "target": "奴隶贩子抓住了你！他一边和你扭打，一边大喊着叫其他人！很快，你被包围了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

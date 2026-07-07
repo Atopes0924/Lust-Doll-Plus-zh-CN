@@ -1,0 +1,322 @@
+{
+  "_meta": {
+    "sourceFile": "Map407.json",
+    "entryCount": 43,
+    "translatedCount": 43,
+    "updatedAt": "2026-07-06T18:34:19.392Z",
+    "formattedAt": "2026-07-06T18:35:01.693Z"
+  },
+  "entries": {
+    "e1.p0.c19.122": {
+      "target": "Camilla用她的藤蔓困住了Nymosa！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"Camilla is holding Nymosa captive with her vines!\""
+    },
+    "e1.p0.c59.405": {
+      "target": "卡米拉突然扭动起来，仿佛在被抚摸！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c62.405": {
+      "target": "\"啊嗯~..！谁在摸我的花苞？嗯...别碰那里..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c14.102.0": {
+      "target": "揉她的胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c14.102.1": {
+      "target": "偷花瓣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c22.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c3.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "村民们冲出来，围住卡米拉，抓住她的藤蔓，试图让她放开尼莫莎！她忙着应付他们，顾不上你了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "\"嘿！放开我的藤蔓！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "卡米拉还在和村民们纠缠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c28.405": {
+      "target": "村民们把尼莫莎从卡米拉的魔爪中拉了出来！他们带着她跑掉了，留下你和卡米拉！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c30.405": {
+      "target": "\"哼！算了。现在就剩你和我了，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.122": {
+      "target": "你面对`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e7.p0.c60.405": {
+      "target": "突然，卡米拉放开了尼莫莎！她趁卡米拉把注意力转向你时迅速逃走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c62.122": {
+      "target": "你面对`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e7.p0.c67.405": {
+      "target": "你注意到她正在释放花粉云！防毒面具能过滤一部分，但效果不会持续太久！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c71.405": {
+      "target": "你注意到她正在释放花粉云！你的抵抗力正在减弱……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.320": {
+      "target": "卡米拉",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e11.p0.c7.405": {
+      "target": "你挣脱了卡米拉的藤蔓！在她再次抓住你之前，你迅速爬开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你拉扯着卡米拉的藤蔓，试图挣脱！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "`Enemy正努力用藤蔓捆住尼莫莎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "\"嘿，别动！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "`Enemy的藤蔓向你抽来，反复拍打你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "`Enemy用贪婪的眼神看着你..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "\"我会好好享受你完全属于我的时刻……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c62.405": {
+      "target": "`Enemy的藤蔓正在向后扬起..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c70.405": {
+      "target": "`Enemy的藤蔓试图缠绕你！你设法逃脱了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c78.405": {
+      "target": "`Enemy的藤蔓缠绕住你的身体，将你俘虏！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c81.405": {
+      "target": "\"哈哈，抓住你了！有本事就逃啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c88.122": {
+      "target": "你被Camilla的藤蔓缠住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're held in Camilla's vines!\""
+    },
+    "e13.p0.c13.405": {
+      "target": "卡米拉的藤蔓毛发拂过你的身体，挑逗着你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用藤蔓以近乎爱抚的方式抱着你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.405": {
+      "target": "\"别出声，很快就结束了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c40.405": {
+      "target": "`Enemy的藤蔓紧紧缠绕着你，将你牢牢束缚！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.405": {
+      "target": "你跳进去，从卡米拉身上摘下几片花瓣！这应该足够尼莫萨的魔法了……最好赶紧跑回去交给她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "卡米拉的藤蔓缠住你的身体，这么远的距离也能轻松够到你！你逃不掉了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c15.405": {
+      "target": "\"我不知道你在想什么，但既然你这么心甘情愿地跳进我的怀抱，我也只能回应你了，不是吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.122": {
+      "target": "你被Camilla的藤蔓缠住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're held in Camilla's vines!\""
+    },
+    "e15.p0.c25.405": {
+      "target": "你想抓一些卡米拉的花瓣，但她的藤蔓把你弹开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c28.405": {
+      "target": "\"你以为你在干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c7.405": {
+      "target": "你揉捏卡米拉巨大的乳房，享受它们沉重的分量！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c12.405": {
+      "target": "你跳到她身后，伸手环住卡米拉的大奶子，用力揉捏，让她尖叫起来！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.405": {
+      "target": "你的手掌填满了卡米拉丰满的胸部，在上面摩擦！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

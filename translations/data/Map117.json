@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "sourceFile": "Map117.json",
+    "entryCount": 18,
+    "translatedCount": 18,
+    "updatedAt": "2026-07-06T18:34:18.395Z",
+    "formattedAt": "2026-07-06T18:34:59.989Z"
+  },
+  "entries": {
+    "e2.p0.c8.405": {
+      "target": "你来到了城市的贫民窟。空气潮湿而发霉。昏暗的灯光隐约照亮了肮脏的街道。这里的人看起来都像混混、强盗，或者干脆就是无家可归者。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c10.405": {
+      "target": "这里看起来确实不是久留之地。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"想过去？5个Creds，交出来！这是Don的命令！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.102.0": {
+      "target": "付钱给他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c6.102.1": {
+      "target": "强行闯过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c6.102.2": {
+      "target": "骗他让你过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c6.102.3": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c16.405": {
+      "target": "你强行从那个暴徒身边挤了过去。当你走过时，他在你身后喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c18.405": {
+      "target": "\"你会后悔这么做的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.405": {
+      "target": "你把那个暴徒耍得团团转！等他反应过来时，你已经从他身边过去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c26.405": {
+      "target": "意识到被你骗了，他在你身后喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c28.405": {
+      "target": "\"你会后悔这么做的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "\"现在想弥补已经太晚了。等着Don知道这事吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p1.c2.405": {
+      "target": "\"呵呵，我警告过你……看看跟Don作对的下场！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p2.c3.405": {
+      "target": "\"那些流浪汉哪来的钱付过路费？有点不对劲……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p2.c7.405": {
+      "target": "\"Don现在让你过去。记住你在为谁干活。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p3.c2.405": {
+      "target": "\"呵呵，谢谢。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p4.c2.405": {
+      "target": "\"你真的给我们惹了很多麻烦。我没办法报复你，但至少可以朝你脚上吐口水。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map276.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.965Z",
+    "formattedAt": "2026-07-06T18:35:00.881Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"如果你有高级通行证，就可以绕过排队直接进入上纽瓦克。但获得通行证的条件极其严格。老实说，没有关系就别想了。这意味着你得和我们这些平民一样排队等着。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "你没有访问权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

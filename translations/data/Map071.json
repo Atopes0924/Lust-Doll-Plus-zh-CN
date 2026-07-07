@@ -1,0 +1,2790 @@
+{
+  "_meta": {
+    "sourceFile": "Map071.json",
+    "entryCount": 397,
+    "translatedCount": 397,
+    "updatedAt": "2026-07-06T18:34:18.275Z",
+    "formattedAt": "2026-07-06T18:34:59.737Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "贫民窟的这一部分是新方舟市无家可归者的“家”。一排排纸板屋沿着墙壁排列，被栅栏和金属碎片隔开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "在远离房屋的角落里，一个铁桶内的火堆为这里的居民提供了温暖。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "唐的巢穴",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c2.405": {
+      "target": "\"这是唐的藏身处。放尊重点！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"如果你在这里没事可做，那就滚开。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "大门紧闭。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p2.c2.405": {
+      "target": "大门紧闭。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p2.c4.102.0": {
+      "target": "请求进入",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p2.c4.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p2.c7.405": {
+      "target": "你告诉守卫你想见唐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p2.c9.405": {
+      "target": "\"唐是个大忙人。他没时间搭理你这种人。滚开！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "营救卡西",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c5.405": {
+      "target": "尝试营救卡西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "阿琳说如果你能把卡西带出来，她会派警察保护卡西。现在唯一的问题是你能不能做到……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "尝试营救卡西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "你仍然没有计划好把卡西带出来后该怎么办。难道就没有办法先确保她的安全吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c16.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c19.405": {
+      "target": "你确定吗？ \\c[10]如果你失败或被抓住，情况可能会对你不利……\\c[0]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.102.0": {
+      "target": "尝试营救",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c20.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c26.405": {
+      "target": "是时候看看你的准备是否奏效了！你开始执行任务，潜入唐的藏身处并营救卡西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "你很快就面临第一个障碍。大门前站着两个打手。你需要通过他们才能进入藏身处。如果他们拉响警报，惊动里面的所有人，那就糟了，所以你最好同时干掉他们两个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "或者，你可以翻墙，希望能在不被他们发现的情况下溜进去。不过窗户上有铁栏杆，而且你可能需要钥匙才能通过门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.405": {
+      "target": "琳琳躲在暗处，等着你行动。如果你还记得，你让她",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c16.405": {
+      "target": "偷门卫的钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.405": {
+      "target": "和你一起打倒门卫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c67.102.0": {
+      "target": "攻击他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c67.102.1": {
+      "target": "勾引他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c67.102.2": {
+      "target": "偷门钥匙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c67.102.3": {
+      "target": "翻墙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c67.102.4": {
+      "target": "暂时撤退",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c83.405": {
+      "target": "还有时间。你应该做好更充分的准备后再试一次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "现在唐的手下已经察觉了你的意图，他的藏身处安保升级了。同时，你成了唐和警察双方的目标，很快被迫离开城市以求自保。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "小鹿来为你送行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.405": {
+      "target": "\"估计很久都见不到你了，`name。抱歉事情没按计划走。你多保重，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "你向她道别，然后前往荒野。也许你可以先躲一阵子，最终再回来，但那会是很久以后的事了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "你现在在藏身处内部。能听到更深处唐的手下的声音。听声音，这里人相当多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c23.405": {
+      "target": "卡西在里面等着。首先，你必须穿过一楼。现在没有回头路了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c31.405": {
+      "target": "你现在在藏身处内部。能听到更深处唐的手下的声音。你尽量算好了时间，让周围人少一些，但对付他们所有人仍然很棘手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "卡西很可能在里面等着。首先，你必须穿过一楼。现在没有回头路了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.405": {
+      "target": "你现在在藏身处内部。能听到更深处唐的手下的声音。你算好了时间，周围人不多。在这种情况下，这已经是最好的情况了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c43.405": {
+      "target": "卡西很可能在里面等着。首先，你必须穿过一楼。现在没有回头路了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "你现在在藏身处内部。能听到更深处唐的手下的声音。你时间算得完美；这里几乎没人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c53.405": {
+      "target": "卡西很可能在里面等着。首先，你必须穿过一楼。现在没有回头路了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c59.102.0": {
+      "target": "冲进去！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c59.102.1": {
+      "target": "偷偷潜入",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c59.102.2": {
+      "target": "谈判",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c3.405": {
+      "target": "卡西救援笔记：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "-请琳琳帮忙偷门卫的钥匙",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "-请琳琳帮忙打倒门卫",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "-从琳琳、小鹿和萨米那里了解了唐的手下的排班",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "-从琳琳和小鹿那里了解了唐的手下的排班",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "-从琳琳和萨米那里了解了唐的手下的排班",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "-从琳琳那里了解了唐的手下的排班",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "-从小鹿和萨米那里了解了唐的手下的排班",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c52.405": {
+      "target": "-从小鹿那里了解了唐的手下的排班",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c60.405": {
+      "target": "-从萨米那里了解了唐的手下的排班",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c70.405": {
+      "target": "-接受了阿琳的帮助。如果你能证明卡西有危险，阿琳会把她置于警方保护之下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c76.405": {
+      "target": "-向阿琳求助。她说贫民区平静时警方不会行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c84.405": {
+      "target": "-由于谣言传播和警方压力，唐暂时把卡西关在地下室。小鹿给了你她牢房的备用钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c90.405": {
+      "target": "-给了几个流浪汉钱，让他们去城里散布唐把卡西当奴隶的谣言。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c96.405": {
+      "target": "-给了流浪汉代表钱，请他们去城里散布唐把卡西当奴隶的谣言。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c105.405": {
+      "target": "-（尚未写下任何内容。）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "你直接冲了进去，直奔最近的那个家伙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "……经过一番激烈的搏斗，你把他们所有人都放倒了！你真是个大块头，不是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c17.405": {
+      "target": "你直接冲进去，直奔最近的那个家伙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "……你很快就被所有人制服了。显然，在敌众我寡的情况下，这并非最明智的主意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.405": {
+      "target": "你攻击了一名守卫！将他击倒后，你转向另一名。他正要向里面的其他人发无线电，却被琳琳从背后点穴击倒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c13.405": {
+      "target": "任务完成后，琳琳向你点点头，然后撤退了。看来接下来你得靠自己了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c16.405": {
+      "target": "搜查他们的身体，找到了一把前门的钥匙。你打开门，溜了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "你独自攻击了两名守卫！看来运气站在你这边！你迅速击倒一名守卫，然后冲向另一名，让他来不及呼叫增援！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c22.405": {
+      "target": "等他倒下后，你搜查他们的身体，找到了一把前门的钥匙。你打开门，溜了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c33.405": {
+      "target": "你攻击了一名守卫！但你高估了他们被击倒的容易程度。突袭失败后，两名守卫转向你。一个牵制住你，另一个向里面的所有人发无线电。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c35.405": {
+      "target": "在这种不利情况下，琳琳根本无法帮你。你别无选择，只能撤退。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c39.405": {
+      "target": "你独自攻击了两名守卫！……这证明是个错误。你无法迅速击倒其中一人，被迫与他扭打，而另一人则呼叫了里面的其他人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c41.405": {
+      "target": "在所有人都警觉的情况下，你根本无法进去救卡西。你被迫撤退……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c9.405": {
+      "target": "是时候展现魅力了。你摆出一个诱人的姿势，大声问道，难道就没有强壮的男人愿意安慰一个孤独的`girl吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "……看来你引起了他们的注意。你靠近他们，用你的魅力挑逗他们的欲望。没过多久，他们就对你言听计从……当然，这只是比喻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "现在，虽然和他们放纵一番很诱人，但你还有任务在身。这样的机会不会再有了，所以你必须抓住它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c27.102.0": {
+      "target": "偷钥匙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c27.102.1": {
+      "target": "攻击他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c34.405": {
+      "target": "守卫们完全分心，琳琳轻而易举地从他们口袋里偷走了钥匙！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c36.405": {
+      "target": "等她拿到钥匙撤退后，你挑逗地后退，告诉他们如果想要更多，就去脱衣舞俱乐部找你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c45.405": {
+      "target": "你在别处与琳琳会合。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c47.405": {
+      "target": "\"拿到钥匙了，老大~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c49.405": {
+      "target": "你感谢她的帮助，从她手中接过门钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c60.405": {
+      "target": "以调情为幌子，你搜查他们身上是否有钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c62.405": {
+      "target": "……有了！肯定是这个。你迅速把它揣进口袋，然后挑逗地退开，告诉他们如果想要更多，就来脱衣舞俱乐部找你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c69.405": {
+      "target": "以调情为幌子，你搜查他们身上是否有钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c71.405": {
+      "target": "……糟了，你好像找不到。你不想拖太久以免引起怀疑，于是挑逗地退开，告诉他们如果想要更多，就来脱衣舞俱乐部找你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c84.405": {
+      "target": "你利用他们的破绽，迅速勒晕了其中一人！另一个人还没来得及警觉，就被琳琳用某种穴位攻击击倒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c86.405": {
+      "target": "\"轻松搞定~。琳琳现在回去了，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c88.405": {
+      "target": "你感谢她的帮助。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c91.405": {
+      "target": "搜查他们的身体，找到了一把前门钥匙。你打开门，溜了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c100.405": {
+      "target": "近距离接触，你制服他们的机会大得多……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c102.405": {
+      "target": "等他们倒下后，你搜查他们的身体，找到了一把前门钥匙。你打开门，溜了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c109.405": {
+      "target": "近距离接触，你制服他们的机会大得多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c111.405": {
+      "target": "……但即便如此还是不够。你没能及时打晕他们，导致其中一人察觉并逃脱，然后叫来了增援。你被迫撤退。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "你想出一个可信的故事来分散他们的注意力，向守卫打招呼并走上前去，调整位置让他们转身时背对着琳琳。你与他们交谈时，她从藏身处出来，开始仔细搜查他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c14.405": {
+      "target": "你分散他们的注意力，直到看见琳琳向你示意并撤退。你结束对话，向他们道谢，然后离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c21.405": {
+      "target": "你在别处与琳琳会合。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c23.405": {
+      "target": "\"拿到钥匙了，老大~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c25.405": {
+      "target": "你感谢她的帮助，从她手中接过门钥匙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c33.405": {
+      "target": "……你的谈话进展不顺利。也许你该多准备一下，或者编个更好的故事，但照这样下去，他们不会分心太久的……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c35.405": {
+      "target": "最后，你必须在他们起疑之前停下来。你明确表示谈话即将结束，给琳琳时间脱身，然后感谢他们并离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c42.405": {
+      "target": "你在别处与琳琳碰面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c44.405": {
+      "target": "“抱歉老板，没有钥匙。也许可以改用催眠守卫？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c46.405": {
+      "target": "此时再和他们说话就太可疑了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c54.405": {
+      "target": "不靠近并分散他们的注意力是不可能的。你怀疑他们不会让你轻易得手。你需要别人帮忙才能做到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c4.405": {
+      "target": "拿着门钥匙，你在墙边找了个隐蔽的地方。你跳起来，双腿一甩翻过墙，落入了巢穴内部。悄悄绕回前门，你打开门锁溜了进去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c10.405": {
+      "target": "如果没有办法进去，翻墙毫无意义！你应该先想办法进去再尝试这个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c7.405": {
+      "target": "你采取隐秘的方式，试图在不被任何人发现的情况下潜行过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "……花了一些时间，但你未被察觉地通过了！希望出去时也能再来一次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "你采取隐秘的方式，试图在不被任何人发现的情况下潜行过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "……进展不顺利。他们人太多了，无论你多么隐蔽地移动，都无法不被发现。你很快就被所有人制服并控制住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.405": {
+      "target": "你走出去，大胆宣称你要通过，如果他们识相的话就不该阻拦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c9.405": {
+      "target": "……不知怎的居然成功了！凭借三寸不烂之舌，你说服了那里的人，如果他们珍惜健康就赶紧离开。希望他们也能把门口守卫带走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c17.405": {
+      "target": "你走出去，大胆宣称你要通过，如果他们识相的话就不该阻拦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "……你的虚张声势轻易被识破。你很快就被所有人制服并控制住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "你被带到唐面前。他被保镖们簇拥着，凯西躺在他旁边的地板上。她抬头看着你，既担心又困惑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c8.405": {
+      "target": "\"哎呀，这不是可爱的`name吗。是什么让像你这样迷人的`lass会翩然来到我的巢穴？如果我没记错，我们的交易已经明确结束了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.405": {
+      "target": "你沉默地瞪着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c13.405": {
+      "target": "“不……难道说？你见识了我的财富后，是不是想着能用它们换来各种干净和肮脏的奖赏，于是跑来想据为己有？千万别告诉我这是真的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "“……不，不是这样，对吧？你想要的……比我的财富能提供的任何东西都更珍贵。你竟敢用贪婪的眼睛盯着！你想偷走我心爱的宠物！你这个混蛋！我要杀了你！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c1.405": {
+      "target": "根据小鹿的情报，卡西现在应该在地下室。你走下台阶，进入地下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c10.405": {
+      "target": "你发现她坐在其中一个牢房里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c12.405": {
+      "target": "(\"`Name？你在这里做什么？\")",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c14.405": {
+      "target": "她看到你时低声说道，猫脸上露出震惊的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c16.405": {
+      "target": "你告诉她你要带她离开这里。你试了试小鹿给你的钥匙开门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c23.405": {
+      "target": "……门开了！你打开门，让卡西出来。该离开这里了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c25.405": {
+      "target": "\"好……好吧……告诉我该怎么做！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c32.405": {
+      "target": "你和卡西上到一楼。暴徒们还在那里。你得再次穿过他们才能到达出口，这次还带着卡西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c38.405": {
+      "target": "你和卡西上到一楼。幸好，暴徒们还没恢复过来。你们俩轻松地走出了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c44.405": {
+      "target": "你和卡西上到一楼。幸好，暴徒们还没回来。你们俩轻松地走出了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "你让卡西出去。老大很快明白了你的意图。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "\"等等！你在想什么？我……我和警察有关系，你知道吗！你要是伤害我，不会有好果子吃的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "当他意识到威胁没用时，他改变了策略。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c10.405": {
+      "target": "\"你……你想要什么？我有钱。我有势力！你在贫民窟想要什么，都给你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "你唯一想要的就是保护卡西不受他伤害。即使他现在放你们俩走，也说不准他什么时候会再找她麻烦。除非……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "\"……！不……！住手，求你了！来人……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c23.405": {
+      "target": "看到你出来，卡西犹豫地走近你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c25.405": {
+      "target": "\"`Name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c27.405": {
+      "target": "你告诉她你们俩需要尽快离开这里。她点点头，然后默默地跟着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c40.405": {
+      "target": "在巢穴外面，你看到了小鹿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c42.405": {
+      "target": "\"`Name！天啊……她一定是卡西。你真的做到了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c44.405": {
+      "target": "她怎么知道在这里能找到你？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c46.405": {
+      "target": "\"闯进唐的藏身处，还和他的手下打了一架？这可算不上多隐蔽的行动。行了，这里不安全。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c54.405": {
+      "target": "她带你从酷刑架俱乐部的后门进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c56.405": {
+      "target": "\"好了，我们在这儿可以谈谈。你是怎么把她弄出来的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c58.405": {
+      "target": "你告诉了她发生的事情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c62.405": {
+      "target": "\"哦天哪，你……杀了唐？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c64.405": {
+      "target": "你点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c66.405": {
+      "target": "\"`Name，你不能随便杀人，不管你觉得他有多该死！尤其是在这里，在新方舟城！这可能是地球上最后几个法律还管用的地方之一了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c69.405": {
+      "target": "……警察绝不会放过这件事。唐虽然是个混蛋，但他也是他们的人。正因如此，他才能一直这么混蛋下去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c71.405": {
+      "target": "你不能留在这里。要是他们抓到你，会把你关起来，甚至更糟。你必须离开这座城市。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c75.405": {
+      "target": "……也许吧，但卡西不用。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c77.405": {
+      "target": "\"嗯？\"卡西看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c79.405": {
+      "target": "\"没错。如果唐不在了，就没人会再追她了。她可以留在这里，自由地生活。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c85.405": {
+      "target": "无论如何，你越早动身越好。你和卡西道别，然后出发了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c93.405": {
+      "target": "做了些简单的准备后，你和福恩穿过下水道，来到荒野。等到了足够安全的地方，她停了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c95.405": {
+      "target": "\"……好吧，我只能送到这儿了。估计要过很久才能再见到你了，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c99.405": {
+      "target": "你会想念她的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c101.405": {
+      "target": "\"我也是。我还没见过谁愿意为了卡西做你做的事。我有点羡慕她。我会确保她没事，帮她重新站起来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c103.405": {
+      "target": "你指望她了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c111.405": {
+      "target": "\"`Name！等等！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c113.405": {
+      "target": "是卡西。她正跑着追赶你们俩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c115.405": {
+      "target": "\"哈……哈……等等……我跟你们一起走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c119.405": {
+      "target": "她不该来。待在那些墙里面，她的机会要大得多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c121.405": {
+      "target": "\"我不在乎！我现在自由了，对吧？所以我想去哪儿就去哪儿！……再说了，我讨厌人多的地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c123.405": {
+      "target": "\"你确定吗？外面会很艰难的。\" 小鹿问她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c127.405": {
+      "target": "\"……我确定。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c129.405": {
+      "target": "小鹿摇了摇头，悲伤地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c131.405": {
+      "target": "\"替我照顾好`name，好吗？你知道`they有多让人操心。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c135.405": {
+      "target": "你向小鹿道别，然后你们俩出发了。你不知道外面有什么在等着你，但至少你和卡西自由了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c137.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c8.405": {
+      "target": "你走上楼梯，接近老大的房间。卡西应该在里面……还有老大和他的保镖。你感觉那两个人会比刚才那些暴徒难对付得多。你不太可能在不被他们发现的情况下把卡西偷偷带出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c10.405": {
+      "target": "你可以尝试谈判释放她。或者你可以战斗。但如果楼下还有人，他们肯定会听到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "……豁出去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c18.405": {
+      "target": "你闯了进去。卡西认出了你，猛地跳了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c20.405": {
+      "target": "\"`N-Name！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c23.405": {
+      "target": "老大也很惊讶。不过他见到你显然没那么高兴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c25.405": {
+      "target": "\"搞什么……你他妈来这里干什么，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c27.102.0": {
+      "target": "战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c27.102.1": {
+      "target": "谈判",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c6.405": {
+      "target": "你追着保镖，打算干掉他们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c8.405": {
+      "target": "……如果你打算这么做的话，或许应该先解决楼下的暴徒。听到骚动，他们上楼找到了你。你很快就被制服并控制住了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c13.320": {
+      "target": "保镖",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e24.p0.c38.405": {
+      "target": "你很快就被制服了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c40.405": {
+      "target": "\"那么，我得说，`name，你突然出现可真把我吓了一跳！我宽恕了你的罪行和无礼，结果这就是我得到的回报！我真该从一开始就这么做！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c2.405": {
+      "target": "你问你们俩能不能谈谈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c4.405": {
+      "target": "\"好吧，为什么不呢？既然你已经如此热情地不请自来，进了我的宅邸。你想讨论什么话题？要不要来杯清凉的饮料？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c8.405": {
+      "target": "你想谈谈卡西。具体来说，是释放她的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c10.405": {
+      "target": "\"嚯嚯，请问，我为什么要考虑这个想法？我想我已经说过，她是我的宠物。把她放归野外就等于遗弃她，你不觉得吗？如果我对我的宝贝这么做，那我还算什么有爱的主人？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c13.405": {
+      "target": "卡西不是宠物。她是个完全成年、独立的女性。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c15.405": {
+      "target": "\"好吧，恐怕我们只能走文明路线，求同存异了。现在，如果你没有别的事要谈，我想你已经不受欢迎了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c17.405": {
+      "target": "他的保镖开始向你逼近。看来谈判已无可能。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c8.405": {
+      "target": "他向手下示意！卡西跳了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c10.405": {
+      "target": "\"等、等等！别杀`them！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c15.405": {
+      "target": "老大阻止了他们。他转向她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c17.405": {
+      "target": "\"不？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c19.405": {
+      "target": "\"喵...请放了`them吧...喵...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c21.405": {
+      "target": "卡西羞愧地脸红着，为你的性命求情。他思考了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c26.405": {
+      "target": "\"看来我的宠物对你很有好感。你不高兴吗，`name？也许我不会杀了你。毕竟那会伤了我宝贝脆弱的心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c28.405": {
+      "target": "……但我也不能放你走。万一你再试一次呢。……我知道了！你可以当我小天使的玩伴！我不在她身边时，她总是很孤独。就这么定了。从现在起，你就是我们的狗了。你们俩最好好好相处，嘎哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c32.405": {
+      "target": "你勉强逃过一死。但看来你将遭受和卡西同样的命运，被囚禁在这里，供老大和他的手下取乐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c34.405": {
+      "target": "至少从现在起，你和卡西会在一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c36.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c68.405": {
+      "target": "你的物品被没收，双手被铐住。更屈辱的是，你现在戴着项圈和发饰……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c70.405": {
+      "target": "这间牢房暂时就是你的房间了。有一张行军床，其他没什么值得注意的。看来他们允许你四处走动，只要不离开藏身处就行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c78.405": {
+      "target": "你被扒光了所有物品，还戴上了手铐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c80.405": {
+      "target": "这间牢房暂时就是你的房间了。有一张行军床，其他没什么值得注意的。看起来只要你不离开藏身处，他们就会让你四处走动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c3.405": {
+      "target": "\"那么，我得说，`name，你突然冒出来可真把我吓了一跳！我宽恕了你的罪行和无礼，结果这就是我得到的回报！我真该从一开始就这么做！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c3.405": {
+      "target": "看到你打倒了他的守卫，唐的脸色变得苍白。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c5.405": {
+      "target": "\"你们这群废物！我花钱雇你们有什么用！？楼下怎么没人上来！？人都去哪了！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c7.405": {
+      "target": "显然，你已经解决了他们。唐的脸色更加苍白了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c13.405": {
+      "target": "\"好了好了，行！我放她走。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c15.405": {
+      "target": "他解开了卡西的项圈。她迅速跑到你身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c17.405": {
+      "target": "\"行了，走吧。走！你已经得到你想要的了吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c20.102.0": {
+      "target": "饶他一命",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c20.102.1": {
+      "target": "杀了他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c23.405": {
+      "target": "饶了唐？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c24.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c24.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c35.405": {
+      "target": "你确定要杀了他吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c36.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c36.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e29.p0.c3.405": {
+      "target": "你让卡西到外面去。唐立刻明白了你的意图。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c5.405": {
+      "target": "\"等等！你想干什么？我……我和警察有联系，你知道吗！你要是伤害我，不会有好下场的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c8.405": {
+      "target": "当他意识到威胁不起作用时，他改变了策略。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c10.405": {
+      "target": "\"你……你想要什么？我有钱。我有影响力！你在贫民窟想要什么，都可以给你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c12.405": {
+      "target": "你唯一想要的就是保护卡西不受他伤害。即使他现在放你们俩走，也不知道他什么时候会再来找她。除非……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c14.405": {
+      "target": "\"……！不……！住手，求你了！来人……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c19.405": {
+      "target": "你在即将打倒他时停了下来。你凑近他，低声咆哮。如果他再碰卡西一下，你会把这件事做完。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c21.405": {
+      "target": "\"啊……啊……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c24.405": {
+      "target": "等等……他硬了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c26.405": {
+      "target": "不管怎样，总之你完事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c30.405": {
+      "target": "你完事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c39.405": {
+      "target": "看到你出来，卡西犹豫地走近你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c41.405": {
+      "target": "\"`Name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c43.405": {
+      "target": "你告诉她你们俩得尽快离开这里。她点点头，然后安静地跟着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c55.405": {
+      "target": "在巢穴外面，你看到了小鹿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c57.405": {
+      "target": "\"`Name！天哪……她一定是卡西。你真的做到了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c59.405": {
+      "target": "她怎么知道来这里找你？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c61.405": {
+      "target": "\"闯入唐的藏身处，还跟他的手下打起来？这可不是什么低调的行动。来吧，这里不安全。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c69.405": {
+      "target": "她带你从刑架俱乐部的后门进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c71.405": {
+      "target": "\"好了，我们可以在这里谈。你是怎么把她弄出来的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c73.405": {
+      "target": "你告诉她发生了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c76.405": {
+      "target": "\"嗯。好吧，你确实把她弄出来了。现在的问题是，接下来怎么办？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c78.405": {
+      "target": "你还没真正决定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c80.405": {
+      "target": "\"唐不会一直被那个威胁吓住。相反，如果他想要保住自己的位置，就必须来找你。想想看：你闯入他的巢穴，打倒他的手下，从他手里抢走卡西。如果他让你逍遥法外，他的名声只会更糟。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c82.405": {
+      "target": "你能对付他和他的手下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c86.405": {
+      "target": "\"如果城里的警察也在追捕你，那就不行了。唐是他们控制贫民窟的有用工具。他们不会坐视不管。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c88.405": {
+      "target": "……我不想这么说，但你恐怕得离开这座城市了。你不可能在这里生活下去，同时躲避唐和警察的追捕……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c93.405": {
+      "target": "……你们两个必须离开这座城市？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c95.405": {
+      "target": "\"我看不出有其他办法……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c97.405": {
+      "target": "你看着卡西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c101.405": {
+      "target": "……如果是为了保护她，那也没关系。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c103.405": {
+      "target": "\"`Name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c105.405": {
+      "target": "\"……来吧。你等得越久，风险就越大。\"小鹿说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c113.405": {
+      "target": "快速准备一番后，你和卡西跟着小鹿穿过下水道，来到荒野。当你们足够安全时，她停了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c115.405": {
+      "target": "\"……好吧，我只能送到这儿了。估计要过很久才能再见到你了，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c119.405": {
+      "target": "你会想念她的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c121.405": {
+      "target": "\"我也是。我从未见过有人愿意为卡西做到这种地步。我都有点嫉妒她了。你们俩要保重，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c125.405": {
+      "target": "你向小鹿道别，然后你们俩出发了。你不知道前方有什么在等着你，但至少你和卡西自由了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c127.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c4.405": {
+      "target": "……现在有个主意。如果你为了索尼娅的项目绑架唐呢？如果有人更该被做成沙虫的卵囊，那一定是他，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c6.405": {
+      "target": "话说回来，如果唐长时间不在，贫民窟的情况肯定会发生剧变。如果你想继续朝这个方向走，你应该做好准备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c8.405": {
+      "target": "\\c[4]（选择此选项将结束游戏。请先存档再继续。）\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c10.102.0": {
+      "target": "绑架他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c10.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c14.405": {
+      "target": "你决定为了索尼娅的项目绑架唐！现在的问题是，你该如何下手？你可以像上次一样，闯入他的藏身处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c16.405": {
+      "target": "但有一个更直接的方法接近他，前提是某个人同意这么做……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c27.405": {
+      "target": "\"你想干什么？能再跟我说一遍吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c29.405": {
+      "target": "……也许这并不像你想的那么简单。你向阿琳再次说明了你的计划，现在才意识到这可能不是什么天才主意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c31.405": {
+      "target": "\"让我把话说清楚。你想让我，一名执法官，参与绑架平民，然后把他们交给第三方，让他们对其做不可描述的事情？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c33.405": {
+      "target": "……可以这么说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c37.405": {
+      "target": "阿琳眯起眼睛看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c39.405": {
+      "target": "“让警察去犯罪……你一定很轻视我的职业，`name。或者你只是轻视我。是哪一个呢，我很好奇？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c41.405": {
+      "target": "她看起来像是要立刻掏出手铐当场逮捕你……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c43.102.0": {
+      "target": "说是为了惩罚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c43.102.1": {
+      "target": "说是为了正义",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c55.405": {
+      "target": "“为了……`term？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c57.405": {
+      "target": "阿琳停顿了一下。她似乎在仔细考虑你的话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c62.405": {
+      "target": "“呵呵呵，你这狡猾的老鼠，`name……别以为我不知道你在打什么算盘！不过好吧。如果是为了",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c65.405": {
+      "target": "惩罚，那么一个女王对她的小奴执行正义并无可疑，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c69.405": {
+      "target": "正义，那么一个警官惩罚一个众所周知的罪犯并无可疑，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c73.405": {
+      "target": "尤其是像那家伙一样的猪。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c75.405": {
+      "target": "关于这一点你可能有很多话要说，但我们就此打住吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c83.320": {
+      "target": "新方舟城",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e30.p0.c89.405": {
+      "target": "下一次阿琳与唐会面时，你跟着去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c95.405": {
+      "target": "“嘿宝贝，今晚鞭子能不能轻点？我的屁股上次还在叫苦呢。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c99.405": {
+      "target": "“嘿宝贝，没想到你会约我在俱乐部外面见面。有什么事吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c105.405": {
+      "target": "然后他看到了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c107.405": {
+      "target": "“你！？宝贝，`what're他们在这里干什么？你不能——”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c114.405": {
+      "target": "“闭嘴，猪！你的报应来了！是时候",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c117.405": {
+      "target": "接受惩罚了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c121.405": {
+      "target": "正义必将得到伸张！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c125.405": {
+      "target": "阿琳迅速抽打唐，打断了他的话。她走到他身后，给他铐上手铐，从背后推着他走！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c127.405": {
+      "target": "\"宝、宝贝！？怎么回事？我们要去哪？嘿，你不用推！我自己走！我自己走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c133.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e31.p0.c8.405": {
+      "target": "门口的守卫仍然昏迷不醒。你和卡西迅速从前门离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c13.405": {
+      "target": "门口的守卫还在大门旁。你和卡西绕到墙的另一边，然后翻墙出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c17.405": {
+      "target": "门口的守卫不在大门旁。你和卡西迅速从前门离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c27.405": {
+      "target": "就这样，你们出来了！你把卡西带到刑架俱乐部后面，在那里见到了福恩。她招呼你们从后门进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c32.405": {
+      "target": "安全进入后，你稍微放松了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c34.405": {
+      "target": "\"干得好，`name！你做到了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c36.405": {
+      "target": "福恩祝贺你任务完成。阿琳也在那里。她冷冷地看着你们三个。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c40.405": {
+      "target": "卡西躲在你身后，犹豫地看着她们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c42.405": {
+      "target": "\"他们是谁，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c44.405": {
+      "target": "你向她介绍了她们，并告诉她她们帮忙把她救了出来。至少其中一个是这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c49.405": {
+      "target": "\"还没结束。一旦唐发现，他会把贫民窟和城市翻个底朝天来找她。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c51.405": {
+      "target": "最好在那之前和他见一面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c60.405": {
+      "target": "福恩安排你和唐在俱乐部见面。你独自在其中一个私人房间里等他。其他人在别处的安全地点等候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c64.405": {
+      "target": "没过多久，他和他的两个保镖来见你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c66.405": {
+      "target": "\"`Name。早该知道这一切都是你搞的鬼。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c68.405": {
+      "target": "也向他问好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c71.405": {
+      "target": "\"我相信你拿了我一样东西，我想要回来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c73.405": {
+      "target": "也许吧。他能更具体地说说那是什么吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c75.405": {
+      "target": "“……当然是我心爱的宠物。就是不久前你从我藏身处偷走的那只？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c77.405": {
+      "target": "他可真自以为是。宠物足够作为阿琳的证据吗？她应该正在某个地方听着吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c80.405": {
+      "target": "“你以为这里会发生什么？你不可能以为你能把她从我身边夺走吧？我控制着整个贫民窟。城里的警察都站在我这边。我的人包围了这栋楼，随时听我命令行动。你居然没逃出城，反而来要求见我，这让我觉得你要么是愚蠢的勇敢，要么就是纯粹的愚蠢。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c82.405": {
+      "target": "“我再问你一次。你觉得你能对我做什么？最好是个好理由，因为作为回报，我会确保你永远没有机会再跟我作对，或者跟任何人作对。而如果你现在就把卡西还给我，我可以让你离开这座城市，条件是你永远别再回来。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c86.405": {
+      "target": "也许是时候改变策略了。你告诉他卡西应该获得自由。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c88.405": {
+      "target": "“她是我的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c90.405": {
+      "target": "她不是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c92.405": {
+      "target": "“我买了她！我照顾她！是我！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c94.405": {
+      "target": "她是个成年人，有能力照顾自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c96.405": {
+      "target": "“你根本不知道我是从怎样一个地狱般的地方救出她的。要说的话，她应该感激我为她所做的一切！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c98.405": {
+      "target": "……他根本没打算放她走。你早就料到了。阿琳还没听够吗？她在哪儿？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c104.405": {
+      "target": "门开了。终于，阿琳走了进来。看到警服，保镖们站了起来。教父有些动摇，但很快恢复了镇定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c106.405": {
+      "target": "“该死，我不知道这俱乐部还玩角色扮演。你是来逮捕我的吗，甜心？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c108.405": {
+      "target": "她笑了，像捕食者逼近猎物。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c110.405": {
+      "target": "“你难道不想吗？不如你反抗一下，让这事变得有趣些？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c112.405": {
+      "target": "她语气中的某种东西让他们明白这不是虚张声势。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c115.405": {
+      "target": "“我是不是该提醒你你在跟谁说话？你的上级没跟你说清楚我不是好惹的吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c117.405": {
+      "target": "“哦，相信我，我知道。这一切都会是，怎么说来着……‘非正式记录’~？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c119.405": {
+      "target": "她朝他们走近一步。保镖们挡在前面。你明智地退到一边，让开道路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c121.405": {
+      "target": "\"你抓不了我！太阳还没下山我就能出狱！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c123.405": {
+      "target": "\"别担心。我打算做的可不止是逮捕你。这就是'非正式记录'的有趣之处，很多事都不会被上报~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c128.405": {
+      "target": "听够了，唐向他的保镖们示意。他们向她冲去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c132.405": {
+      "target": "……他们下场很惨。不到十秒钟，他们就全躺在地上了。现在唐和阿尔琳之间没有任何阻碍了。她把他逼到角落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c135.405": {
+      "target": "\"好了。现在碍事的人都清走了，我们不如来场坦诚的谈心？就我们俩？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c137.405": {
+      "target": "\"搞什么鬼！？你是警察，不是吗！？你真想这么轻易丢掉警徽吗！？你为什么要为她做到这个地步！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c141.405": {
+      "target": "她抓住他的衣领，把他拉近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c143.405": {
+      "target": "\"你要是以为我是为了那只小猫娘才这么做，那你就是个蠢货。我得说，你撩拨我已经很久了。就坐在你那个有组织犯罪的宝座上，日复一日地享受腐败和不公带来的好处！你说得对。我们警察确实拿你没办法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c145.405": {
+      "target": "但这不代表我现在不能找点乐子。我等了很久才等到你落在我手里。相信我，我不会浪费这个机会~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c148.405": {
+      "target": "也许最好把剩下的事交给阿尔琳。你离开房间，随手关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c150.405": {
+      "target": "\"过来，小猪猪！给我叫！我要听你求饶！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c152.405": {
+      "target": "\"不，不要！离我远点，你这个疯女人！……啊啊啊——！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c157.405": {
+      "target": "过了很久，尖叫声和暴力声响从紧闭的门后传出。最终，阿尔琳从房间里出来。她全身赤裸，只戴着警帽，看起来相当满足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c166.405": {
+      "target": "\"好消息。唐已经同意从今以后不再骚扰那只猫娘了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c168.405": {
+      "target": "等等，真的？这么容易？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c170.405": {
+      "target": "\"你对他做了什么？\"福恩问道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c172.405": {
+      "target": "\"没什么。只是对他那粉嫩的犯罪屁股施以了猛烈而公正的正义。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c176.405": {
+      "target": "……好吧，如果他同意了，那这事是不是就解决了？卡茜不需要再被警方保护了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c178.405": {
+      "target": "\"这样也好，因为那本来也行不通。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c181.405": {
+      "target": "等等，什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c183.405": {
+      "target": "\"警察局可没那么多预算一直保护她。除非她想永远蹲在咱们的牢房里。我只是嘴上答应，好让你让我参与你的小计划。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c185.405": {
+      "target": "那要是他没同意放过卡西呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c187.405": {
+      "target": "阿琳耸耸肩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c189.405": {
+      "target": "\"不知道。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c193.405": {
+      "target": "她是最差劲的警察。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c195.405": {
+      "target": "\"嘿，别叽叽歪歪了。事情不是解决了吗？猫女因为我的行动自由了，所以我是最好的警察。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c200.405": {
+      "target": "\"所以他不会报复你对他做的事？\"福恩问道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c202.405": {
+      "target": "\"不。不过，有一个条件。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c204.405": {
+      "target": "他让我以后再来一次。天哪，他要是爽到了那还算惩罚吗？总之，为了这个，我要用这个俱乐部的场地。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c207.405": {
+      "target": "\"什么？为什么？直接在他老巢干不就行了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c209.405": {
+      "target": "\"不，要是他经常被警察揍，面子上不好看。但要是他花钱找女施虐者，好像就没问题？我不知道，反正他出钱。而且，他妈的，揍他那肥屁股还能拿钱？何乐而不为？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c214.405": {
+      "target": "福恩站在那里，目瞪口呆。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c216.405": {
+      "target": "\"跟你合作很愉快，'搭档'~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c222.405": {
+      "target": "不久，一切恢复平静。你发现卡西正准备离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c224.405": {
+      "target": "\"我要回废弃小镇了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c226.405": {
+      "target": "为什么？既然唐不再追她了，她应该可以留在城里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c228.405": {
+      "target": "\"我知道，但即便如此，我也不想待在这里……我讨厌人多的地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c232.405": {
+      "target": "……不过，如果她需要帮助，她知道该找谁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c234.405": {
+      "target": "\"嗯……谢谢，`name。我……不瞒你说。当我发现唐是跟踪你找到我的时候，我……以为你背叛了我。而且，你凭什么不呢？你几乎不认识我。赏金可比跟一个邋遢的流浪猫女做朋友有用多了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c239.405": {
+      "target": "\"但是，你救了我。所以，谢谢你……救了我，也谢谢你做我的朋友。还有……你随时可以来看我，好吗？我没什么能给的，但……我会一直等你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c242.405": {
+      "target": "卡西满脸通红地转过身，飞快地跑开了。你在她身后喊了一声，说很快会再见。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c37.102.0": {
+      "target": "冲进去！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c37.102.1": {
+      "target": "偷偷溜过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c37.102.2": {
+      "target": "谈判",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c8.405": {
+      "target": "你让卡西帮你把房间里的人都打倒。她点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c10.405": {
+      "target": "你们俩冲进去攻击！……经过一番激战，你们把所有人都打倒了！该离开这里了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c19.405": {
+      "target": "你让卡西帮你把房间里的人都打倒。她点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c21.405": {
+      "target": "你们俩冲进去攻击！……但进展不顺利。你们很快就被打倒，并被在场所有人制伏了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c9.405": {
+      "target": "你和卡西试图在不被任何人发现的情况下偷偷溜过去。两个人一起行动确实更难……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c11.405": {
+      "target": "……幸运的是，第二次和第一次一样顺利！你们俩都成功通过了，没人注意到。唐先生真该找些更警觉的手下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c21.405": {
+      "target": "你和卡西试图在不被任何人发现的情况下偷偷溜过去。两个人一起行动确实更难……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c23.405": {
+      "target": "……这要求太高了。其中一人发现了你们俩。你们很快就被打倒，并被在场所有人制伏了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c8.405": {
+      "target": "你走出去，大胆地宣布你要通过，如果他们识相的话就别拦着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c10.405": {
+      "target": "……这居然奏效了！凭着一番口才，你说服了那些人，如果他们珍惜健康就赶紧离开。希望他们能把门口的守卫也带走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c19.405": {
+      "target": "你走出去，大胆地宣布你要通过，如果他们识相的话就别拦着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c21.405": {
+      "target": "……你的虚张声势轻易被识破了。你很快就被打倒，并被在场所有人制伏了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c3.405": {
+      "target": "唐先生很快得知了你闯入的消息。他非常不高兴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c5.405": {
+      "target": "“你就是这一切的起因。我原谅了你的罪行和无礼，结果却换来这个！我真该从一开始就这么做！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

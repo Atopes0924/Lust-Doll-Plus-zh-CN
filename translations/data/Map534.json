@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map534.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:19.711Z",
+    "formattedAt": "2026-07-06T18:35:02.232Z"
+  },
+  "entries": {
+    "e4.p2.c2.405": {
+      "target": "火把被点燃了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "这里有一个水盆。它是空的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.102.0": {
+      "target": "倒入杯子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c6.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c11.405": {
+      "target": "当你把水倒入水盆的那一刻，水从视野中消失，留下了一支火把！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "你把杯子里的水倒入水盆。杯子从你手中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c20.405": {
+      "target": "水在水盆里晃荡，然后也消失了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

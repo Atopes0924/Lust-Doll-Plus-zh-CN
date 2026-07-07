@@ -1,0 +1,1481 @@
+{
+  "_meta": {
+    "sourceFile": "Map037.json",
+    "entryCount": 210,
+    "translatedCount": 210,
+    "updatedAt": "2026-07-06T18:34:18.193Z",
+    "formattedAt": "2026-07-06T18:34:59.594Z"
+  },
+  "entries": {
+    "e3.p0.c8.405": {
+      "target": "你来到了码头上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c10.405": {
+      "target": "……嗯？离码头不远的水面不停地冒着气泡。水下是不是藏着什么东西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c14.405": {
+      "target": "你来到了码头上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c33.102.0": {
+      "target": "不用鱼饵钓鱼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c44.102.0": {
+      "target": "用虫子作饵钓鱼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c56.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c11.405": {
+      "target": "你向水中抛出了鱼线……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "你钓到了什么东西！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "……只是一些海草。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c41.405": {
+      "target": "……是一条长相奇怪的鱼？它在对你微笑。真恶心……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c48.405": {
+      "target": "……只是垃圾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c55.405": {
+      "target": "……是一条小鱼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c62.405": {
+      "target": "……是一条鱼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c69.405": {
+      "target": "……是一条大鱼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c79.405": {
+      "target": "你什么也没钓到……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "你钓到了什么东西！……哇哦！水面下有什么东西在掀起巨浪！不管是什么，它都在拼命挣扎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.102.0": {
+      "target": "收线！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.405": {
+      "target": "你使出全身力气拉！随着你的动作，你感觉到鱼线在收回，带来了池塘里的财富！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "突然，一缕头发打破了水面！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c20.405": {
+      "target": "“停下！停下！你要把我的泳衣撕破了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c22.405": {
+      "target": "是个女人！有个女人潜伏在水里！看起来你的鱼钩钩住了她的连体泳衣。她正抓着鱼线，防止你把它撕得更厉害。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c25.405": {
+      "target": "当她爬上码头时，你注意到她头两侧伸出一对标志性的大软耳朵，还有一条长长的尾巴，末端是湿漉漉的毛刷状。是……一个牛仔女孩！她把鱼钩从泳衣上取下来，你把线收了回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c27.405": {
+      "target": "“你以为你在干什么，把我钓上来？太无礼了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c29.405": {
+      "target": "一个牛仔女孩在这里模仿鱼干什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c31.405": {
+      "target": "“嘿，我可不是普通的牛仔女孩！我是海牛！我生活在水里！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c33.405": {
+      "target": "但她看起来就是个普通的牛仔女孩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c35.405": {
+      "target": "“外表会骗人！我可以在水下轻松憋气超过10分钟！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c37.405": {
+      "target": "换句话说，她是个肺活量比一般牛仔女孩大的牛仔女孩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c39.405": {
+      "target": "“哼，随你怎么说！我是海牛，我自己知道！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c41.405": {
+      "target": "随她怎么说吧……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c50.405": {
+      "target": "你的猎物挣脱了，鱼线断了！你一屁股摔倒在地，手里攥着一根没有鱼的钓竿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c52.405": {
+      "target": "气泡逐渐变少，然后停止了。不管下面有什么，现在都消失了。也许你以后回来它还会出现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "牛仔女",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c4.405": {
+      "target": "之前那个游泳的牛仔女在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "\"哼，你想干什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.102.0": {
+      "target": "邀请她去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c7.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c12.405": {
+      "target": "你告诉她关于牛奶农场的事，问她是否有兴趣住在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "\"嗯？牛奶农场？我，一头海牛，为什么要住在那种地方？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c16.405": {
+      "target": "……看来她不感兴趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c19.405": {
+      "target": "\"我去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c21.405": {
+      "target": "……还是算了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c23.405": {
+      "target": "当你看着她离开时，你短暂地好奇海牛的奶是否和普通牛奶味道不同。也许会更淡……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "金",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c11.405": {
+      "target": "那不是金吗？他光着身子蹲在湖边，正在洗他的短裤。看来他只有这一条。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.102.0": {
+      "target": "走上前去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c13.102.1": {
+      "target": "继续观察",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c20.405": {
+      "target": "\"哇！老师！？我不是故意裸着的！好吧，我是故意的，但不是因为我在自慰！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c22.405": {
+      "target": "你看得出来。他好像在洗短裤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "\"对——对！而且，我当然没有一边洗一边想什么下流的事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c26.405": {
+      "target": "洗衣服时想下流的事确实很奇怪，同意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c33.405": {
+      "target": "他迅速拧干短裤并穿上。它们不是还湿着吗？那肯定不舒服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c35.405": {
+      "target": "\"我——我能忍受一点潮湿！我会在老地方等你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c37.405": {
+      "target": "他蹦蹦跳跳地钻进了灌木丛。真是个精力充沛的家伙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c43.405": {
+      "target": "你决定躲在一棵树后面再看一会儿。金使劲地搓着他的短裤，非常专注地搓着裆部。如果他继续这么用力地搓下去，那块地方就要磨破了。那该多尴尬啊？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c45.405": {
+      "target": "\"该死的……污渍！啊，它们根本洗不掉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c49.405": {
+      "target": "他显然放弃了，拧干短裤，挂在附近的树枝上晾干。然后他背靠着树躺下，凝视着湖面。他一动不动地待了一会儿。你好奇他在想什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "然后你看到他的阴茎勃起了。你突然很清楚地知道他在想什么了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "\"嗯哼，`name……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c60.405": {
+      "target": "你看着他闭上眼睛，开始自慰。嘿，他刚才是不是叫了你的名字？而且……他不是说他一个人射不出来吗？他在干什么，背着你打飞机？不过，听起来他做这事的时候在想你。他是想一边想象着你一边射精吗？真让人受宠若惊~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c66.405": {
+      "target": "他也做得非常起劲。看着他的手在阴茎上上下移动，脸因快感而扭曲，你也觉得有点兴奋……你伸手也开始抚摸自己，小心地保持隐蔽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c68.405": {
+      "target": "两人一起，他在明处想象着你，你在暗处看着他，互相手淫。他……耐力出奇地好！你本来不会这么想，因为你们一起活动时他总是射得很快。你的在场真的影响那么大吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c73.405": {
+      "target": "……你觉得自己快要高潮了。虽然你是在他之后开始的，但出乎意料地你比他更早到达极限！但这感觉太好了。你现在停不下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c77.405": {
+      "target": "你高潮了，看着金一边想象着你一边手淫！强烈的快感在你体内荡漾，让你双腿发软！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c81.405": {
+      "target": "哎呀，你刚才不小心出声了！金被附近有别人的声音吓了一跳，看了过来！他立刻发现你就在那里，正处于高潮的狂喜之中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c83.405": {
+      "target": "\"老师！？等、等等，这不是你看到的那样……！我没有……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c88.405": {
+      "target": "他没说完话。他向后弓起身体，射精了，射得如此猛烈，精液在空中划出一道弧线，落进湖水里，距离超过五米！他后续的几发就没那么惊人了。但依然……第一发！五米！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c96.405": {
+      "target": "他也做得非常起劲。看着他的手在阴茎上上下移动，脸因快感而扭曲，你也觉得有点兴奋……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c98.405": {
+      "target": "你继续偷偷看着他，希望自己也能抚摸自己。他……耐力出奇地好！你本来不会这么想，因为你们一起活动时他总是射得很快。你的在场真的影响那么大吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c103.405": {
+      "target": "哎呀，你刚才不小心踩到了一根树枝！金被附近有别人的声音吓了一跳，看了过来！他立刻发现你就在那里，看着他打飞机！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c105.405": {
+      "target": "\"老师！？等、等等，这不是你看到的那样……！我没有……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c110.405": {
+      "target": "他没说完话。他向后弓起身体，射精了，射得如此猛烈，精液在空中划出一道弧线，落进湖水里，距离超过五米！他后续的几发就没那么惊人了。但依然……第一发！五米！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c122.405": {
+      "target": "等事情平息下来，你从躲藏的地方走了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c124.405": {
+      "target": "\"我、我没有……我是说，你在那里干什么，偷看我！？你为什么不早点出声！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c126.405": {
+      "target": "嗯，你不想打扰他。再说了，考虑到他就在这儿，光天化日之下干这种事，他也没什么理由因为被看到而生气。不过你还是惊讶于他胆子这么大。大多数人都会找个私密的地方做那种事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c130.405": {
+      "target": "\"我……我没想到会做那种事！我只是开始想……'某件事'。然后，不知不觉间，我就开始摸自己，根本停不下来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c132.405": {
+      "target": "嗯，这确实让你对他的冲动控制能力有了很多了解。不过，还是太可惜了。既然他在发现你之后才射，光凭这个无法判断他是不是真的没有你就没法自己高潮。也许下次吧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c134.405": {
+      "target": "\"不、不会有下次了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "卡西",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c5.405": {
+      "target": "\"嗨，`name！我只是想抓一两条鱼当晚餐。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.102.0": {
+      "target": "帮她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c7.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.405": {
+      "target": "你和卡西一起抓鱼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "\"谢谢帮忙！我现在要回安全屋了。回头见！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c13.405": {
+      "target": "\"喵啊啊啊！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "突然，你听到一声响亮的猫叫！等等，那不是卡西的声音吗！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c22.405": {
+      "target": "\"啊！老、老师！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c24.405": {
+      "target": "就在这时，金突然出现在你面前！他好像在被什么人追！而且，你忍不住注意到他完全赤身裸体，爪子抓着短裤。他下面那玩意儿硬得厉害……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "\"抱歉，我现在没空说话！拜拜！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c29.405": {
+      "target": "他飞快地跑开，消失在灌木丛中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c34.405": {
+      "target": "片刻之后，卡西跳了过来，一脸愤慨！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c36.405": {
+      "target": "\"给我回来，你这个野猫变态！你竟敢让我看那个奇怪的东西！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c39.405": {
+      "target": "“`Name？你刚才有没有看到一个变态裸奔者跑过去！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.102.0": {
+      "target": "告诉她你没看到",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c41.102.1": {
+      "target": "告诉她他去了哪里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c46.405": {
+      "target": "\"呃呃呃，他跑了！真是个下流的……畜生！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c48.405": {
+      "target": "你问她发生了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c50.405": {
+      "target": "\"他给我看了他的那东西！他就那么露天坐着，在……在摸它！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c52.405": {
+      "target": "真可怕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c56.405": {
+      "target": "\"哼，我不想再钓鱼了。我要回家了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c58.405": {
+      "target": "卡西气愤地哼了一声，气冲冲地走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c67.405": {
+      "target": "你指向金逃跑的方向。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c69.405": {
+      "target": "\"谢谢！他逃不出我的爪子！喵！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c71.405": {
+      "target": "卡西迅速追了上去，留下你站在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "你看到湖边有一位漂亮的女仆……是金！他似乎若有所思地站在那里，眺望着水面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "他手里拿着像是某种小黑布的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c14.102.0": {
+      "target": "走上前去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c14.102.1": {
+      "target": "继续观察",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c19.405": {
+      "target": "你开始朝他走去。看到你靠近，他迅速把手背到身后，藏起手里的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "\"老、老师！我是说，主人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "没错，他当女仆的时候，你就是他的主人~。那么，他站在湖边到底在干什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "\"没什么！只是呃……在试着习惯穿这身衣服。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "原来如此。他更习惯了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "\"大概有一点吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "那就好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "话说回来……他背后藏着什么？你想从他肩膀上看过去，但他躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "\"没、没什么！别在意！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "你举起双手，准备挠这只鬼鬼祟祟的小猫咪。他最好赶紧给你看看他有什么，不然你就要动手了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "他还没来得及逃跑，你就扑上去，把他全身挠了个遍！他只有一只手空着，根本挡不住你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c50.405": {
+      "target": "\"嘎哈哈哈！停下，停下！这不公平！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c54.405": {
+      "target": "为了自卫，他把另一只手从背后抽了出来！手里正拿着你给他的那条黑色内裤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c56.405": {
+      "target": "那意味着他裙子下面穿的是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c60.102.0": {
+      "target": "他的短裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c60.102.1": {
+      "target": "另一条内裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c60.102.2": {
+      "target": "什么都没穿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c65.405": {
+      "target": "你生气地瞪着他。如果他胆敢又在女仆装下面穿短裤来戏弄你，你绝不会让他好过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "\"不、不是！我发誓我没有！真的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "嗯，好吧。他看起来不像在撒谎。那他到底穿了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "他会不会穿着从别处拿来或找到的内裤？似乎不太可能，但谁知道呢……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c77.405": {
+      "target": "\"呃……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c79.405": {
+      "target": "……也许对他来说还是太难了。那别的呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c95.405": {
+      "target": "你看着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c97.405": {
+      "target": "他看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c102.405": {
+      "target": "你的目光缓缓移向他的裙子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c108.405": {
+      "target": "……你注意到布料微妙地抽动了一下，就在一个非常显眼的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c112.405": {
+      "target": "不可能吧，对吧？不可能有女仆这么粗俗，连内裤都不穿，对吧？对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c114.405": {
+      "target": "“呃……呃……对、对啊……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c116.405": {
+      "target": "金移开视线，立刻开始冒汗。你悄悄挨到他身边，一边恶意地笑着，一边用手拍了拍他的大腿。他的裙子又抽动了一下。他迅速调整重心，试图掩饰那个动作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c118.405": {
+      "target": "他没有在骗你，对吧？如果他在骗你，你可能得惩罚他一下~……你的手指在他的大腿内侧挑逗地划过，离刚才那个显眼的位置非常近了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c122.405": {
+      "target": "“……喵嗷！对不起！我确实撒谎了！我下面什么都没穿！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c124.405": {
+      "target": "金突然在你面前跪了下来！看来他再也忍不住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c128.405": {
+      "target": "所以……他裙子下面没穿内裤。不仅如此，他还对你撒了谎……他知道这意味着什么，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c130.405": {
+      "target": "“呃……我要被……惩罚了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c132.405": {
+      "target": "他的裙摆又抽动了一下。你低头对他笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c139.405": {
+      "target": "你让他站起来。然后低头看着他在水中的倒影。当他凝视时，你从后面靠近他，伸手绕到他身前，撩起他的裙子。他完全勃起的阴茎从丝滑的布料下露了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c141.405": {
+      "target": "你让他握住自己的阴茎，开始揉搓。他要一边自慰，一边看着自己在水面倒影中多么美丽优雅。这就是他的惩罚~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c143.405": {
+      "target": "“啊……好、好吧……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c147.405": {
+      "target": "他伸手抓住自己的阴茎，开始上下撸动。与此同时，你专注于他的耳朵，朝里面吹气，轻声细语地催促他继续。多么美丽……如此珍贵的女仆……看他抚摸自己下面的样子多迷人……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c149.405": {
+      "target": "“嗯嗯..！啊、啊！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c151.405": {
+      "target": "他一边自慰，一边随着你的低语抽搐颤抖，越来越兴奋。真是个坏女仆……因为没穿内裤而这么硬……他应该受到更多惩罚……他同意吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c154.405": {
+      "target": "“嗯……是、是的……我同意……我是个坏女仆..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c156.405": {
+      "target": "每说一个字，他的阴茎就兴奋地抽动搏动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c158.405": {
+      "target": "……看来他快到了……他要射了，对吧？……他必须射。你在命令他……射吧..！现在……马上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c163.405": {
+      "target": "金射精了，精液喷射在他水中的倒影前！弧线越过湖面，落入水中，与湖水混合。你似乎看到几条鱼急切地游向那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c171.405": {
+      "target": "好了，今天就到这里吧。你让金变回去休息了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "你躲在一棵树后面，等着。看看他在那边搞什么名堂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "过了一会儿，他拿起那块布，然后……弯下腰。哦。是你给他的那条内裤。他正在穿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "……不对，他正试着穿。他抬脚要穿进去，然后停住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "看来他还是下不了决心。现在他又回到湖边叹气，穿着女仆装，手里拿着一条内裤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.405": {
+      "target": "你正看着，几个小妖精碰巧路过！她们朝金飞了过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "“你在干什么呀，先生？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c22.405": {
+      "target": "“嗯？啊！没、没什么！走开！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.405": {
+      "target": "金想把小妖精们赶走。她们退到了远处，但还在附近徘徊，咯咯地笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c29.405": {
+      "target": "“你穿的裙子好可爱呀，先生！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c31.405": {
+      "target": "“嗯嗯，好可爱！这么多褶边！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c33.405": {
+      "target": "“你是想穿上那条内裤吗？人类的衣服真好笑！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c35.405": {
+      "target": "她们像女孩子一样咯咯笑着，缠着他，不让他有片刻安宁！金咆哮着，一脸烦躁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c40.405": {
+      "target": "然后一个小妖精偷偷钻到了他裙子底下。金的脸色立刻变了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c42.405": {
+      "target": "“嘿，他下面什么都没穿！他的鸡巴和蛋蛋就这么毫无保护地晃荡着！而且……他硬得好厉害！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c46.405": {
+      "target": "他赶紧伸手护住自己的命根子！那个小妖精逃走了，但其他小妖精也来了兴趣！她们淘气地叽叽喳喳着，敏捷地飞到他的裙摆下，而金徒劳地试图挡住她们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c48.405": {
+      "target": "“哦！好大好硬啊！你喜欢我们摸它，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c50.405": {
+      "target": "“让我摸摸！我也想摸！……哦！它漏出黏黏的东西了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c52.405": {
+      "target": "“好有趣的小蛋蛋！我要用翅膀逗逗它们！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c54.405": {
+      "target": "“我带了根羽毛过来！让我挠挠它！挠挠挠~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c57.405": {
+      "target": "金在仙灵们簇拥在他裙下时跳来跳去，多得挡不住！他徒劳地向它们求饶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c59.405": {
+      "target": "\"请、请停下！从那里出来！我要把裙子弄脏了！它要被弄脏了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c64.405": {
+      "target": "金绷紧了身体，你听到从他裙下传来一些非常兴奋的尖叫声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c68.405": {
+      "target": "片刻后，几只沾满黏糊糊白色液体的仙灵飞了出来。咯咯笑着，它们飞向空中，沾满液体的仙灵追逐着其他仙灵，试图也弄脏它们。它们丢下金，去别处玩耍了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c70.405": {
+      "target": "金坐在那里，看起来非常难堪。然后，他开始脱下女仆装，以便清洗。你等着，看着他洗完离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c10.405": {
+      "target": "你在湖边发现了一位美丽的女仆……是金！他似乎若有所思地站在那里，眺望着水面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.405": {
+      "target": "他手里拿着的似乎是一小块黑色布料。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c17.405": {
+      "target": "……你还注意到附近有一只眼熟的猫娘在踱步。看起来金还没注意到她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c19.405": {
+      "target": "……这可能会很麻烦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c25.405": {
+      "target": "犹豫了一下后，卡西走过去和他说话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c27.405": {
+      "target": "\"嗯，你好？打扰一下？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c29.405": {
+      "target": "金吓了一跳，没想到会有不速之客。他认出是谁后，又吓了一跳，迅速遮住脸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c33.405": {
+      "target": "\"抱歉打扰你。只是，我想提醒你……这附近有只变态野猫。他光着身子走来走去，暴露狂！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c35.405": {
+      "target": "看来她还没意识到自己正在和那只变态野猫说话……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c39.405": {
+      "target": "\"是、是这样吗？谢谢你，我、我会小心的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c41.405": {
+      "target": "金用尖细、像女孩一样的声音回答。他朝她微微点头，然后转过身去，明显表示想一个人待着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c45.405": {
+      "target": "\"顺便问一下，我以前好像没见过你。你一个人在这里做什么？在等谁吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c47.405": {
+      "target": "看来她也不太会察言观色……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c51.405": {
+      "target": "\"不、不是，只是欣赏这里的景色！真、真的，请别管我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c53.405": {
+      "target": "\"好吧，那以防万一，我陪你待在这里。那只野猫以前得逞过。我要确保他不会再得逞！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c55.405": {
+      "target": "你几乎能感觉到金（Gin）的压力值在上升。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c59.405": {
+      "target": "“我……我肯定那只是个意外！他不是故意要暴露的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c61.405": {
+      "target": "他转向她，看起来非常激动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c65.405": {
+      "target": "“哦！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c67.405": {
+      "target": "卡西（Cassie）看清他后吓了一跳。意识到自己做了什么，他迅速转过身去，再次藏起脸。但已经太迟了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c71.405": {
+      "target": "“……哇，你真漂亮！如果他在这附近，你肯定会被盯上的……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c73.405": {
+      "target": "看来她除了其他方面，认脸能力也很差……或者当时她只是被……‘某样东西’分了心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c76.405": {
+      "target": "“嗯，但你看起来也有点眼熟。我们是不是在哪里见过？还有……你手里拿的是内裤吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c78.405": {
+      "target": "\"不——不是！你误会了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c80.405": {
+      "target": "金开始慌张起来，当卡西试图再看一眼他的脸时，他躲得更远了。他试图快步走开，但是……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c87.405": {
+      "target": "\"喵呜！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c89.405": {
+      "target": "他被树根绊倒，脸朝下摔了下去！裙摆飘起，下半身暴露在卡西眼前。没有穿内裤的下半身。虽然你也不确定这种情况下穿了内裤会不会好多少。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c96.405": {
+      "target": "时间仿佛停止了。卡西低头看着金。金抬头看着她。裙摆缓缓落下，重新遮住金暴露的部位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c102.405": {
+      "target": "\"喵啊啊啊！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c104.405": {
+      "target": "卡西尖叫起来！金立刻拔腿就跑！哇，真没想到穿着女仆装他还能这么敏捷。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c108.405": {
+      "target": "很快，只剩下卡西一个人站在那里，愤怒地跺着脚。现在最好别去见她。你躲起来，等她冷静下来离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

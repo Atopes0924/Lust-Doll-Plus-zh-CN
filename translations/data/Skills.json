@@ -1,0 +1,193 @@
+{
+  "_meta": {
+    "sourceFile": "Skills.json",
+    "entryCount": 26,
+    "translatedCount": 26,
+    "updatedAt": "2026-07-06T18:34:19.796Z",
+    "formattedAt": "2026-07-06T18:35:02.358Z"
+  },
+  "entries": {
+    "1.name": {
+      "target": "反击",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "1.description": {
+      "target": "减少耐力伤害并进行反击",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "2.name": {
+      "target": "深呼吸",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "2.description": {
+      "target": "防御时恢复2点耐力",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "3.name": {
+      "target": "汲取之吻",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "3.description": {
+      "target": "造成情欲伤害并吸取耐力",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "4.name": {
+      "target": "妖精祝福",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "4.description": {
+      "target": "防御时恢复1点魔力",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "5.name": {
+      "target": "阴茎生长",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "5.description": {
+      "target": "使某人的阴茎和睾丸生长或缩小",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "6.name": {
+      "target": "电击",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "6.description": {
+      "target": "电击并略微降低敌人防御。10%几率眩晕",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "7.name": {
+      "target": "乳房生长",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "7.description": {
+      "target": "使某人的乳房生长或缩小",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "8.name": {
+      "target": "自我恢复",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "8.description": {
+      "target": "每回合恢复1点耐力",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "9.name": {
+      "target": "波尔科波拉的祝福",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "9.description": {
+      "target": "使用消耗魔力的技能时恢复1点魔力",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "10.name": {
+      "target": "梦境操控",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "10.description": {
+      "target": "进入梦境并能够影响它们",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "11.name": {
+      "target": "催眠之眼",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "11.description": {
+      "target": "用你的眼睛催眠他人。每场战斗一次",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "12.name": {
+      "target": "欲望汲取",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "12.description": {
+      "target": "提升敌人欲望时回复0-3点体力",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "13.name": {
+      "target": "黑暗触手",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "13.description": {
+      "target": "4回合内敌人攻击有50%概率失败。每场战斗一次",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    }
+  }
+}

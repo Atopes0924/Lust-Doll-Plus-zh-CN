@@ -1,0 +1,717 @@
+{
+  "_meta": {
+    "sourceFile": "Map013.json",
+    "entryCount": 100,
+    "translatedCount": 100,
+    "updatedAt": "2026-07-06T18:34:18.081Z",
+    "formattedAt": "2026-07-06T18:34:59.445Z"
+  },
+  "entries": {
+    "e3.p0.c26.102.0": {
+      "target": "拥抱它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.102.1": {
+      "target": "在它身上摩擦",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.102.2": {
+      "target": "抚摸它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.102.3": {
+      "target": "轻咬它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c34.405": {
+      "target": "你扑向史莱姆怪物，双臂紧紧抱住它！它在你的怀抱中扭动，无法逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c35.122": {
+      "target": "你正把史莱姆怪物紧紧抱在怀里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're hugging the slime monster against your body!\""
+    },
+    "e3.p0.c43.405": {
+      "target": "你扑向史莱姆怪物，双臂紧紧抱住它！但它太滑了，从你的手中溜走了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "你在史莱姆怪物身上上下摩擦身体！它兴奋地颤抖！看起来它很享受！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c59.405": {
+      "target": "你抚摸着史莱姆怪物的身体，挤压它的红色球体！那里似乎是它的弱点！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c66.405": {
+      "target": "你张开嘴，咬住史莱姆怪物黏糊糊的身体的一部分！它那凝胶状的质地覆盖了你的口腔内壁，带来一种难以形容的味道！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c68.405": {
+      "target": "怪物兴奋了！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c71.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "史莱姆怪物顺从地颤抖着。看来它已经意识到自己不该把你当作目标。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "史莱姆怪物顺从地颤抖着。看来它已经意识到自己不该把你当作目标。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野逐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.320": {
+      "target": "史莱姆怪物",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c8.405": {
+      "target": "阴影中潜伏着什么东西……那是一只巨大的史莱姆怪物，它挡住了前进的道路！你看着湿漉漉的触手从它庞大的身躯上滑落，滴落到地板上，然后慢慢流回并与主体重新融合。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "它似乎没有在做什么，但如果你想通过，就必须解决它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "史莱姆球从你头上跳了下来！它对着史莱姆怪物抖动！史莱姆怪物也抖动回应！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "过了一会儿，史莱姆怪物拖着步子走开了。史莱姆球回来了。你把它重新戴回头上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.102.0": {
+      "target": "正面迎击",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c30.102.1": {
+      "target": "悄悄溜过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c33.405": {
+      "target": "你走出去，直面史莱姆怪物！它立刻注意到你，并朝你逼近！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "你试图悄悄溜过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c43.405": {
+      "target": "看起来史莱姆怪物没有发现你。你绕过它，继续前行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "你试图悄悄溜过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "史莱姆怪物注意到了！它急切地蹒跚着朝你走来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你从`enemy的抓握中挣脱了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你无法挣脱`enemy的史莱姆！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "`enemy挥舞着湿漉漉的肢体向你砸来！它啪的一声溅在你的胸口，发出湿漉漉的'啪嗒'声，把你打得向后踉跄！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`enemy心不在焉地拖着步子走来走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "`enemy发出湿漉漉的咕噜声。它似乎很兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.405": {
+      "target": "`enemy朝你甩出一部分身体。它滑进你的衣服缝隙，挑逗地沿着你的身体游走！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "`enemy开始快速朝你挪动！它要撞上来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c32.405": {
+      "target": "`enemy试图倒在你身上，但你在最后一刻躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c37.405": {
+      "target": "`enemy倒在你身上！它黏糊糊的躯体迅速包裹住你的身体，用它的重量把你压住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c38.122": {
+      "target": "你被`enemy的黏液包裹住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're enveloped in `enemy's slime!\""
+    },
+    "e14.p0.c3.405": {
+      "target": "史莱姆怪物再也受不了你的挑逗了！它匍匐在你脚下，兴奋得再也无法抵抗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "史莱姆怪物再也受不了你的挑逗了！它匍匐在你脚下，兴奋得再也无法抵抗！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c4.405": {
+      "target": "突然，你感到几道充满评判意味的目光落在你身上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c8.405": {
+      "target": "\"所以……你打算对那史莱姆做点什么，是吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c10.405": {
+      "target": "...也许你现在不该招惹它。你把史莱姆赶走，它匆匆逃离，蹒跚着消失在视线之外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.102.0": {
+      "target": "用鸡巴操",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.1": {
+      "target": "用逼操",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.2": {
+      "target": "踩上去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c30.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c8.405": {
+      "target": "`enemy 逼近你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c13.405": {
+      "target": "`enemy 剥掉你的衣服……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c21.405": {
+      "target": "突然，一根巨大的肉触手卷起史莱姆怪物，把它扔出了门外！它蹒跚着走开，看起来很沮丧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c26.405": {
+      "target": "琳达用难以置信的眼神盯着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c28.405": {
+      "target": "\"你他妈在逗我？你怎么会输给这些可怜的小东西？别告诉我你是故意的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c30.405": {
+      "target": "你没有回答她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c35.405": {
+      "target": "`enemy 逼近你……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c40.405": {
+      "target": "`enemy 剥掉你的衣服……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c50.102.0": {
+      "target": "史莱姆沉浸（鸡巴）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c50.102.1": {
+      "target": "史莱姆沉浸（逼）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c60.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c4.405": {
+      "target": "你走到史莱姆怪物蜷缩的地方。脱光衣服后，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c8.405": {
+      "target": "你走到史莱姆怪物蜷缩的地方。你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c12.405": {
+      "target": "跪下，将勃起的阴茎插入那颤抖的史莱姆堆中。它因你突然的插入而抽搐，但很快明白了你想要什么。看来这些生物有一定程度的意识。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "史莱姆紧紧包裹住你的肉棒，触感光滑而滑腻。你向后一仰，开始挺动臀部，像活塞一样抽送你的阴茎。它包裹着你的鸡巴，感觉无比美妙。你的整根阴茎表面都感受到紧致的压力，但史莱姆身体的无定形特性让你能轻松地进出，感觉就像你的鸡巴被用力挤压着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "你的前列腺液短促地流出，与史莱姆混合。随着快感累积，你开始更用力地抽插，发出短促的呻吟表达你的愉悦。直到最后，你再也无法忍耐，随着一声叫喊，将精液直接射入史莱姆怪物的体内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "与史莱姆完事后，你放开了它，感到心满意足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "你走到蜷缩着的史莱姆怪物旁。脱掉衣服，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "你走到蜷缩着的史莱姆怪物旁，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "期待地指着你的阴部。过了一会儿，史莱姆怪物明白了你的欲望，开始服从。看来这些生物有一定的智能。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c15.405": {
+      "target": "史莱姆的触手伸出来，开始舔舐你的阴道。它们质地黏滑，轻松愉悦地滑过你的皮肤表面。你陶醉地叹息，感到膝盖发软，快感涌遍全身。当你瘫软时，史莱姆从下方托住你，让你保持直立，同时勤恳地让你达到高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c18.405": {
+      "target": "很快，你准备好体验更强烈的刺激。你拍了拍史莱姆怪物，然后伸手用指头分开阴唇。史莱姆怪物领会了你的意图，收回触手，然后深深插入你湿润的通道。它们来回挤压你肉壁，成群结队地进出，如同一个异常多节的假阳具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "史莱姆怪物动作时，你感到快感越来越强烈。你弓起背，高声叫喊，一股强烈的高潮贯穿全身。你随着浪潮起伏，让史莱姆继续取悦你，慢慢回归平静。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c24.405": {
+      "target": "与史莱姆完事后，你放开了它，感到心满意足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c5.405": {
+      "target": "脱下鞋子，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c9.405": {
+      "target": "你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c13.405": {
+      "target": "走到史莱姆怪物躺着的地方。它看起来相当温顺顺从。很好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c16.405": {
+      "target": "抬起脚，你踩在它黏滑的基底上。黏糊的表面在你脚下凹陷，包裹住你的脚侧，从脚趾间挤出。史莱姆怪物恐惧地颤抖，其胶状部分在你的脚底下滑动。实际上感觉相当不错，滑溜溜的~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "你自娱自乐地玩弄了一会儿黏糊糊的史莱姆，用脚在上面和里面摩擦，而它在你脚下颤抖匍匐。过了一段时间，你决定放过它，暂时满足了你的兴致。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c19.405": {
+      "target": "你感到史莱姆滑入你身体的缝隙，摩擦挑逗你所有的弱点！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c24.405": {
+      "target": "一个黏滑的套子包裹住你的阴茎！它快速抽动，挤压你至高潮！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c29.405": {
+      "target": "史莱姆按压摩擦你的阴蒂，挑逗你阴唇间的敏感肌肤！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c34.405": {
+      "target": "史莱姆挤压你的乳房，揉搓摩擦你的乳头！它们硬挺起来，随着每次摩擦变得更加敏感！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c2.405": {
+      "target": "史莱姆迅速向你移动，一瞬间扑到你身上，将你吞没其中！当它流过你的头部时，你开始恐慌，突然发现自己无法呼吸。你试图挣扎，但史莱姆紧紧抓住你，不给你任何喘息的机会。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "你的麻烦才刚刚开始。你开始感到全身被摩擦的感觉。从腰部开始，然后向外扩展，覆盖肩膀、脖子、臀部等等，直到感觉全身都在被按摩。如果不是越来越严重的缺氧，这感觉还挺舒服的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "史莱姆在你嘴部出现一个小洞，让你得以呼吸。但这只是片刻；洞很快又合上，你的身体再次陷入恐慌。它就这样玩弄你，只给你短暂的空气，然后再次让你窒息。你开始感到头晕，并奇怪地兴奋起来。不知为何，缺氧触发了你内心深处的某种东西……某种快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c11.405": {
+      "target": "史莱姆继续从头到脚按摩你时，你的阴茎勃起，表明你已准备好。史莱姆怪物没有忽视这一点，立即将注意力集中到它上面。整个阴茎被摩擦的感觉很快带来高潮，在你当前的困境下加速了。你向史莱姆怪物体内喘息，精液从龟头射出，与你周围的史莱姆混合在一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "史莱姆怪物继续戏弄了你一会儿，最后终于失去了兴趣，放你走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c2.405": {
+      "target": "史莱姆迅速向你移动，一瞬间就覆盖在你身上，将你吞没其中！当它流过你的头顶时，你开始恐慌，突然发现自己无法呼吸。你试图挣扎，但史莱姆紧紧抓住你，不给你任何喘息的机会。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c5.405": {
+      "target": "你的麻烦才刚刚开始。你开始感觉到身体被摩擦的感觉。它从你的后腰开始，然后向外扩展，覆盖你的肩膀、脖子、臀部等等，直到感觉你的整个身体都在被按摩。如果不是因为你越来越迫切地需要氧气，这感觉还挺舒服的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c8.405": {
+      "target": "你嘴边的史莱姆上出现了一个小洞，让你得以呼吸。但这只是片刻的喘息；洞口很快又合上了，你的身体再次陷入恐慌。它就这样玩弄着你，只给你短暂的空气，然后再次让你窒息。你开始感到头晕目眩，却莫名地兴奋起来。不知为何，缺氧触发了你内心深处某种……愉悦的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c11.405": {
+      "target": "史莱姆继续从头到脚按摩着你，你的小穴充血膨胀，表明你已经准备好了。史莱姆怪物立刻注意到了这一点，开始将注意力全部集中在那里。在你的阴蒂和小穴上被摩擦的感觉，加上当前的困境，迅速让你达到了高潮。你对着史莱姆怪物的身体倒吸一口气，高潮席卷全身，眼前星光闪烁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c16.405": {
+      "target": "当你从高潮中平复时，你注意到你的小穴被撑开了。一阵恐慌袭来，你感觉到史莱姆怪物正在将一个巨大的红色球体推入你体内！你感到它连同大量史莱姆一起进入了你的身体，让你的肚子鼓成了一个圆润的形状。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c19.405": {
+      "target": "一旦它进入体内，史莱姆怪物就松开了你，飘走了。你留下了这个……‘东西’安放在你的身体里……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c24.405": {
+      "target": "史莱姆怪物继续戏弄了你一会儿，最后终于失去了兴趣，放你走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c4.405": {
+      "target": "史莱姆怪物从你的束缚中扭动着挣脱了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c5.122": {
+      "target": "你正面对抗`enemy！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e24.p0.c12.405": {
+      "target": "史莱姆怪物在你的束缚中扭动着！它想逃出去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c18.405": {
+      "target": "史莱姆怪物无法挣脱你的控制！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c24.405": {
+      "target": "史莱姆怪物在你的双臂间颤抖着，看起来有点舒服！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c2.405": {
+      "target": "\\c[4]开发者注：这部分尚未完成。请期待未来版本！\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c4.405": {
+      "target": "\\c[4]开发者注：这部分尚未完成。请期待未来版本！\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c10.405": {
+      "target": "\\c[4]注：此事件尚未完成。请在继续前备份存档！\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map042.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.205Z",
+    "formattedAt": "2026-07-06T18:34:59.617Z"
+  },
+  "entries": {
+    "e4.p2.c2.405": {
+      "target": "今天虫子似乎不会再出来了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "这里的地面上有有趣的痕迹。看起来最近有什么大型生物来过这里……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.102.0": {
+      "target": "进一步调查",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c3.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

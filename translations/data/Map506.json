@@ -1,0 +1,200 @@
+{
+  "_meta": {
+    "sourceFile": "Map506.json",
+    "entryCount": 27,
+    "translatedCount": 27,
+    "updatedAt": "2026-07-06T18:34:19.647Z",
+    "formattedAt": "2026-07-06T18:35:02.122Z"
+  },
+  "entries": {
+    "e4.p0.c3.405": {
+      "target": "这个奴隶被一个球和铁链束缚在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "\"我并不是不同情另一个奴隶。但至少当守卫忙着对付她的时候，我可以安心休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.405": {
+      "target": "等等，你打晕了守卫？那意味着……我可以更安心地休息了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "这个奴隶被一个球和铁链束缚在原地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c13.405": {
+      "target": "\"我并不是不同情另一个奴隶。但至少当守卫忙着对付她的时候，我可以安心休息。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "守卫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c6.405": {
+      "target": "这里的守卫正……'忙着'对付一个女奴。他完全没有防备！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c9.102.0": {
+      "target": "偷袭他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c9.102.1": {
+      "target": "打断他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c9.102.2": {
+      "target": "加入他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c9.102.3": {
+      "target": "别管他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c15.405": {
+      "target": "你轻松绕到他身后，把他勒晕了！他瘫软在你怀里，倒在地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.405": {
+      "target": "女奴吓了一跳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c20.405": {
+      "target": "\"嗯？哦，呃……你是谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c22.405": {
+      "target": "你是来救奴隶的。不过，她似乎对被救并不怎么兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c24.405": {
+      "target": "\"哦，呃……谢谢你救了我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "\"哇！？你是谁？啊，你就不能再等五分钟吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "他迅速镇定下来，拔出了剑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c44.405": {
+      "target": "你制服了守卫，把他打晕了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c48.405": {
+      "target": "女奴看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c50.405": {
+      "target": "“呃……你是谁？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c52.405": {
+      "target": "你是来拯救奴隶的。不过，她似乎对被救并不怎么兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c54.405": {
+      "target": "“哦，呃……谢谢你救了我。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c69.405": {
+      "target": "你和卡西逃跑了！你们躲起来，直到守卫失去你们的踪迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c79.405": {
+      "target": "卡西瞪着你，好像知道你在想什么。也许还是别想了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p1.c2.405": {
+      "target": "女奴隶跪在倒下的守卫旁边。她正在戳他的裤裆。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p1.c4.405": {
+      "target": "“唉，而且刚要到精彩部分……”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

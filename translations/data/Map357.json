@@ -1,0 +1,123 @@
+{
+  "_meta": {
+    "sourceFile": "Map357.json",
+    "entryCount": 16,
+    "translatedCount": 16,
+    "updatedAt": "2026-07-06T18:34:19.199Z",
+    "formattedAt": "2026-07-06T18:35:01.320Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"我曾经在沙漠里迷路，差点倒下。然后鹰身女妖抓住了我，把我带回了它们的巢穴。后来我逃了出来，找到了回这里的路。……有时候我会想，当初为什么要离开。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c3.405": {
+      "target": "你站在一栋阴森森的大楼外面，窗户上装着铁栅栏。旁边搭着一个木制平台，中央竖着一根柱子。看起来像是用来把人锁在台上示众的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"有很多小贩在卖通往古金字塔的地图，但都是假的，专门用来骗游客和那些想当冒险者的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "不过奇怪的是，我觉得大部分地图其实都能通往某个地方。只是走路要小心，外面可怕的东西可不少。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "\"感谢您这笔公平又体面的交易！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "\"嘿，要不要看看这张金字塔地图？这可是独一无二的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.102.0": {
+      "target": "买下它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c11.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c14.405": {
+      "target": "你买了一张金字塔地图！你把它加入了你的沙漠地图集。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "食物",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "头饰",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c2.405": {
+      "target": "\"现在回想起来，卖小帐篷根本不是我当初想的那么精明的生意。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"我卖指南针，或者说以前卖，现在卖完了。在沙漠里导航少不了它，所以旅行者一直买，往北去探险，寻找失落的金字塔。我真不知道什么时候才能再进到货。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"这个热闹的集市里骗子可不少。你得自己决定把辛苦赚来的钱花在什么东西上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "好了，话我说完了，要不要看看这些陈年蛇油？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "\"听着，我不想惹麻烦。我只是来逛逛橱窗，散散步。你不会告诉我不能这样吧？我又不是非得在市场上花钱。首先，这里是公共场所。作为普通市民，我有权待在这里，欣赏展示的商品。我不觉得我碍着谁了。要说的话，我其实是在帮摊主，因为看到我在看商品……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "_meta": {
+    "sourceFile": "Map076.json",
+    "entryCount": 71,
+    "translatedCount": 71,
+    "updatedAt": "2026-07-06T18:34:18.288Z",
+    "formattedAt": "2026-07-06T18:34:59.768Z"
+  },
+  "entries": {
+    "e1.p0.c3.405": {
+      "target": "\"危机过后，我又变回科学家了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c5.405": {
+      "target": "...开玩笑的，我还是被困在这里做秘书工作。到这份上，不如改个职位头衔，要求加薪。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c11.405": {
+      "target": "\"我能问你个问题吗？为什么即使大楼被肉寄生虫占领了，我还是得处理秘书工作？这真的太不公平了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c13.405": {
+      "target": "不过，还是得往好处想。至少寄生虫开始肆虐的时候，我不在楼上。你听说那些在厕所里遭殃的倒霉蛋了吗？唉。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c18.405": {
+      "target": "\"虽然我和其他人一样是科学家，但他们总是让我在这里做秘书工作，因为我们把分配的经费花在了别处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c20.405": {
+      "target": "这不公平！看在上帝的份上，雇个真正的秘书吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c5.405": {
+      "target": "\"你要走了吗？我要留在这里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c5.405": {
+      "target": "\"感谢你的参与。这是你的报酬。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c14.405": {
+      "target": "\"好的。签了这些表格，然后上楼吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "\"欢迎来到新方舟科学实验室……哦，那些寄生虫！嗯，你碰巧需要把它们取出来吗？跟你说，我们这里可以免费做！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.405": {
+      "target": "不过，取出后我们想保留那些寄生虫，但你不需要它们，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c30.405": {
+      "target": "\"哦，好吧。如果你改变主意，随时欢迎回来！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c38.405": {
+      "target": "\"欢迎来到新方舟科学实验室……哦，那些寄生虫！嗯，你碰巧有兴趣把它们捐给我们做研究吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c39.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c39.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c45.405": {
+      "target": "\"哦，好吧。如果你改变主意，随时欢迎回来！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c56.405": {
+      "target": "\"欢迎来到新方舟科学实验室。你愿意参加一个100%安全的医学实验吗？报酬500信用点。我们保证你不会死亡或终身残疾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c58.405": {
+      "target": "……大概吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c59.102.0": {
+      "target": "参与",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c59.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c62.405": {
+      "target": "\"好的。签了这些表格，然后上楼吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c75.405": {
+      "target": "\"欢迎来到新方舟科学实验室。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c2.405": {
+      "target": "\"欢迎来到新方舟科学实验室。目前我们正在进行一些……‘翻新’，所以许多常规服务暂时无法提供。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c4.405": {
+      "target": "感谢您的理解！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "电梯现在不工作了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "\"嗯，电梯好像没反应。也许现在不能用？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c16.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c1.405": {
+      "target": "\"太好了！请到那边坐下。我会通知我们的科学家。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.405": {
+      "target": "过了一会儿，前台把你叫回柜台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "\"我们在二楼有人等你，你可以上去了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "\"你知道吗，我以前并不怎么喜欢那位首席科学家。但现在……我觉得我成了粉丝……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "\"事情突然就失控了。等我们反应过来，一切都完蛋了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "不过话说回来，我觉得当时谁也做不了什么。那团肉扩散和再生得太快了，试图阻止它简直就是自杀。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c1.320": {
+      "target": "科学实验室塔",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e9.p0.c10.405": {
+      "target": "走进大楼时，你注意到环境有些不同。周围站着许多科学家。房间里充斥着愤怒而惊慌的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "琳达注意到你，跑了过来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c16.405": {
+      "target": "\"嘿！出事了。你带来的那些寄生虫，我不知道你从哪弄来的，但它们已经完全失控了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "你问她发生了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c21.405": {
+      "target": "\"我从没见过这种事。它们开始生长，吞噬周围的一切！还没等有人想出办法阻止，它们就完全占领了上层！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c23.405": {
+      "target": "目前它们似乎不再扩张了，但谁知道能持续多久？听着，如果你对你带进来的东西有什么要说的，现在正是时候！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "她低声咒骂着，上了楼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "科学家们看到你从前门进来，吓了一跳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "\"发生了什么？琳达呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "你向他们解释了发生的事情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c42.405": {
+      "target": "\"听起来真糟糕。不过那团肉似乎已经停止扩张了，也许那个怪物就是原因？希望琳达能回来。但就算她回来了，我们也没法在这种情况下工作，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"我们不该报警吗？我是说，这很严重..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "\"你想让他们看到我们在这里做的那些实验吗？你知道我们不能那么做！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "\"但、但是...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"楼上还有人被困着，但没人敢再上去了。那些肉块怪物把一切都吞没了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "\"我该怎么办？我正在进行一项非常重要的实验，已经做了好几个月了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c4.405": {
+      "target": "或、或许就算里面混了点肉块也还能用……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "……或者混了很多……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"我们不该报警吗？我是说，这很严重..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "\"你想让他们看到我们在这里做的那些实验吗？你知道我们不能那么做！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"但、但是...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "\"只要乔纳森和我在一起，我就很开心。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c9.405": {
+      "target": "\"乔纳森！你帮我把他救回来了？哦，太感谢你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c11.405": {
+      "target": "她二话不说，从你手里抢过布偶，然后丢下一沓钞票。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c19.405": {
+      "target": "\"都是我的错。我知道你一个人逃不掉，你需要我的帮助。我……我不是故意要抛弃你的，但它们来得太快了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c21.405": {
+      "target": "哦，乔纳森，我真的很抱歉……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "\"好了，现在该回去工作了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "……嗯，也许再待一会儿。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "\"我想该回去工作了？嗯，也许我们应该先等那些寄生虫消失。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.405": {
+      "target": "\"我现在真的很好奇那东西是什么做的！我体内的科学家血液在沸腾！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c3.405": {
+      "target": "\"看来这座塔已经开始重建了。说实话，我真的很想知道我的实验怎么样了。也许还剩了一些？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "不过话说回来，那是在8楼，我听说那里受灾最严重。所以……也许不是。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "\"我是说，她回来了是很好。但我们什么时候才能清理上面的楼层？我还有个实验在上面，本应该去检查的。不过现在大概也无所谓了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.405": {
+      "target": "\"肉开始蔓延进来的时候，我正在厕所里。我设法逃了出来，但还有两个人待在隔间里，正在办他们的事……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.405": {
+      "target": "天哪，真是个糟糕的死法。'在厕所里被肉寄生虫吃掉。'要是我的墓碑上刻着这个，我想我会哭的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

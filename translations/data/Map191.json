@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map191.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.647Z",
+    "formattedAt": "2026-07-06T18:35:00.402Z"
+  },
+  "entries": {
+    "e3.p0.c0.320": {
+      "target": "墓地",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c9.405": {
+      "target": "\"你要进墓地吗？那我先回去了。回头见，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

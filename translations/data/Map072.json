@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "sourceFile": "Map072.json",
+    "entryCount": 14,
+    "translatedCount": 14,
+    "updatedAt": "2026-07-06T18:34:18.278Z",
+    "formattedAt": "2026-07-06T18:34:59.742Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "刑讯架",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c3.405": {
+      "target": "与贫民窟的其他地方不同，这栋建筑散发出一种安静、近乎高档的氛围。假火把照亮了华丽的墙壁。时不时地，你能听到鞭子划破空气的微弱声响，紧接着是一声轻微的喘息。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "绅士俱乐部",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c4.405": {
+      "target": "\"我……我可以死而无憾了……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "\"我以前从没进过脱衣舞俱乐部，所以真的很紧张。不知道我能不能坐在后面，远远地看着？没人会因为我一个人来而评判我吧……对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "我只是……想看些奶子……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c20.405": {
+      "target": "他看了你一眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c22.405": {
+      "target": "\"哇——哇哦哦哦！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c31.102.0": {
+      "target": "闪他一下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c31.102.1": {
+      "target": "没什么",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c38.405": {
+      "target": "你放出你的双峰，让他大饱眼福！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c40.405": {
+      "target": "\"哇——哇哦哦哦！！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"保安因为我跟姑娘们闹得太欢把我赶出来了。妈的，我要去健身房练得壮壮的，让他再也推不动我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "...或者也许我回家对着色情片打手枪算了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map057.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:18.244Z",
+    "formattedAt": "2026-07-06T18:34:59.674Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "科学实验室塔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.320": {
+      "target": "新方舟市",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c0.108t": {
+      "target": "牛仔女郎",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c3.405": {
+      "target": "\"我从乡下来到这里，但我觉得自己不太适合城市生活。在这里，我的生活似乎毫无意义。这里有这么多人，可为什么我却感到如此孤独？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "哈……我在想有没有什么地方可以去？一个能让我感觉自己真正属于某个地方，而不是人群中另一张面孔的地方？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.102.0": {
+      "target": "邀请她去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c7.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c10.405": {
+      "target": "\"什么？牛奶农场？他们需要人？我去！我一定去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "你告诉她怎么去那里。她向你道谢后离开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

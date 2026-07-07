@@ -1,0 +1,361 @@
+{
+  "_meta": {
+    "sourceFile": "Map093.json",
+    "entryCount": 50,
+    "translatedCount": 50,
+    "updatedAt": "2026-07-06T18:34:18.327Z",
+    "formattedAt": "2026-07-06T18:34:59.863Z"
+  },
+  "entries": {
+    "e4.p0.c3.405": {
+      "target": "\"晚上我是酒保。但白天……我也是酒保。这就是命啊。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "\"别靠我太近。不然……我就抱你！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "\"好，是你自找的！接招！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c13.405": {
+      "target": "你被抱住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c20.405": {
+      "target": "\"这就是给你的教训！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"这是什么？我杯子底下有条秘密信息！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "……'多喝点。'哈，谁会想到呢。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "\"这些家伙都往后面的走廊走，就没出来过。后面是不是有别的出口什么的？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"嘿！别挡着我瞄准。我这把赌了20信用点和一本这月的《女巨人月刊》。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\"要点什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.102.0": {
+      "target": "来杯酒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c15.102.1": {
+      "target": "要店酿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c15.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c21.405": {
+      "target": "\"你想怎么喝？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.102.0": {
+      "target": "直行",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c22.102.1": {
+      "target": "摇匀，不要搅拌",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c22.102.2": {
+      "target": "加冰",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c25.405": {
+      "target": "\"你在开玩笑吧？算了，直接进去吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c29.405": {
+      "target": "\"你在开玩笑吧？算了，直接进去吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "\"进去吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "\"我干嘛喝这么多？我知道自己根本不能喝酒。但每次来这家店，我就忍不住一杯接一杯地喝，直到烂醉如泥。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c0.108t": {
+      "target": "牛仔女郎",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c4.405": {
+      "target": "\"你好！如果你想买更多耐力饮料，那你可来对地方了！还有很多存货，趁热买吧，热热热！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c8.405": {
+      "target": "\"哈啊……我库存积压太多了。谁能想到耐力饮料这么难卖？那个销售员真是把我坑惨了。我甚至还贷了款，因为批量购买价格便宜……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "真该死……！什么快速致富！我真是个傻瓜，居然相信他！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.102.0": {
+      "target": "邀请她去牛奶农场",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c12.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c16.405": {
+      "target": "\"什么？嘿，更重要的是，你想要些耐力饮料吗？说真的，它们真的很便宜！而且超级有用！真的！比如说，你在炎热汗湿的沙漠里跋涉，感觉非常疲惫。只要喝上一瓶这玩意儿，你就又能精神抖擞了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.405": {
+      "target": "来吧，你觉得怎么样？（求求求你了……！）\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.102.0": {
+      "target": "买1瓶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c51.102.1": {
+      "target": "买5瓶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c51.102.2": {
+      "target": "买10瓶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c51.102.3": {
+      "target": "买20瓶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c51.102.4": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c54.405": {
+      "target": "\"谢谢！这是您的订单！请享用！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "\"谢谢！这是您的订单！请享用！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c68.405": {
+      "target": "\"谢谢！这是您的订单！请享用！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "\"谢谢！这是您的订单！请享用！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c88.405": {
+      "target": "\"非常感谢！哇，全部卖光了！我简直不敢相信……！呃，我是说，你不觉得幸运吗，以这么低的价格买到这么有用的物品？（太好了！现在我终于能还清贷款和房租，甚至还能吃顿像样的饭了！呀吼！）\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c90.405": {
+      "target": "看起来兴高采烈的牛仔女郎跑开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"这地方的饮料喝起来像尿水！尿水！然而，我还是在这里喝！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "我想我只是喜欢喝尿水吧！？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "怀孕期间不应该喝酒。可能会影响胎儿。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c7.405": {
+      "target": "你现在最不想看到的就是饮料……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.405": {
+      "target": "\"我想你已经喝得够多了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c19.405": {
+      "target": "你一口气喝下饮料。呼，真过瘾！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.405": {
+      "target": "第二次喝更爽！这酒劲真大！你现在感觉晕乎乎的了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c29.405": {
+      "target": "干杯！不过你还是觉得口渴。也许再来一杯？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.405": {
+      "target": "真痛快！你已经喝了这么多，怎么还能继续喝？但你知道你绝对可以！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c39.405": {
+      "target": "你一口干掉那杯酒，然后把杯子重重砸在吧台上！酒保不满地看着你。不过没关系。你现在醉了，醉汉总是可以为所欲为~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

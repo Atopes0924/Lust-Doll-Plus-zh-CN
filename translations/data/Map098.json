@@ -1,0 +1,1005 @@
+{
+  "_meta": {
+    "sourceFile": "Map098.json",
+    "entryCount": 142,
+    "translatedCount": 142,
+    "updatedAt": "2026-07-06T18:34:18.347Z",
+    "formattedAt": "2026-07-06T18:34:59.895Z"
+  },
+  "entries": {
+    "e2.p0.c11.405": {
+      "target": "如果你在这里等着，也许能见到芳恩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c12.102.0": {
+      "target": "等待",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c12.102.1": {
+      "target": "不等",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c21.405": {
+      "target": "你决定在外面等一会儿，看看芳恩会不会出现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c37.405": {
+      "target": "你在外面等了一会儿。你注意到大楼里进进出出的人不少，但没有一个符合芳恩的特征。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c39.405": {
+      "target": "……等了很久之后，你放弃了。看来用这种方法找到她的可能性微乎其微。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "“唉，最近垃圾食品吃太多了。再不节制点，身材就要走样了……”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "“啊，`name，欢迎回来。请随意下楼。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "“欢迎来到刑架俱乐部。您有会员资格吗？如果没有，恐怕我不能让您进入，不过您仍然可以购买我们的商品。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.102.0": {
+      "target": "打听芳恩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c22.102.1": {
+      "target": "问芳恩在哪",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c22.102.2": {
+      "target": "购买地牢装备",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c38.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c2.405": {
+      "target": "门锁着。你隐约听到里面传来微弱的呻吟声。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "……上次你在这里见到芳恩时，她从后面进去了。与其在大楼前面蹲守，不如绕到后面去看看？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c18.405": {
+      "target": "你在外面等了一会儿。偶尔有人从后面进出。但没有一个看起来像是芳恩的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c21.405": {
+      "target": "……！三个大汉突然向你走来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c23.405": {
+      "target": "“跟我们走。有人想见你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "看他们的表情，这不是请求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "他们带你从刑架俱乐部的前门进去。跟前台服务员确认后，他们把你领进去，走下楼梯……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c36.405": {
+      "target": "你走进一个昏暗的火把照明的房间。呻吟声在房间里回荡，夹杂着鞭子划破空气的声音和赤裸的皮肤被抽打的声音。你周围到处都是刑具：束缚架、夹子、打屁股板、锁链和手铐、口塞和眼罩，还有一些你根本猜不出用途的器具。影子在墙上舞动，投射出穿着皮革的人、被束缚的人、施虐和受虐的人的身影。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "你感觉自己仿佛踏入了另一个世界……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c41.405": {
+      "target": "你被带进后面的走廊。一侧墙壁上排列着几扇阴森的门。你被带进其中一扇门后的房间，里面有一张奇特的凳子。高度大约到书桌那么高，上面铺着黑色皮革软垫。四个角上各有一副镣铐，显然是用来束缚躺在上方的人四肢的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c43.405": {
+      "target": "这是一张束缚凳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c45.405": {
+      "target": "“在这儿等着。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c47.405": {
+      "target": "男人们离开了，关上了身后的门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c54.405": {
+      "target": "过了一会儿，门再次打开，一个女孩走进了房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "……那头棕色长发和天使般的面孔。之前你还不太确定该怎么想。但现在她站在你面前，穿着如此淫荡的衣服——这衣服对她来说似乎不可思议，却又如此邪恶地适合她——一切都变得非常清楚了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c63.405": {
+      "target": "“没想到会在这儿找到你。`Name……你是怎么想的，在这种地方盯梢？我想你已经准备好承担后果了吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c65.405": {
+      "target": "她挥舞着一根马鞭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c67.405": {
+      "target": "“那么，我该怎么让你尖叫呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c75.405": {
+      "target": "她把马鞭放到一边，脸上邪恶的表情褪去，露出了你所熟悉的天真神态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c77.405": {
+      "target": "“放松~，我不会对你做什么的。我只是想逗逗你。不过说真的，你得小心点。要不是我替你担保，谁知道之前那些男人会做出什么事？我得告诉你，这地方可不喜欢跟踪狂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c79.405": {
+      "target": "不过话说回来，你胆子不小啊，趁我不在的时候在我房间里翻来翻去。你不知道那是犯罪吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c83.405": {
+      "target": "等等，她怎么知道的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c85.405": {
+      "target": "“你看到我房间里的卡片了，对吧？不然你为什么要来这里找我？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c87.405": {
+      "target": "该死，她是故意放在那儿的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c89.405": {
+      "target": "“你在说什么？那东西在我的抽屉里。而抽屉在我的房间里。只有故意进去翻找的人才会发现它。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c91.405": {
+      "target": "她说得对。把那种东西放在那里没什么奇怪的。不管是不是故意让你看到的，你都不能否认你未经允许就进去了。你低下头，为自己被发现而感到羞愧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c93.405": {
+      "target": "“哈哈，没关系，这次我就原谅你。而且，现在我更了解你的为人了。问题是，你也把卡片拿走了吗？如果是的话，我希望你能还回来。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c97.102.0": {
+      "target": "还回去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c97.102.1": {
+      "target": "说你没拿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c97.102.2": {
+      "target": "说你卖了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c102.405": {
+      "target": "你把她的会员卡还给她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c104.405": {
+      "target": "\"谢谢你~。总之，你来这里是因为担心，对吧？来吧，我来给你解释一下这到底是什么地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c110.405": {
+      "target": "但你并没有拿。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c114.405": {
+      "target": "你不能。你已经卖了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c124.405": {
+      "target": "你刚想这么说，然后意识到如果她之后翻抽屉，很容易就会发现你在撒谎……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c129.405": {
+      "target": "\"啊，真的吗？好吧，那就好。总之，你来这里是因为担心，对吧？来吧，我来给你解释一下这到底是什么地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c136.405": {
+      "target": "你大概不应该在这件事上撒谎。如果你撒谎，小鹿可能会生气。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c142.405": {
+      "target": "但你并没有拿。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c151.405": {
+      "target": "你感到自己脸变得通红，告诉她你把它卖了换积分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c153.405": {
+      "target": "\"哈？什么……真的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c156.405": {
+      "target": "小鹿的表情阴沉下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c158.405": {
+      "target": "\"这……其实让我有点生气。我不介意你翻看，因为我想如果我把你一个人留在那里，你可能会忍不住。但我确实相信你至少会尊重我的财产。我看错你了吗？你真的那么缺钱吗？你没从我这里拿别的东西吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c160.102.0": {
+      "target": "道歉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c160.102.1": {
+      "target": "提出赔偿她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c164.405": {
+      "target": "你连连道歉。你告诉她你不知道自己怎么了。但你只拿了那张卡，没拿别的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c166.405": {
+      "target": "她看着你，叹了口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c168.405": {
+      "target": "\"嗯，我得说，我真没想到你会做出这种事。不过算了，这次我就原谅你了。我想从某种意义上说，这也让我了解了你的为人。而且，你不需要赔偿我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c170.405": {
+      "target": "总之，你来这里是因为担心，对吧？来吧，我来给你解释一下这到底是什么地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c175.405": {
+      "target": "你提出赔偿她那张卡的钱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c177.405": {
+      "target": "\"让我心烦的不是钱。真的，如果你需要钱，我不介意帮你。但我介意的是，不管出于什么原因，你觉得可以偷我的东西。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c179.405": {
+      "target": "她看着你，叹了口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c181.405": {
+      "target": "\"这次我就不计较了。我想在某种程度上，这也让我看清了你的为人。不，你不需要还我钱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c183.405": {
+      "target": "总之，你来这里是因为担心，对吧？来吧，我会告诉你这里到底是什么地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c196.405": {
+      "target": "你困惑地看着她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c198.405": {
+      "target": "\"什么……你不是因为看到我房间里的那张卡才来的吗？酷刑架会员卡？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c200.405": {
+      "target": "你只知道跟着她进了这栋楼。你不知道她在说什么卡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c202.405": {
+      "target": "\"哈哈……真的吗？哇，我很惊讶。你是说你有机会却没偷看？你比我想象的要好，`name...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c204.405": {
+      "target": "好吧算了，忘了吧。总之，你来这里是因为担心，对吧？来吧，我会告诉你这里到底是什么地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c10.405": {
+      "target": "你跟着芳恩走出房间，上了后面的楼梯。离开地牢风格的装饰，她带你来到主层的一个房间。相比之下，这个房间让人放松得多，装饰特别舒适。一面墙边放着一张大沙发。另一面墙上挂着一台大平板电视。入口附近的冰箱里放着饮料。还有独立的卫生间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "窗户面向一个小花园，这景象相当出乎意料；很难相信植物能在贫民窟无阳光、荒凉的环境中茁壮成长。也许是俱乐部人工培育和维护的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "\"没错，都是这里的员工维护的，为了让这个房间有温暖、放松的氛围。这就是所谓的'事后关怀'室。目的是帮助客户在特别激烈的活动后恢复正常状态。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "她靠回沙发上，示意你坐过来。你坐在她旁边的沙发上，仍然过于在意她当前的穿着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "\"所以你现在明白了吧？我是这个私人BDSM俱乐部的女支配者之一。人们知道不要惹我或这里的其他女士，因为我们的很多客户都是有钱有势的人。这就是我之前没告诉你的原因。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "现在你知道了。我希望你不要告诉任何人。不是因为我感到羞耻。但这显然很私密，而且确实会影响别人看我的眼光。尤其是因为外面的我看起来一点也不像会做这种事的人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c27.405": {
+      "target": "这真的有那么严重吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c29.405": {
+      "target": "\"……很多人对BDSM有严重的误解。这不仅仅是变态被绑起来鞭打获得快感。但这是最具争议的看法，所以大家只关注这一点。自然，任何从事这种活动的人就一定是某种病态的变态，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.102.0": {
+      "target": "告诉她你接受她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c31.102.1": {
+      "target": "保持沉默",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c38.405": {
+      "target": "你告诉她你接受她的这一面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c40.405": {
+      "target": "\"...谢谢，`name。我真的很感激。说实话，我之前确实害怕你会拒绝我，或者因此对我另眼相看。现在你是唯一见过我两面的人。我在UNA的家人和朋友都不知道这件事，我也打算一直瞒下去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c46.405": {
+      "target": "你不知道该说什么，于是静静地坐在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c48.405": {
+      "target": "\"...总之，我希望你不会因此对我另眼相看。现在你是唯一见过我两面的人。我在UNA的家人和朋友都不知道这件事，我也打算一直瞒下去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c55.405": {
+      "target": "她站起来伸了个懒腰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c57.405": {
+      "target": "\"好了，我总算松了口气。我得回去了。回头再聊，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c59.405": {
+      "target": "福恩挥手告别，回去工作了。你坐了一会儿，然后自己离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "这里有个浴池。你要洗一下吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c10.405": {
+      "target": "你在俱乐部的浴池里泡着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c0.102.0": {
+      "target": "接受即将发生的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c0.102.1": {
+      "target": "向她求饶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c0.102.2": {
+      "target": "调皮地反抗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c0.102.3": {
+      "target": "认真地反抗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c5.405": {
+      "target": "\"嗯，你倒是挺顺从的。难道说，你其实很期待被我惩罚？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "\"哇，我得承认，看你求饶的样子让我兴奋得不行~..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "\"还挺有反抗精神的嘛？哦哦，我喜欢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "\"喂喂，我只是开个玩笑！别当真，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c0.108t": {
+      "target": "福恩",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e16.p0.c2.405": {
+      "target": "\"啊，对了。你是福恩的奴仆。你现在没事了吧？她在俱乐部待了一段时间，但那是她第一次做出那种事。这是个相当严重的错误，让你到了那种地步，尤其是对她这种有经验的人来说。听起来只是个意外，所以她只是被警告了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c4.405": {
+      "target": "如果你在找她，她说她要请假一段时间。她没告诉你吗？我猜她对发生的事感到很内疚。她说她现在要回上纽瓦克的家人那里住一阵子。如果你没有通行证，可能很难联系到她。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c6.405": {
+      "target": "你追问她有没有办法能上去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "\"如果你真的走投无路，可以试试假通行证。我听说有个流浪汉认识做这个的人。不过要小心，很多假证完全是废纸，肯定会让你被抓。但如果你想快点上去，这是最好的办法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c10.405": {
+      "target": "祝你好运。希望你能找到她！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "\"你想买什么？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.102.0": {
+      "target": "脚踝枷",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c19.102.1": {
+      "target": "颈手枷",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c23.405": {
+      "target": "一个木制框架，将受困者的脚踝夹在两块木板之间，迫使他们保持坐姿，露出脚部以供戏弄。还设有凹槽和额外的细绳，用于绑住脚趾向后拉，进一步限制其活动。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c25.102.0": {
+      "target": "购买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c25.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c29.405": {
+      "target": "你安排将新买的脚踝枷送到你的地牢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c46.405": {
+      "target": "一个木制框架，将受困者的手腕和脖子夹在两块木板之间，迫使他们弯腰站立，露出臀部以供取乐和惩罚。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c48.102.0": {
+      "target": "购买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c48.102.1": {
+      "target": "不买",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c52.405": {
+      "target": "你安排将新买的颈手枷送到你的地牢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c66.102.0": {
+      "target": "返回",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c78.405": {
+      "target": "你需要先有一个地牢才能购买设备！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c1.405": {
+      "target": "\"抱歉，我无法向你确认是否有这样的人在这里。你明白，我们会员的隐私至关重要。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c3.102.0": {
+      "target": "出示小鹿的卡",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c3.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c6.405": {
+      "target": "你出示了小鹿的卡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c8.405": {
+      "target": "\"啊，看来你捡到了我们的一张会员卡。如果你想兑换，我们可以补偿你600信用点。当然，原卡主需要支付费用才能获得新卡。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c10.405": {
+      "target": "他们似乎不打算给你任何信息……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.102.0": {
+      "target": "卖卡",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c11.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c5.405": {
+      "target": "\"啊，`name，欢迎。请随意下楼。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c11.102.0": {
+      "target": "询问小鹿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c11.102.1": {
+      "target": "购买地牢装备",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c25.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c36.405": {
+      "target": "\"欢迎来到刑架俱乐部。您有会员资格吗？如果没有，恐怕我不能让您进入。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c39.102.0": {
+      "target": "询问关于小鹿的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c39.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c42.405": {
+      "target": "\"抱歉，我无法向您确认是否有这样的人在这里。您明白，我们会员的隐私至关重要。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c44.102.0": {
+      "target": "出示小鹿的卡",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c44.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c47.405": {
+      "target": "你出示了小鹿的卡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c49.405": {
+      "target": "\"啊，看来您捡到了我们的一张会员卡。如果您想兑换它，我们可以补偿您600信用点。当然，原卡主需要支付费用才能获得新卡。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c51.405": {
+      "target": "他们似乎不打算给你任何信息……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c52.102.0": {
+      "target": "出售卡片",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c52.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

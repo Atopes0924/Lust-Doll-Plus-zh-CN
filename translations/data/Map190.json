@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map190.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.646Z",
+    "formattedAt": "2026-07-06T18:35:00.398Z"
+  },
+  "entries": {
+    "e2.p0.c6.405": {
+      "target": "\\c[10]你感觉到前方有不祥之兆……\\c[0]要继续前进吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c7.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c7.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

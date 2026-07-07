@@ -1,0 +1,774 @@
+{
+  "_meta": {
+    "sourceFile": "Map125.json",
+    "entryCount": 109,
+    "translatedCount": 109,
+    "updatedAt": "2026-07-06T18:34:18.439Z",
+    "formattedAt": "2026-07-06T18:35:00.053Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"哇，看来10号桌来了几位大手笔的客人！最好卷起袖子，这活儿可不轻松。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"欢迎光临！感谢您的到来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "哦，抱歉。我以前在一家餐厅工作，厨师们总是会向进门的顾客打招呼。老习惯难改啊。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"哈！看招！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "我切食材的时候别靠太近！否则出了什么事我可不管！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "制服",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "经理",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c4.405": {
+      "target": "\"辛苦了，`name。今晚剩下的时间我们来搞定。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c16.405": {
+      "target": "\"我是这里的经理。你有什么需要吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.102.0": {
+      "target": "请求做服务员",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c17.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c20.405": {
+      "target": "经理上下打量了你一番。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c22.405": {
+      "target": "\"很好，我们这里正缺人手。你穿多大码？我给你拿套制服。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c24.405": {
+      "target": "你现在可以在罗克西餐厅工作了！想上班时随时找经理谈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.405": {
+      "target": "\"来上班吗，`name？店里正需要人手。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c57.102.0": {
+      "target": "上班",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c57.102.1": {
+      "target": "见小鹿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c57.102.2": {
+      "target": "询问阿莉莎的工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c61.405": {
+      "target": "\"等等，你喝醉了吗？你在开玩笑吧，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c63.405": {
+      "target": "看来想工作的话，你得先清醒过来。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c69.405": {
+      "target": "你决定在罗克西餐厅上一个班。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c127.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c2.405": {
+      "target": "\"煮了它们，捣碎它们，放进炖菜里~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "煮了它们，捣碎它们，放进炖菜里~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "土——豆——啊~！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "今晚，你不幸招待了新方舟市最粗鲁、最没教养的一群顾客。他们对你颐指气使，大声喧哗、鬣狗般尖笑，打扰其他客人，而且坦白说，根本无法取悦。他们也不给小费，不过你'不小心'把咖啡泼到其中一人身上，大概也没影响这个决定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "没什么特别值得注意的事。你完成轮班，招呼客人、接单、上菜等等。时间平稳流逝，直到同事来换班。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "今晚是某种特别活动！每个人都出来找乐子，对你来说，这意味着非常慷慨的小费，尤其是当你表演杂耍和平衡盘子给大家看之后！虽然累人，但也很有成就感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c93.405": {
+      "target": "萨米来你工作的地方看你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c95.405": {
+      "target": "\"嘿，`name！我就觉得看到你在店里忙活。给我来份今日特价，行吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c106.405": {
+      "target": "琳琳来你工作的地方看你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c108.405": {
+      "target": "\"哦，这不是老板吗！好时髦的制服~。看到琳琳开心吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c132.405": {
+      "target": "小鹿来你工作的地方看你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c134.405": {
+      "target": "\"嗨，`name。辛苦啦~。我会给你不错的小费，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c142.405": {
+      "target": "琳达来你工作的地方看你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c147.405": {
+      "target": "\"你为我服务，`name？那我可期待顶级服务哦！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c154.405": {
+      "target": "\"什、什么？就算我看起来这样，也不代表我不能在这里吃东西吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c167.405": {
+      "target": "阿琳来你工作的地方看你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c169.405": {
+      "target": "\"哈，你今天在店里干活？你最好别在我的食物里搞什么花样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c180.405": {
+      "target": "凯蒂来你工作的地方看你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c182.405": {
+      "target": "\"你几点下班？来俱乐部转转吧！我会等你的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "你事先安排好了与小鹿见面……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "\"嗨，`name，你在这儿。我想你已经知道了，但既然我们在公共场合，别戴你的项圈。最好别惹上不必要的麻烦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "你仍然不知道她为你准备了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c30.405": {
+      "target": "\"别担心，不是什么太疯狂的事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c36.405": {
+      "target": "她伸手进口袋，掏出一个圆形小装置，以及一个同样小巧的遥控器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c38.405": {
+      "target": "\"这是一个遥控跳蛋。如果我移动这个遥控器上的滑块……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c40.405": {
+      "target": "跳蛋开始快速震动，发出低沉的嗡嗡声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "\"……就会这样。我可以在房间的另一端控制强度。而且以餐厅顾客的噪音水平，没人会听到它在嗡嗡响。至少在我打算放的地方不会……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c44.405": {
+      "target": "你感觉已经知道她想把它放在哪里了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c46.405": {
+      "target": "\"嘻嘻，你想拒绝也可以。毕竟这是你的工作场所，所以如果你对在这里做这种事有顾虑，我能理解。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c48.405": {
+      "target": "但不知怎的，我有种感觉你不会退缩这种挑战。你能在整轮班中不被发现地高潮吗？我真的很想知道呢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c54.405": {
+      "target": "片刻之后，跳蛋被牢牢地贴在你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c57.405": {
+      "target": "龟头下方，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c61.405": {
+      "target": "阴蒂，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c65.405": {
+      "target": "没有松脱的可能。你开始上班，而Fawn坐在角落的卡座里；一个她能观察整个餐厅情况的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c67.405": {
+      "target": "幸运的是，你事先选了一个应该不会太忙的时间段。有顾客，但还不至于让你忙得连休息的机会都没有。但某种程度上，这其实并不太好，因为这意味着你没有太多事情来分散注意力，不去想那个夹在你双腿间的小炸弹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c70.405": {
+      "target": "她还没打开它，所以你此刻只感觉到那个小重量压在你敏感的地方。还有可怕的期待；想知道她到底打算什么时候激活它。她随时都可能动手；当你给某人倒咖啡时，当你手里捧着一堆盘子时，当你在桌边点单时，当你最意想不到的时候……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c72.405": {
+      "target": "光是想想，就让你变得非常",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c75.405": {
+      "target": "硬……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c79.405": {
+      "target": "湿……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c83.405": {
+      "target": "有一瞬间，你想到如果她甚至还没激活跳蛋你就高潮了，那该有多丢脸。她会嘲笑你吗？责备你是个无可救药的变态？你想象着她的眼睛带着嘲弄的轻蔑俯视你，因为你在什么都没发生的情况下就无法自控。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c86.405": {
+      "target": "……该死，这让你兴奋得不行..！你得振作起来。即使你内心可能渴望这样，也绝不能让她不战而胜。尤其是在她甚至还没激活它的时候！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c93.405": {
+      "target": "正当你这么想时，突然感到振动器在你的`cock上快速震动起来！你完全措手不及，来不及稳住自己！你忍不住了……！你要射了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c96.405": {
+      "target": "就在你即将失禁的瞬间，震动停止了！你尽可能快地压制住冲动。喘着粗气，你瞥了一眼福恩。她看起来和你上次见到时一模一样。不，等等……她的嘴角微微上扬。搞什么，她难道能读心吗？怎么会有如此恶毒又完美的时机？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c99.405": {
+      "target": "“你还好吗，`Name？”一位同事问你。你赶紧挥手示意没事，说自己只是头晕了一下。太险了。你差点就立刻输了。必须更加小心才行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c103.405": {
+      "target": "接下来的一个小时里，你一直保持警惕。但头顶悬着随时可能爆发的威胁，工作起来很艰难。你几乎无法集中注意力做手头的事。因为差点射了，你的`cock变得敏感得多，走路时不得不格外小心，以免衣服过多摩擦到它。你不想当场来个‘快乐的小意外’。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c106.405": {
+      "target": "然而，你根本没法这样工作，不犯几个愚蠢的错误是不可能的。你打翻了咖啡，搞错了好几个订单，还忘了自己在做什么。最后，经理把你拉到一边，带到了后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c108.405": {
+      "target": "“怎么回事，`name？你在外面简直是个灾难！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c110.405": {
+      "target": "你试图安抚他，说自己没事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c112.405": {
+      "target": "“过去这一小时可不是这么说的。你不舒服吗？听着，也许你今晚该回家休息。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c117.405": {
+      "target": "“呃，打扰一下。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c119.405": {
+      "target": "你的心提到了嗓子眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c121.405": {
+      "target": "\"嗨！抱歉，嗯，我忍不住注意到了刚才的情况。请别责怪`them，这完全是我的错！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c123.405": {
+      "target": "你惊慌地看着她。她该不会要坦白你们俩在做什么吧..！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c127.405": {
+      "target": "\"你看，`they昨晚和我在一起帮我工作，我想`they一定是被我传染了感冒。我知道这不能为`name开脱，但请别对`them太严厉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c129.405": {
+      "target": "她睁大眼睛，恳求地看着你的经理。他显然吃了一惊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c131.405": {
+      "target": "\"是……是这样吗？嗯，`they看起来确实有点脸红。真是的，要是其他顾客也被传染了怎么办？好吧，我会付你今晚的工钱。你回家休息吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c133.405": {
+      "target": "打发你走后，经理回到自己的岗位，留下你们俩单独相处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c137.405": {
+      "target": "“呼，好险。你坚持了这么久，做得很好，`name。我为你骄傲。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c139.405": {
+      "target": "她给了你一个拥抱。你没想到，但还是回抱了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c147.405": {
+      "target": "然后，你感到一阵震动..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c149.405": {
+      "target": "你猛地一缩，但福恩紧紧抱住你，不让你挣脱！恐慌的念头在你脑中盘旋！你已经快到极限了，如果她现在震动你，你绝对忍不住！但她似乎根本没有停下来的意思！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c154.405": {
+      "target": "你除了紧紧抱住、尽量压低声音之外别无他法。一股巨大的高潮席卷你的身体，让你因强烈的快感而颤抖。你只能希望没人看到你在这家繁忙的小餐馆里当场高潮……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c158.405": {
+      "target": "你的高潮过去了。你看着福恩，满脸通红，精疲力竭。她调皮地伸出舌头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c160.405": {
+      "target": "“不能让你没得到应得的奖励就回家，对吧？别担心，小餐馆的这个区域是盲区，没人能看到我们。我可不只是全程看着你扭来扭去哦～？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c162.405": {
+      "target": "“来吧，我送你回家，帮你清理干净。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c169.405": {
+      "target": "福恩带你回到了你的公寓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c175.405": {
+      "target": "福恩带你回到你的公寓，帮你恢复。陪你待了一会儿后，她就回去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "你问经理员工名单上是否还能再加一个人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "“嗯？当然，我们基本上一直缺人。不过我不能保证你们能排到同一个班次。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "没关系。反正阿莉莎在工作时也不应该依赖你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "你回到安全屋，告诉阿莉莎，并把你的制服借给她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "“什么？女服务员的工作？没问题，交给我了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "说完，她兴高采烈地走了出去。既然她这么热情，应该会干得很好吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c42.405": {
+      "target": "后来，你去了罗克西小餐馆，看看阿莉莎干得怎么样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c45.405": {
+      "target": "你还没走进去，就听到里面传来一个熟悉的声音在哭喊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c47.405": {
+      "target": "“什么叫不可爱！？我最可爱了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.405": {
+      "target": "走进去，你看到阿莉莎正在责骂另一位顾客，脸几乎贴到对方脸上。顾客的衣服和桌子上洒满了大量的意大利面，旁边放着一个空盘子。根据这些线索，你大概能猜到发生了什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "经理在门口看到你，把你带到后面。显然，阿莉莎整晚都在洒食物、搞错订单。这本身已经够糟了，但她还一直和顾客发生冲突，并试图把自己的错误推给别人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c56.405": {
+      "target": "“把她带走吧。她再待下去会把这家餐馆的名声搞臭的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c58.405": {
+      "target": "……她真有那么糟吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c60.405": {
+      "target": "你把坏消息告诉了阿莉莎，然后带她出去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "\"哼，又不是我的错！这些人就是不懂得欣赏我的待客之道！\" *嗝~~*。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "也许你教教她什么该做什么不该做，她能做得更好。那家餐馆总是缺人手，所以说服经理再给她一次机会应该不难……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "等等，她刚才打嗝了？那味道……闻起来像意大利面酱。她该不会……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c77.405": {
+      "target": "\"……不、不是。不管你接下来要问什么，答案都是不。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c79.405": {
+      "target": "也许她不适合干这行。或者任何跟食物有关的工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c81.405": {
+      "target": "……*嗝*。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

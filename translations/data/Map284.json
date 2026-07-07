@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map284.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.984Z",
+    "formattedAt": "2026-07-06T18:35:00.929Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "学院",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c2.405": {
+      "target": "\"住在这里相当贵，但也是新方舟城最安全的地方。甚至可能是这片破败大陆上最安全的所在了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "波平便利店",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "疯帽匠",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "小鹿",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c11.405": {
+      "target": "\"嘻嘻~。我们回家见，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c18.405": {
+      "target": "\"哦，嗨，`name。你是来办事的？还是只是想见我？……天哪，虽然我们现在住在一起，天天都能见面。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "确认没人注意后，她悄悄凑过来，在你脸颊上亲了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

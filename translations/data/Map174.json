@@ -1,0 +1,382 @@
+{
+  "_meta": {
+    "sourceFile": "Map174.json",
+    "entryCount": 53,
+    "translatedCount": 53,
+    "updatedAt": "2026-07-06T18:34:18.614Z",
+    "formattedAt": "2026-07-06T18:35:00.340Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"某些法术会让我们变得非常饥渴。要是不小心，我们甚至可能因为使用魔法而高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "这只是身为魅魔的福利之一~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"哼~嘀~嘟~嘀~嘟~...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "外面夜色如此迷人，我为什么还要困在这里练习魔法？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "（她正全神贯注。不过多亏你刚才的打扰，现在没那么专注了。）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.405": {
+      "target": "\"说真的，你吓得我心脏病都犯了！简直像是死而复生一样，太吓人了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "（她正全神贯注...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "...或者睡着了。）``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c14.102.0": {
+      "target": "使用梦境操控",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c14.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c18.405": {
+      "target": "你试图窥探魅魔的梦境！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "\"..！？哇，怎么了？我做错什么了吗？你为什么靠我这么近？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "她原来根本没睡着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "\"看来一切恢复正常了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "\"真的感觉镇上的人比以前少了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "练习魔法",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c5.405": {
+      "target": "这里是练习魔法的地方。但目前对你没什么用。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c9.405": {
+      "target": "练习你的魔法？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.102.0": {
+      "target": "冥想",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c13.102.1": {
+      "target": "冥想至精疲力竭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c13.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c17.405": {
+      "target": "你的法力不足。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c29.405": {
+      "target": "你引导自己的神秘能量，加深了与以太界的联系。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c40.405": {
+      "target": "你的法力不足。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c56.405": {
+      "target": "你固执地坐在那里，强行引导你的神秘能量，直到你的大脑感觉快要爆炸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "你感觉有瑞妮在身边，你很难完成多少事情。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "\"你想练习魔法，`name？好吧，我看着！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "瑞妮悬空坐下，专注地看着，脸上挂着大大的笑容。被她盯着有点难以集中注意力，但你尽力忽略这一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "你闭上眼睛集中精神，引导你的神秘能量。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "吸气……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "呼气……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.405": {
+      "target": "吸气……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "呼气……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "\"呼~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "你突然感到一股温暖的气息拂过你的耳朵！你吓了一跳，连忙躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "……只是瑞妮在调皮捣蛋。她咯咯笑着，在你附近上下浮动。你告诉她，如果她无聊了，不必在你训练时陪着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "\"我不无聊！别管我，就当我在这里是考验你是否能真正集中注意力！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "换句话说，她完全打算继续捉弄你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c48.405": {
+      "target": "你闭上眼睛再次开始集中精神。现在……难多了，原因显而易见。你的神经紧绷，等待着瑞妮下一步的举动。在这种情况下你真的能取得任何进展吗？也许你应该等到晚些时候，等瑞妮不再跟着你的时候再做这件事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "\"嗯~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c53.405": {
+      "target": "瑞妮轻咬你的耳垂！你微微一惊，但继续集中精神，忽略她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.405": {
+      "target": "\"哦？没反应？那这样呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "你感到她柔软的嘴唇贴在你敏感的耳朵上！她挑逗地呼吸和舔舐，让你的后颈起了一层鸡皮疙瘩！你尽力不回应她，但是……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c62.405": {
+      "target": "\"嘻嘻，来嘛~... 你没法假装这对你没用~...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c64.405": {
+      "target": "琳妮咯咯笑着，在你耳边挑逗地低语，让你后背一阵甜蜜的战栗。你感觉到她调皮的手悄悄滑到你胸前... 伸下去轻轻捏你的乳头..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "够了，这简直没法忍！你猛地转身面对琳妮，一把将她从空中抓住，按倒在地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "\"呀！嘻嘻，抱歉。我是不是太让你分心了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c76.405": {
+      "target": "她调皮地吐了吐舌头，心里清楚得很，她那样做你根本没法集中注意力。这么调皮的人，绝对该受惩罚...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c78.405": {
+      "target": "\"哦？那你打算怎么... '惩罚'我呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c83.405": {
+      "target": "这样！你伸手开始无情地挠她的腰侧，让她扭动尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c85.405": {
+      "target": "\"呀哈哈哈哈哈！天哪，不要！认输，认输！求你了，救命！哈哈哈哈！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c89.405": {
+      "target": "你又挠了她几秒钟，然后松开手，从她身上下来。你问她是否吸取了教训。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c91.405": {
+      "target": "\"嗯，也许吧... 不过，我一向学得比较慢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "sourceFile": "Map559.json",
+    "entryCount": 15,
+    "translatedCount": 15,
+    "updatedAt": "2026-07-06T18:34:19.769Z",
+    "formattedAt": "2026-07-06T18:35:02.329Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"这些外星人……他们喜欢奶子，对吧？那为什么像我这样的公牛会被抓？他们是不是把我的胸肌也当成奶子了？也许他们分不清男女奶子的区别。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"你真的要和贝尔一起走吗？我想也没多少选择了。希望你们能找到出路！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"你们俩是唯一能带我们离开这里的人。可别被抓了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"这有点奇怪吧？我们被铐成大字型，各自绑在漂浮的外星科技板上，却还在正常聊天。你不觉得诡异吗？我觉得很诡异。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"在所有母牛娘里，我是第一个被绑架的。这是说明我最抢手？还是最好骗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "\"我真希望有你那样的勇气，`name。感觉我注定总是需要被拯救。你就像我的`term 白马王子。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"还是趁早接受吧。以前被小妖精玩弄，现在被小外星人玩弄。我正式成了‘好欺负’的人。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.108t": {
+      "target": "贝尔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c3.405": {
+      "target": "这是你曾被关押的漂浮平台之一。现在空着了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.102.0": {
+      "target": "调查它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c5.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c10.405": {
+      "target": "这个平台的反重力技术……也许可以用来抵消巨乳的重量？当然，前提是能把装置缩小到便于携带的尺寸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "你走上前去询问外星首领。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "\\c[1][我们只有大型技术。想要小型技术，你得自己造。你可以用大型技术作为基础。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.405": {
+      "target": "太好了！现在你只需要找个精通机械的人来看看。你琢磨着谁合适……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

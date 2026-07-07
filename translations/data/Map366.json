@@ -1,0 +1,949 @@
+{
+  "_meta": {
+    "sourceFile": "Map366.json",
+    "entryCount": 134,
+    "translatedCount": 134,
+    "updatedAt": "2026-07-06T18:34:19.228Z",
+    "formattedAt": "2026-07-06T18:35:01.367Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c3.405": {
+      "target": "\"我当初就不该离家出走……救、救救我，妈妈……！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "\"他、他们要对我们做什么？他们不会把我们伤得太重吧？我是说，如果他们想卖掉我们，我们要是……受、受损了，那就不太好了，对吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "\"现在……别跟我说话……我真的……累死了……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "\"我因为还不起赌债被卖为奴。我想，这是我应得的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "这里有些干草可以休息。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.102.0": {
+      "target": "等待奴隶贩子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c11.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c14.405": {
+      "target": "你蜷缩在角落里，等待奴隶贩子回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "新的一天开始了。和之前一样，他们一个接一个地把囚犯带出去训练，为成为奴隶后等待他们的任何可怕命运做准备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c31.405": {
+      "target": "很快，就轮到你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "他们把你推出去，给你注射了一剂新的春药，然后再次抚摸挑逗你，直到你兴奋起来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c42.405": {
+      "target": "等你准备好后，他们解开你的镣铐，命令你再次服侍他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "新的一天开始了。最终，奴隶贩子来带你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "你被带出来，铐在昨天的马车上。看来你又要被逼着拉车了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c63.405": {
+      "target": "过了一会儿，奴隶贩子下来了。他们带出一个俘虏，领进了刑讯室。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c66.405": {
+      "target": "你听到隔壁房间传来令人不安的声音，时不时夹杂着痛苦的哭喊。最终，俘虏被带回来，看上去非常憔悴。他们被送回笼子，下一个俘虏被带出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "随着时间的推移，每个俘虏都被带出去“训练”。有些人回来时狼狈不堪，有些人状态稍好。但没有人毫发无损地回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "终于，轮到你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c79.405": {
+      "target": "你被带进了刑讯室。面前站着一个气势汹汹的男人。从其他奴隶贩子对他低头的样子来看，他显然赢得了他们的尊敬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c81.405": {
+      "target": "他上下打量着你，评估你的体格和相貌——你只能这么猜测。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c90.405": {
+      "target": "过了一会儿，他开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c92.405": {
+      "target": "“把这个做成……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c97.102.0": {
+      "target": "工人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c97.102.1": {
+      "target": "性奴隶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c101.405": {
+      "target": "“……一个工人。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c105.405": {
+      "target": "说完，他退后一步，让其他奴隶贩子来处置你。他们把你带到一辆堆满沉重沙袋的推车前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c107.405": {
+      "target": "你的双手被铐在车前，并被命令拉动它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c113.405": {
+      "target": "“……一个性奴隶。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c121.405": {
+      "target": "说完，他退后一步，让其他奴隶贩子来处置你。他们围住你，把你按跪在地上。一个人用注射器给你注射了什么东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c125.405": {
+      "target": "你感到一股热流遍布全身。你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c128.405": {
+      "target": "鸡巴硬了起来，突突地跳动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c132.405": {
+      "target": "小穴变得火热，开始滴出水来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c136.405": {
+      "target": "他们给你下了春药吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c144.405": {
+      "target": "他们按住你，开始用脏手摸遍你的全身！你挣扎着，大喊大叫，他们揉搓你的胸部，抚摸你的大腿，强迫你忍受他们粗暴地抚摸你所有私密部位！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c146.405": {
+      "target": "他们猥亵你时，你感到自己越来越兴奋！他们反复捏着你如此敏感的地方，你忍不住扭动呻吟……！你扭动着，试图挣脱他们对你的手臂和腿的钳制。但他们轻松地控制着你，强迫你忍受他们对你无助身体的敏感触碰！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c151.405": {
+      "target": "然后突然，他们解开了你的镣铐并退后！当你坐在那里，一脸欲火和困惑时，三个人走向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c153.405": {
+      "target": "他们的裤子脱了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c155.405": {
+      "target": "他们的鸡巴又硬又臭……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c167.405": {
+      "target": "你感觉\\c[18]今天可能和往常不一样\\c[0]……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c168.102.0": {
+      "target": "等待奴隶贩子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c168.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c2.102.0": {
+      "target": "试图移动它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c2.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c11.405": {
+      "target": "突然，你感到一阵痛苦的电流穿过全身！他们正用电棍电你！好痛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c14.102.0": {
+      "target": "试图移动它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c14.102.1": {
+      "target": "继续拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c23.405": {
+      "target": "但你依然坚定！你不会做他们想让你做的事！作为回应，你又挨了一电棍！接着又是一下！太痛了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c25.405": {
+      "target": "你不会做的。他们想电多久就电多久。你不会屈服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c32.405": {
+      "target": "终于，他们停了下来。你被带回牢房。感觉全身的神经都在燃烧..！但至少你抵抗住了他们的训练。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c1.405": {
+      "target": "奴隶贩子们围住你，抓住了你的手臂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c9.405": {
+      "target": "他们把你拖到一个束缚架上，把你的手脚绑在上面！然后他们开始挑逗和抚摸你无助的身体，上下其手！你因快感而扭动，完全被这种无助的处境所激起！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "但就在你感觉要高潮时，他们停止了触碰，让你冷静下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.405": {
+      "target": "然后……他们又开始触碰你，再次点燃你的欲火！又一次，你被带到了高潮的边缘，只差几下抚摸就能达到高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c22.405": {
+      "target": "……高潮没有到来。你没能达到高潮。他们每次都在最关键的时刻——你的身体即将达到高潮时——退开。他们用训练有素的眼睛观察你的征兆，使用他们一定反复练习过的方法，刺激你，用触手可及的高潮挑逗你，直到你无法忍受而哭喊出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c25.405": {
+      "target": "一次又一次，你接近高潮，却无法达到。这纯粹是折磨，如此渴望某样东西，被一次又一次地挑逗，却每次都在最后关头被夺走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c34.405": {
+      "target": "最后，他们把你从架上释放。他们重新把你的手臂反铐在背后，开始押送你回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "今天有些不同。你没有接受任何训练。你看着其他人一个个轮到自己，但你的训练却没有到来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c15.405": {
+      "target": "看来他们已经认定你准备好被出售了。奴隶贩子把你和其他几个他们认为准备好的人挑了出来。你们被带到地面，装上了奴隶商队的马车。所有人都上车后，商队出发，前往阳光城。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c23.320": {
+      "target": "阳光，沙漠小镇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e16.p0.c27.405": {
+      "target": "一段时间后，你到达了。你们被赶进城市东北墙的一条秘密隧道，通往奴隶屋的地下室。在那里，你和其他的奴隶被清洗，然后锁进单独的笼子里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c30.405": {
+      "target": "一个奴隶贩子对所有人讲话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c32.405": {
+      "target": "\"好了，你们这些肮脏的蠕虫。从现在开始，直到有人买下你们，这些可怜又拥挤的笼子就是你们的家。如果你们不喜欢，就尽力讨好顾客，好让自己快点被卖掉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "之后，他走到墙边站岗。看来这就是你能得到的全部解释了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.405": {
+      "target": "你试图移动它，用尽全力！它开始缓慢地向前挪动，在沙地上留下深深的车辙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c8.405": {
+      "target": "奴隶主们指示你把车拖到房间另一边再拖回来。他们让你慢慢绕圈，真是把你往死里使唤！至少只要你继续动，他们似乎就不会惩罚你……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "最终你被解开手铐，送回牢房。经过这番折磨，你的肌肉确实感觉更强壮了，但你也彻底筋疲力尽了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.405": {
+      "target": "你试图移动它，但它纹丝不动！根本不可能！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c27.405": {
+      "target": "你突然感到背部一阵刺痛！他们正用电棍电你！你再次尝试，更加用力。它似乎动了一点点？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c30.405": {
+      "target": "你继续努力，想尽办法移动这该死的东西！但你不够强壮，移动不了多少，很快因为进展缓慢而挨了许多电击。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c37.405": {
+      "target": "最终你被解开手铐，送回牢房。经过这番折磨，你的肌肉确实感觉更强壮了，但代价是可怕的疼痛……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c1.102.0": {
+      "target": "服务他们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c1.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c1.102.2": {
+      "target": "抚摸自己",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c10.405": {
+      "target": "你一手抓住一根鸡巴，开始撸动！最后一根塞进你嘴里；你口水横流，用整条舌头仔细舔舐！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c15.405": {
+      "target": "你手口并用，让三个男人达到高潮！他们全射在你手上和嘴里，肮脏的精液玷污了你赤裸的身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "又有三个男人上前替换你刚弄完的那几个。你开始为他们服务，勤勉地满足他们的欲望，而你自己欲火中烧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "他们也射了，体液混在一起。你全身开始变得又黏又脏。但还有更多男人要应付……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c28.405": {
+      "target": "又来三个，再来三个。看样子，你得把这些奴隶主一个个都伺候完……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c32.405": {
+      "target": "终于，最后一个也……“处理”完了。你跪在那里，浑身沾满各种精液和肮脏的液体，感觉从里到外都脏透了。同时，伺候了这么多男人也让你欲火焚身，难以自持！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c40.405": {
+      "target": "他们把你的手臂重新铐在背后，然后……开始带你回牢房！你挣扎抗议，但他们无视你！他们完全打算把你丢在这里不管！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c47.405": {
+      "target": "你坐在那里，拒绝触碰他们肮脏的鸡巴！明白了你的意图，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c55.405": {
+      "target": "你伸手下去抚摸自己。立刻，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c66.405": {
+      "target": "你无能为力。你被送回牢房，欲火未消……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c5.405": {
+      "target": "今天有些不同。你像往常一样被带到刑讯室。但他们没有做平时那些事。至少现在还没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c9.405": {
+      "target": "取而代之的是，之前那个决定你命运的男人站在那里。自从第一天之后你就再没见过他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.405": {
+      "target": "\"就是这个，先生。\"一个奴隶贩子告诉他。男人打量着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c15.405": {
+      "target": "\"……很好。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c17.405": {
+      "target": "他离开了。一个寡言少语的男人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c21.405": {
+      "target": "奴隶贩子转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c23.405": {
+      "target": "\"我们决定不卖你了。相反，你现在属于帮派，将作为我们的性奴住在这里。你不再需要待在那个笼子里，也不用再接受训练。而且既然我们不打算卖你，你身体的每一部分现在都可以随意享用了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c32.405": {
+      "target": "你很快被奴隶贩子们包围！他们把你拉倒在地，打算就地蹂躏你！无数粗糙的手落在你身上，在你最敏感私密的地方揉捏抚摸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c34.405": {
+      "target": "当你的性奋再次攀升时，你担心这又会是像往常一样的高潮剥夺训练，让你欲求不满、备受煎熬……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c43.405": {
+      "target": "然后，他们把你的双腿大大分开！一个奴隶贩子来到你面前。他勃起的阴茎露了出来！他要操你了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c45.405": {
+      "target": "你挣扎着反抗抓住你的人，当奴隶贩子将自己推进你体内时，你感到胯下传来一阵强烈的刺激！你感觉到他温暖肉感的阴茎向上刺入你的通道，沿着你的内壁猛烈摩擦！他填满了你，从内部撑开你的小穴壁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c50.405": {
+      "target": "你很快就高潮了，身体弓起，胯部前挺，期待已久的快感全力袭来！你沉浸在快感中，感觉奴隶贩子将他的精液直接射进你体内！他抽送再抽送，直到彻底满足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c53.405": {
+      "target": "然后，另一个奴隶贩子接替了他的位置！你睁大眼睛看着，他将坚硬的阴茎刺入你湿漉漉的小穴，即使那里还滴着上一个捐精者的精液！快感折磨着你的身体，他也开始操你，向上刺入你敏感的内壁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c58.405": {
+      "target": "他也射进了你体内！他一完事，另一个就迫不及待地来操你被用惯了的洞！一个接一个，每个奴隶贩子都轮流操你，而其他人则按住你。你自己高潮了好几次，几乎要昏过去。在被撩拨和剥夺高潮这么久之后，这真是无比受欢迎的解脱……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c68.405": {
+      "target": "然后，他们让你站起来并弯腰！一个奴隶贩子来到你身后。你感觉到他勃起的阴茎挤进你的臀缝之间！他要操你了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c70.405": {
+      "target": "你挣扎着反抗抓住你的人，当奴隶贩子将自己推进你体内时，你感到胯下传来一阵强烈的刺激！你感觉到他温暖肉感的阴茎向上刺入你的肛门，沿着你的内壁猛烈摩擦！他填满了你，从内部撑开你的肛壁！你感觉到他的阴茎反复撞击你的前列腺，让你想射……现在就想……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c75.405": {
+      "target": "你很快就高潮了，身体弓起，射出精液，期待已久的快感全力袭来！你沉浸在快感中，感觉奴隶贩子将他的精液直接射进你体内！他抽送再抽送，直到彻底满足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c78.405": {
+      "target": "然后，另一个奴隶贩子接替了他的位置！你睁大眼睛看着，他将坚硬的阴茎刺入你的肛门，即使那里还滴着上一个捐精者的精液！快感折磨着你的身体，他也开始操你，再次向上撞击你的前列腺！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c83.405": {
+      "target": "他也射进了你体内！他一完事，另一个就迫不及待地来操你被用惯了的洞！一个接一个，每个奴隶贩子都轮流操你，而其他人则按住你。你自己高潮了好几次，几乎要昏过去。在被撩拨和剥夺高潮这么久之后，这真是无比受欢迎的解脱……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c97.405": {
+      "target": "之后，你没有回到笼子里。相反，你得到了一些……“衣服”，用最宽松的说法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c99.405": {
+      "target": "你被带到了奴隶贩子的卧室，脖子上的链条被固定在了墙上。看来这里就是你暂时待的地方了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c101.405": {
+      "target": "当然，你也不能拒绝奴隶贩子的任何要求……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c5.405": {
+      "target": "他们把你从牢房里拖出来，开始动手去除你脸上的纹身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c7.405": {
+      "target": "没过多久，你脸上的纹身就被擦洗干净了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c16.405": {
+      "target": "奴隶贩子开始对付你的贞操带，它现在正挡着你的私处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c18.405": {
+      "target": "在几次尝试取下它失败后，他们最终在你的物品中找到了钥匙，解开了腰带。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c23.405": {
+      "target": "奴隶贩子开始对付你的贞操带，它现在正挡着你的私处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c25.405": {
+      "target": "他们试了各种方法想把它取下来，但都没成功。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c34.405": {
+      "target": "当奴隶贩子试图脱下你的活体内衣时，它活了过来，开始扭动！他们惊讶地后退了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c55.405": {
+      "target": "奴隶贩子看着附着在你身上的生物。他们似乎对它非常谨慎，尽量不去碰它。他们用工具戳它，试图撬开它。当然，这没用。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c62.405": {
+      "target": "奴隶贩子摘掉了你身上长的蘑菇。但很快，新的蘑菇又长了出来。他们又摘掉那些，但这显然是徒劳的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c64.405": {
+      "target": "你注意到碰过你蘑菇的奴隶贩子开始抓挠自己的胳膊和胸口……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c71.405": {
+      "target": "经过一番商议，他们决定就这么把你送进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c2.405": {
+      "target": "然后他看了看你身上的东西。其他奴隶贩子也插嘴了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c4.405": {
+      "target": "“大人，这东西怎么弄都弄不下来！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c6.405": {
+      "target": "\"我们该怎么办？我们不能就这样卖掉`them！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "他似乎在考虑怎么处置你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c11.405": {
+      "target": "过了一会儿，他开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c13.405": {
+      "target": "\"把`them放回笼子里。我会找人买下`them。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c20.405": {
+      "target": "说完，你被带回了牢房，下一个人被送了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c22.405": {
+      "target": "从那以后，奴隶贩子们没怎么对你下手。不过他们每天还是会给其他奴隶进行训练。许多奴隶开始用怨恨的眼神看着你，因为你被排除在这些活动之外……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c28.405": {
+      "target": "终于，奴隶贩子们来找你了。他们把你和其他几个人带出牢房，全部装进他们的篷车。等所有人都上车后，篷车出发，前往阳光城。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c35.320": {
+      "target": "阳光，沙漠小镇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e22.p0.c39.405": {
+      "target": "过了一段时间，你们到了。你们被赶进城市东北墙的一条秘密隧道，通往奴隶屋的地下室。在那里，你和其他奴隶被清洗干净，然后锁进单独的笼子里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c42.405": {
+      "target": "其中一个奴隶贩子对所有人讲话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c44.405": {
+      "target": "\"好了，你们这些肮脏的蛆虫。从现在起，在找到买主之前，这些可怜又拥挤的笼子就是你们的家。要是不喜欢，就好好讨好顾客，让自己快点被卖掉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c46.405": {
+      "target": "之后，他走到墙边站岗。看来这就是你得到的全部解释了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c2.405": {
+      "target": "\"从这一侧透过栏杆看出去，感觉真奇怪。我真的能让别人也经历我所做过的事吗？我想很快就能知道了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

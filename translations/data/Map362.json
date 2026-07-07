@@ -1,0 +1,256 @@
+{
+  "_meta": {
+    "sourceFile": "Map362.json",
+    "entryCount": 35,
+    "translatedCount": 35,
+    "updatedAt": "2026-07-06T18:34:19.211Z",
+    "formattedAt": "2026-07-06T18:35:01.344Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"Kyaaa！主人，这可不行！这要额外收费哦~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.405": {
+      "target": "\"今晚我是国王！你不会拒绝你的国王吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"想和我共度良宵？小心陌生人，你可能会背上一笔付不起的账单哦~...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "这里有个可以坐下的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.102.0": {
+      "target": "坐下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c6.102.1": {
+      "target": "不坐",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c10.405": {
+      "target": "侍者很快端着一碗水果和饮料过来迎接你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "\"少爷您好！您想要点什么？我们这里有最优质、最性感的舞者供您挑选，为您带来夜晚的愉悦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.405": {
+      "target": "顺便一提，如果您有兴趣，我们今晚有幸请到了独一无二的斯嘉丽，她是阳光舞台上最火辣的肚皮舞者，火热的舞步令人惊艳！她性感的身姿和长长的火红头发，保证点燃您的心火！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "侍者很快端着一碗水果和饮料过来迎接你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "\"少爷您好！您想要点什么？我们这里有最优质、最性感的舞者供您挑选，为您带来夜晚的愉悦。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c35.102.0": {
+      "target": "观看表演",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c35.102.1": {
+      "target": "要膝上舞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c35.102.2": {
+      "target": "找斯嘉丽",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c35.102.3": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c40.405": {
+      "target": "你决定放松一下，观看表演。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c42.405": {
+      "target": "……真是诱人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c51.405": {
+      "target": "你向他说明了你的要求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c53.405": {
+      "target": "\"当然，`sir！对于像您这样品味高雅的`lady，我们正好有适合您的多汁美味！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c60.405": {
+      "target": "侍者叫来了一位妓院姑娘。你放松地坐在座位上，享受她的陪伴，她喂你吃葡萄、喝麦芽酒，并在你腿上跳舞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c62.405": {
+      "target": "你感觉棒极了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c67.405": {
+      "target": "侍者叫来了一名妓院男郎。你放松地坐在座位上，享受他的陪伴，他喂你吃葡萄和麦酒，还在你腿上跳舞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c69.405": {
+      "target": "你感觉棒极了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c73.405": {
+      "target": "侍者叫来了一名妓院女郎。你放松地坐在座位上，享受她的陪伴，她喂你吃葡萄和麦酒，还在你腿上跳舞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c75.405": {
+      "target": "你感觉棒极了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c86.405": {
+      "target": "你决定去别的地方。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"别管我。我喜欢……看着。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"我生来就是为了跳舞，谁也别想让我改变！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"穿着这高跟鞋跳舞脚好痛。我本该更明智些，但它们穿在我身上实在太美了，你懂吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"我的妆都花了。头发乱糟糟的。衣服也不合身。真说明男人什么都愿意付钱！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"欢迎光临幸运之夜妓院，少爷！如果您看中哪位姑娘，请告诉我，我们可以为您安排更……'私密'的舞蹈。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "\"哦，你麻烦大了！过来，你这狡猾的小狐狸精！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c2.405": {
+      "target": "\"休想！呸——！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "\"呱哈哈！干杯！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c2.405": {
+      "target": "\"不再喝一杯吗，主人？我最最最喜欢能喝酒的男人了~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

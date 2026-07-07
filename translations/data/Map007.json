@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map007.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.067Z",
+    "formattedAt": "2026-07-06T18:34:59.416Z"
+  },
+  "entries": {
+    "e4.p0.c2.405": {
+      "target": "\"基本上没有理由再审问这家伙了。她还在里面干什么？她的问题甚至跟案子无关！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"听着，我看起来像是在开玩笑吗？快点告诉我。昨晚跟你说话的那个女人是谁？她跟你什么关系？她是你女朋友吗？你觉得她比我漂亮吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "...忘了最后一个问题吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "_meta": {
+    "sourceFile": "Map548.json",
+    "entryCount": 43,
+    "translatedCount": 43,
+    "updatedAt": "2026-07-06T18:34:19.738Z",
+    "formattedAt": "2026-07-06T18:35:02.275Z"
+  },
+  "entries": {
+    "e3.p0.c25.102.0": {
+      "target": "抓住她的尾巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c25.102.1": {
+      "target": "抚摸她的尾巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c25.102.2": {
+      "target": "揉捏她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c25.102.3": {
+      "target": "拍打她的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c25.102.4": {
+      "target": "放开她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c25.102.5": {
+      "target": "试图说服她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c35.405": {
+      "target": "你抓住琳妮的尾巴，阻止她溜走！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c38.405": {
+      "target": "“哇啊！尾巴作弊！尾巴作弊！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c45.122": {
+      "target": "Rinny 挣脱了尾巴，逃跑了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 114,
+      "rawScript": "\"Rinny pulls her tail free and escapes!\""
+    },
+    "e3.p0.c46.122": {
+      "target": "Rinny 试图挣脱，但她做不到！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 115,
+      "rawScript": "\"Rinny tries to pull free, but she can't!\""
+    },
+    "e3.p0.c48.122": {
+      "target": "你正抓着 Rinny 的尾巴！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're holding onto Rinny by her tail!\""
+    },
+    "e3.p0.c55.405": {
+      "target": "你试图绕到琳妮身后抓住她的尾巴。她灵巧地躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c58.405": {
+      "target": "“啊哈！想抓我的尾巴？真是狡猾的主意！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c74.405": {
+      "target": "你用力抚摸琳妮的尾巴，双手在光滑的皮肤上揉搓！琳妮瘫软在原地，任你摆布！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c77.405": {
+      "target": "“嗯嗯嗯！忍、忍住，琳妮……！没那么糟！……也不舒服！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c91.405": {
+      "target": "你爱抚琳妮的屁股，一边抓着她的尾巴一边揉捏那里！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c94.405": {
+      "target": "“不！我的屁股是弱点！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c114.405": {
+      "target": "你反复拍打琳妮的屁股，紧紧抓住她的尾巴不让她逃走！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c117.405": {
+      "target": "“咿！别打屁股！你这个变态！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c129.405": {
+      "target": "你放开了琳妮的尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c138.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c1.320": {
+      "target": "琳妮",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e11.p0.c2.405": {
+      "target": "你挣脱了琳妮的影子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "“哇，好厉害~！你不用这么卖力也可以哦？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "琳妮悬在空中，寻找攻击的机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "Rinny抓住你，释放出电击！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "Rinny可爱地笑了！你感到不忍心攻击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "Rinny扑上来一个吸取之吻，吸走你的能量！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "Rinny的眼睛闪烁！你感到自己陷入其中……屈服于她的催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "\"试试这个！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "别动！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c77.405": {
+      "target": "你感到四肢僵在原地……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c83.405": {
+      "target": "别抵抗了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c85.405": {
+      "target": "你感到防御力骤降……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c91.405": {
+      "target": "别伤害我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c93.405": {
+      "target": "你感到攻击力骤降……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c99.405": {
+      "target": "为我着迷吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c101.405": {
+      "target": "你感到情欲高涨……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "你坚持着，试图与她讲道理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "\"闭……闭嘴闭嘴闭嘴！我不想听！他们不重要！这是为了我们的幸福！你和我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "Rinny不再听你说话了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c22.405": {
+      "target": "你告诉Rinny你不能留在这里。外面还有人在等你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "Rinny犹豫了片刻……！她的攻击力下降了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

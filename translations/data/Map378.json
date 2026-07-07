@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map378.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:19.261Z",
+    "formattedAt": "2026-07-06T18:35:01.488Z"
+  },
+  "entries": {
+    "e3.p0.c3.320": {
+      "target": "森林公园内部",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c4.405": {
+      "target": "感觉有些不对劲……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "你醒来发现皮肤很痒……非常非常痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "不是集中在某个地方，而是全身都能感觉到。即使你挠了，也只能缓解片刻。然后皮肤又开始痒起来。到底怎么回事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "前往神庙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c8.405": {
+      "target": "你醒来时感到奇痒无比！哦不……你身上长了好多蘑菇！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "你伸手想把它们拔掉，但……你有点不想拔。真的很痒，但不知为何你却很享受这种感觉！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "而且，看起来有些蘑菇自己掉下来了。算了，大概没事吧。完全没问题！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.108t": {
+      "target": "前往村庄",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

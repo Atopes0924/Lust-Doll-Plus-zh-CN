@@ -1,0 +1,179 @@
+{
+  "_meta": {
+    "sourceFile": "Map159.json",
+    "entryCount": 24,
+    "translatedCount": 24,
+    "updatedAt": "2026-07-06T18:34:18.556Z",
+    "formattedAt": "2026-07-06T18:35:00.251Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "\"主人的庄园坐落在俯瞰小镇的悬崖上。以前有一条路通往那里，但山体滑坡把它堵住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "不过还有另一条路，就是穿过墓地的地穴。蜿蜒的隧道最终会带你上山，到达庄园门前。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "贝尔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c6.405": {
+      "target": "你看到一个熟悉的牛仔女孩被两个梦魔逼到角落。她似乎很慌张。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "\"请、请让开，我真的得走了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.405": {
+      "target": "\"急什么，小可爱？不如慢慢来，和我们一起享受吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "\"呀！不、不用了！你们都很迷人！只、只是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c15.405": {
+      "target": "然后她看到了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.405": {
+      "target": "\"啊！`Miss `name！哦，谢天谢地你来了！`Miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c19.102.0": {
+      "target": "救她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c19.102.1": {
+      "target": "假装不认识她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c22.405": {
+      "target": "你告诉梦魔她和你是一起的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c27.405": {
+      "target": "\"哇！好过分！请不要无视我，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c32.405": {
+      "target": "\"啊哈哈，真是个害羞的孩子。有更多甜心作伴也不错，不过好吧。我们暂时放过她。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "\"如果你改变主意，你知道在哪里能找到我们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c36.405": {
+      "target": "梦魔消失了，留下贝尔一个人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c41.405": {
+      "target": "\"哇哇哇，好险……我刚才真的、真的很心动！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c43.405": {
+      "target": "她是怎么从农场一路到这里来的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c45.405": {
+      "target": "\"我不知道……不知怎么就发生了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c52.405": {
+      "target": "你告诉瑞妮你需要带她回家。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c54.405": {
+      "target": "\"哦，好吧。下次带我去那里，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c56.405": {
+      "target": "你道别后，把贝尔带回了牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c61.405": {
+      "target": "你把她带回了牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c67.320": {
+      "target": "牛奶农场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

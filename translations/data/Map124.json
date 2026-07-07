@@ -1,0 +1,249 @@
+{
+  "_meta": {
+    "sourceFile": "Map124.json",
+    "entryCount": 34,
+    "translatedCount": 34,
+    "updatedAt": "2026-07-06T18:34:18.436Z",
+    "formattedAt": "2026-07-06T18:35:00.048Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"真没礼貌！待在桌子那边！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c3.405": {
+      "target": "\"好好干吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c14.102.0": {
+      "target": "询问关于阿莉莎的工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c20.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c27.405": {
+      "target": "\"快点说，我很忙。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c29.102.0": {
+      "target": "告诉她你想在这里工作。",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c34.405": {
+      "target": "\"是吗？你觉得你很厉害？让我看看你有什么本事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c36.405": {
+      "target": "你站在那里，亮出你的资本。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c40.405": {
+      "target": "\"是吗？你觉得你很厉害？脱光衣服，让我看看你有什么本事。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c42.405": {
+      "target": "你脱掉衣服，亮出你的资本。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c47.405": {
+      "target": "她站起来围着你转，上下打量你，在一些相当冒犯的地方戳戳碰碰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c49.405": {
+      "target": "\"好了，你通过了。去更衣室的衣柜里拿些合适的衣服。准备好了就可以开始。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c56.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c5.405": {
+      "target": "你问老板娘能不能介绍一个女孩给她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.405": {
+      "target": "\"好吧，带她进来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.405": {
+      "target": "你回到安全屋，把阿莉莎带到脱衣舞俱乐部老板娘那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "\"嗯，寒酸的小东西，是吧？但你看起来挺有干劲。好吧，我让你上台。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.405": {
+      "target": "\"你不会后悔的！我会让所有顾客都惊掉下巴！每一个！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c26.405": {
+      "target": "说完，她兴高采烈地走了出去。如果她那么自信，观众肯定会为她的表演喝彩，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c32.405": {
+      "target": "你在俱乐部里等着看她的表演。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c37.405": {
+      "target": "终于轮到阿莉莎了！她自信地走上舞台，开始跳舞！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c42.405": {
+      "target": "……她的风格还真是独特。她疯狂地挥舞着手臂和腿……不，是极其疯狂。她似乎不是跟着音乐的节拍，而是跟着自己的节拍在动。也许这么说都算抬举她了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "……这真的能叫舞蹈吗？感觉更像是目睹某种诡异的恶魔召唤仪式。会有人觉得这种笨拙、野兽般的表演有吸引力吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c47.405": {
+      "target": "等等，她现在闯进其他脱衣舞娘的舞台，在她们的钢管上荡来荡去。她们肯定不会喜欢这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "没错。现在她跟她们打起来了。哦，但有些观众似乎很欢迎这个发展！当艾丽莎光着身子在舞台地板上与另一个愤怒的脱衣舞娘扭打，而其他人退到一边时，他们欢呼着扔出相当慷慨的小费。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c52.405": {
+      "target": "你尽力吸收这场表演的每一个细节。你有种奇怪的感觉，这可能就是你唯一的机会了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c60.405": {
+      "target": "表演结束后，在女老板的办公室里，对艾丽莎说：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c62.405": {
+      "target": "“你被解雇了。别再让我在这里看到你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c71.405": {
+      "target": "你出去见艾丽莎，她刚被保安强行赶出大楼。她正忙着捡起被赶出去前抢到的小费。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c73.405": {
+      "target": "“看这个，`name！我搞到好多小费！咱们再去另一家脱衣舞俱乐部，再来一次！我马上就能发财了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c75.405": {
+      "target": "尽管你想支持她那个毁掉自己在城里每家脱衣舞俱乐部声誉的绝妙计划，但她本该找份正经工作才对。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c79.405": {
+      "target": "而且，她现在几乎肯定正在被这里所有有声誉的俱乐部列入黑名单。毕竟消息传得很快。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c81.405": {
+      "target": "“什么，为什么！？该死，那我们快找另一家俱乐部！我打赌在她们发现我干的事之前，我还能再干两三次！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c85.405": {
+      "target": "你最终说服艾丽莎停下来，在她进一步损害自己声誉之前送她回家。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

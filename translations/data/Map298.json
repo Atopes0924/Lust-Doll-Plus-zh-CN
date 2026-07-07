@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map298.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.013Z",
+    "formattedAt": "2026-07-06T18:35:00.982Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "乘电梯？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"……也许我可以用病房里的洗手间。他们会理解的，对吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"波平商店的动物连体衣超级受欢迎。不仅因为它们可爱得要命，而且根据你去的日子不同，店里会有不同的动物款式。如果你想收集全套，这真的很让人抓狂。但同时，当你找到一直想要的那款动物时，那种成就感也加倍了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

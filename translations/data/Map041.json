@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map041.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.203Z",
+    "formattedAt": "2026-07-06T18:34:59.613Z"
+  },
+  "entries": {
+    "e5.p0.c2.405": {
+      "target": "这里的树已经腐烂了，看起来很容易折断。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.102.0": {
+      "target": "推倒树",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c3.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c6.405": {
+      "target": "它倒在小溪上，形成了一条通往对岸的路。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

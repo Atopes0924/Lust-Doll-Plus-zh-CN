@@ -1,0 +1,172 @@
+{
+  "_meta": {
+    "sourceFile": "Map462.json",
+    "entryCount": 23,
+    "translatedCount": 23,
+    "updatedAt": "2026-07-06T18:34:19.521Z",
+    "formattedAt": "2026-07-06T18:35:01.908Z"
+  },
+  "entries": {
+    "e5.p0.c2.405": {
+      "target": "\"我爱死这地方了……没错，我是个坏女孩..！请再多惩罚我一点~..！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"你、你还等什么？直接插进来！快点！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "\"才不要~！我宁愿慢慢来。我知道这样会让你欲火焚身~……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"好痛……但是，好……爽！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"求你了，我……射不出来了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "*倒吸一口气！* \"你刚才说你射不出来？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "\"等等，不，等一下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "……哦-哦..！哦，天哪！嗯嗯~！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"靠，什么时候轮到我？我已经等不及要打一些可爱的屁股了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "……或者被打屁股。那也行。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.102.0": {
+      "target": "询问如何成为真正的魅魔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c6.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c9.405": {
+      "target": "\"什么？你为什么要问？这问题真奇怪。你真的不知道吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"别担心，我们在这里做的任何事都不会真的弄死你。但会不会爽到发疯我可不敢保证，嘻嘻~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.102.0": {
+      "target": "询问如何成为真正的魅魔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c4.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c7.405": {
+      "target": "\"哈哈，这是什么，某种测试？不如给我出个更有挑战性的问题？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "进入房间后，你看到许多其他俘虏……被锁在各种束缚装备和刑具上！他们被魅魔和梦魔困住，遭受着各种色情折磨和刺激，硬挺的鸡巴被无情地抽插，丰满的乳房被挤奶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "这到底是什么地方！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "一名魅魔狱卒转向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "\"177号囚犯！欢迎来到魅魔榨乳监狱！请前往烙印室接受强制监狱烙印纹身！烙印室在北边！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.320": {
+      "target": "魅魔榨乳监狱",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e14.p0.c3.405": {
+      "target": "\"已经开始反抗了，嗯？我们会好好‘招待’你的……现在，把你那可爱的屁股挪到烙印室去！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

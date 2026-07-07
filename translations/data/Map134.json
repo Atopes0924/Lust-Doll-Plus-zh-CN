@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map134.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.460Z",
+    "formattedAt": "2026-07-06T18:35:00.097Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "一进门就听到对练的声音。房间中央搭起了一个大型摔跤擂台。选手们在中间激烈搏斗，观众则坐在靠墙排列的折叠钢椅上观看。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "更衣室。入口附近有储物柜，远端有淋浴间，两者之间的角落有卫生间设施。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "更衣室。入口附近有储物柜，远端有淋浴间，两者之间的角落有卫生间设施。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

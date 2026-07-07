@@ -1,0 +1,417 @@
+{
+  "_meta": {
+    "sourceFile": "Map040.json",
+    "entryCount": 58,
+    "translatedCount": 58,
+    "updatedAt": "2026-07-06T18:34:18.201Z",
+    "formattedAt": "2026-07-06T18:34:59.610Z"
+  },
+  "entries": {
+    "e3.p1.c3.405": {
+      "target": "你成功翻到了墙的另一边。从岩石后探头望去，能看到几只妖精兴奋地咯咯笑着。墙上的一个小洞里伸出一条长长的、闪亮的黑色魅魔尾巴。尾巴被绷得紧紧的，末端用绳子拴在一块大石头上，阻止了它的主人——你之前见过的那位魅魔女孩——将其收回。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c5.405": {
+      "target": "妖精们正专注于戏弄和折磨这条可怜的尾巴。一只妖精用一根和她自己一样高的大羽毛，轻轻搔着被绑住的球状末端。另一只则紧贴着尾巴的长度，用赤裸的身体上下摩擦。最后一只懒洋洋地在洞口附近扑腾，用小手指沿着尾巴杆抚摸戏弄，同时嘲弄着另一边的尾巴主人。从那边传来的压抑呻吟和哀求声来看，她们的折磨效果出奇地好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c7.405": {
+      "target": "妖精们还没注意到你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c9.102.0": {
+      "target": "赶走她们",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p1.c9.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p1.c14.405": {
+      "target": "你跳出来大喊大叫。妖精们吃了一惊，纷纷逃走，留下了可怜的受害者。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c16.405": {
+      "target": "感觉到发生了什么事，尾巴的主人喊道：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c18.405": {
+      "target": "\"你、你好？有人吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c20.102.0": {
+      "target": "放了她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p1.c20.102.1": {
+      "target": "戏弄她的尾巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p1.c23.405": {
+      "target": "你小心地解开绳子，放开了尾巴。它的主人立刻明白了发生了什么，尾巴随即从洞里缩了回去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c25.405": {
+      "target": "现在魅魔自由了，你应该回去看看她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c32.405": {
+      "target": "你蹲下来，看着眼前的东西。魅魔的尾巴被拴在石头上，末端扁平而尖锐，绷得又紧又漂亮。黑色的皮肤光滑闪亮，多处沾着妖精的口水，或者……其他体液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c34.405": {
+      "target": "\"后面怎么了？到底有没有人啊？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c37.405": {
+      "target": "诱惑实在难以抗拒。你无视了她，伸出手，极其轻柔地将手掌抚过整条尾巴。尾巴立刻颤抖起来作为回应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c39.405": {
+      "target": "\"嘿！别这样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c41.405": {
+      "target": "你笑了。她承受的所有挑逗一定让她变得相当敏感。你无视她的恳求，几根手指像蜘蛛一样爬过尾巴尖。你的行动得到了墙那边一声轻柔的哭喊作为回报。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c43.405": {
+      "target": "\"不，求你了，我真的很累！我再也受不了挑逗了！请发发慈悲吧..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c45.405": {
+      "target": "你能听到她坐立不安、拉扯着，说着她能想到的任何可能说服你的话。如此绝望，你不禁对她感到怜悯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c47.405": {
+      "target": "但这并不意味着你会停下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c50.405": {
+      "target": "你用手紧紧抓住尾巴，开始用力抽动。尾巴有着橡胶般的乳胶质感，沾满了之前折磨她的人留下的汁液，让你的手掌和手指很容易滑动。你听到她惊讶地倒吸一口气，接着是一连串轻柔的呻吟和兴奋的叹息。有一点可以肯定，那些小妖精绝对做不到这种事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c53.405": {
+      "target": "你继续折磨了魅魔一小会儿，然后觉得她已经受够了。你小心地解开绳子，放开了尾巴。它的主人只花了一瞬间就明白发生了什么，然后尾巴从洞里滑了出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c55.405": {
+      "target": "现在魅魔自由了，你应该回去看看她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.108t": {
+      "target": "魅魔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c21.405": {
+      "target": "一个魅魔摊在这里，背靠着石墙。起初，她看起来像是在休息。但一看到你，她就喊了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c23.405": {
+      "target": "\"嘿，你！哦，谢天谢地！请帮帮我！你会帮我的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c25.405": {
+      "target": "你被勾起了兴趣，走过去问她怎么了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c27.405": {
+      "target": "\"是我的尾巴！我被那些小妖精骗了，现在它们抓住了我的尾巴，看到了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c30.405": {
+      "target": "她向前弯腰，露出墙上一个小洞。她的尾巴在洞里，被拉得紧紧的，似乎卡住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c32.405": {
+      "target": "\"它们把我的尾巴拉过去，在另一边系住，这样我就逃不掉了。我被困在这里好几个小时了，而它们……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "她的话音渐弱，表情慢慢变得更加慌乱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c37.405": {
+      "target": "\"哦不，它们又来了！哦求你了，别挑逗我的尾巴！我再也受不了了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c39.405": {
+      "target": "她徒劳地挣扎着，手掌撑在墙上，扭动着身体。她脸上泛起深深的红晕，汗珠顺着脸颊流下。她不时尖叫和颤抖，无法控制自己的反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c42.405": {
+      "target": "过了一会儿，她终于平静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "\"求求你，你得帮帮我。他们是邪恶的，我跟你说！邪恶！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.405": {
+      "target": "你问她如何到墙的另一边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c48.405": {
+      "target": "\"这里往西有一条路。请快点！我不知道我还能忍受多少挑逗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p1.c0.108t": {
+      "target": "魅魔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p1.c7.405": {
+      "target": "\"这里往西有一条路。请快点！我不知道我还能忍受多少挑逗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c0.108t": {
+      "target": "魅魔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p2.c10.405": {
+      "target": "\"嘿！你救了我，对吧？太感谢你了！哦，我可怜的受虐尾巴……我这辈子都不会忘记这件事的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c12.405": {
+      "target": "我得回家了。我住在特兰西瓦尼亚的魅魔塔。通常外人是不允许进入的，但我会做些安排。所以如果你到那附近，一定要来拜访我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c18.405": {
+      "target": "突然，她靠近你，双手捧住你的脸颊。你惊得来不及反应，她将脸凑近，直接吻上了你的嘴唇。立刻，一股愉悦的刺痛感传遍你的全身，让你的神经紧绷。你的脸发烫，内心涌起阵阵冲动。然而你的身体却无法动弹，被魅魔的丰唇牢牢困住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c23.405": {
+      "target": "你不知道这个吻持续了多久。当她终于离开时，一股灼热的欲望已经在你胯下积聚，让你渴望各种释放。她舔了舔嘴唇，对你微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c25.405": {
+      "target": "\"你就把这当作你救我之前玩弄我尾巴的回报吧。怎么，你以为你能全身而退吗？不过我也不能说完全不喜欢被那样折磨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c27.405": {
+      "target": "嗯……如果你想要更多，那就得来找我了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c29.405": {
+      "target": "你得知了特兰西瓦尼亚的位置！她向你飞吻，然后在一阵粉色烟雾中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c36.405": {
+      "target": "\"嘿！你救了我，对吧？太感谢你了！哦，我可怜的受虐尾巴……我这辈子都不会忘记这件事的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c38.405": {
+      "target": "我得回家了。我住在特兰西瓦尼亚的魅魔塔。通常外人是不允许进入的，但我会做些安排。所以如果你到那附近，一定要来拜访我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p2.c40.405": {
+      "target": "你得知了特兰西瓦尼亚的位置！她向你飞吻，然后在一阵粉色烟雾中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "跳过路线",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c3.405": {
+      "target": "跳过林尼的路线？将跳过直到可以和林尼约会。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c7.405": {
+      "target": "你确定要跳过吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.102.0": {
+      "target": "跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c8.102.1": {
+      "target": "不要跳过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c52.405": {
+      "target": "你感到世界各处传来变化……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

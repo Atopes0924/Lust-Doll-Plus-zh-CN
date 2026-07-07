@@ -1,0 +1,1908 @@
+{
+  "_meta": {
+    "sourceFile": "Map123.json",
+    "entryCount": 271,
+    "translatedCount": 271,
+    "updatedAt": "2026-07-06T18:34:18.433Z",
+    "formattedAt": "2026-07-06T18:35:00.043Z"
+  },
+  "entries": {
+    "e1.p2.c0.108t": {
+      "target": "卡米拉",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e1.p3.c0.108t": {
+      "target": "卡米拉",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c23.405": {
+      "target": "……你一定是昏过去了。当你睁开眼睛时，发现自己仍在森林空地中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.405": {
+      "target": "……你一定是昏过去了。当你睁开眼睛时，发现自己在一个不同的地方。看周围的样子你还在森林里，但环境看起来并不熟悉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c32.405": {
+      "target": "不仅如此，你还被赤身裸体地绑着！你的手臂和腿被藤蔓束缚着，让你动弹不得。你挣扎着，但它们牢牢固定着；你只能移动几英寸！是什么对你做了这些？不是那棵巨大的植物吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c34.405": {
+      "target": "就在这时，一个女性声音从你身后传来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c36.405": {
+      "target": "“哦，你醒了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c42.405": {
+      "target": "藤蔓把你转了过来！你正前方的是……一个植物女人！她赤裸的绿色胸脯上下起伏，自由无拘地摇摆着。她没有头发，取而代之的是大叶子，头顶上似乎长着一株较小的植物。她没有手臂，但从藤蔓像绿色触手一样移动和起伏的方式来看，她似乎能控制周围的藤蔓。她温柔地对你微笑，金色的眼睛闪闪发光，充满了爱慕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.405": {
+      "target": "“你好，我是卡米拉，如你所见，一只阿尔劳妮。你叫什么名字？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c46.405": {
+      "target": "你告诉了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c48.405": {
+      "target": "“很高兴见到你，`name！真高兴终于有人来看我了~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c50.405": {
+      "target": "你问她为什么把你这样绑起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "“哦，别在意。我很快就会松开它们的。只是得先确保你不会逃跑。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c54.405": {
+      "target": "你告诉她你不会跑。不过，离开那些藤蔓的范围可能是个好主意……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c56.405": {
+      "target": "“嘻嘻，你不会吗？我不知道能不能相信你的话。也许你是真心的，也许不是？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c58.405": {
+      "target": "但是……我确实知道一个万无一失的方法，能确保你即使想离开也永远离不开我。所以请原谅我更愿意相信那个方法~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c62.405": {
+      "target": "一种不安的感觉笼罩着你。她打算把你囚禁在这里吗？你重新开始挣扎，不确定她在计划什么，但不想留下来一探究竟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c64.405": {
+      "target": "“啊，嘿！抵抗是没用的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c66.405": {
+      "target": "藤蔓在你周围收紧，连你仅剩的有限挣扎也被切断了！她凑近你，让你意识到她身体周围弥漫的花蜜气味。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c72.405": {
+      "target": "“别担心。我会给你提供营养，让你活很久。你永远不会挨饿或感到被忽视。作为回报，你要陪伴我，做我忠诚的宠物……我的玩物，供我随心所欲地戏弄和取乐~。听起来是不是很愉快？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c74.405": {
+      "target": "一股甜香的花粉开始从她的花朵中散发出来！你立刻回想起那株巨型植物曾用类似的手段制服过你，于是迅速屏住呼吸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c76.405": {
+      "target": "\"嘻嘻，还想抵抗？好吧，让我们找点乐子~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c86.405": {
+      "target": "她的藤蔓爬出来，开始挑逗你的身体！藤蔓的球茎上伸出无数又长又硬的毛发，在你紧绷的皮肤上拖曳，用轻柔的痒感刺激你的神经。它们在你耳朵里挑逗，在你暴露的腋窝下搔痒，在你敏感的肚脐里戳弄，沿着大腿内侧撩人地游走，抚摸膝盖后的凹陷处，轻轻搔弄你敏感的脚底。它们在你所有暴露的脆弱弱点上挑逗、挑逗，让你扭动、蠕动，更糟糕的是，让你呼吸加重。她那甜香的花粉气体很快充满了你的感官，用刺鼻的快感模糊了你的意识，让你很快感到难以置信的兴奋..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c88.405": {
+      "target": "\"哎呀，这是什么？我们下面有什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c93.405": {
+      "target": "她弯下腰欣赏你的阴茎，看着它在她的脸前抽动并勃起。她如此专注地盯着它，目光在你越来越硬的过程中在你的阴茎和你的脸之间来回扫视，这让你感到非常尴尬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c95.405": {
+      "target": "\"我觉得有人有点开心~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c101.405": {
+      "target": "她调皮地咯咯笑。她的藤蔓离开你的身体……然后集中到你完全勃起的阴茎上！数百根坚硬的白色毛发开始在你敏感的阴茎和`balls的每一寸上挑逗和抚摸，让你因快感而颤抖！这是一种痒痒的、挠痒的感觉，你忍不住扭动臀部想逃脱它们无数轻柔的挑逗触碰。但它们轻易地跟上你，确保无论你如何逃避，你的阴茎都能继续感受到它们令人抓狂的羽毛般轻柔的抚摸，将你一步步推向高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c103.405": {
+      "target": "\"多么可爱的阴茎……你会让它为我射精，对吗？你已经吸入了这么多我的花粉。一旦你射精，它们就会扩散到你身体的每一寸。然后，你将属于我，永远~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c107.405": {
+      "target": "……她说了什么？突然，你明白那羽毛般轻柔的阴茎抚摸有着更阴险的目的。你必须抵抗它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c109.405": {
+      "target": "但是……你怎么能抵抗呢？无处可逃，你的身体在被抚摸阴茎时无法不感到愉悦。尽管你明白后果，你还是忍不住渴望更多。而从卡米拉看着你的笑容来看，她显然也知道这一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c111.405": {
+      "target": "\"现在，射吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c116.405": {
+      "target": "你呻吟着，弓起背，射精了！你的阴茎喷出大股精液，再也无法忍受她藤蔓毛发的诱导性抚摸！精液溅到她的脸和乳房上，流到它们之间，与她下半身浸没的花蜜混合在一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c118.405": {
+      "target": "她咯咯笑着，即使最后一滴精液滴出，她仍在继续抚摸你的阴茎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c122.405": {
+      "target": "她弯下腰欣赏你的阴蒂，看着它在她的脸前抽动并充血。她如此专注地盯着它，目光在你越来越湿的过程中在你的阴蒂和你的脸之间来回扫视，这让你感到非常尴尬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c124.405": {
+      "target": "\"我觉得有人有点开心~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c130.405": {
+      "target": "她调皮地咯咯笑。她的藤蔓离开你的身体……然后集中到你的胯部！数百根坚硬的白色毛发开始在你敏感的阴蒂和阴道的每一寸上挑逗和抚摸，让你因快感而颤抖！这是一种痒痒的、挠痒的感觉，你忍不住扭动臀部想逃脱它们无数轻柔的挑逗触碰。但它们轻易地跟上你，确保无论你如何逃避，你的胯部都能继续感受到它们令人抓狂的羽毛般轻柔的抚摸，将你一步步推向高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c132.405": {
+      "target": "\"多么可爱的阴道……你会让它为我高潮，对吗？你已经吸入了这么多我的花粉。一旦你高潮，它们就会扩散到你身体的每一寸。然后，你将属于我，永远~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c136.405": {
+      "target": "……她说了什么？突然，你明白那羽毛般轻柔的胯部抚摸有着更阴险的目的。你必须抵抗它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c138.405": {
+      "target": "但是……你怎么能抵抗呢？无处可逃，你的身体在被抚摸那里时无法不感到愉悦。尽管你明白后果，你还是忍不住渴望更多。而从卡米拉看着你的笑容来看，她显然也知道这一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c140.405": {
+      "target": "\"现在，高潮吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c145.405": {
+      "target": "你呻吟着，弓起背，高潮了！你的小穴喷出大股液体，再也无法忍受她藤蔓毛发的撩拨！液体溅到她的脸上和乳房上，流淌在它们之间，与她下半身浸没的花蜜混合在一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c147.405": {
+      "target": "她咯咯笑着，即使最后一滴液体滴落，仍继续抚摸着你的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c159.405": {
+      "target": "\"现在，你是我的了~。你的身体已经对我的花粉上瘾了。如果你想逃跑，只会回到我身边。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c161.405": {
+      "target": "仿佛为了确认这一点，她解开了你的束缚。你跌落到地上，迅速后退远离她。她不可能是认真的吧……是吗？她放开了你，脸上带着那了然的笑意。你有一种不祥的预感，但你仍然必须尝试。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c169.405": {
+      "target": "你转身逃跑，把她抛在身后。就在那一刻，你的双腿失去了力气！你感到身体颤抖，汗水从额头渗出。这很不舒服。你……你无法忍受离开她的花粉云！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c171.405": {
+      "target": "\"看到了吧？现在你又回来了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c173.405": {
+      "target": "她咯咯笑着，而你爬回她身边。当你吸入她的花粉时，力量回到了你的身体。你站起来，怒视着她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c175.405": {
+      "target": "\"嘻嘻，对不起，但这就是你现在的命运了。连我也无法逆转这个过程。但别担心，我说到做到。我会好好照顾你的，我亲爱的宠物，我们可以每天用你的身体找很多乐子~。现在，你何不过来陪伴你的新主人呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c177.405": {
+      "target": "她的藤蔓向你伸来。你试图后退，但即使只退几步也会耗尽你的力气。你真的再也无法待在她的花粉云之外了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c183.405": {
+      "target": "当她的藤蔓缠绕住你，将你拖入她的怀抱时，一种绝望的顺从感笼罩了你。看来你的命运就是被困在这个女人般的生物身边，再也无法离开她的视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c185.405": {
+      "target": "她把你的脸埋进她的乳房，用它们枕垫般的温暖贴着你的脸颊。你被她抱在怀里，感受着她的藤蔓爱抚着你，她则轻声哼唱着安抚你。她花蜜的甜香充满你的感官，平复你的神经，让你感到无比舒适，比任何羽绒床垫都更舒适。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c187.405": {
+      "target": "……也许这并不会那么糟？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c189.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.405": {
+      "target": "\"现在，尽情地吸吮吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.102.0": {
+      "target": "从她的乳房吸食",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c8.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c13.405": {
+      "target": "好吧，你确实很饿，而且那甜美的气味，加上花蜜顺着她乳房诱人曲线滴落时闪闪发光的样子，确实让它看起来……相当美味。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.405": {
+      "target": "\"不用克制，这都是为你准备的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c17.405": {
+      "target": "这就是你需要的全部鼓励。你靠近她，躺在她腿上。再次被她的藤蔓环绕，你将嘴唇凑到她滴着金色花蜜的丰满绿色乳头上，然后……开始吸吮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "……太好吃了！多汁甜美的液体大量喷涌进你的嘴里，充满了天堂般的味道！你无法停止吸吮！你的手臂环抱住她的身体，挤压着她，仿佛要帮她挤出更多美味的汁液！要是你有两张嘴就好了，这样就能吸得更快了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "\"啊嗯~！哇！你那么喜欢我的花蜜吗？这让我很开心~。继续喝吧，还有很多呢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.405": {
+      "target": "这太令人上瘾了。即使没有她的花粉驱使，你也不确定你的味蕾在尝过这个之后还能忍受普通食物。你现在真的完全依赖她了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c32.405": {
+      "target": "当你吮吸着喝饱时，你感到自己的肉棒开始抽动并勃起。这味道真的如此美妙，甚至能让你性奋起来吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "\"哎呀，一大早就这么有精神~。要不要我也帮你解决一下这股冲动？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c36.405": {
+      "target": "她的藤蔓聚集在你的胯部，当你吮吸她的乳房时，它们又开始用毛发轻拂你，挑逗并抚摸着你敏感的肉棒和`balls。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c38.405": {
+      "target": "\"这感觉不错吧？你每天都能享受这种快感。只要你能开心，我很乐意为你这么做~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c40.405": {
+      "target": "它们上下轻拂，不断抚摸和搔弄你最敏感的部位。她未被吮吸的乳房在你身上摩擦，在你身上留下金色的湿润痕迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "她的花蜜取悦着你的嘴，藤蔓的毛发取悦着你的肉棒，你很快就射了，用更多淫秽的精液浇灌她的花朵。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.405": {
+      "target": "\"这就对了。是不是很美妙？我的小`name……我一定会让你非常幸福的……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "当你吮吸着喝饱时，你感到自己的小穴开始渗出汁液。这味道真的如此美妙，甚至能让你性奋起来吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c52.405": {
+      "target": "\"哎呀，一大早就这么有精神~。要不要我也帮你解决一下这股冲动？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c54.405": {
+      "target": "她的藤蔓聚集在你的胯部，当你吮吸她的乳房时，它们又开始用毛发轻拂你，挑逗并抚摸着你敏感的小穴和`balls。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c56.405": {
+      "target": "\"这感觉不错吧？你每天都能享受这种快感。只要你能开心，我很乐意为你这么做~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c58.405": {
+      "target": "它们上下轻拂，不断抚摸和搔弄你最敏感的部位。她未被吮吸的乳房在你身上摩擦，在你身上留下金色的湿润痕迹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c62.405": {
+      "target": "她的花蜜取悦着你的嘴，藤蔓的毛发取悦着你的胯部，你很快就高潮了，用更多淫秽的汁液浇灌她的花朵。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c64.405": {
+      "target": "\"这就对了。是不是很美妙？我的小`name……我一定会让你非常幸福的……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c70.405": {
+      "target": "于是，你在卡米拉的照料下度过了余生。生活并不波澜壮阔，但足够享乐，以至于你从未想过要离开。毕竟，当你总是如此快乐时，又何必去想呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c72.405": {
+      "target": "~扩展结局~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "她要是以为你以后会靠吮吸她的乳房维生，那她一定是疯了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "\"哦？我的乳房不合你的胃口吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c13.405": {
+      "target": "然后，她挺出臀部。一股熟悉的金色液体从她的小穴中滴落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c15.405": {
+      "target": "\"我这里也能分泌花蜜。也许这个更合你的口味？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.102.0": {
+      "target": "从她的阴部吸食",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c16.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c21.405": {
+      "target": "你无法抗拒。那甜美的气味，加上花蜜顺着她大腿流淌时闪烁的光芒……实在太诱人了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c23.405": {
+      "target": "\"不用克制，这都是为你准备的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c25.405": {
+      "target": "这已经是你需要的全部鼓励了。你凑近她，把头埋到她胯间。再次被她的藤蔓环绕，你将嘴唇贴在她那滴着金色花蜜、饱满多汁的绿色阴部上，然后……开始吮吸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c28.405": {
+      "target": "……太美味了！那多汁甜美的液体大量涌入你口中，充满天堂般的风味！你无法停止吮吸！你的手臂环抱住她的身体，紧紧挤压她，仿佛要帮她挤出更多美味的汁液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c30.405": {
+      "target": "\"啊嗯~！哇！你那么喜欢我的花蜜吗？这让我很开心~。继续喝吧，后面还有很多呢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c32.405": {
+      "target": "这太令人上瘾了。即使没有花粉的驱使，你也不确定自己的味蕾以后还能忍受普通食物。你现在真的完全依赖她了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c40.405": {
+      "target": "当你尽情吮吸畅饮时，你感到自己的肉棒开始抽动勃起。这味道竟能让你产生性兴奋吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c42.405": {
+      "target": "\"哎呀，一大早就这么有精神~。要不要我也帮你解决一下这个冲动？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c44.405": {
+      "target": "她的藤蔓聚集在你胯部，当你吮吸她时，它们又开始用绒毛轻拂你，挑逗和抚摸你敏感的肉棒和`balls。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c46.405": {
+      "target": "\"这感觉不错吧？你每天都能享受这种快感。如果这能让你开心，我很乐意为你这么做~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c48.405": {
+      "target": "它们上下轻拂，不断抚摸和搔弄你最敏感的部位。你吮吸时她轻抚你的头，安抚你，让你的后颈因满足而发麻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c52.405": {
+      "target": "她的花蜜愉悦你的嘴，藤蔓绒毛愉悦你的肉棒，你很快便高潮了，将更多淫秽的精液洒在她的花朵上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c54.405": {
+      "target": "\"这就对了。是不是很美妙？我亲爱的`name……我会让你非常幸福的……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c58.405": {
+      "target": "当你尽情吮吸畅饮时，你感到自己的小穴开始渗出汁液。这味道竟能让你产生性兴奋吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c60.405": {
+      "target": "\"哎呀，一大早就这么有精神~。要不要我也帮你解决一下这个冲动？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c62.405": {
+      "target": "她的藤蔓聚集在你胯部，当你吮吸她时，它们又开始用绒毛轻拂你，挑逗和抚摸你敏感的小穴和`balls。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c64.405": {
+      "target": "\"这感觉不错吧？你每天都能享受这种快感。如果这能让你开心，我很乐意为你这么做~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c66.405": {
+      "target": "它们上下轻拂，不断抚摸和搔弄你最敏感的部位。你吮吸时她轻抚你的头，安抚你，让你的后颈因满足而发麻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c70.405": {
+      "target": "她的花蜜愉悦你的嘴，藤蔓绒毛愉悦你的胯部，你很快便高潮了，将更多淫秽的汁液洒在她的花朵上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c72.405": {
+      "target": "\"好了。这不是很美吗？我的小`name...我会让你非常幸福的...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c78.405": {
+      "target": "于是你在卡米拉的照料下度过了余生。日子并不波澜壮阔，但足够纵情享乐，让你从未想过要逃离。毕竟，当你总是如此快乐时，又何必去想呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c80.405": {
+      "target": "~延伸结局~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "\"嗯，所以你打算无论如何都不合作？那可不行。我不能让你饿着自己。你现在是我的宠物了，不管你怎么不听话，我都会照顾你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.405": {
+      "target": "她的藤蔓抓住了你！再次失去自由的你只能悬在那里，接受接下来的一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "\"我不想走到这一步，但你别无选择。我会强迫你接受我的爱，不管你愿不愿意！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c15.405": {
+      "target": "一根特别粗大的藤蔓靠近你的脸！球状的末端张开，露出内部，内壁布满滴着花蜜的芽苞，散发出浓密的花粉气体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c22.405": {
+      "target": "你来不及叫喊。藤蔓压上你的脸，用大量的花蜜和花粉让你窒息！花蜜涂满你的脸，不情愿地流进你的嘴里，迫使你品尝它们甘甜的滋味。你每吸一口气，都会吸入满口的花粉，让她的影响遍布你的全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c28.405": {
+      "target": "这还不够，她的其他藤蔓又开始用绒毛挑逗和抚摸你的身体！你全身最敏感的部位同时受到挑逗，很快又感到兴奋起来！你想叫喊，但声音无处可去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "\"我本想慢慢来，温柔一点。但你执意要倔强，那我只好每天、每时每刻，一遍又一遍地把我的花粉和花蜜灌给你，直到它完全支配你的意志，让你无力反抗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "你感觉自己被抬起，靠近卡米拉的身体。然后，你的龟头碰到了某种柔软、温暖而湿润的东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c36.405": {
+      "target": "\"我的藤蔓从你的脸开始腐蚀你，而我将用我的小穴从你的鸡巴开始腐蚀你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c38.405": {
+      "target": "她把你挤进她的体内！你的阴茎立刻被她温暖、涂满花蜜的肉壁包围！它刺激着你的皮肤，润滑了她的阴道，让你能自由进出。她把你深深推入，用强烈的压力挤压着你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c41.405": {
+      "target": "面对如此强烈的快感冲击，你射精了，对着面罩大声叫喊！卡米拉咯咯笑着，把你从她的阴部释放出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c43.405": {
+      "target": "\"还没完呢。我的花蜜会让你保持坚硬和精力充沛，准备好再来。没错~，我要让你为我多射几次。让我想想，这次我用乳房吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c45.405": {
+      "target": "她没说谎。尽管已经射过，你的阴茎依然坚挺而搏动。更糟的是，高潮让你变得敏感，使得藤蔓的抚摸效果倍增！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c48.405": {
+      "target": "你再次被抬起，双腿分开，让你的阴茎嵌入卡米拉巨大的乳房之间。它们同样柔软温暖。你轻声呻吟，内心充满快感与绝望的矛盾。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c50.405": {
+      "target": "\"嘘，享受这种感觉吧。你很快就会爱上它的...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c52.405": {
+      "target": "她用藤蔓将乳房压在你的阴茎上，用她柔软的皮肤摩擦着你的。随着快感在腹股沟升起，你摇着头，试图乞求她怜悯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c56.405": {
+      "target": "你第二次射精。精液溅满了她的脸、脖子和胸部。她似乎毫不在意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c58.405": {
+      "target": "\"嘻嘻，没错~。一次又一次，直到你只剩下对我完全的奉献！现在，用我的嘴怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c62.405": {
+      "target": "当她的藤蔓再次调整你的位置，你感受到她温暖的口腔包裹住你仍在搏动的阴茎时，你的心智开始放弃。你现在明白，你从未有过选择。她从一开始就打算占有你，而你无力阻止。每一次高潮，你的心智都慢慢融化，直到只剩下对卡米拉愉悦触碰和甜蜜溺爱的爱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c64.405": {
+      "target": "正如她所愿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c66.405": {
+      "target": "~坏结局扩展~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c71.405": {
+      "target": "你感觉自己被抬起，靠近卡米拉的身体。然后，你感到有温暖的东西触碰你的胯部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c73.405": {
+      "target": "\"当我的藤蔓通过你的脸腐蚀你时，我会用我的嘴通过你的小穴腐蚀你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c75.405": {
+      "target": "你感到她的嘴包裹住你的胯部！她沾满花蜜的舌头攻击你的内壁，沿着它们推挤摩擦！它刺激着你的皮肤，每次她的舌头滑进滑出都让你因快感而颤抖。她深深插入你，用她出色的口技刺激你敏感的内壁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c78.405": {
+      "target": "面对如此强烈的快感冲击，你高潮了，对着面罩大声喊叫！卡米拉从你双腿间出来时咯咯笑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c80.405": {
+      "target": "\"我们还没完。我的花蜜会让你保持渴望和精力充沛，准备好迎接更多。没错~，我要让你为我再高潮几次。让我想想，这次，我要玩玩你可爱的小豆豆。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c82.405": {
+      "target": "她没有撒谎。尽管已经高潮，你的身体仍然兴奋，渴望性刺激。更糟的是，你的高潮让你变得敏感，使得藤蔓在你全身的抚摸更加有效！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c85.405": {
+      "target": "你感到她回到你的双腿间。她的舌头挤入你的下唇之间，从你的褶皱中逗弄出你的阴蒂。你轻声呻吟，被快感和绝望的复杂情感所困扰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c87.405": {
+      "target": "\"嘘，只管享受这种感觉。你很快就会学会爱上这个……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c89.405": {
+      "target": "她的嘴唇含住你的阴蒂，轻轻摩擦，同时温柔地舔舐花蕾。随着快感在你的腹股沟升起，你摇摇头，试图恳求她怜悯你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c93.405": {
+      "target": "你第二次高潮。你的液体溅满了她的脖子和胸部。她似乎一点也不介意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c95.405": {
+      "target": "\"嘻嘻，没错~。一次又一次，直到你只剩下对我完全的奉献！现在，用我的藤蔓怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c99.405": {
+      "target": "当她的藤蔓再次调整你的位置，你感到它们推挤你的胯部时，你的心智开始放弃。你现在明白，你从未有过选择。她从一开始就打算占有你，而你无力阻止。每一次高潮，你的心智都慢慢融化，直到只剩下对卡米拉愉悦触碰和甜蜜溺爱的爱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c101.405": {
+      "target": "正如她所愿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c103.405": {
+      "target": "~扩展结局~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "空地中央还有一株那种巨型植物。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "你一靠近，有什么东西从植物中心猛地冲出！或者说……有人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "一个绿色的身影开始从花中升起！与此同时，你脚下的地面突然塌陷，藤蔓喷涌而出！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "你试图挣脱它们，但它们迅速而顽固地缠绕住你的身体，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "撕扯掉你身上的衣服，并且",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "以惊人的力量将你吊到空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "那个绿色的身影，一个女人，开口说话了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "\"是谁？是谁把我的那么多花苞都弄成了碎片？是你，对吧？你这个淘气的小东西..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "她邪恶地笑了。藤蔓把你拉向前，直接推到她那丰满的乳房之间！它们感觉如此柔软温暖..！你闻到了甜美的花蜜和花粉...。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "\"托你的福，我兴奋得都睡不着了... 嘻嘻嘻，招惹像我这样的阿露拉涅... 你简直是在求我蹂躏你，对吧？做好准备... 我要十倍奉还！既然你落入了我的魔掌，我就不会放手！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.405": {
+      "target": "她的藤蔓包围了你！它们球状的头部伸出许多白色毛发般的触须。这些触须开始在你全身拖拽！它们感觉僵硬而挑逗，抚过你身上每一寸裸露的皮肤！感觉如此敏感..！你试图挣扎，但藤蔓反而更用力地拉你，把你牢牢夹在她的双乳之间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "你很快就兴奋起来了..！不管这个生物是谁，她根本不让你反抗！你喘着气，肾上腺素飙升让你头晕目眩，无数藤蔓的绒毛在你全身的弱点上下摩擦！花蜜和花粉的甜香涌入你的鼻孔！你感到昏昏欲沉...。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c73.405": {
+      "target": "\"那么，既然我们都冷静了一点，我想该自我介绍一下了。我叫卡米拉。你叫什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c75.405": {
+      "target": "不知怎的，你不确定告诉她你的名字对你有利...。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c79.405": {
+      "target": "\"如果你不告诉我，我就一直玩弄你直到你昏过去，知道吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c81.405": {
+      "target": "...但也许你错了。你匆忙地告诉了她你的名字。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c85.405": {
+      "target": "\"`Name？多么美妙的名字！很高兴认识你！既然这件事解决了...。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c87.405": {
+      "target": "...我想我就继续玩弄你直到你昏过去吧~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c101.405": {
+      "target": "过了一会儿，你醒了过来。你感觉... 浑身酸痛..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c103.405": {
+      "target": "你躺在那儿，靠在一株巨大的植物上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c109.405": {
+      "target": "立刻，关于刚才发生的一切的记忆浮现出来！你从植物旁爬开，很快注意到你已经摆脱了她的藤蔓！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c116.405": {
+      "target": "你酸痛的肌肉发出抗议，让你为刚醒来就如此用力付出代价！你跪在那里，抚慰着疲惫的四肢，感到极度脆弱。随时，卡米拉的藤蔓都可能把你抓起来，让你无助地悬在空中，而她则让你承受更多那种残酷的高潮地狱..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c120.405": {
+      "target": "……但是，什么也没发生。你瞥了一眼卡米拉的花。没有看到那个大胸阿拉露恩的踪影。看来她已经缩回花里了。她现在是在睡觉吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c122.405": {
+      "target": "……这太危险了。你得在她醒来并再次抓住你之前离开这里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c125.405": {
+      "target": "你慢慢爬离那株植物，希望能拉开足够安全的距离。她的藤蔓能伸多远？据你所知，你还在范围内。你只能继续爬……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c127.405": {
+      "target": "你疲惫的肌肉在抗议，疲劳迫使你行动缓慢！即使身处如此危险，你的身体就是不听话……！一寸一寸地，你爬着。只差一点……再差一点就安全了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c134.405": {
+      "target": "你感到有什么东西缠住了你的脚踝！你回头一看，一根粗壮的绿色藤蔓正缠绕在上面！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c143.405": {
+      "target": "“你这是要去哪儿啊，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c145.405": {
+      "target": "卡米拉坐在花顶上微笑着，朝你挥动一根藤蔓。糟了……非常糟……！你拼命拉扯和踢蹬被缠住的腿，试图挣脱！她的藤蔓强壮到能把你举在空中。它们绝对有足够的力量把你拉回去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c153.405": {
+      "target": "你的恐惧被证实了。藤蔓缓缓拉动你疲惫的腿，把你拖回她身边。越来越多的藤蔓缠绕你的身体，把你举到空中。你无能为力。你太累了，完全无助。你只能怀着不祥的预感等待，任由藤蔓把你送回她的魔掌……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c155.405": {
+      "target": "“你还没回答我的问题。拖着这么疲惫的身体，你要去哪儿？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c157.102.0": {
+      "target": "如实回答",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c157.102.1": {
+      "target": "编个理由",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c162.405": {
+      "target": "你告诉她你想离开这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c164.405": {
+      "target": "“为什么？你不喜欢这里吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c166.405": {
+      "target": "卡米拉露出悲伤的表情。有那么一刻，你几乎忘了她对你做过什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c172.405": {
+      "target": "你告诉她你只是去方便一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c174.405": {
+      "target": "“嘻嘻，哦呀~。是啊，我想你确实需要点隐私。不过，我倒想知道之后你会去哪儿……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c186.405": {
+      "target": "然后，出乎你的意料，藤蔓把你放到地上，松开了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c188.405": {
+      "target": "“好吧。如果你想离开，你可以走了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c190.405": {
+      "target": "你几乎不敢相信自己的耳朵。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c194.405": {
+      "target": "你后退一步，又一步。你转过身，开始慢慢走开，生怕任何突然的动作会激怒她，让你再次被抓住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c196.405": {
+      "target": "……什么都没发生。她真的放你走了！你已经越过她藤蔓抓住你脚踝的地方了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c198.405": {
+      "target": "这也是好事。那些高潮确实让你吃不消。你几乎站不稳，跌跌撞撞地朝出口走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c201.405": {
+      "target": "事实上，你走得越远，就越觉得疲惫。你的身体一定是完全靠肾上腺素在移动。现在危险过去了，你的精力正在急速下降……你真的只想停下来休息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c203.405": {
+      "target": "至少，你应该在休息之前试着离开卡米拉的领地。但照这样下去，你连再多走几步都没把握……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c205.405": {
+      "target": "……不，有点不对劲。你不该这么累的。就算考虑到刚才发生的事，你也不该费这么大力气才能让身体动起来。感觉就像在流沙里跋涉。每走一步，你都不得不停下来喘口气。到底怎么回事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c210.405": {
+      "target": "你转过身，回头看向卡米拉。她还在那朵花上，注视着。她对你做了什么。所以她才会那么轻易放你走……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c212.405": {
+      "target": "事实上，你一转向她，就感觉身体恢复了一点力气。突然，你被她吸引住了。你一步一步朝她走去。随着你靠近，你的身体恢复了活力，越来越有精神，直到你简直不敢相信刚才自己还动弹不得！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c216.405": {
+      "target": "卡米拉微笑着迎接你。那笑容告诉你，她完全预料到了这一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c218.405": {
+      "target": "“哦，这是什么？你改变主意了吗，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c220.405": {
+      "target": "你怀疑地瞪着她。她对你做了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c222.405": {
+      "target": "“嗯……我没有直接对你做什么。但是……你确实花了很长时间吸入我的花粉~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c225.405": {
+      "target": "那到底对你有什么影响？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c227.405": {
+      "target": "“我不完全知道它对你有什么影响……我只能说，那些吸入大量花粉的人，会发现自己在身体上无法离开我了。他们会变得非常虚弱，如果不回到这里，基本上就会无助。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c229.405": {
+      "target": "“而且据我所知，没有治愈的方法。一旦你对我的花粉上瘾，你就得一辈子跟着我了~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c232.405": {
+      "target": "……这不可能是真的，对吧？就这样，你这辈子就被困在这里了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c234.405": {
+      "target": "“如果你不信，尽管再试着走开~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c242.405": {
+      "target": "你不需要试。她要不是确信你再也逃不掉，绝不会松开藤蔓放你走。你绝望地跪倒在地，意识到你的冒险到此为止了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c244.405": {
+      "target": "“哦，别这么沮丧。我保证会好好照顾你的。像我这样扎根在地里的植物，有时候挺孤单的。所以放心吧，我会尽力让你开心健康，这样你就能尽可能久地陪我了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c246.405": {
+      "target": "“而且你知道，我的陪伴有某些‘福利’~。我承认，昨晚我有点过分。如果你愿意，我可以温柔一点。或者更过分，如果你喜欢的话。无论你喜欢什么，我都会尽力满足~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c254.405": {
+      "target": "她的藤蔓把你托起，放进她没有手臂的怀抱里。你不得不承认，她确实有办法满足你。被困在这样一个迷人的生物照料下，总比更糟的情况好得多，更何况她还如此渴望你的陪伴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c256.405": {
+      "target": "当她献上乳头让你饮用她的甘甜花蜜时，你心想，也许这命运并不算太糟？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c258.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "空地中央又有一株那种巨型植物。但感觉有些不同。即使你靠得这么近，它似乎也没有对你的存在做出反应……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.102.0": {
+      "target": "戳它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c10.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c14.405": {
+      "target": "你戳了戳那株巨型植物。它似乎没有反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.102.0": {
+      "target": "用力戳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c16.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c20.405": {
+      "target": "你更用力地戳了戳。仍然没有反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.102.0": {
+      "target": "再用力戳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c22.102.1": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c26.405": {
+      "target": "你更加用力地戳它！甚至戳了好几下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c28.405": {
+      "target": "它活了过来，开始攻击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "藤蔓将你拉入阿拉露恩的花中！你感觉到她在你身上移动。你很快明白了原因。她正把你的阴茎塞进她的阴道！她那湿透的、非常绿的，而且你很快发现，非常紧的阴道！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "“嘻嘻，你喜欢吗？我特意长成这样，就是为了捕捉并取悦像你这样的淘气鸡巴！现在你在我里面了，我要不停地抽插你，让你一次又一次地射精！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "她开始扭动臀部，你立刻感到她的阴道在你坚硬的阴茎上上下挤压！单凭这一点就足以让你几秒钟内射精，但更糟的是，她坚硬的藤蔓毛发还在继续摩擦你的全身！它们扫过你的腋窝，逗弄你的耳朵，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "搔你的脚底和脚趾间，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c18.405": {
+      "target": "并上下扫过你的身体两侧和肚子！她那丰满得离谱的乳房压在你身上。那些鼓胀的绿色乳头渗出金色花蜜，在她无情地操你时，弄得你满胸满脸都是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "这太过分了！你射进了阿拉露恩的阴道，将你的精液与她的花蜜混合！你兴奋地喘息着，感到快感从头到脚涌遍全身！她的阴道从你的阴茎中挤出精液，继续不停地抽插，直到你射空为止。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "但即使在那之后，她也没有放你走……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c31.405": {
+      "target": "“还没完……我还没满足呢！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c33.405": {
+      "target": "她把你从双乳间拉出来，却将一只巨大的乳房塞进你嘴里！乳房滴着甜美的花蜜，喷进你的口中，顺着喉咙流下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "你喝着喝着，感到自己再次兴奋起来……你的肉棒高高挺起！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "\"那么，我们继续吧~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c45.405": {
+      "target": "她再次将你的肉棒插入她体内！它挤进她的阴唇之间，再次被她那难以置信的紧致、温暖、湿漉漉的隧道榨取！你尖叫着，还没从上次的高潮中完全恢复。但她不听。她眼中闪着疯狂的光芒，不停地抽插着你，一心要从你疲惫的身体里榨出更多精液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c50.405": {
+      "target": "你再次射精，被迫从龟头释放出另一批精子！感觉太棒了……！你的眼睛因狂喜而翻白，无法承受这些冲击你身体的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c54.405": {
+      "target": "但她仍然不打算放你走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c56.405": {
+      "target": "\"更多……更多~..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c58.405": {
+      "target": "她把乳房塞进你嘴里，强迫你吞下更多溢出的花蜜！它如此甜美可口，你忍不住全部咽下！一股火焰在你体内燃烧。你的肉棒再次挺立，准备接受更多榨取！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c62.405": {
+      "target": "你大声喊叫，感到疲惫的肉棒再次被推入她体内！尽管已经是第三次，你仍然如此坚硬！你感觉体力正通过龟头被直接抽走……你太累了，但你的肉棒仍然被她的阴道吸吮着，并且对吸吮做出反应！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c66.405": {
+      "target": "你又射了！你变得软绵绵的，因连续被迫高潮而筋疲力尽。女士低头对你微笑，幸好没有强迫你进行第四次抽插……暂时没有。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "几根藤蔓汇聚到你的胯部！它们用触须挑逗着整个区域，抚过你挺立的阴蒂、大腿内侧、阴唇，甚至会阴和臀缝内部！那里如此敏感，你忍不住前后扭动臀部，仿佛被迫跳舞！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "但这只是开始。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "你感到一根藤蔓将球状头部挤进你的阴唇之间！当它蜿蜒进入你体内时，另一根也挤了进来，接着又是一根，又一根，将你撑到极限！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "前面再也没有空间进入，藤蔓便绕到你的身后！一根探索着你的臀缝，很快找到了你的肛门。它钻了进去！你现在所有的下体洞穴都被贯穿了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "\"别急着舒服，好戏才刚刚开始~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c20.405": {
+      "target": "接着藤蔓开始动起来。它们扭动、滑行，在每个洞穴里进进出出！一根拔出时，另一根插入，确保你得不到片刻喘息！你的下体隧道被四面八方地推拉，藤蔓抚摸着、摩擦着它们能触及的每一寸拥挤的空间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c26.405": {
+      "target": "你因被藤蔓干屁眼和阴道而高潮！你弓起背，感到强烈的快感浪潮冲击着你，而藤蔓继续在你的洞穴里抽插！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "即使高潮过去，它们似乎也没有停下来的意思！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "\"嘻嘻，我的藤蔓可是饥渴难耐……它们最喜欢钻进像你下面这样可爱的小肉洞里了。而且它们尤其喜欢这些洞属于像你这样调皮的`girls，以为挑逗我的植物就能全身而退~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c39.405": {
+      "target": "她把你拉起来，将巨大的乳头塞进你的双唇间！一股花蜜流进你嘴里，尝起来甜如蜜糖！你忍不住喝了下去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "金色的液体灌入你的喉咙，一股火焰在你的胯下燃起……你发现自己再次变得饥渴，准备好迎接更多行动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c43.405": {
+      "target": "当然，藤蔓们迫不及待地想要取悦你..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c47.405": {
+      "target": "它们再次开始操弄你的洞穴，热情和精力丝毫不减。藤蔓在你的屁穴和骚穴里进进出出，两个地方都开始变得非常酸痛..！外面的藤蔓还在用它们坚硬的毛发逗弄和轻抚你，只会让你内心的火焰越烧越旺。多亏了花蜜，这些抽插和身体的摩擦让你无法不感受到强烈的快感。你还想要更多！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c53.405": {
+      "target": "你又一次高潮了，除了对无休止地侵犯你全身的藤蔓做出反应，你什么也做不了！甚至在高潮消退之前，她已经把她的乳房塞进你的嘴里，用她的金色花蜜填满它！你知道喝下去不是个好主意，但你控制不住自己……它太好喝了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c55.405": {
+      "target": "\"哦天哪，你那张漂亮脸上充满欲望和无奈的表情……我真是太喜欢了！真的，我无法抗拒……我必须让你舒服！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c60.405": {
+      "target": "她的藤蔓在你体内进进出出，刺激着你疲惫的肉体。藤蔓的毛发不停地逗弄你的身体，让你违背自己的意愿做出反应。你告诉她你很抱歉，但她根本听不进去。这个疯狂的植物女士只想用她的藤蔓一次又一次地逗弄和操你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c66.405": {
+      "target": "第三次高潮让你晕头转向。你几乎无法意识到发生了什么。你做好准备迎接肯定会来的更多藤蔓操弄，但是……没有来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c68.405": {
+      "target": "……你睁开眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c13.405": {
+      "target": "\"醒醒咯~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.405": {
+      "target": "你感到有柔软的东西轻扫过你的鼻子。你皱了皱鼻子，睁开眼睛。过了一会儿你才认出抱着你的这个女性生物。然后，你回想起昨晚发生的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c20.405": {
+      "target": "\"早上好，`name！今天感觉怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "你蜷缩在卡米拉的藤蔓摇篮里，躺在她的腿上。你跳起来，却失去了平衡！你从她的花朵上滚落到地板，屁股着地，姿势相当不雅。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c30.405": {
+      "target": "\"哦，小心点！你没事吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c36.405": {
+      "target": "你从她身边退开，尽可能远，但又不至于因为离开她的花粉云而失去力气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c38.405": {
+      "target": "\"嗯，你还是不信任我，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c40.405": {
+      "target": "当然不信任！你要求她把你变回正常。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "\"恐怕我做不到。我说我不知道任何逆转过程的方法，这是真的。这意味着你唯一的选择就是从今以后依赖我来供养你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.405": {
+      "target": "她傲慢地咧嘴一笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "\"那么你打算怎么办？你真的要继续反抗我吗？我可是个很有耐心的女人，你知道吗？当你一辈子扎根在一个地方，没有其他人可以交谈或陪伴，你必须有耐心。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c53.405": {
+      "target": "她的笑容闪烁了一下。有那么一瞬间，你从她的表情中感受到一丝孤独。然后她恢复了往常自信的神态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c55.405": {
+      "target": "\"我不会停的。你现在需要我，而且我知道我最终能让你爱上我。你越早接受我的爱意，你就会越快乐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c62.405": {
+      "target": "再说了，你不饿吗？不想吃早餐吗？我已经为你准备好了你的餐点。它……就在这里~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c64.405": {
+      "target": "她深情地微笑着，将丰满起伏的胸膛挺向你。金色的花蜜从她巨大的泡泡状乳头中喷涌而出，顺着那些宏伟的绿色球体流下。她是在告诉你……吸她的奶头来获取营养吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c4.405": {
+      "target": "\"你是来看我的吗，`name？你最好不要靠太近，除非你想成为我的伴侣……永远地~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "\"醒醒~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c9.405": {
+      "target": "你感到有柔软的东西拂过你的鼻子。你皱了皱鼻子，睁开眼睛。过了一会儿，你才认出抱着你的那个女性生物。然后，你回想起昨晚发生的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c11.405": {
+      "target": "\"早上好，`name！你今天感觉怎么样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

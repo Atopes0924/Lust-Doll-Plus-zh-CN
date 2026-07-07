@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map102.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.355Z",
+    "formattedAt": "2026-07-06T18:34:59.912Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"欢迎光临蒂芙尼宝石店。有兴趣看看精美的珠宝吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"如果我给她买这块稀有宝石，她会喜欢我吗？这么贵，但你知道吗，这反而让她更可能接受我的感情。因为这意味着，我向她表明我不小气，而且愿意为她花钱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "接下来几个月我得注意预算了。就这样。没什么大不了的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"我真的很想要这条项链，但给自己买感觉有点沮丧。真希望有个男朋友，我可以朝他眨眨眼，让他给我买。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "其实，有个男朋友我就满足了。他不给我买任何东西也没关系，只要他肯陪我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c6.405": {
+      "target": "……我好孤独。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "耳环",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "杂项",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

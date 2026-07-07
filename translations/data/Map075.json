@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map075.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.285Z",
+    "formattedAt": "2026-07-06T18:34:59.762Z"
+  },
+  "entries": {
+    "e4.p0.c0.108t": {
+      "target": "鞋柜",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.320": {
+      "target": "地下商场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

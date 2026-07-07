@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "sourceFile": "Map354.json",
+    "entryCount": 15,
+    "translatedCount": 15,
+    "updatedAt": "2026-07-06T18:34:19.194Z",
+    "formattedAt": "2026-07-06T18:35:01.303Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "这里有一扇活板门。它是关着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p2.c2.405": {
+      "target": "这里有一扇活板门。它是关着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "奴隶屋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p1.c2.405": {
+      "target": "门是锁着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"看起来奴隶屋暂时关门了。我最近也没看到任何奴隶贩子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "我在想是不是出了什么事？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c9.405": {
+      "target": "\"那边就是奴隶屋。他们定期派出掠夺者绑架人，并训练他们成为奴隶。每隔一段时间，他们就会举行拍卖，把奴隶卖给出价最高的人，不管对方是什么样的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "这是降临在某人身上的可怕命运。如果你在沙漠里闲逛，要小心。别让那些人抓住你。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "\"我从未见过索尔国王放弃竞拍。你到底是谁？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "说实话，如果我是那个红发女孩，我会因为你毁了我过上舒适生活的机会而非常生气。……话说回来，索尔国王一开始就不会考虑像我这样的懒婊子。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c11.405": {
+      "target": "\"那个红发女孩真是个美人，不是吗？即使她是奴隶，从今以后她也会在索尔国王的庇护下生活。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c13.405": {
+      "target": "我很羡慕。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c19.405": {
+      "target": "\"沦为奴隶当然很可怕。但如果你引起了索尔国王的注意，那就算你幸运了。他最喜欢的奴隶可以去他的房子，过上这里不幸的人都会羡慕的舒适生活。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c21.405": {
+      "target": "不过，那是一个巨大的'如果'，你是在赌博……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"有传言说奴隶贩子不会去阳光镇以南。但我想知道这是为什么。那里本来是绑架前往这里的旅行者的绝佳地点。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

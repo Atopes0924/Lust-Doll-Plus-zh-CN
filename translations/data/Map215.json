@@ -1,0 +1,1467 @@
+{
+  "_meta": {
+    "sourceFile": "Map215.json",
+    "entryCount": 208,
+    "translatedCount": 208,
+    "updatedAt": "2026-07-06T18:34:18.756Z",
+    "formattedAt": "2026-07-06T18:35:00.563Z"
+  },
+  "entries": {
+    "e1.p0.c0.320": {
+      "target": "私人地牢",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e2.p0.c6.405": {
+      "target": "穿着活体衣服时不应该这样做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "结束会话？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c7.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c0.108t": {
+      "target": "床",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c19.405": {
+      "target": "床：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c20.405": {
+      "target": "一张舒适的床，带有深色木质雕花框架。有尼龙绳可以用来将人的四肢绑在上面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c23.405": {
+      "target": "与宁芙一起使用这个设备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c24.102.0": {
+      "target": "是的，她作为你的顺从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c24.102.1": {
+      "target": "是的，她作为你的支配",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c24.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c40.405": {
+      "target": "与琳达一起使用这个设备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c41.102.0": {
+      "target": "是的，她作为你的顺从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c41.102.1": {
+      "target": "是的，她作为你的支配",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c41.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c57.405": {
+      "target": "与艾莉莎一起使用这个设备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c58.102.0": {
+      "target": "是的，她作为你的顺从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c58.102.1": {
+      "target": "是的，她作为你的支配",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c58.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c73.405": {
+      "target": "与芙恩一起使用这个设备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c74.102.0": {
+      "target": "是的，她作为你的顺从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c74.102.1": {
+      "target": "是的，她作为你的支配",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c74.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c90.405": {
+      "target": "与林妮一起使用这个设备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c91.102.0": {
+      "target": "是的，她作为你的顺从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c91.102.1": {
+      "target": "是的，她作为你的支配",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c91.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c107.405": {
+      "target": "与凯茜一起使用这个设备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c108.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c108.102.1": {
+      "target": "是的，让她作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c108.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p1.c0.108t": {
+      "target": "床",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "脚踝枷",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c20.405": {
+      "target": "一个木制框架，将使用者的脚踝夹在两块木板之间，迫使他们保持坐姿，露出脚部以供挑逗。还设有凹槽和额外的细绳，可将脚趾向后绑住，进一步限制其活动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c23.405": {
+      "target": "要对 Nymph 使用这个设备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c29.102.0": {
+      "target": "是的，让他作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c29.102.1": {
+      "target": "是的，让他作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c29.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c34.405": {
+      "target": "Nymph 被这个看起来吓人的设备吓得退缩了！他似乎还没准备好接受这种程度的玩法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c47.405": {
+      "target": "要对 Linda 使用这个设备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c49.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c49.102.1": {
+      "target": "是的，让她作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c49.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c65.405": {
+      "target": "要对 Alissa 使用这个设备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c67.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c67.102.1": {
+      "target": "是的，让她作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c67.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c83.405": {
+      "target": "要对 Fawn 使用这个设备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c85.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c85.102.1": {
+      "target": "是的，让她作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c85.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c101.405": {
+      "target": "要对 Rinny 使用这个设备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c103.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c103.102.1": {
+      "target": "是的，让她当你的主人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c103.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c119.405": {
+      "target": "要和卡西一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c121.102.0": {
+      "target": "是的，让她当你的奴隶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c121.102.1": {
+      "target": "是的，让她当你的主人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c121.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p1.c0.108t": {
+      "target": "脚镣",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c0.108t": {
+      "target": "枷锁",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c18.405": {
+      "target": "一个木制框架，将使用者的手腕和脖子卡在两块木板之间，迫使他们弯腰站立，露出臀部以供取乐和惩罚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "要和宁芙一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.102.0": {
+      "target": "是的，让他当你的奴隶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c26.102.1": {
+      "target": "是的，让他当你的主人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c26.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c31.405": {
+      "target": "宁芙避开了这个看起来令人生畏的装备！他似乎还没准备好接受这种程度的玩法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c44.405": {
+      "target": "要和琳达一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.102.0": {
+      "target": "是的，让她当你的奴隶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c49.102.1": {
+      "target": "是的，让她当你的主人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c49.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c64.405": {
+      "target": "要和艾莉莎一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c67.102.0": {
+      "target": "是的，让她当你的奴隶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c67.102.1": {
+      "target": "是的，让她当你的主人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c67.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c83.405": {
+      "target": "要和芙恩一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c84.102.0": {
+      "target": "是的，让她当你的奴隶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c84.102.1": {
+      "target": "是的，让她当你的主人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c84.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c101.405": {
+      "target": "要和琳妮一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c103.102.0": {
+      "target": "是的，让她作为你的从属",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c103.102.1": {
+      "target": "是的，让她作为你的支配者",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c103.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c119.405": {
+      "target": "要和卡西一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c120.102.0": {
+      "target": "是的，让她作为你的从属",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c120.102.1": {
+      "target": "是的，让她作为你的支配者",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c120.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p1.c0.108t": {
+      "target": "颈手枷",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c0.108t": {
+      "target": "机械椅",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c16.405": {
+      "target": "这是附近实验室里的机械椅。椅子的扶手上装有金属约束镣铐，椅背伸出许多金属臂，上面挂着各种工具，用来对付不幸的坐上去的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "要和宁芙一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.102.0": {
+      "target": "是的，让他作为你的从属",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c24.102.1": {
+      "target": "是的，让他作为你的支配者",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c24.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c29.405": {
+      "target": "宁芙避开了这台看起来吓人的设备！他似乎还不适应这种程度的玩法。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c42.405": {
+      "target": "要和琳达一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.102.0": {
+      "target": "是的，让她作为你的从属",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c43.102.1": {
+      "target": "是的，让她作为你的支配者",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c43.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c59.405": {
+      "target": "要和艾莉莎一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c64.102.0": {
+      "target": "是的，让她作为你的从属",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c64.102.1": {
+      "target": "是的，让她作为你的支配者",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c64.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c80.405": {
+      "target": "要和芙恩一起使用这个装备吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c85.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c85.102.1": {
+      "target": "是的，让她作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c85.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c101.405": {
+      "target": "让 Rinny 使用这件装备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c106.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c106.102.1": {
+      "target": "是的，让她作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c106.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c122.405": {
+      "target": "让 Cassie 使用这件装备？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c127.102.0": {
+      "target": "是的，让她作为你的 subbe",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c127.102.1": {
+      "target": "是的，让她作为你的 domme",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c127.102.2": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c143.102.0": {
+      "target": "自己使用椅子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c143.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p1.c0.108t": {
+      "target": "机器椅",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e14.p0.c10.405": {
+      "target": "输入你想要的设置。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c54.102.0": {
+      "target": "手臂：",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c54.102.1": {
+      "target": "目标：",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c54.102.2": {
+      "target": "时长：",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c54.102.3": {
+      "target": "高潮：",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c54.102.4": {
+      "target": "> 开始",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c54.102.5": {
+      "target": "> 算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c128.405": {
+      "target": "继续使用这些设置？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c131.405": {
+      "target": "-手臂：刷子手臂",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c136.405": {
+      "target": "-手臂：振动棒",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c141.405": {
+      "target": "-手臂：电击棒",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c146.405": {
+      "target": "-手臂：触手",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c151.405": {
+      "target": "-持续时间：无限 \\c[10]（警告：若无外部协助，你将无法自行挣脱\\c[0]）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c155.405": {
+      "target": "-持续时间：单次",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c160.405": {
+      "target": "-高潮：无",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c165.405": {
+      "target": "-高潮：假阳具",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c170.405": {
+      "target": "-高潮：阴茎套",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c175.405": {
+      "target": "-高潮：假阳具 + 阴茎套",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c180.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c180.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c7.405": {
+      "target": "它们行动时，假阳具手臂在你湿透的阴户里进进出出，无休止地插入和取悦你。你把脸埋进手臂，感受着持续的插入被其他折磨你身体的手臂放大！它毫不留情，一次又一次地推进你湿润的隧道，摩擦并撑开你的阴道壁，直到……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c17.405": {
+      "target": "它们行动时，阴茎套在你坚挺的阴茎上上下移动，无休止地抽送和取悦你。你把脸埋进手臂，感受着持续的摩擦被其他折磨你身体的手臂放大！它毫不留情，一次又一次地抚过你的阴茎，拉伸并挤压你的包皮，直到……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c28.405": {
+      "target": "它们行动时，阴茎套和假阳具手臂同时攻击你的两个下体！你压进椅子，感受着阴户被插入和阴茎被抽送同时进行！即使只有其中一个也足够强烈。两个一起，你几乎无法坚持……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c30.405": {
+      "target": "但这是一场无望的战斗。机器既抽送你又插入你，毫无疲倦迹象，只是遵循其编程指令。你无法抵抗那股在腹股沟中不断增长的感觉，被机器手臂施加在你阴茎和阴户上的压倒性刺激所驱使！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c40.405": {
+      "target": "你因强烈的快感而倒吸一口气，机器挑逗并操你到高潮，让你毫无抵抗余地！你的臀部弓起离开座位，向上挺入空中，强烈的刺激让狂喜贯穿你的全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "你输入想要的设置，然后坐在椅子上。镣铐锁住你的四肢，将你固定住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c22.405": {
+      "target": "机器的手臂开始移动！它们从四面八方包围你的身体，挥舞着柔软的刷子！你感觉到它们抚过并摩擦你的皮肤，每一次触碰都挑逗并刺激你的神经！你喘息呻吟，随着每一次挑逗的刷动扭动身体，无论怎样扭转都无法逃脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c24.405": {
+      "target": "持续的抚摸感已经让你欲火焚身。它们轻柔地、持续地搔痒，一次又一次地刷过你的弱点，让你现在根本无法思考其他事情！而且随着时间的推移只会越来越糟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c34.405": {
+      "target": "机器的手臂开始移动！振动棒迅速逼近，让你全身享受一场完整的振动盛宴！它们逼近你身体的敏感部位，比如乳头、腋下，甚至膝盖和后颈！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c36.405": {
+      "target": "起初，这只是一阵奇怪的感觉，振动棒同时在你全身振动。但当它们瞄准你身体敏感的情色区域时，你很快发现自己变得非常兴奋！你的脚趾蜷缩起来，随着欲望开始侵袭你的腹股沟，你绷紧了身体……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c46.405": {
+      "target": "机器的手臂开始移动！圆形的玻璃球压在你的皮肤上，形成闭合电路让电流通过！你立刻感觉到无数电流射过你身体的各个部位。这导致你的肌肉不受控制地紧张和抽搐！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c48.405": {
+      "target": "你在座位上扭动，感觉仿佛不再能控制自己的四肢。球体在你身上移动，所到之处都让电流穿过你。你只能任由它们随意移动和电击你。这就是你当初同意的……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c58.405": {
+      "target": "机器的手臂开始移动！它们将附带的触须伸向你的身体，让它们完全接触你！触须立刻开始抚过并刷动你的皮肤。它们黏性的尖端在接触处轻轻拉扯，移动时给你一种发痒、酥麻的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c60.405": {
+      "target": "真的太敏感了……！就像数百只细小的柔软手指在你所有最柔软的地方按压和戳弄！你在椅子上扭动不安，无法忍受被到处触碰时还保持静止！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.405": {
+      "target": "机器没有停止。它继续挑逗并让你的身体处于边缘状态，毫无缓解！你早知道会发生这种事，但亲身经历时仍然令人不安！你真的被困在这里，被迫忍受这无休止的刺激，这痛苦的欲望，直到……直到什么时候呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c8.405": {
+      "target": "你没有答案……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c12.405": {
+      "target": "即使你高潮了，机器也不会停止。它继续挑逗和刺激你的身体，在你高潮后的状态中折磨你！你早知道会发生这种事，但亲身经历时仍然令人不安！你真的被困在这里，被迫忍受这无休止的刺激，这持续的刺激直到……直到什么时候呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c14.405": {
+      "target": "你无法回答……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "已经过去几个小时了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "刷子继续在你的身体上不停地刷动，毫不松懈。机器知道要针对你身体的不同部位，这样你就不会对感觉麻木。就这样，它们持续挑逗你的皮肤，确保你得不到任何喘息，无法逃离这个刺激地狱……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c29.405": {
+      "target": "振动臂在你身体表面嗡嗡作响，有时用力按压，有时几乎不触碰。这是一个令人抓狂的持续刺激循环，无论如何你都无法适应。无论你怎么扭动转身，它们总是在那里，强迫你感受它们的振动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "魔杖不断按压你全身，让你没有时间放松，持续的电流击打着你。你全身各处涌起一小片一小片的热浪。你感觉自己正在被慢慢活活烤熟……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "触手无情地探索你的身体，一遍又一遍地重复它们的路径。它们黏性尖端频繁的拉扯感让你发疯……！你没有片刻安宁。只有在你敏感区域上的持续摩擦和抚摸，让你扭动身体，乞求从这个刺激地狱中解脱……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "你几乎无法思考。你的四肢无力。你的头脑模糊。你他妈的欲火焚身……！但它就是不停。永远不会停。这就是你现在的生活，一直处于痛苦兴奋的状态，毫无希望从这台无情冷酷的机器那里得到怜悯……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c49.405": {
+      "target": "你已经记不清高潮了多少次。你的下体极度酸痛敏感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c52.405": {
+      "target": "假阳具臂上沾满了你的汁液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c57.405": {
+      "target": "阴茎套里溢满了你浓稠的白色种子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c61.405": {
+      "target": "你担心自己可能会脱水。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c63.405": {
+      "target": "机器并不在乎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c74.405": {
+      "target": "终于，程序运行完毕。机械臂收回，镣铐打开，让你离开椅子。你跌跌撞撞地站起来，自由了，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c79.405": {
+      "target": "但非常欲火焚身……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c85.405": {
+      "target": "而且非常满足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "……！你听到有人下楼来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c10.405": {
+      "target": "是卡西！看到你处于这种危险状态，她迅速走了过来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "“`name！发生什么事了！？有人把你困在这里了吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c20.405": {
+      "target": "她迅速关掉了机器。你瘫软下来，从椅子上滑落到地板上。终于，你自找的磨难结束了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c30.405": {
+      "target": "卡西听到你对自己做了这种事很不高兴。她照顾你恢复健康，然后教训你，说如果你要这样玩，就得采取适当的安全措施。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c32.405": {
+      "target": "\"别再干这种事了！天知道我要过多久才能找到你！如果你不好好照顾自己，我会非常生气的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "最后她放你走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c59.405": {
+      "target": "不幸的是，没有人来把你从这个自己制造的牢笼中解救出来。你只能继续尽可能地'享受'自己，直到一切结束……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c61.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c0.108t": {
+      "target": "铁处女",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e19.p0.c5.405": {
+      "target": "这是铁处女。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.405": {
+      "target": "[你想要一个拥抱吗？]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c10.405": {
+      "target": "\\c[4]开发者注：这部分还没完成。请在未来版本中再来！\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "你和宁芙一起回去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c20.405": {
+      "target": "你和宁芙一起回去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c36.405": {
+      "target": "\"嗯，这事就这么发生了。我，呃……我想我不介意以后再来一次。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c38.405": {
+      "target": "你和琳达一起回去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c44.405": {
+      "target": "\"哇，你真的就带我来这里看这些东西，别的什么也不做？真不知道你怎么还能有艳遇。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c46.405": {
+      "target": "琳达气冲冲地走了。你跟在她后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c62.405": {
+      "target": "\"想打倒我可没那么容易！我自由了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c64.405": {
+      "target": "艾丽莎迅速逃脱，回到了楼上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c70.405": {
+      "target": "\"哇哈哈！我这就被放过了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c72.405": {
+      "target": "艾丽莎迅速逃脱，回到了楼上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c87.405": {
+      "target": "你们俩决定今晚到此为止，收拾一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c89.405": {
+      "target": "\"能玩玩俱乐部里没有的不同装备，感觉挺新鲜的。你会再邀请我的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c91.405": {
+      "target": "你和法恩一起返回。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c97.405": {
+      "target": "\"出什么事了吗？说实话，我有点失望，毕竟我们都来了这么远……不过好吧，我想我不会抱怨的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c110.405": {
+      "target": "你们俩决定今晚到此为止，收拾一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c112.405": {
+      "target": "\"太棒了！下次什么时候？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c114.405": {
+      "target": "你和瑞妮一起返回。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c119.405": {
+      "target": "\"等等，什么？我们还没开始呢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c121.405": {
+      "target": "...唉，好吧。如果你还有别的事要做，我理解……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c134.405": {
+      "target": "你们俩决定今晚到此为止，收拾一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c136.405": {
+      "target": "\"那我先回楼上了。回头见，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c138.405": {
+      "target": "卡西上楼了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c144.405": {
+      "target": "\"嗯？你改变主意了吗，`name？我……猜如果你没心情的话。那我先回楼上了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c146.405": {
+      "target": "卡西上楼了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

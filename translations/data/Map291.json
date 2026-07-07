@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map291.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.000Z",
+    "formattedAt": "2026-07-06T18:35:00.959Z"
+  },
+  "entries": {
+    "e6.p0.c3.405": {
+      "target": "\"如果我们有声音作品的展示台，我们的接待员绝对会是最受欢迎的作品。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "\"你在这里做什么？这是员工区域。作为顾客，你应该回到你该去的地方，和那些画作、雕塑之类的一起。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "门锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map261.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:18.892Z",
+    "formattedAt": "2026-07-06T18:35:00.781Z"
+  },
+  "entries": {
+    "e1.p0.c3.405": {
+      "target": "这里以前是个浴室。现在上面覆盖满了肉。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c3.405": {
+      "target": "感染几乎完全覆盖了基地的这一部分。每一处表面都糊满了肉，而且生长得如此茂盛，以至于完全看不出房间原本的用途。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c5.405": {
+      "target": "事实上，房间的部分布局似乎已经被改变了，被周围的肉扭曲了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "这个被感染的男性对你毫无反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "这个被感染的女性茫然地站在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

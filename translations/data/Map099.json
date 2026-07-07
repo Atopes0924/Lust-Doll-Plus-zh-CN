@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map099.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.349Z",
+    "formattedAt": "2026-07-06T18:34:59.899Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"欢迎来到‘鞋柜’。如果需要试穿什么，请随时告诉我。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"我有大概40双不同的鞋子，这很奇怪吗？我的意思是，不同天气穿不同的鞋，有些鞋我只在特殊场合穿过几次。我有一整个衣柜专门放鞋。这会不会太多了？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"哦！这难道不是你见过的最可爱的鞋子吗？可惜对我来说太小了，而且没有其他尺码。唉，为什么我的脚非得这么大？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "正装鞋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "运动鞋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "靴子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

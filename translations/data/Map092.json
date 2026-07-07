@@ -1,0 +1,529 @@
+{
+  "_meta": {
+    "sourceFile": "Map092.json",
+    "entryCount": 74,
+    "translatedCount": 74,
+    "updatedAt": "2026-07-06T18:34:18.325Z",
+    "formattedAt": "2026-07-06T18:34:59.859Z"
+  },
+  "entries": {
+    "e4.p0.c2.405": {
+      "target": "\"尽管生很多孩子吧。我们会照顾每一个！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "\"你好！欢迎来到新方舟市托儿所。我们由新方舟市政府赞助，意味着我们会免费照顾你的宝宝~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "哦嚯！你该不会是来这里生孩子的吧？\"她眼睛闪闪发亮地问道。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.405": {
+      "target": "\"你好！欢迎来到新方舟市托儿所。我们由新方舟市政府赞助，意味着我们会免费照顾你的宝宝~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.102.0": {
+      "target": "购买产品",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.102.1": {
+      "target": "分娩你的宝宝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c25.405": {
+      "target": "分娩你的宝宝？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c26.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c1.405": {
+      "target": "在你进行之前，你带上了小鹿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "\"太好了！只要在这里签了这些表格，剩下的就交给我们吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.405": {
+      "target": "你和小鹿为手术做了安排。护士把你领进里屋，那里有一张软垫妇科椅，专为帮助女性分娩而设。小鹿陪着你，握着你的手给予支持。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "最终，经过多次用力推挤，它出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "你们俩安排暂时由托儿所接收这个宝宝。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c21.405": {
+      "target": "\\c[4]（为了让恋物癖得以享受，同时保持故事继续，请假装这是可接受的行为，而不是父母极其不负责任！）\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c1.405": {
+      "target": "\"太好了！只要在这里签了这些表格，剩下的就交给我们吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "你为手术做了安排。护士把你领进里屋，那里有一张软垫妇科椅，专为帮助女性分娩而设。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c9.405": {
+      "target": "最终，经过多次用力推挤，它出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "\"恭喜你，`miss `last！如前所述，新方舟市愿意代为照顾你的宝宝。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "考虑到你冒险的潜在危险性，最好暂时把这个任务交给他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "\\c[4]（为了让恋物癖得以享受，同时保持故事继续，请假装这是可接受的行为，而不是父母极其不负责任！）\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "按照他们的指示，你脱掉衣服坐在椅子上，抬起双腿被锁住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "你感觉羊水破了。是时候生下你的孩子了！护士们尽力帮助你完成分娩过程。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c1.405": {
+      "target": "在你进行这个之前，你把林妮带到这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "\"太好了！只要在这里签个字，剩下的就交给我们！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你和林妮为手术做了安排。护士把你领进里屋，那里有一张软垫妇科椅，专门用来帮助女性分娩。林妮陪着你，握着你的手表示支持。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c15.405": {
+      "target": "终于，经过多次用力推挤和挣扎，它出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "你们两个安排让魅魔暂时收养这个孩子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "\\c[4](为了在保持故事进行的同时允许享受这种癖好，请假装这是可接受的行为，而不是父母极其不负责任！)\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "你应该等到四肢恢复后再做那个！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "你只有在泌乳时才能使用这个。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c17.405": {
+      "target": "如果你试图在上新方舟这里做这个，你会惹上麻烦的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "你的胸部被束缚着，做不到！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "你现在太累了，无法使用这个。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c36.405": {
+      "target": "你试着从乳房里挤出一些奶，但是……感觉太敏感了！以你乳头现在的感觉，你根本受不了！看来你得先处理一下那个问题……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.405": {
+      "target": "你可以用这个来挤出一些奶。如果你有空的瓶子，可以用自己的奶装满它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c48.405": {
+      "target": "你感到一阵疲劳袭来。看来你现在太累了，挤不出更多奶了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c60.102.0": {
+      "target": "装满瓶子",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c60.102.1": {
+      "target": "挤奶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c60.102.2": {
+      "target": "挤干",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c60.102.3": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c73.405": {
+      "target": "你挤压乳房，将奶释放到瓶子里。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c89.405": {
+      "target": "你挤压乳房，释放出一些奶。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c94.405": {
+      "target": "一直泵到奶水干涸？这将移除你的泌乳状态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c95.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c95.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c108.405": {
+      "target": "你挤压乳房，将乳汁全部排出。现在你的胸部感觉不那么肿胀了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c127.405": {
+      "target": "[你不再违反规定。祝你愉快，公民。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c129.405": {
+      "target": "UNA守卫返回岗位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "你最近已经吃过一颗了！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "你已经怀孕了！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "服用生育药？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c14.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c14.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c17.405": {
+      "target": "你吞下了生育药！下次你接受内射时……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c1.405": {
+      "target": "在你进行之前，你把艾莉莎带到这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c3.405": {
+      "target": "\"太好了！只要在这里签这些表格，剩下的交给我们！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c10.405": {
+      "target": "你在艾莉莎的注视下安排手术。护士把你领进后屋，那里有一张软垫妇科椅，用于帮助女性分娩。艾莉莎跟着你，看起来非常不安。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c15.405": {
+      "target": "终于，经过多次用力推挤，它出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c19.405": {
+      "target": "你安排婴儿暂时由托儿所接收。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c21.405": {
+      "target": "\\c[4]（为了让恋物癖得以享受，同时保持故事继续，请假装这是可接受的行为，而不仅仅是父母极其不负责任！）\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c1.405": {
+      "target": "在你进行之前，你把凯西带到这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "\"太好了！只要在这里签这些表格，剩下的交给我们！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c10.405": {
+      "target": "你和凯西安排手术。护士把你领进后屋，那里有一张软垫妇科椅，用于帮助女性分娩。凯西跟着你，握着你的手表示支持。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c15.405": {
+      "target": "终于，经过多次用力推挤，它出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c19.405": {
+      "target": "你们俩安排婴儿暂时由托儿所接收。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c21.405": {
+      "target": "\\c[4]（为了让恋物癖得以享受，同时保持故事继续，请假装这是可接受的行为，而不仅仅是父母极其不负责任！）\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c1.405": {
+      "target": "在你进行这个之前，你把宁芙带到了这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c3.405": {
+      "target": "\"太好了！只要在这里签了这些表格，剩下的就交给我们了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c10.405": {
+      "target": "你为手术做了安排。护士把你领进里屋，那里有一张软垫妇科椅，是为帮助女性分娩而设置的。宁芙在一旁照看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c15.405": {
+      "target": "最终，经过多次用力推挤，它出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c19.405": {
+      "target": "你们两个把婴儿带回村庄，让他作为村民之一被抚养长大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c21.405": {
+      "target": "\\c[4](为了让这种癖好能被享受，同时保持故事继续，请假装这是可以接受的行为，而不仅仅是父母极其不负责任！)\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

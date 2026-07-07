@@ -1,0 +1,497 @@
+{
+  "_meta": {
+    "sourceFile": "Map155.json",
+    "entryCount": 68,
+    "translatedCount": 68,
+    "updatedAt": "2026-07-06T18:34:18.548Z",
+    "formattedAt": "2026-07-06T18:35:00.235Z"
+  },
+  "entries": {
+    "e3.p0.c15.102.0": {
+      "target": "与巨虫摔跤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c15.102.1": {
+      "target": "摩擦巨虫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c23.405": {
+      "target": "你扑向巨虫，用四肢紧紧缠住它，试图制服它！它在你的怀抱中挣扎，却无法挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.122": {
+      "target": "你正把巨大的蠕虫紧紧抱在怀里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're hugging the giant worm against your body!\""
+    },
+    "e3.p0.c32.405": {
+      "target": "你扑向巨虫，用四肢紧紧缠住它，试图制服它！但挣扎片刻后，它从你的肢体间溜了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c41.405": {
+      "target": "你用自己的身体摩擦巨虫，亲昵地蹭遍它柔软黏滑的表面！它兴奋地弹跳着，难以抑制自己的激动！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c5.122": {
+      "target": "`enemy 吃完了苹果！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 114,
+      "rawScript": "\"`enemy finished consuming the apple!\""
+    },
+    "e4.p0.c6.122": {
+      "target": "`enemy 正在吃苹果！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 115,
+      "rawScript": "\"`enemy is eating an apple!\""
+    },
+    "e4.p0.c9.405": {
+      "target": "你向`enemy扔了一个苹果！它开始大口咀嚼起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "你将魔力注入双眼，试图催眠`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "`eThey似乎没有眼睛可供你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c1.320": {
+      "target": "巨型蠕虫",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c4.405": {
+      "target": "突然，一条巨大的绿色蠕虫从灌木丛中爬出！注意到你的存在，它向后一缩，发出威胁的嘶嘶声，可怕的下颚咬合在一起！看来你不小心闯入了它的领地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你从`enemy身下挣脱出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你试图从`enemy身下挣脱出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你成功扭动出来了一点！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`Enemy扑向你，用粗壮的下颚咬合！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "`Enemy身体起伏，甩动头部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "`Enemy正在向后仰起……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "`Enemy以惊人的速度向前猛冲！你在最后一刻闪身躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "`Enemy以惊人的速度向前猛冲，然后压在了你身上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.122": {
+      "target": "你被困在地板和`enemy滑溜溜的身体之间！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You are trapped between the floor and `enemy's slippery mass!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`enemy咯咯笑着，舔了舔她的刀，另一只手伸进内裤里摩挲着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "`enemy抓住你的裆部用力一捏，脸上露出顽皮的笑容！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "\"来吧，难道你不想和我一起做点有趣的事吗~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "`enemy 俯身，用舌头舔过你的脸颊！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "\"嗯哼，你味道不错。你‘那里’尝起来怎么样……？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c1.405": {
+      "target": "蠕虫畏缩了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.102.0": {
+      "target": "猥亵蠕虫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c8.102.0": {
+      "target": "别管它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c11.405": {
+      "target": "它逃回了灌木丛中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c8.405": {
+      "target": "`Enemy 逼近你……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.102.0": {
+      "target": "挤压并触手挑逗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c18.102.1": {
+      "target": "整个吞下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c28.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c3.405": {
+      "target": "你决定猥亵巨型蠕虫！……哇哦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "你扑向它，用胳膊和腿缠住它柔软的身体！它在你的身下兴奋地扭动，下巴快速开合！它大概不习惯处于被动的一方。当然，这让它变得更有趣了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "你紧紧抱住它防止它逃脱，抚摸并搔弄它的身体，寻找它最敏感的地方。嗯，感觉它体节之间的褶皱很容易被你的手指挑逗。你紧紧抓住它，指尖沿着那些褶皱滑动，看着它扭动挣扎得更厉害，你感到愉悦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "当它在你的怀抱中扭动时，它的身体摩擦着你的肉棒，反过来刺激了你。它仍然精力充沛，扭动的动作让你的身体感到相当愉悦。你以这种方式和它搏斗了一会儿，挑逗它扭动，而它则让你越来越接近高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "蠕虫在你肉棒上的挣扎让你射精了！你紧紧抓住它，将精液喷在它身上，直到高潮消退。然后你放开它，让它扭动着逃回灌木丛中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "嗯，真有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c22.405": {
+      "target": "当它在你的怀抱中扭动时，它的身体摩擦着你的阴蒂，反过来刺激了你。它仍然精力充沛，扭动的动作让你的身体感到相当愉悦。你以这种方式和它搏斗了一会儿，挑逗它扭动，而它则让你越来越接近高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c27.405": {
+      "target": "蠕虫在你阴蒂上的挣扎让你高潮了！你紧紧抓住它，享受快感的浪潮直到高潮消退。然后你放开它，让它扭动着逃回灌木丛中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c29.405": {
+      "target": "嗯，真有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "巨型蠕虫突然从你的双臂间滑了出去！它迅速逃离你，立起身来准备反击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.122": {
+      "target": "你与`enemy正面对峙！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e18.p0.c12.405": {
+      "target": "巨大的蠕虫在你怀里蹦跳着，试图扭动挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c6.405": {
+      "target": "`enemy 在你身上扭动，把你压进地面！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "`enemy 兴奋地流着口水！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c2.405": {
+      "target": "巨大的蠕虫用它庞大的身躯把你压进地面！你虚弱得无力反抗，被它压住，口水滴在你脸上。它的体节摸起来光滑而坚韧，在你皮肤上抽搐、搏动，感觉又恶心又怪异。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c4.405": {
+      "target": "你感觉到蠕虫的下半部分在你大腿周围移动。你低下头，看到它把尾巴尖戳向你的胯部。它那多条像舌头一样的触须蜿蜒而出，令你惊讶的是，它们开始舔舐你的会阴！立刻感觉又滑又恶心。一阵恐慌袭来，你拼命挣扎，竭尽全力想要挣脱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "没用。你根本没有力气逃脱，只能任由它为所欲为。你的身体放弃了，肌肉放松，向这生物屈服。现在想想，那些触须在你皮肤上的感觉其实相当不错，带着挑逗。你不知道它想做什么，但你能欣赏它在这个过程中带给你的愉悦感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c9.405": {
+      "target": "随着触须继续工作，你变得越来越兴奋。你的臀部开始挺动，在蠕虫的重压下尽可能地扭动。轻柔的呻吟从你唇间漏出，你为高潮做好了准备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c13.405": {
+      "target": "然后，你高潮了，快感从巨大的蠕虫舔舐的触须中涌遍全身！它开始更卖力地舔你，吸走你释放的液体，直到你的下半身被清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c18.405": {
+      "target": "最终，巨大的蠕虫满足了。它从你身上爬下来，消失在灌木丛中，放过了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c2.405": {
+      "target": "巨大的蠕虫朝你扑来，把你推倒在地。你晕头转向，没注意到脚被吞了进去，直到脚踝周围传来黏滑温暖的压力感才让你回过神来。但那时已经太晚了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c5.405": {
+      "target": "低头看去，蠕虫已经把你吞到了膝盖，并且稳步前进。你的第一反应是踢腿挣脱，但你的小腿被紧紧包裹在里面。即使你没有虚弱疲惫，你也不确定能否逃出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "蠕虫内部温暖而涂满唾液。你的腿在里面滑动，压着肉壁。感觉柔软、湿润又滑腻，它令人恶心地在你皮肤上搏动，挤压摩擦着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c10.405": {
+      "target": "蠕虫继续吞噬你。现在已经到了你的腰部。你用手撑住蠕虫的外颚，试图阻止它继续前进。它的内颚啃咬着你的胯部。生殖器区域突如其来的刺激让你一惊，暂时松开了手。你迅速恢复，重新用力，但那个短暂的间隙正是蠕虫所需要的。它向上滑动，一直推到你的 `breasts。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "你大声呼救，希望有人碰巧经过救你。但没那么走运。你全身都感觉又滑又恶心。现在它的下颚在啃咬你的两侧，而大颚则努力把你进一步往里挤。全身都能感觉到滑腻黏糊的蠕虫肉。它在你身上摩擦起伏，一遍又一遍地推挤滑动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c14.405": {
+      "target": "蠕虫再次向前推进。你的力气终于耗尽了。你的手臂被压过头顶，在一次巨大的推进中，它把你整个吞了下去。只有你伸出的手还露在蠕虫嘴外。很快，它们也被吞没了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c18.405": {
+      "target": "蠕虫内部一片漆黑。你被四面八方的搏动肉壁包围，被抛来抛去。你想用腿蹬，把手臂放下来护住自己，但没有空间。你不敢张嘴，害怕吞下蠕虫的汁液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c20.405": {
+      "target": "一种奇特的感觉让你一惊。它从脚开始，慢慢向上蔓延到腿和胯部。感觉……很好。困惑而恐惧，你更用力地挣扎，但下半身增加的压力和刺激只是放大了流遍全身的快感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c22.405": {
+      "target": "然后上半身也开始有这种感觉。一定是蠕虫的汁液通过皮肤渗入你的体内。它让你变得更敏感，迫使你每次摩擦到黏滑的肉壁时都感受到一种病态甜美的快感。感觉不对劲，但无处可逃。你被迫忍受全身黏滑愉悦的按摩，直到你再也受不了，大声喊叫，让它的汁液进入你的嘴里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c26.405": {
+      "target": "当一面特别结实的肉壁摩擦到你的胯部时，你屏住了呼吸。接触的压力在那里引发连锁反应，带来了高潮。你幸福地扭动，挺动臀部，无助地抽搐，被困在巨大的蠕虫体内。高潮的感觉放大了快感。它变得难以承受，你晕了过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c33.405": {
+      "target": "过了一会儿，你在外面醒来，浑身沾满汁液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

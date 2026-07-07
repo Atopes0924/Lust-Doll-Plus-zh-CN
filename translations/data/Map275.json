@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map275.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:18.963Z",
+    "formattedAt": "2026-07-06T18:35:00.877Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"如果你有任何病痛，应该来这里做个检查。不过我们有些医生的方法可能……有点‘难’应付。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "坐电梯？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"欢迎来到医院。做体检请往左走。做身体扫描或去病房请上楼。洗手间和餐厅在后面。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"我来这里不是因为生病什么的。这些沙发真的很舒服。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"我经常坐在这里，看着每个进来的人。你总能看出哪些人是把什么东西塞得太深了才来的。每次都能。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c1.102.0": {
+      "target": "2楼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c1.102.1": {
+      "target": "1楼",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c1.102.2": {
+      "target": "地下室",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c15.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

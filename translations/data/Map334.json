@@ -1,0 +1,347 @@
+{
+  "_meta": {
+    "sourceFile": "Map334.json",
+    "entryCount": 48,
+    "translatedCount": 48,
+    "updatedAt": "2026-07-06T18:34:19.137Z",
+    "formattedAt": "2026-07-06T18:35:01.202Z"
+  },
+  "entries": {
+    "e1.p0.c0.320": {
+      "target": "岛屿",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e2.p0.c0.108t": {
+      "target": "前往画廊",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c8.320": {
+      "target": "尼莫莎",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c19.320": {
+      "target": "宁芙",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c33.320": {
+      "target": "卡西",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c48.320": {
+      "target": "林尼",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c63.320": {
+      "target": "福恩",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c93.320": {
+      "target": "艾丽莎",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c114.320": {
+      "target": "琳达",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e3.p0.c127.320": {
+      "target": "金",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e8.p0.c0.108t": {
+      "target": "艾丽莎",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c9.405": {
+      "target": "\"汪汪！我是说，呃……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c18.405": {
+      "target": "\"你、你、你干嘛？你是来欺负我的吗？你是要欺负我和我这条大摇大摆的鸡巴吗？说啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c27.405": {
+      "target": "\"啊啊啊！！！那是我的衣服！我们现在是一对了吗！？我们成情侣了吗！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c33.405": {
+      "target": "\"哇哈哈！真他妈热！我要晒黑！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c39.102.0": {
+      "target": "夸她的泳衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c39.102.1": {
+      "target": "和她玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c39.102.2": {
+      "target": "让她长出鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c44.405": {
+      "target": "\"这种时候你怎么还能聊比基尼的事！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c46.405": {
+      "target": "不过还是谢谢啦！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c52.405": {
+      "target": "\"嗯？你这是在夸我，还是借机夸自己？你这家伙挺狡猾的啊，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c57.405": {
+      "target": "\"谢了，大概吧。总觉得动得太厉害就会滑掉。不过反正也遮不住什么，穿它到底有什么意义？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c67.405": {
+      "target": "\"来啊，追我！追我和我这条大软屌！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c70.405": {
+      "target": "...才怪，我这样怎么跑啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c75.405": {
+      "target": "\"来来来！追我，追我！嗷呜！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c77.405": {
+      "target": "你和艾丽莎玩了一会儿捉迷藏。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c85.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c3.405": {
+      "target": "让艾丽莎变成扶她？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.102.0": {
+      "target": "是，变成扶她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.102.1": {
+      "target": "不，不变扶她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c11.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c29.405": {
+      "target": "你施放了阴茎生长咒，改变了阿莉莎的下体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "\"哇！哇！哇！你在干什么，`name！这东西从我身上突出来，我根本穿不了比基尼泳裤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "...等等，我现在连泳裤都没有，因为你把它拿走了！还给我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c37.405": {
+      "target": "你施放了阴茎生长咒，改变了阿莉莎的下体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c39.405": {
+      "target": "\"哇！哇！哇！你在干什么，`name！这东西从我身上突出来，我根本穿不了比基尼泳裤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "...等等，这根本不是重点！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c59.405": {
+      "target": "你施放了阴茎生长咒，改变了阿莉莎的下体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c61.405": {
+      "target": "\"哇！又来！？你这次在干什么..！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c63.405": {
+      "target": "哦！现在没了。啊，真难为情...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c0.108t": {
+      "target": "宁芙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e14.p0.c8.405": {
+      "target": "宁芙朝你点了点头。看起来他正在享受阳光和凉爽的海风。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c10.102.0": {
+      "target": "称赞他的泳装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c10.102.1": {
+      "target": "和他一起放松",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c19.405": {
+      "target": "宁芙看起来并不觉得你有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c24.405": {
+      "target": "你称赞了他的泳装。他点了点头。他听懂了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c31.405": {
+      "target": "你在他身边坐下，也享受起来。你们谁也没说话，但这仍然是一段美好、放松的时光。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c34.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

@@ -1,0 +1,1266 @@
+{
+  "_meta": {
+    "sourceFile": "Map387.json",
+    "entryCount": 173,
+    "translatedCount": 173,
+    "updatedAt": "2026-07-06T18:34:19.305Z",
+    "formattedAt": "2026-07-06T18:35:01.558Z"
+  },
+  "entries": {
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野渐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.320": {
+      "target": "琳妮",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c29.405": {
+      "target": "你遇到了林妮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "\"诶嘿嘿……要不要和姐姐林妮玩一玩？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "\"哈哈……能让我喘口气吗？就一下……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c46.405": {
+      "target": "\"嘻嘻，我正找你呢！来打一场吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "`enemy 精疲力竭，`his 得歇口气！`pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "`enemy 绕到你身后，将 `his 手指伸进你体内，抚摸着你的内壁！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "`enemy 从你身后将手指探入你的小穴，用 `his 指尖摩擦你的肉壁！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c30.405": {
+      "target": "`Enemy 伸手向下，在 `him 身下用手指玩弄你的小穴，在你体内深处挑逗地揉搓！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c26.405": {
+      "target": "`enemy 隔着你的上衣托住你的乳房，用 `his 手掌揉捏把玩！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c30.405": {
+      "target": "`enemy 托住你的乳房，用 `his 手掌揉捏把玩！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "`enemy 用调皮的手指挑逗你的胸部，隔着你的上衣揉搓捻弄！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c41.405": {
+      "target": "`enemy 用调皮的手指挑逗你的胸部，在你于 `his 掌握中扭动时揉搓捻弄！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c69.405": {
+      "target": "`Enemy 伸手向下，隔着你的上衣抚摸你的乳房，用大范围的挤压动作揉捏它们！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c73.405": {
+      "target": "`Enemy 伸手向下，抚摸你赤裸的乳房，用大范围的挤压动作揉捏它们！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c80.405": {
+      "target": "`Enemy 将 `his 手指伸进你的上衣，抚摸你的乳头！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c84.405": {
+      "target": "`Enemy 将 `his 手指伸到你的胸前，抚摸你的乳头！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c113.405": {
+      "target": "`Enemy 伸手向上，隔着你的上衣挤压你的乳房，用 `his 手掌推揉它们！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c117.405": {
+      "target": "`Enemy 伸手向上，挤压你赤裸的乳房，用 `his 手掌推揉它们！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c124.405": {
+      "target": "`Enemy 伸手向上，隔着你的上衣用手指拨弄你的乳头，一圈又一圈，让你欲火焚身！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c128.405": {
+      "target": "`Enemy 伸手抚摸你暴露的乳头，反复画圈，让你欲火焚身！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c25.405": {
+      "target": "`enemy 隔着裤子抓住你的屁股，揉捏了好几下！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c29.405": {
+      "target": "`enemy 抓住你赤裸的屁股，揉捏了好几下！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c50.405": {
+      "target": "`Enemy在`him身下捏你的屁股，整个臀瓣填满`his手掌！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c54.405": {
+      "target": "`Enemy 在 `him 身下捏着你裸露的屁股，`his 手掌填满了你的整个臀瓣！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c92.405": {
+      "target": "`Enemy 将 `his 手滑到你屁股下，隔着裤子捏弄，让你扭动不已！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c96.405": {
+      "target": "`Enemy 将 `his 手滑到你屁股下，快速捏弄，让你扭动不已！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c2.405": {
+      "target": "`enemy 将 `his 嘴贴到你的嘴上，激烈地亲吻吮吸你的双唇！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c24.405": {
+      "target": "`Enemy 把 `his 脸凑近，从你的后颈一路舔上来亲吻你的嘴唇！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c28.405": {
+      "target": "你感到一阵酥麻的快感，她的嘴唇吸走了你的精力！ `ldmg `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c30.405": {
+      "target": "林尼吸干了你的体力！ `pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c31.405": {
+      "target": "`enemy 将 `his 手抵在你的胯部，隔着裤子捏你的鸡巴！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c35.405": {
+      "target": "`enemy 将 `his 手抵在你的胯部，隔着裤子捏你的敏感部位！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c42.405": {
+      "target": "`enemy 用 `his 手指握住你的肉棒，上下用力套弄！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c46.405": {
+      "target": "`enemy 将 `his 手抵在你裸露的胯部，捏你的敏感部位！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c69.405": {
+      "target": "`enemy用`his手掌套弄你的`cock，在`he进入你时让你兴奋不已！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c73.405": {
+      "target": "`enemy 用 `his 指尖揉搓你的阴蒂，在 `he 进入你时挑逗你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c98.405": {
+      "target": "`enemy 将 `his 手指伸进你体内，在你进入 `him 时沿着你敏感的内壁摩擦！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c102.405": {
+      "target": "`enemy 用 `his 手指在你的胯部跳动，在你进入 `him 时撩拨你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "`enemy 将 `his 嘴贴到你的嘴上，激烈地亲吻吮吸你的双唇！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c29.405": {
+      "target": "`Enemy 把 `his 脸凑近，从你的后颈一路舔上来亲吻你的嘴唇！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c30.405": {
+      "target": "`enemy 俯身含住你的乳房，吮吸着你硕大的乳头，用牙齿轻咬着敏感发黑的皮肤！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c34.405": {
+      "target": "`enemy 俯身贴近你的胸口，舔舐着你的乳头，直接刺激着敏感发黑的皮肤！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c22.405": {
+      "target": "`Enemy 滑下去，`his 嘴吞没了你的肉棒，用 `his 双唇压住它，同时 `he 用 `his 舌头取悦它！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c26.405": {
+      "target": "`enemy 滑下去，舔舐你的阴唇之间，挑逗着你的阴蒂柱，轻舔你的小豆豆！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c25.405": {
+      "target": "`enemy 的牙齿轻轻啃咬你的脚趾，`his 舌头在趾间舔舐滑动！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c30.405": {
+      "target": "`Enemy 用 `his 舌头在你敏感的脚底来回打转，一遍又一遍地膜拜它们！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c12.405": {
+      "target": "`Enemy 把 `his 脸埋进你的屁股，揉搓吮吸那富有弹性的裸露肌肤！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c3.405": {
+      "target": "`enemy 快速戳你的侧腰，挠得你扭动不止！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c17.405": {
+      "target": "`Enemy在你进入`he时挠你的肋骨，让你扭动尖叫！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c47.405": {
+      "target": "`enemy 扭动`his手指在你痒痒的腋窝里，让你又蹦又叫！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c69.405": {
+      "target": "`enemy 用`his指尖蜘蛛般爬过你敏感的大腿，感觉奇痒无比！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c87.405": {
+      "target": "`Enemy 伸手捏住你的臀部，在你背对着时无情地挠你痒！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c12.405": {
+      "target": "`Enemy 躺在你的腿上，压住它们的同时，同时挠你的两只脚！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c26.405": {
+      "target": "`enemy 用`his指甲在你的脚底乱划，不停地挠痒！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c45.405": {
+      "target": "`Enemy 在你跪在`him身上时攻击你的赤脚，用无情的挠痒惩罚它们！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c19.405": {
+      "target": "`enemy 用`his脚底轻蹭你的脸，用`his脚趾和脚掌戏弄你的脸颊！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c41.405": {
+      "target": "`Enemy 的脚夹住你的脸颊，在你无法抵抗时上下摩擦！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c55.405": {
+      "target": "`Enemy的脚探索着你的胸膛和脸，`his脚趾挤进你的双唇之间，挑逗你的舌头！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c8.405": {
+      "target": "`enemy 隔着你的裤子踩在你的`cock上，用`his脚掌敏感地上下研磨！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c12.405": {
+      "target": "`enemy 踩在你的胯部，隔着裤子用`his脚掌敏感地上下研磨！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c19.405": {
+      "target": "`enemy用`his脚掌夹住你的鸡巴，在脚掌间用力揉搓挤压！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c23.405": {
+      "target": "`enemy踩住你的裤裆，用`his脚掌敏感地上下摩擦！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c7.405": {
+      "target": "`Enemy 将 `his 巨大的乳房压在你脸上，隔着上衣让你窒息！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c11.405": {
+      "target": "`Enemy 将 `his 巨大的乳房压在你脸上，让你窒息！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c17.405": {
+      "target": "`enemy 把你的勃起塞进 `his 上衣，正好夹在 `his 丰满的乳房之间！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c21.405": {
+      "target": "`Enemy 将 `his 丰满的乳房压在你的胯部，用 `his 温暖柔软的肉体上下摩擦！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c28.405": {
+      "target": "`enemy 把你的勃起推入 `his 裸露的乳房之间，用 `his 温暖柔软的肉体上下摩擦你的阴茎！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c32.405": {
+      "target": "`Enemy 将 `his 裸露的乳房压在你的胯部，用 `his 温暖柔软的肉体上下摩擦！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c7.405": {
+      "target": "`enemy 用 `his 裸露的胯部摩擦你，挤压着你！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c11.405": {
+      "target": "`enemy 用 `his 胯部摩擦你，挤压着你！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c20.405": {
+      "target": "`Enemy 用 `his 裸露的屁股摩擦你的胯部，慢慢地上下移动！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c24.405": {
+      "target": "`Enemy 用 `his 屁股摩擦你的胯部，慢慢地上下移动！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c49.405": {
+      "target": "`Enemy 在你身上扭动 `his 臀部，用 `his 裸露的会阴摩擦你！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c53.405": {
+      "target": "`Enemy 在你身上扭动 `his 臀部，用 `his 会阴摩擦你！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c26.405": {
+      "target": "`enemy 收回 `his 手，张开手掌狠狠打了你的屁股一巴掌，让你猛地一颤，叫出声来！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c30.405": {
+      "target": "`enemy 收回 `his 手，张开手掌狠狠打了你裸露的屁股一巴掌，让你猛地一颤，叫出声来！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c51.405": {
+      "target": "`Enemy 在你于 `him 身下挣扎时，一遍又一遍地拍打你无助的屁股！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c55.405": {
+      "target": "`Enemy 反复抽打你无助的裸臀，而你则在 `him 身下挣扎！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c27.405": {
+      "target": "`enemy 的手隔着裤子拍打你的阴茎，感觉相当敏感！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c31.405": {
+      "target": "`enemy的手掌隔着你的裤子拍打你的胯部，感觉相当敏感！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c38.405": {
+      "target": "`enemy的手掌拍打你的鸡巴，感觉相当敏感！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c42.405": {
+      "target": "`enemy的手掌拍打你裸露的胯部，感觉相当敏感！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c54.405": {
+      "target": "`enemy 将 `his 手伸到 `him 身后，`his 平掌击打在你裤子里的阴茎上！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c58.405": {
+      "target": "`enemy 将 `his 手伸到 `him 身后，`his 平掌击打在你的胯部！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c65.405": {
+      "target": "`enemy 将 `his 手伸到 `him 身后，`his 平掌击打在你裸露的阴茎上！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c69.405": {
+      "target": "`enemy 将 `his 手伸到 `him 身后，`his 平掌击打在你裸露的胯部！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c89.405": {
+      "target": "`Enemy 反复拍打你裤裆里的阴茎，而你则在 `him 身下挣扎！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c93.405": {
+      "target": "`Enemy 反复拍打你的胯部，而你则在 `him 身下挣扎！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c100.405": {
+      "target": "`Enemy 反复拍打你暴露的阴茎，而你则在 `him 身下挣扎！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c104.405": {
+      "target": "`Enemy 反复拍打你赤裸的胯部，而你则在 `him 身下挣扎！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c122.405": {
+      "target": "`Enemy反复拍打你的胯部，在你被困在`him体内时惩罚你！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c141.405": {
+      "target": "`Enemy拍打你敏感的会阴，让你全身一阵颤抖！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c146.405": {
+      "target": "`Enemy拍打你暴露的蛋蛋，让你全身一阵颤抖！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c150.405": {
+      "target": "`Enemy拍打你暴露的会阴，让你全身一阵颤抖！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c5.405": {
+      "target": "`Enemy扭动`his臀部，用`his坚硬的鸡巴一次次猛撞你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c27.405": {
+      "target": "`Enemy 扭动`his 臀部，让你的阴茎在`him 体内搅动，给你带来极大的刺激！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c32.405": {
+      "target": "`Enemy扭动并猛插，以强烈的活力攻击你的小穴！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c46.405": {
+      "target": "`Enemy操你娇嫩的屁眼，一次次插入`his鸡巴！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c16.405": {
+      "target": "`enemy的小穴在你身上收缩，`his肉壁从四面夹紧你的肉棒！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c42.405": {
+      "target": "`Enemy的屁眼收紧，用巨大的快感压力挤压你！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c20.405": {
+      "target": "`enemy俯身含住你的乳房，吮吸你硕大的乳头，用牙轻咬敏感发黑的皮肤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c24.405": {
+      "target": "`enemy俯身贴在你胸口，舔舐你的乳头，直接刺激敏感发黑的皮肤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c30.405": {
+      "target": "你感到一阵快感的虚弱，她的嘴唇吸走了你的能量！`ldmg `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c32.405": {
+      "target": "Rinny 吸干了你的体力！`pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c12.405": {
+      "target": "`Enemy 滑下去，`his 嘴吞没了你的阴茎，用 `his 嘴唇压住它，`he 用 `his 舌头取悦它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c16.405": {
+      "target": "`enemy 滑下去，舔舐你的阴唇之间，沿着你的阴蒂挑逗，舔舐你的小豆豆！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c22.405": {
+      "target": "你感到一阵快感的虚弱，她的嘴唇吸走了你的能量！`ldmg `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c24.405": {
+      "target": "Rinny 吸干了你的体力！`pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c15.405": {
+      "target": "`enemy 的牙齿轻轻啃咬着你的脚趾，`his 舌头在它们之间舔舐滑动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c20.405": {
+      "target": "`Enemy 用 `his 舌头在你敏感的脚底来回打转，一遍又一遍地膜拜它们！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c24.405": {
+      "target": "你感到一阵快感的虚弱，她的嘴唇吸走了你的能量！`ldmg `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c26.405": {
+      "target": "Rinny 吸干了你的体力！`pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c2.405": {
+      "target": "`Enemy 把 `his 脸埋进你的屁股，摩擦并吮吸着那富有弹性的裸露肌肤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c6.405": {
+      "target": "你感到一阵快感的虚弱，她的嘴唇吸走了你的能量！`ldmg `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c8.405": {
+      "target": "Rinny 吸干了你的体力！`pheal",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c5.405": {
+      "target": "`enemy 朝你冲过来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c4.405": {
+      "target": "`enemy 把你摔倒在地，迅速跳到你身上，把你压住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c4.405": {
+      "target": "`enemy 把你摔倒在地，迅速跳到你身上，坐在你的背上，面向你的胯部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c4.405": {
+      "target": "`enemy 在你身上挪动，面向你的头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c10.405": {
+      "target": "`enemy 在你身上挪动，面向你的头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c4.405": {
+      "target": "`Enemy 在你身上挪动，面向你的胯部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c10.405": {
+      "target": "`enemy 在你身上挪动，面向你的屁股！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c4.405": {
+      "target": "`Enemy 把你摔成俯卧，然后坐在你的背上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c10.405": {
+      "target": "`enemy 把你摔成俯卧，然后坐在你的背上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c4.405": {
+      "target": "`enemy 把你摔成仰卧，然后坐在你的胯上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c10.405": {
+      "target": "`enemy 把你摔成仰卧，然后坐在你的胯上，面向她的臀部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c58.405": {
+      "target": "`Enemy 趁你不备，溜到你身后抱住你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c65.405": {
+      "target": "`Enemy 趁你不备，把你推倒，爬到你身上！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c72.405": {
+      "target": "`Enemy 趁你不备，把你推倒，爬到你身上！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c77.122": {
+      "target": "p on ground up, p cock in e puss",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground up, p cock in e puss\""
+    },
+    "e67.p0.c78.122": {
+      "target": "`Enemy 压在你身上，`his 阴茎插在你的小穴里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you, with `his cock inside your pussy!\""
+    },
+    "e67.p0.c81.405": {
+      "target": "`Enemy 趁你不备，把你推倒，爬到你身上，即使你还在 `him 体内！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c86.122": {
+      "target": "p on ground up, e cock in p puss",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground up, e cock in p puss\""
+    },
+    "e67.p0.c87.122": {
+      "target": "`Enemy 压在你身上，你的阴茎插在 `his 小穴里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you, with your cock inside `his pussy!\""
+    },
+    "e67.p0.c90.405": {
+      "target": "`Enemy 趁你不备，把你推倒，爬到你身上，即使 `he 还在你体内！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c95.122": {
+      "target": "p on ground dn, e cock in p ass",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground dn, e cock in p ass\""
+    },
+    "e67.p0.c96.122": {
+      "target": "`Enemy 压在你身上，你的阴茎插在 `his 屁眼里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you, with your cock inside `his ass!\""
+    },
+    "e67.p0.c99.405": {
+      "target": "`Enemy 趁你不备，把你推倒，爬到你身上，即使 `he 还在你体内！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c110.405": {
+      "target": "`Enemy 挣扎着想要逃脱，最终挣脱了你的束缚！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c118.405": {
+      "target": "`enemy 试图挣脱，但你将`him 拉了回来！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c3.405": {
+      "target": "`enemy 将 `his 坚硬的肉棒压入你柔软的双唇之间，深深插入你体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c4.122": {
+      "target": "e 弯腰插穴",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"e bendover p in puss\""
+    },
+    "e70.p0.c5.122": {
+      "target": "`enemy 把你按弯腰，`his 阴茎插在你的小穴里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`enemy's bending you over, with `his cock inside your pussy!\""
+    },
+    "e70.p0.c10.405": {
+      "target": "`enemy 趴到你身上，将 `his 肉棒深深插入你的小穴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c11.122": {
+      "target": "p on ground up, e cock in p puss",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground up, e cock in p puss\""
+    },
+    "e70.p0.c12.122": {
+      "target": "`Enemy 压在你身上，`his 阴茎插在你的小穴里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you, with `his cock inside your pussy!\""
+    },
+    "e71.p0.c3.405": {
+      "target": "`enemy 将 `his 坚硬的肉棒插入你紧致的肛门，深深进入你体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c4.122": {
+      "target": "e 弯腰插肛",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"e bendover p in ass\""
+    },
+    "e71.p0.c5.122": {
+      "target": "`Enemy 把你按弯腰，`his 阴茎插在你的屁眼里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's bending you over, with `his cock inside your ass!\""
+    },
+    "e71.p0.c10.405": {
+      "target": "`enemy 趴到你身上，将 `his 肉棒深深插入你的肛门！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c11.122": {
+      "target": "p趴在地上，e的`cock插在p的屁眼里",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground dn, e cock in p ass\""
+    },
+    "e71.p0.c12.122": {
+      "target": "`Enemy 压在你身上，`his 阴茎插在你的屁股里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you, with `his cock inside your butt!\""
+    },
+    "e72.p0.c3.405": {
+      "target": "`enemy 将你的肉棒推入 `his 的小穴！`His 温暖肉壁包裹着你，紧紧挤压你的肉茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e72.p0.c4.122": {
+      "target": "p仰面躺在地上，p的`cock插在e的阴部",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground up, p cock in e puss\""
+    },
+    "e72.p0.c5.122": {
+      "target": "`Enemy 压在你身上，你的阴茎插在 `his 小穴里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you, with your cock inside `his pussy!\""
+    },
+    "e72.p0.c10.405": {
+      "target": "`enemy 将你的肉棒推入 `his 的小穴！`His 温暖肉壁包裹着你，紧紧挤压你的肉茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e72.p0.c11.122": {
+      "target": "p仰面躺在地上，p的`cock插在e的后穴",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground up, p cock in e puss rear\""
+    },
+    "e72.p0.c12.122": {
+      "target": "`Enemy 背对着你压在你身上，你的阴茎插在 `his 小穴里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you facing your rear, with your cock inside `his pussy!\""
+    },
+    "e73.p0.c3.405": {
+      "target": "`enemy 将你的肉棒推入 `his 的肛门！`His 肛壁包裹着你，`his 括约肌压迫着你的肉茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e73.p0.c4.122": {
+      "target": "p仰面躺在地上，p的`cock插在e的屁眼里",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground up, p cock in e ass\""
+    },
+    "e73.p0.c5.122": {
+      "target": "`Enemy 骑在你身上，你的鸡巴插在 `his 屁眼里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you, with your cock inside `his asshole!\""
+    },
+    "e73.p0.c10.405": {
+      "target": "`enemy 将你的肉棒推入 `his 的肛门！`His 肛壁包裹着你，`his 括约肌压迫着你的肉茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e73.p0.c11.122": {
+      "target": "p仰面躺在地上，p的`cock插在e的后穴",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 50,
+      "rawScript": "\"p on ground up, p cock in e ass rear\""
+    },
+    "e73.p0.c12.122": {
+      "target": "`Enemy 背对着你骑在你身上，你的鸡巴插在 `his 屁眼里！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`Enemy's on top of you facing your rear, with your cock inside `his asshole!\""
+    },
+    "e75.p0.c8.405": {
+      "target": "`enemy 扯下你的 `term，露出你的胸部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e76.p0.c15.405": {
+      "target": "`enemy 扯下你的 `term，露出你的胯部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e77.p0.c8.405": {
+      "target": "`enemy 扯下你的 `term，露出你的双脚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e78.p0.c40.405": {
+      "target": "`enemy 脱掉 `his 上衣，露出 `his 胸部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e79.p0.c53.405": {
+      "target": "`enemy 脱掉 `his 下装，露出 `his 胯部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e80.p0.c28.405": {
+      "target": "`enemy 踢掉`his 人字拖，露出`his 脚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e84.p0.c1.405": {
+      "target": "`enemy 等待着，仔细地观察着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map393.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:19.345Z",
+    "formattedAt": "2026-07-06T18:35:01.608Z"
+  },
+  "entries": {
+    "e2.p0.c14.405": {
+      "target": "正当你准备进去时，听到身后有人走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c16.405": {
+      "target": "是宁芙。尼莫莎紧跟在他后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c20.405": {
+      "target": "\"`Name，你想进神庙吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c22.405": {
+      "target": "你问她是否可以。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c25.405": {
+      "target": "\"没关系。还欠`name很多，因为你帮村子解决了问题。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c27.405": {
+      "target": "来吧。一起进去。已经很久没进去了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.320": {
+      "target": "森林公园内部",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c0.108t": {
+      "target": "前往入口",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

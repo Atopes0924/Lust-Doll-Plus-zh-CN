@@ -1,0 +1,1089 @@
+{
+  "_meta": {
+    "sourceFile": "Map493.json",
+    "entryCount": 154,
+    "translatedCount": 154,
+    "updatedAt": "2026-07-06T18:34:19.612Z",
+    "formattedAt": "2026-07-06T18:35:02.056Z"
+  },
+  "entries": {
+    "e1.p0.c5.405": {
+      "target": "突然，你周围的地面崩塌了！你被困在了一座小岛上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c7.405": {
+      "target": "石门消失在黑暗中。你周围已经空无一物……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c18.405": {
+      "target": "你面前出现了一个东西：一张金色面具！线条围绕着它螺旋汇聚，形成了悬浮在空中的身影的头、身体，然后是四肢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c20.405": {
+      "target": "一股超凡脱俗的灵气从它们身上散发出来，让你汗毛倒竖。这就是宁芙和尼莫萨所说的……村子的神吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c23.405": {
+      "target": "你听到了一个声音。或者更确切地说……你感觉到了？你不确定它是男是女。它似乎是从你脑海中传来的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c25.405": {
+      "target": "\\c[30]欢 迎 你，`NAME。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c28.405": {
+      "target": "你问它想对你做什么。尼莫萨说它们想见你。说起来，`term在哪里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c30.405": {
+      "target": "\\c[30]`TERM 就 在 这 里。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c53.405": {
+      "target": "`term浮现在这个超凡实体旁，`his仰面横漂在半空！`He像要同你说什么，`he却发不出半点声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c57.405": {
+      "target": "你的注意力回到了村子里的紫色神祇身上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c59.405": {
+      "target": "\\c[30]`NAME。现 在 是 你 考 验 的 最 后 部 分。我 会 问 你 问 题。你 的 答 案 将 决 定",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c62.405": {
+      "target": "`TERM 的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c66.405": {
+      "target": "你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c70.405": {
+      "target": "命 运。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c72.405": {
+      "target": "我 们 现 在 开 始。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c76.405": {
+      "target": "\\c[30]问 题：我 的 名 字 是 什 么？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c78.102.0": {
+      "target": "波尔科波洛",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c78.102.1": {
+      "target": "波尔卡波洛",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c78.102.2": {
+      "target": "波尔科波拉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c78.102.3": {
+      "target": "波尔卡波拉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c87.405": {
+      "target": "\\c[30]正 确。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c98.405": {
+      "target": "\\c[30]问 题：治 愈 紫 色 蘑 菇 感 染 需 要 什 么？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c100.102.0": {
+      "target": "瓶装虫毒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c100.102.1": {
+      "target": "甜味残留",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c100.102.2": {
+      "target": "仙尘",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c100.102.3": {
+      "target": "紫色蘑菇",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c106.405": {
+      "target": "\\c[30]正确。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c120.405": {
+      "target": "\\c[30]问题：森林公园内部有多少棵巨型植物？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c122.102.0": {
+      "target": "四",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c122.102.1": {
+      "target": "五",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c122.102.2": {
+      "target": "六",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c122.102.3": {
+      "target": "七",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c128.405": {
+      "target": "\\c[30]正确。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c142.405": {
+      "target": "\\c[30]问题：村长大妈的裙子是什么颜色？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c144.102.0": {
+      "target": "绿色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c144.102.1": {
+      "target": "红色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c144.102.2": {
+      "target": "橙色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c144.102.3": {
+      "target": "黄色",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c153.405": {
+      "target": "\\c[30]正确。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c164.405": {
+      "target": "\\c[30]问题：猪笼草散发出什么气味？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c166.102.0": {
+      "target": "花香",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c166.102.1": {
+      "target": "芳香",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c166.102.2": {
+      "target": "甜美",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c166.102.3": {
+      "target": "刺鼻",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e1.p0.c175.405": {
+      "target": "\\c[30]正确。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c188.405": {
+      "target": "你等待更多问题，但再也没有了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c190.405": {
+      "target": "\\c[30]试炼结束。你全部答对。出乎意料。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c192.405": {
+      "target": "你或许知道一些事情~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c194.405": {
+      "target": "\\c[30]很好。试炼完成。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c203.405": {
+      "target": "你等待更多问题，但再也没有了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c205.405": {
+      "target": "\\c[30]试炼完成。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c209.405": {
+      "target": "光球从宁芙身上消失。他松了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c220.405": {
+      "target": "你感到地面重新回到你的`feet下。这还不算太糟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c236.405": {
+      "target": "等等，所以这一切到底有什么意义？为什么他们要让你做这个试炼？而且为什么双方都要经历同样的事情？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c238.405": {
+      "target": "\\c[30]为了好玩。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c241.405": {
+      "target": "……尼莫萨和村民们真的应该崇拜这个实体吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c243.405": {
+      "target": "\\c[30]不要怨恨。我会奖励你通过试炼，以及帮助村庄。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c245.405": {
+      "target": "接受我的祝福。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c250.405": {
+      "target": "你感到波尔科波拉的力量流入体内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c252.405": {
+      "target": "你学会了波尔科波拉的祝福！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c254.405": {
+      "target": "\\c[30]如果你想学习巫毒魔法，就去问尼莫萨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c256.405": {
+      "target": "我们或许还会再见。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "不知不觉间，你已经回到了神殿入口，身边是宁芙和尼莫萨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c6.405": {
+      "target": "\"那是波尔科波拉，恶作剧之神。非常强大。但也非常调皮。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c12.405": {
+      "target": "他们的神现在一切都好了吗？尼莫萨点点头，摘下了仪式面具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c14.405": {
+      "target": "\"波尔科波拉满意了。可以回村子了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c18.405": {
+      "target": "然后，尼莫萨低头看向你新获得的阴茎鞘。她看了看宁芙那单薄的树叶遮羞布。她看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c20.405": {
+      "target": "\"……宁芙非常害羞。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c22.405": {
+      "target": "你隐约知道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c27.405": {
+      "target": "\"……非常害羞。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c31.405": {
+      "target": "尼莫萨没有再说什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c47.320": {
+      "target": "森林公园内部",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e2.p0.c55.405": {
+      "target": "话说回来，尼莫萨没事吧？经历了那么多蜘蛛，她要是留下心理创伤也不奇怪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c59.405": {
+      "target": "尼莫萨看着你，一言不发。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c62.405": {
+      "target": "然后她举起手。她胖乎乎的手指攥着什么东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c64.405": {
+      "target": "她摊开手掌。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c67.405": {
+      "target": "一只大蜘蛛爬了出来！它在她的手掌上飞快爬动，尼莫萨用另一只手挡在它前面，让它留在手上。她玩了一会儿，让蜘蛛在手上跑来跑去，最后它蜷缩在她手指形成的阴影里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c69.405": {
+      "target": "尼莫萨平静地走到一棵树前。她让蜘蛛爬到树上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c73.405": {
+      "target": "然后她回到你身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c75.405": {
+      "target": "她对你微笑并眨了眨眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c77.405": {
+      "target": "好吧，这回答了那个问题。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "它被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "它被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.405": {
+      "target": "你进入一个漆黑一片的房间。你几乎看不清面前的东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c20.405": {
+      "target": "`term在那里吗？你向`him喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c24.405": {
+      "target": "……没有回应。你勉强能看清`he应该出来的那道门，所以`he应该不远。`he在哪里？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\\c[30]错误。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c9.405": {
+      "target": "突然，羽毛般的光丝出现在宁芙身体周围！它们开始爱抚他，轻轻抚摸他的皮肤，挑逗他的全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "宁芙惊讶地退缩。他试图移动，但某种无形的力量阻止了他，让他的手臂向上张开，无法保护自己！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "\\c[30]每次你答错，羽毛光丝就会挑逗宁芙敏感的身体。如果你答错太多，他可能无法忍受。然后……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "你脑海中出现一个幻象，宁芙在高潮中呼喊！在他双腿之间，那是他的……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.405": {
+      "target": "幻象中断了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c24.405": {
+      "target": "\\c[30]我们继续。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c31.405": {
+      "target": "又一个错误答案……光丝挑逗着宁芙的皮肤，拂过他的腹肌和背部。他恳求地看着你，催促你做点什么！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c42.405": {
+      "target": "光丝攻击宁芙的胯部！你能看到它们缠绕着他的大腿、臀部和会阴，不停地抚摸！即使你听不到他的声音，也能明显看出他越来越绝望！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c44.405": {
+      "target": "\\c[30]他快撑不住了。小心选择你的答案。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c51.405": {
+      "target": "光丝集中起来，汇聚到宁芙的胯部！他无法自卫，只能眼睁睁看着它们开始滑入",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c54.405": {
+      "target": "他的叶子下面，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c58.405": {
+      "target": "在他的鞘内，并且",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c62.405": {
+      "target": "直接摩擦他肿胀的阳具..!",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c64.405": {
+      "target": "\\c[30]快结束了。下次就是最后一次。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c73.405": {
+      "target": "光团不断摩擦着宁芙坚硬的肉棒！像柔软的小刷子一样，它们挑逗他、挑逗他、再挑逗他！光团在他敏感的阴茎皮肤上扑动，搔弄他的睾丸，毫不留情地用羽毛般的骚扰折磨他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c76.405": {
+      "target": "与此同时，你可以看到他胯部的叶子被下面的阴茎顶起。宁芙太过专注而没有注意到，但他的腰藤正在松开……随时，那片脆弱的叶子都会掉落，露出下面的宝藏！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c81.405": {
+      "target": "宁芙射精了！他弓起身体，精液从叶子下方喷出！与此同时，他胯部叶子的藤蔓系带松开了！他的防线瓦解了..!",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c109.405": {
+      "target": "搞什么？别挡在前面！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c111.405": {
+      "target": "宁芙的叶子掉落的瞬间，他的神挡在了他面前，遮住了一切！你试图偷看，但他们不断移动挡住你的视线！让开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c113.405": {
+      "target": "\\c[30]……你想看？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c115.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c115.102.1": {
+      "target": "不",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c119.405": {
+      "target": "\\c[30]真遗憾。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c124.405": {
+      "target": "\\c[30]你确实想看。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c134.405": {
+      "target": "等他们让开时，宁芙已经用叶子重新遮住了。那个难得的机会已经消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c136.405": {
+      "target": "\\c[30]试炼完成。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c140.405": {
+      "target": "从他兴奋的表情就能看出来……他臀部挺出的方式……他无法控制自己……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c142.405": {
+      "target": "他就要爆发了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c147.405": {
+      "target": "宁芙向后弓起，直接射进了他的阴茎鞘里！精液慢慢从鞘底渗出，粘在叶子上，弄得一团糟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c149.405": {
+      "target": "\\c[30]试炼完成。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "突然，一只蜘蛛掉到了尼莫萨丰满的肚子上！你看到她僵住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c10.405": {
+      "target": "\\c[30]每次你答错，蜘蛛就会爬到尼莫萨的肚子上。如果你错得太多，她可能无法忍受。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c17.405": {
+      "target": "你看着那只孤独的蜘蛛在她身上四处爬动！她因极度恐惧而颤抖，尽力不动以免惊动它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c19.405": {
+      "target": "\\c[30]我们继续。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c29.405": {
+      "target": "又一个错误答案……更多的蜘蛛掉到尼莫萨身上。她紧闭双眼，试图让自己脱离现实。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c39.405": {
+      "target": "更多的蜘蛛。一只停在尼莫萨的头上，栖息在那里，仿佛它本就属于那里。你得做点什么，在尼莫萨崩溃之前！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c41.405": {
+      "target": "\\c[30]她快撑不住了。小心选择你的答案。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c51.405": {
+      "target": "尼莫萨身上的蜘蛛太多了！她毫无自卫能力，只能躺在那里，任由蜘蛛在她身上为所欲为……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c53.405": {
+      "target": "\\c[30]时间不多了。下次就是最后一次。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c63.405": {
+      "target": "你只能无助地看着蜘蛛占领尼莫萨的身体。它们在她身上自由地爬来爬去，而她依然紧闭双眼，别过头去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c72.405": {
+      "target": "然后突然之间，它们全都聚集在她的肚子上，用身体围成一个圈！你目瞪口呆地看着，每只蜘蛛都跳着可爱的小舞蹈，而其他蜘蛛则同步弹跳！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c77.405": {
+      "target": "然后，蜘蛛一只接一只地从尼莫萨的肚子上跳下，消失不见。没过多久，它们全都不见了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c79.405": {
+      "target": "\\c[30]你喜欢这场表演吗？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c81.405": {
+      "target": "……你刚才看到了什么？那些蜘蛛是受它们控制的吗？那之前的蜘蛛也是它们搞的鬼？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c83.405": {
+      "target": "\\c[30]试炼完成。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "你感到脚下的部分地板碎裂了！你本能地后退，但脚后跟已经踩在边缘。你正站在非常危险的地形上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "\\c[30]每次你答错，你平台的一部分就会掉落。如果太多部分掉落，你也会掉下去。你知道下面有什么吗？\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "你脑海中浮现出一幅景象，下方是一片可怕的、黏糊糊的黑暗触手海洋在蠕动……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "\\c[30]我们继续。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "你平台的又一部分碎裂掉落！你咽了口唾沫，努力不往下看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c25.405": {
+      "target": "你的平台又有更多部分掉入虚空。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c27.405": {
+      "target": "\\c[30]剩下的部分不多了。小心选择你的答案。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c36.405": {
+      "target": "你的平台又有更多部分掉落！几乎没剩多少了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c38.405": {
+      "target": "\\c[30]下次就是最后一次了。你知道等待你的是什么。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c40.405": {
+      "target": "再次，下方巨大触手群的景象在你脑海中游荡。如果你掉进那里……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c46.405": {
+      "target": "就是这里了。你的平台除了`feet正下方的那一块，已经什么都不剩了。随着这最后一个错误答案……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c48.405": {
+      "target": "\\c[30]这就是终点了。再见，`NAME。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c56.405": {
+      "target": "你平台的最后一块崩塌了，带着你一起坠落！你急速坠入深渊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c58.405": {
+      "target": "从黑暗中，一波波触手升起迎接你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c65.405": {
+      "target": "你正好落入触手群中。它们黏滑的身体包裹住你，缠绕住你的每一根肢体。它们吞噬你，拖拽你向下，将你封入它们黏滑、滑溜的身体之中……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c76.405": {
+      "target": "然后突然，你被触手群弹了出来！你飞过空中，被某种无形的力量拉扯着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c84.405": {
+      "target": "你回来了。仿佛什么都没发生过一样，你再次站在了宁芙和尼莫萨的神面前。`term 看着你，显然和你一样困惑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c86.405": {
+      "target": "\\c[30]又见面了，`NAME。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c88.405": {
+      "target": "那是他们，对吧？他们为什么救了你？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c91.405": {
+      "target": "\\c[30]只是泡一下就好，没必要久留。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c93.405": {
+      "target": "……那么，你能假设你不会被献祭给一只深海的多触手怪物了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c95.405": {
+      "target": "\\c[30]是的。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

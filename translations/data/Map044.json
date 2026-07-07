@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map044.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.208Z",
+    "formattedAt": "2026-07-06T18:34:59.621Z"
+  },
+  "entries": {
+    "e7.p0.c0.108t": {
+      "target": "卡西",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c5.405": {
+      "target": "\"你好，`name！这棵树上的苹果又脆又多汁，所以我总是来这里摘一些。你也想摘一些吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.102.0": {
+      "target": "帮她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c7.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.405": {
+      "target": "你和卡西一起摘苹果！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "\"我想暂时这些苹果就够了。我现在要回安全屋了。回头见！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

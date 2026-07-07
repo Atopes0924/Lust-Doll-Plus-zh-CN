@@ -1,0 +1,6269 @@
+{
+  "_meta": {
+    "sourceFile": "Map114.json",
+    "entryCount": 894,
+    "translatedCount": 894,
+    "updatedAt": "2026-07-06T18:34:18.387Z",
+    "formattedAt": "2026-07-06T18:34:59.970Z"
+  },
+  "entries": {
+    "e1.p0.c3.405": {
+      "target": "保安身材高大，气势逼人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c5.405": {
+      "target": "\"这家俱乐部只接待成年人。别惹麻烦，也别在这儿散布你那疯狂的阴谋论。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c9.405": {
+      "target": "保安身材高大，气势逼人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c11.405": {
+      "target": "\"这家俱乐部只接待成年人。别惹麻烦，除非你想找麻烦。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"嘿！你摸哪儿呢？再摸几下！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"哇等等，宝贝，你可别这样。你这是在点火啊，我可热得很。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"对、对不起！不是故意撞到你的！除非……你想让我撞？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"哦对，用力蹭我，就像你真心想的那样。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"哎哟！别踩我脚趾！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"天哪，这人堆里热得要命。我觉得我要中暑了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"行了行了，赶紧射我身上吧。今晚第几个了，第八个？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"嘿哥们，别上来。要是有要求，直接对我喊就行。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "\"你说什么？我听不见，音乐太吵了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "\"嗨，`name，今晚想上班吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c22.102.0": {
+      "target": "当保安工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c22.102.1": {
+      "target": "询问关于阿莉莎的工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c31.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c38.405": {
+      "target": "\"我们真的很需要更多保安，但一直很难找到人。说来也怪，我们隔壁就是市里的健身房。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.102.0": {
+      "target": "询问保安工作",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c39.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c2.405": {
+      "target": "\"我跳舞太多，腿抽筋了。也许我该三思再穿这高跟鞋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "……但这鞋跟实在太高了……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "\"黄金法则就是：永远别惹酒保，也别惹DJ。我见过有人朝DJ挥拳，结果保安把他拖到后面，那是我最后一次见到他。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "\"等等，你喝醉了吗？就这状态还想工作？！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c4.405": {
+      "target": "看来你得先清醒过来才能工作。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "你决定在摇滚俱乐部值一个班。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c30.405": {
+      "target": "这是个安静的夜晚。虽然有些喧闹的顾客，但大部分时间一切相对平静，在掌控之中。一夜无事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c40.405": {
+      "target": "现在是欢乐时光。大批人涌入俱乐部，想要喝个烂醉。你劝架几次，赶走几个不受欢迎的客人，今晚真是卖力赚钱。至少小费还不错。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c51.405": {
+      "target": "你和几个不知好歹的小混混大打出手。其中一个侥幸打了你一拳！之后你把他们赶走了，但整个班头都头痛欲裂，让你心情糟透了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c4.405": {
+      "target": "\"你想在这儿当保安？嗯，让我看看……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c6.405": {
+      "target": "酒保上下打量着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.405": {
+      "target": "\"你看起来确实够硬，像是打过几架的样子。好吧，我们录用你了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c13.405": {
+      "target": "你现在可以在摇滚俱乐部当保安了！准备好了就来找酒保。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "\"你看起来不太强壮，也没什么威慑力。抱歉，我们需要硬汉，你懂我的意思吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "看来你需要更强的力量才能在这里工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c3.405": {
+      "target": "\"要喝一杯吗？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.102.0": {
+      "target": "喝一杯",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c4.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c5.405": {
+      "target": "也许阿莉莎可以来这里当保安？谁知道呢，她可能暗地里很强壮，只是需要通过这样的工作经历来唤醒内在的力量？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c7.405": {
+      "target": "带着这样的想法，你向酒保询问她的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c9.405": {
+      "target": "\"嗯？好吧，既然你推荐她，我就给她个机会。她今晚可以来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c22.405": {
+      "target": "你回到安全屋，告诉了阿莉莎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c24.405": {
+      "target": "\"什么？保安的工作？明白了，交给我吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c26.405": {
+      "target": "说完，她欢快地走了出去。要是她真有那么自信，应该不会出什么岔子，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c36.405": {
+      "target": "后来，你路过摇滚俱乐部，想看看艾丽莎怎么样了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c38.405": {
+      "target": "嗯？奇怪。她好像不在这里。不过，据目击者说，她确实在上班时间来过这里。那她现在在哪儿呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c45.405": {
+      "target": "你在外面四处张望，最后在附近的一条小巷里找到了她。她蜷缩在地上，三个瘦骨嶙峋的小混混正围着她！一个按住她，揉着她的肚子，另外两个则指着她大笑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c47.405": {
+      "target": "“谁是可爱的小狗狗，嗯？告诉我，谁是可爱的小狗狗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c49.405": {
+      "target": "“是我！是我！汪汪！汪汪！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c51.405": {
+      "target": "……这有点出乎意料。也算意料之中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c54.405": {
+      "target": "你上前一步，让那些混混滚蛋！他们起初还想硬撑，但你凶狠地瞪了他们一眼，他们很快就转身逃跑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c60.405": {
+      "target": "你把艾丽莎扶了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c62.405": {
+      "target": "“`Name`？我、我正要反击，把他们揍一顿呢！真的，我知道看起来可能不像，但这是真的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c66.405": {
+      "target": "你看得出来。她确实差点就要对那些混混发飙了。你只是不想让他们被她吓出心理阴影，所以才刚才出手干预。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c68.405": {
+      "target": "“就、就只要咱们说清楚就行！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c72.405": {
+      "target": "……也就是说，她准备好回去继续上完剩下的班了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c74.405": {
+      "target": "“啊……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c80.405": {
+      "target": "犹豫片刻后，她手脚并用地趴下，向你乞求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c82.405": {
+      "target": "“对不起，我撒谎了。我干不了这活儿。请帮帮我。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c92.405": {
+      "target": "最后你替艾丽莎上完了剩下的班，而她则蜷缩在角落里生闷气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c94.405": {
+      "target": "好吧，至少这是一次很好的学习经历。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c96.405": {
+      "target": "“我本来可以打个盹的……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c12.405": {
+      "target": "这是一个相当平静、无事发生的夜晚。你在值班时打发时间，一个女孩向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c17.405": {
+      "target": "\"嗨！你是新来的吧？我以前从没见过你在这儿工作。你叫什么名字？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c19.405": {
+      "target": "严格来说，工作时你不该和俱乐部的顾客闲聊或过于亲近。你简单介绍了自己，然后继续留意四周。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c23.405": {
+      "target": "\"哈哈，真酷~。`Name，是吧？你简直像个专业人士！而且`handsome。我叫凯蒂。你有女朋友吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c25.405": {
+      "target": "你没理她。她要么是喝醉了，要么是在和朋友打赌。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c28.405": {
+      "target": "\"嘿——别不理我啊。我可是一个人在这儿呢，知道吗？陪陪我嘛，求求你啦~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c30.405": {
+      "target": "你告诉她不行。你现在正在工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c32.405": {
+      "target": "\"好吧。那你几点下班？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c34.102.0": {
+      "target": "告诉她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c34.102.1": {
+      "target": "不告诉她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c39.405": {
+      "target": "你不情愿地告诉了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c41.405": {
+      "target": "\"好，我会等你的！在那之前好好工作哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c47.405": {
+      "target": "你不打算告诉她那个信息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c49.405": {
+      "target": "\"哼，小气鬼！怎么，你不信任像我这样可爱的女孩吗？好吧。那我就等到你下班。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c55.405": {
+      "target": "之后，凯蒂没再打扰你，去舞台上跳舞了。她不会真的等你吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c57.405": {
+      "target": "算了，她肯定只是在逗你玩。你把这次邂逅抛到脑后，继续工作直到下班。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c61.405": {
+      "target": "终于下班了！你去柜台领了报酬，然后打卡下班。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c66.405": {
+      "target": "一张熟悉的面孔正在那里等你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c68.405": {
+      "target": "\"嗨~。工作结束啦？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c72.405": {
+      "target": "天哪，凯蒂真的等你了。就算是开玩笑，这也太过分了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c74.405": {
+      "target": "\"不是开玩笑！我想了解你，`name。我甚至等了你……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c76.405": {
+      "target": "可为什么呢？又没人让她这么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c80.405": {
+      "target": "“什么？我只是想让你看到我是认真的！你可能以为我喝醉了，或者是因为打赌才跟你说话之类的。但如果真是那样，我肯定不会等你到现在，对吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c82.405": {
+      "target": "……即便如此，为什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c84.405": {
+      "target": "“我只是想认识新朋友……这对你来说有问题吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c86.102.0": {
+      "target": "没问题",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c86.102.1": {
+      "target": "有问题",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e21.p0.c91.405": {
+      "target": "“耶，那就这么定了！我很期待了解你，`name！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c95.405": {
+      "target": "……哦，不过我想你工作可能累了。我们改天再约吧，等你不工作的时候！看，我是不是很体贴？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c97.405": {
+      "target": "我经常来这里，所以随时来找我吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c99.405": {
+      "target": "基蒂俏皮地眨了眨眼，走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c105.405": {
+      "target": "“……好吧。如果你改变主意，我就在附近。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c107.405": {
+      "target": "基蒂一脸沮丧地走开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "这里有一座供奉夜店常客基蒂的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c9.405": {
+      "target": "基蒂应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c32.405": {
+      "target": "你感到变化在全世界回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c34.405": {
+      "target": "基蒂现在变成了兽人形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c38.405": {
+      "target": "你感到变化在全世界回荡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c40.405": {
+      "target": "基蒂现在变成了人类形态。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c0.108t": {
+      "target": "基蒂",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e24.p0.c13.405": {
+      "target": "“嗨，`name。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c15.102.0": {
+      "target": "说你会粗暴一点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c15.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c22.405": {
+      "target": "你花了一些时间消化这件事。你想试着对他粗暴一点。基蒂考虑了一会儿你的请求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c24.405": {
+      "target": "\"你不用勉强自己。但是……我确实想要。好吧，我们去我的房间吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c25.102.0": {
+      "target": "去他那里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c25.102.1": {
+      "target": "不去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c39.405": {
+      "target": "你很快回到了他的房间。自你上次来这里，变化不大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c45.405": {
+      "target": "基蒂毫不浪费时间地准备好了。很快，他坐在床垫上，双腿大张，阴茎完全暴露，已经因兴奋而微微抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c47.405": {
+      "target": "\"这次你会做的，对吧？就像我喜欢的那样~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c49.405": {
+      "target": "他抬起手，用一根手指示意你'过来'。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c51.102.0": {
+      "target": "粗暴一点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c60.405": {
+      "target": "\"……是啊，我就知道。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c71.405": {
+      "target": "\"哦，你想和我谈谈吗，`name？我很惊讶你会这么做。不过，是惊喜的那种惊讶~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c73.102.0": {
+      "target": "尝试和解",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c73.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c80.405": {
+      "target": "你花了一些时间消化这件事。你想和他和解。基蒂考虑了一会儿你的请求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c82.405": {
+      "target": "\"好吧，但是……除非你再来我的房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c84.405": {
+      "target": "这次，你可不能逃跑了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c85.102.0": {
+      "target": "去他那里",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c85.102.1": {
+      "target": "不去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c99.405": {
+      "target": "你很快回到了他的房间。自你上次来这里，变化不大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c105.405": {
+      "target": "基蒂毫不浪费时间地准备好了。很快，他坐在床垫上，双腿大张，阴茎完全暴露，已经因兴奋而微微抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c107.405": {
+      "target": "\"对着我们上次的经历自慰很有趣……但我更想尝尝真家伙~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c109.405": {
+      "target": "他抬起手，用手指做出‘过来’的手势。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c111.102.0": {
+      "target": "粗暴一点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c121.405": {
+      "target": "\"呜呜呜。你让Kitty空欢喜一场。现在Kitty伤心了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c135.405": {
+      "target": "\"所以你要不要来我家？还是怎样？Kitty在等你哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c137.102.0": {
+      "target": "跟她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c137.102.1": {
+      "target": "不跟她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c145.405": {
+      "target": "\"诶？真没劲~。Kitty开始对你失去兴趣了，你知道吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c147.405": {
+      "target": "……开玩笑的，Kitty会永远等你~。但别让我等太久，不然趁你不注意，我可能就被别人抢走了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c156.405": {
+      "target": "\"哦，`name。你今天上班吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c161.405": {
+      "target": "\"嗨，`name！你今天不上班对吧？一起玩吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c165.102.0": {
+      "target": "一起玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c165.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c171.405": {
+      "target": "\"嗯？你想和我一起玩？我该怎么办呢~。毕竟你之前拒绝过我一次……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c173.102.0": {
+      "target": "道歉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c173.102.1": {
+      "target": "走开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c178.405": {
+      "target": "\"哈哈，你在道歉？真可爱~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c180.405": {
+      "target": "好吧，如果你那么想让我原谅你，那今晚就好好陪我玩玩！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c186.405": {
+      "target": "\"等等等等，我只是在开玩笑！别走。陪着我~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c194.405": {
+      "target": "\"耶！我一直在等你说这句话！来和我跳舞吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c202.405": {
+      "target": "Kitty抓住你的手，把你带到舞池里！她随着音乐律动，左右摇摆着臀部。光是看着她，你就能轻易看出她在这里跳舞有多自在。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c206.405": {
+      "target": "\"来吧，别光站着！你也一起跳舞！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c208.405": {
+      "target": "她笑容灿烂，用臀部撞了你一下，催促你也一起跳舞。你们俩在舞池里尽情摇摆，笑着玩得很开心！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c214.405": {
+      "target": "之后，你和她一起喝了几杯放松一下。你称赞了她的舞技。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c216.405": {
+      "target": "\"谢谢！你跳得也很棒。像你这么强壮的人，我没想到跳舞也这么厉害。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c218.405": {
+      "target": "她最好别这么夸你，不然你可能会得意忘形。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c222.405": {
+      "target": "\"嘻嘻，你这是什么意思？我只是实话实说。还是说你更喜欢被嘲笑？如果你愿意，我也可以那样做。只要你开口就行~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c224.405": {
+      "target": "她是不是有点太主动了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c226.405": {
+      "target": "\"没错~。凯蒂看到喜欢的人就会忍不住这样！而且凯蒂喜欢强壮的`men~。尤其是像你这样强壮又危险的`men~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c231.405": {
+      "target": "她又能知道你有多'危险'呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c233.405": {
+      "target": "\"噢，说得对。我现在确实不太了解，对吧？那不如我们回我家，你好好让我见识一下你能有多危险~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c235.102.0": {
+      "target": "跟她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c235.102.1": {
+      "target": "不跟她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c243.405": {
+      "target": "\"诶？真没劲~。小猫咪开始对你失去兴趣了，你知道吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c245.405": {
+      "target": "……开玩笑的，小猫咪会永远等你~。但别让我等太久，不然趁你不注意，我可能就被别人抢走了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c4.405": {
+      "target": "\"噢噢！真的吗，你答应了？那我们这就走吧！快来~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c6.405": {
+      "target": "小猫咪急切地催你出门，笑得合不拢嘴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c21.405": {
+      "target": "走了一小段路，你们俩来到了她的公寓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c23.405": {
+      "target": "\"我有个室友，但她大部分时间都不在，所以不用担心她。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c26.405": {
+      "target": "她带你进了屋。房间很小，说实话有点乱，到处散落着成堆的衣服和包包。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c28.405": {
+      "target": "你跟着她来到她的房间。窗户被厚厚的窗帘遮住，房间里有些昏暗。和走廊里一样，小猫咪的衣服和杂物堆得到处都是。她的床只是角落里地板上的一张床垫，上面放着几个毛绒玩具。你还注意到一些成人杂志和玩具：一个假阳具、几副手铐、绳子……其他东西有点难以辨认。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c35.405": {
+      "target": "一进门，她关上房门，隔绝了走廊的光线。然后她贴近你，娇小的身体依偎着你。你感觉到她的手悄悄滑下，揉搓着你的胯部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c37.405": {
+      "target": "\"我没有床架，所以只是地板上的床垫。你不介意吧？这样如果你想粗暴一点，更方便~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c39.405": {
+      "target": "她这话是什么意思？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c41.405": {
+      "target": "\"哎呀，你还装害羞~。我们都清楚你为什么来。我不会让你假装无辜的……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c46.405": {
+      "target": "你以为她想了解你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c48.405": {
+      "target": "\"我是想~。还有什么比睡在一起更能了解一个人呢，对吧？你难道不想也了解我吗？让我们好好熟悉彼此~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c50.405": {
+      "target": "她哄你一起躺到床垫上，把你拉到被子下面。房间里很暗，你的眼睛还没适应。你感觉到她在脱自己的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c53.405": {
+      "target": "衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c57.405": {
+      "target": "衣服，你也跟着照做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c64.405": {
+      "target": "\"希望你不介意这么黑。小猫咪对自己的身体有点害羞~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c66.405": {
+      "target": "她紧贴着你。她触碰的温暖传遍你的全身，唤醒了你内心的欲望。你也伸手抚摸她，享受着她肌肤的柔软触感。你的腿与她的腿交缠在一起，然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c71.405": {
+      "target": "你感觉到一个奇怪的东西。一个又硬又热的东西。它正抵着你的大腿。是凯蒂的玩具吗？你伸手想把它推开。但它没有像你预想的那样移动，反而抵抗着你的拉扯。而且它搏动的方式，让你想起……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c73.405": {
+      "target": "\"呀~！别对它那么用力~。不然我可能会太早漏出来~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c75.102.0": {
+      "target": "继续抚摸",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c75.102.1": {
+      "target": "抽身离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c79.405": {
+      "target": "你把手留在原处。不仅如此，你还把另一只手也伸下去，双手一起抚摸！你用手探索着，触摸并揉捏着你在凯蒂双腿间发现的这个令人惊讶的东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c81.405": {
+      "target": "\"嗯~..！你的手法……感觉好棒..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c84.405": {
+      "target": "现在，你已经完全清楚掌中这个神秘物体的身份了。但这并不会阻止你。你继续握着它，触摸把玩着，凯蒂呻吟着，呼吸沉重地靠在你身上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c88.405": {
+      "target": "然后，凯蒂大声呻吟，紧紧压在你身上！你感觉到有什么东西弄湿了你的手指……又暖又黏的东西！但你没有停止抚摸和揉捏，直到凯蒂停止抽搐，在你手中放松下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c94.405": {
+      "target": "被你发现的东西震惊了，你松开手，从凯蒂身边退开！她咯咯笑着，对你的反应感到好笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c96.405": {
+      "target": "\"怎么了，`name？你不想了解我吗？我把身体给你，你不把你的给我吗~？还是说你发现了什么意想不到的东西？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c111.405": {
+      "target": "你站起来，双手沿着墙壁摸索，直到找到电灯开关。你按了下去。灯光照亮了房间，露出了基蒂的裸体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c113.405": {
+      "target": "\"嘻嘻，哎呀！被发现了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c115.405": {
+      "target": "在她双腿之间，上下抽动的，那是……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c117.405": {
+      "target": "\"没错，基蒂其实是男孩，不是女孩~。这让你震惊吗？你怎么想？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c127.102.0": {
+      "target": "感到困惑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c127.102.1": {
+      "target": "感到兴奋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c127.102.2": {
+      "target": "感到愤怒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c127.102.3": {
+      "target": "感到无所谓",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c132.405": {
+      "target": "你不知道该如何反应。毫无疑问，她，或者说他，故意让你以为他是女孩……但为什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c134.405": {
+      "target": "\"哈哈哈！你脸上的表情！我喜欢~。事实上，我现在就能对着它自慰~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c138.405": {
+      "target": "就这样，他开始抚摸自己，双腿大张让你看！你本能地伸手抓住他的手腕，阻止了他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c140.405": {
+      "target": "\"啊~，这么粗暴！怎么了？你是说与其只是看着，不如和我一起做~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c147.405": {
+      "target": "虽然不能说预料到了，但这并不意味着你对这个发展不满意。恰恰相反，事实上~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c149.405": {
+      "target": "\"哦？那个笑容……知道我是男性让你更兴奋了？哈哈哈，所以你也是个性变态？基蒂中大奖了。幸运~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c151.405": {
+      "target": "他调皮地笑着，双腿大张，一览无余。他抬起手，用一根手指示意你回到床垫上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c158.405": {
+      "target": "这不是你想要的。他的一切，从举止到说话方式和穿着……都是为了欺骗毫无戒心的受害者，让他们以为他是另一个人！你感到……被背叛了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c160.405": {
+      "target": "\"哈哈哈！你生气了？你不高兴基蒂欺骗了你？没关系。基蒂对自己的女性伪装很有信心。任何人都会被她的伪装骗到~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c162.405": {
+      "target": "与你的愤怒相反，基蒂很兴奋。不，不太准确……他很激动！他眼中的欲望……那种纯粹的兴奋表情……毫无疑问。他因为欺骗你而兴奋！这就是他这么做的原因！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c169.405": {
+      "target": "老实说，男孩还是女孩对你来说没什么区别。所以你对这个揭秘并没有特别强烈的感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c171.405": {
+      "target": "\"嗯？没什么反应嘛。小猫咪有点失望。她本来以为你会更震惊的……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c175.405": {
+      "target": "可惜，想让你兴奋起来，这点程度可远远不够~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c177.405": {
+      "target": "\"唔——。你再不反应，小猫咪可要没兴致了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c179.405": {
+      "target": "开玩笑的，小猫咪随时都有兴致~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c199.102.0": {
+      "target": "粗暴一点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c199.102.1": {
+      "target": "温柔一点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c199.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c210.405": {
+      "target": "你受够了这场闹剧。你捡起自己的东西，准备离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c212.405": {
+      "target": "\"啊，这就要走了？不留下陪陪小猫咪吗？真可惜。不过小猫咪会靠今晚的回忆撑过去的。没错，小猫咪会一直。整。个。晚。上~。回家路上请想象小猫咪的样子，好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c214.405": {
+      "target": "他笑着说，手伸向自己的阴茎。你转过身，关上了身后的门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c3.405": {
+      "target": "这个顽皮的小恶魔需要好好教训一下。你把他面朝下推倒在床垫上，反扣住他的一只手臂，迫使他跪伏着。他没什么反抗，继续顽皮地笑着。他丰满的小屁股向上翘起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c7.405": {
+      "target": "你一巴掌拍在他那厚脸皮的屁股上！他到底在想什么，在暴露自己其实不是女人之后，居然还笑得出来！？这样骗人很好笑吗！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c9.405": {
+      "target": "\"啊嗯！我、我知道这样不好……但小猫咪忍不住嘛。只有这样小猫咪才能兴奋起来~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c11.405": {
+      "target": "你又打了一下他的屁股，让他呻吟起来！你必须纠正这种扭曲的想法。你双手握住他丰满的两瓣屁股，向两边掰开，露出他紧缩的屁眼！你用拇指按压那个暗色的圈，上下揉搓！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c13.405": {
+      "target": "\"不要！别玩小猫咪的屁眼！太敏感了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c18.405": {
+      "target": "你低头看向他两腿之间，发现他的阴茎不仅完全勃起，还像漏水的水龙头一样滴着前液。即使在这种情形下，这个肮脏的堕落者居然还这么兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c20.405": {
+      "target": "\"对不起！请原谅我——！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c22.405": {
+      "target": "你用他充足的前液弄湿手指，开始用手指挑逗他的屁眼。随着你的戳弄和揉搓，它反复收缩，很快就被他自己的体液浸湿了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c27.405": {
+      "target": "你不想承认，但这……确实也让你兴奋起来了！这样按住他，玩弄他的屁股，听他哀求……不知怎的，真的很刺激！你自己的阴茎也在两腿间强烈地勃起，渴望行动！幸运的是，眼前就有一个非常诱人的目标。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c29.405": {
+      "target": "你双手握住他的髋部，将你搏动的阴茎抵住他的屁眼。你感觉到它在你龟头上收缩，听到基蒂急促的喘息，然后你滑了进去！里面很紧，但没你想象的那么紧。他显然对这种玩法很有经验。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c33.405": {
+      "target": "你的阴茎插在他屁股里，你又扇了他几巴掌！他的屁股真松！在你之前，他用这个松垮肮脏的屁眼骗了多少人！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c35.405": {
+      "target": "\"对不起！我经常玩玩具，所以很松！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c37.405": {
+      "target": "你再次扇他耳光，惩罚他的无礼！随着你的动作，他收紧身体，增加了对你肉棒的压迫！看来如果你想从这个松垮的屁眼里获得快感，就得狠狠地打它一顿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c40.405": {
+      "target": "\"不，求求你，别打我的屁股！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c42.405": {
+      "target": "基蒂大声呻吟，完全不在乎还有谁会听到。你伸手抓住他的鸡巴和睾丸，一边用力抽插，一边揉捏它们！基蒂紧紧抓住床垫，在你猛干、打屁股、玩弄他鸡巴和睾丸的过程中拼命坚持，直到……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c47.405": {
+      "target": "你在基蒂的屁眼里爆发，同时他也猛烈射精，精液从你的指缝间喷到床垫上！他的屁股紧紧夹住你肉棒的根部，一边榨取你的精液，而你的手也在榨取他的！你们俩就这样僵持着，直到快感的浪潮过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c51.405": {
+      "target": "你不想承认，但这确实……也让你兴奋起来了！这样按住他，玩弄他的屁股，而他向你求饶……不知怎的，这真的很刺激！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c53.405": {
+      "target": "你的腿撞到了基蒂的一个假阳具。你捡起来。这东西个头不小。你感觉你知道它之前去过哪里……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c55.405": {
+      "target": "你一只手按住他的臀部，将假阳具抵在他的屁眼上。你看到他缩紧，听到他急促的喘息，然后你滑了进去！很紧，但没你想象的那么紧。他显然对这种玩法很有经验。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c58.405": {
+      "target": "假阳具插在他的屁眼里，你继续拍打他的屁股！他的屁眼真松！在你之前，他用这个松垮肮脏的屁眼骗了多少人！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c60.405": {
+      "target": "\"对不起！我经常玩玩具，所以很松！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c62.405": {
+      "target": "你再次扇他耳光，惩罚他的无礼！随着你的动作，他夹紧身体，呻吟起来。看来他喜欢被插着假阳具打屁股！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c65.405": {
+      "target": "\"不，求求你，别打我的屁股！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c67.405": {
+      "target": "基蒂大声呻吟，完全不在乎还有谁会听到。你伸手抓住他的鸡巴和睾丸，一边将假阳具在他体内进进出出，一边揉捏它们！基蒂紧紧抓住床垫，在你猛干、打屁股、玩弄他鸡巴和睾丸的过程中拼命坚持，直到……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c71.405": {
+      "target": "基蒂猛烈射精，精液从你的指缝间喷到床垫上！他的屁股紧紧夹住假阳具的根部，挤压着它，而你的手也在挤压他，榨取他的精液！你们俩就这样僵持着，直到快感的浪潮过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c81.405": {
+      "target": "但你还没完。你弯下腰，俯在疲惫的基蒂上方。你把手伸到他脸前，手上还沾着他的精液。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c83.405": {
+      "target": "\"不，求你了！哦天哪……这味道……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c85.405": {
+      "target": "他试图别过脸去，但你用另一只手按住他，强迫他吸入自己精液的咸腥味。你的手指擦过他的嘴唇，把他的精液抹在他脸上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c92.405": {
+      "target": "……他的鸡巴又硬了！明明刚射过！这个肮脏的小荡妇难道永远不会累吗？他甚至因为闻自己的精液而兴奋起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c94.405": {
+      "target": "\"对不起……我忍不住……当你这样对待我的时候……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c96.405": {
+      "target": "你当然知道他忍不住。你把手指凑到他嘴边，命令他用舌头舔干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c100.405": {
+      "target": "他泪眼汪汪地，顺从地开始舔你的手指。即使他舔掉的是他自己的精液！看到他这副模样，尤其是看到他因为这样做而勃起……真是令人兴奋不已！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c104.405": {
+      "target": "你按住他，一遍又一遍地侵犯他的后穴，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c107.405": {
+      "target": "先用你的肉棒，等你累了，再用他的玩具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c111.405": {
+      "target": "每次他射精时，你都挑出不同的玩具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c115.405": {
+      "target": "你整晚都持续着，刺激他的前列腺，反复撸动他的肉棒，让他一次又一次地射精，直到他高潮时什么都射不出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c121.405": {
+      "target": "到最后，他的床垫被你们俩的汗水和精液浸透。他躺在那里，疲惫不堪，似乎根本不在乎自己躺在自己的污秽之中。他就那样睡着了，考虑到他刚刚经历的一切，他的表情出奇地平静。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c123.405": {
+      "target": "最好还是让他睡吧。你可以之后再从他那里得到答案。你在床垫上铺了一条毛巾和一些衣服，然后把他滚到上面，这样他就不会直接睡在你的污渍上了。然后，你给他盖上毯子，开始往回走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c5.405": {
+      "target": "好吧，你惊讶地发现她其实是男儿身，但这并不会阻止你享受美好时光~。你走到他面前，微笑着轻轻把他推到床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c7.405": {
+      "target": "“这是什么意思？你不生我的气吗？你生气也没关系哦~。你可以告诉我——。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c11.405": {
+      "target": "这张多嘴的嘴唇需要被堵住。你把脸凑过去，吻住他的嘴。他睁大了眼睛，但很快就回应了你的进攻。他闭上眼睛，回吻了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c13.405": {
+      "target": "你开始抚摸他，他也回摸你。就算他是男性，就算他试图让你以为他真的是女性，那也没关系。重要的是爱~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c18.405": {
+      "target": "然后，他停了下来，从你身边退开。奇怪的是，他看起来有点……悲伤？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c20.405": {
+      "target": "“嘿，嗯……你没生我的气，我有点高兴。但是，如果你真的不在乎我其实是男人……那我们也许还是不要这样做了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c22.405": {
+      "target": "他是什么意思？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c26.405": {
+      "target": "“……你应该生我的气。你必须生我的气。除非你生气，否则我无法兴奋起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c28.405": {
+      "target": "如果你温柔地对待我，Kitty的身体就不会有反应……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c30.102.0": {
+      "target": "粗暴一点",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c30.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e27.p0.c38.405": {
+      "target": "他要求得太多了。那不是你想对他做的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c40.405": {
+      "target": "“……好吧。那我想今晚就到此为止了。回头见，`name。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c42.405": {
+      "target": "你离开了，往回走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c11.405": {
+      "target": "\"咿——！好脏的身体！小猫咪超级嫌弃！但就是移不开眼呢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c18.405": {
+      "target": "\"哈哈哈！你头上那玩意儿是什么鬼？让你看起来像个……嗯，小猫咪还是不说啦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c26.405": {
+      "target": "\"你头上那是什么？有点搞笑呢~。是某种变态玩法用的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c35.405": {
+      "target": "\"哦哦~……有给我也戴一对吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c41.405": {
+      "target": "\"嗨，`name！见到你好开心！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c47.102.0": {
+      "target": "交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c47.102.1": {
+      "target": "去他的房间",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c56.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c64.102.0": {
+      "target": "那天晚上",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c64.102.1": {
+      "target": "看起来像个女孩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c64.102.2": {
+      "target": "变成真正的女孩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c69.405": {
+      "target": "看来小猫咪从那晚完全恢复了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c71.405": {
+      "target": "\"你在开玩笑吗？那是我有史以来睡得最香的一次！你还会那样对我吧？求你了，我什么都愿意做！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c73.405": {
+      "target": "……除了看起来像男孩。抱歉，那是小猫咪唯一不会做的事~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c80.405": {
+      "target": "他为什么这么执着于看起来像女孩呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c82.405": {
+      "target": "\"你知道的，对看起来像女孩的男孩需求很大哦？而且作为 bonus，你可以随便射在小猫咪里面。小猫咪永远不会怀孕~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c84.405": {
+      "target": "不过，维持这样一定很辛苦吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c86.405": {
+      "target": "\"当然啦！我吃了各种药，做了各种治疗来变得更女性化。还得注意饮食和锻炼。剃毛也得小心。超级费时又费钱！但只要能让小猫咪一直这么可爱地陪着你，就值得啦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c93.405": {
+      "target": "你问小猫咪他是否对变成真正的女孩感兴趣？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c95.405": {
+      "target": "\"什么？切——。你不是认真的吧？小猫咪看错你了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c97.405": {
+      "target": "只是问问而已。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c100.405": {
+      "target": "\"变成真正的女孩有什么意思？太无聊了。你不觉得这样更有趣吗？每个看到你和我的人都会以为我们是普通情侣。但秘密地，在我两腿之间，有……嘻嘻~！没错，虽然我'应该'是个强壮有男子气概的家伙，但实际上我比任何女孩都更女性化~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c102.405": {
+      "target": "真是扭曲的想法……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c104.405": {
+      "target": "\"别这么说！我知道你心里也喜欢这样~。我可不会让你否认！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c108.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c125.405": {
+      "target": "\"话说回来，和你聊天是挺开心，但你知道我真正想要什么吧~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c127.405": {
+      "target": "基蒂悠闲地走到你身边，紧贴着你，用胳膊挽住你的一只手臂……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c128.102.0": {
+      "target": "去他的房间",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c128.102.1": {
+      "target": "现在不行",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e28.p0.c135.405": {
+      "target": "\"嗯……好吧。那只会让事情发生时更美妙。但别让基蒂等太久哦~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c6.405": {
+      "target": "\"耶！走吧，走吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c21.405": {
+      "target": "你回到了基蒂的房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c26.405": {
+      "target": "\"我一直在等这一刻~。你今天要对基蒂做什么糟糕又美味的事呢？我兴奋得都要尖叫了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c32.405": {
+      "target": "\"所~以，既然你知道基蒂喜欢哪种玩法了……基蒂想，你可以把基蒂绑起来，这样就能对他为所欲为了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c34.405": {
+      "target": "他一边说着，一边拿出一副束缚手铐，用充满期待的眼神递给你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c38.405": {
+      "target": "他是不是对一个刚认识的人太信任了？你可以对他做很坏的事……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c40.405": {
+      "target": "\"想做什么都行~。基蒂希望你随心所欲地粗暴对待。基蒂希望你把我当作你肮脏的快乐玩具来使用和虐待。因为基蒂在被惩罚时最兴奋~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c42.405": {
+      "target": "这就是我，基蒂，无可救药的变态！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c44.405": {
+      "target": "好吧……既然他想要这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c81.102.0": {
+      "target": "和他玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e29.p0.c81.102.1": {
+      "target": "让他穿女仆装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e29.p0.c81.102.2": {
+      "target": "用羽毛逗他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e29.p0.c81.102.3": {
+      "target": "给他看黏糊糊的球体",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e29.p0.c89.405": {
+      "target": "基蒂转过身来，你把他双手反铐在背后。他跪在床垫上，抬头看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c1.320": {
+      "target": "基蒂",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e30.p0.c11.102.0": {
+      "target": "和他玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c11.102.1": {
+      "target": "对他使用道具",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c11.102.2": {
+      "target": "给他换衣服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c11.102.3": {
+      "target": "给自己换衣服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c11.102.4": {
+      "target": "解开他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c11.102.5": {
+      "target": "不解开就离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c29.405": {
+      "target": "结束与基蒂的互动？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c30.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c30.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c42.405": {
+      "target": "结束与基蒂的互动（不给他松绑？）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c43.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c43.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c24.102.0": {
+      "target": "穿上衣服",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c24.102.1": {
+      "target": "脱掉上衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c24.102.2": {
+      "target": "脱掉上内衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c24.102.3": {
+      "target": "脱掉下装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c24.102.4": {
+      "target": "脱掉下内衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e32.p0.c47.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c102.102.0": {
+      "target": "脱掉心形挂坠",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c102.102.1": {
+      "target": "脱掉吊带衫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c102.102.2": {
+      "target": "脱掉牛仔短裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c102.102.3": {
+      "target": "脱掉内裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c102.102.4": {
+      "target": "取下口塞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c102.102.5": {
+      "target": "取下束缚眼罩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c130.102.0": {
+      "target": "移除乳头震动器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c130.102.1": {
+      "target": "移除乳头夹",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c130.102.2": {
+      "target": "移除阴囊震动器",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c130.102.3": {
+      "target": "移除阴囊夹",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c130.102.4": {
+      "target": "移除震动阴茎环",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c130.102.5": {
+      "target": "移除震动肛门塞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e33.p0.c158.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e34.p0.c14.102.0": {
+      "target": "玩弄他的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e34.p0.c14.102.1": {
+      "target": "坐在他脸上",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e34.p0.c14.102.2": {
+      "target": "用你的屁股磨蹭他的鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e34.p0.c14.102.3": {
+      "target": "玩弄他的鸡巴和蛋蛋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e34.p0.c28.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e35.p0.c5.405": {
+      "target": "\"女仆角色扮演？你想让我为你打扮成女仆？嗯，我应该吗？穿起来好像很麻烦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c7.405": {
+      "target": "嘻嘻，开玩笑的。我当然会为你当女仆~。在这里等我一下，好吗？别走开……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c17.405": {
+      "target": "基蒂在你面前炫耀，展示他穿着你的女仆装有多可爱优雅。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c19.405": {
+      "target": "\"欢迎回家，主人~！请给这个可爱的女仆下命令吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c22.102.0": {
+      "target": "给你倒茶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e35.p0.c22.102.1": {
+      "target": "打扫卫生",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e35.p0.c27.405": {
+      "target": "他可以先给你倒杯茶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c29.405": {
+      "target": "\"不，我不干！你这么想要就自己去拿！哼！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c31.405": {
+      "target": "基蒂对你扬起头。一个不肯给你倒茶的女仆有什么用？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c37.405": {
+      "target": "他可以先打扫卫生吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c39.405": {
+      "target": "\"诶——？我才不要。谁在乎打扫啊？我就想整天懒散地看漫画！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c41.405": {
+      "target": "基蒂朝你吐了吐舌头。看来他完全没有打扫的打算。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c45.102.0": {
+      "target": "管教他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e35.p0.c45.102.1": {
+      "target": "放过他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e35.p0.c66.405": {
+      "target": "之后，你们两个休息了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c68.405": {
+      "target": "\"太棒了！基蒂当主人的女仆好开心~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c70.405": {
+      "target": "你清洗了收回来的女仆装，然后向基蒂道别，离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c3.405": {
+      "target": "他的衣服挡着，你够不到他的蛋蛋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c14.405": {
+      "target": "你把夹子夹在基蒂蛋蛋的松皮上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c22.405": {
+      "target": "你把夹子举到基蒂脸前，反复开合，发出咔哒声。他听到声音缩了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c24.405": {
+      "target": "\"嗯嗯..！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c28.405": {
+      "target": "你把夹子举到基蒂脸前，反复开合。他看到后缩了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c30.405": {
+      "target": "\"嗯嗯..！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c39.405": {
+      "target": "你抓起他蛋蛋上的一些松皮，夹上夹子！你松开手，看着夹子挂在他敏感的阴囊上，用重量向下拉扯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c41.405": {
+      "target": "\"嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c46.405": {
+      "target": "你把夹子举到基蒂脸前，反复开合，发出咔哒声。他听到声音缩了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c48.405": {
+      "target": "\"那是什么声音？那些是……夹、夹子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c52.405": {
+      "target": "你把手中的东西展示给基蒂看。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c54.405": {
+      "target": "\"夹、夹子？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c58.405": {
+      "target": "你打算把它们夹在哪里..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c65.405": {
+      "target": "就……这里~。你抓住他睾丸上松弛的皮肤，然后夹住它们！你松开手，看着它们挂在他敏感的阴囊上，用自身的重量向下拉扯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c67.405": {
+      "target": "\"啊！它们在夹我……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c2.405": {
+      "target": "他的衣服挡着，你够不到他的睾丸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c11.405": {
+      "target": "你把小振动器贴在基蒂的睾丸上，然后打开开关！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c6.405": {
+      "target": "你把口球绑在基蒂嘴上，堵住了他的嘴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c9.405": {
+      "target": "\"嗯嗯……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c6.405": {
+      "target": "你把束缚眼罩裹在基蒂眼睛上，遮住了他的视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c10.405": {
+      "target": "\"哦哦……现在好黑。你看不见的时候要对我做什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c2.405": {
+      "target": "他的衣服挡着，你够不到他的胸部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c12.405": {
+      "target": "你把夹子夹在基蒂裸露的乳头上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c16.405": {
+      "target": "\"啊嗯……它们把我的乳头夹得好紧……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c2.405": {
+      "target": "他的衣服挡着，你够不到他的胸部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c11.405": {
+      "target": "你把振动器贴在基蒂的乳头上，然后打开开关。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c2.405": {
+      "target": "他的衣服挡着，你够不到他的阴茎！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c10.405": {
+      "target": "你把振动环套在基蒂的龟头下方，然后打开开关。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c4.405": {
+      "target": "他的衣服挡着，你够不到他的屁股！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c11.405": {
+      "target": "你把基蒂弯下腰，把一个振动肛塞塞进他紧缩的屁眼里，然后打开开关！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c18.405": {
+      "target": "你拿出振动肛塞。像基蒂这样肮脏的小变态，肯定在什么地方藏了润滑剂……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c22.405": {
+      "target": "在那里~。角落里放着一个半空的挤压瓶。你拿起来，在肛塞上涂了厚厚一层润滑剂，然后转身面对基蒂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c26.405": {
+      "target": "打开振动功能，你向他走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c28.405": {
+      "target": "\"嗯嗯..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c34.405": {
+      "target": "无视他闷哼的咕哝声，你把他弯下腰，将肛塞的顶端抵在他的屁眼上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c36.405": {
+      "target": "\"嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c38.405": {
+      "target": "他扭动屁股抗议，试图挣脱！你迅速扇了他一巴掌，命令他保持不动。然后，一旦他受控，你将震动的肛塞直接塞入他体内，愉悦地看着震动开始刺激他的前列腺~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c42.405": {
+      "target": "打开震动功能，你走向他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c44.405": {
+      "target": "\"哈？那是什么声音？跳蛋？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c50.405": {
+      "target": "你没有用言语回答，而是用行动回应，把他弯下腰，将肛塞的顶端抵在他的屁眼上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c52.405": {
+      "target": "\"啊！我、我的屁股！？你在往我屁股里塞东西！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c54.405": {
+      "target": "他扭动屁股抗议，试图挣脱！你迅速扇了他一巴掌，命令他保持不动。然后，一旦他受控，你将震动的肛塞直接塞入他体内，愉悦地看着震动开始刺激他的前列腺~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c61.405": {
+      "target": "打开震动功能，你走向他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c63.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c69.405": {
+      "target": "认出你手中的物品，更重要的是，它可能要去的地方，基蒂坐在他的床垫上，试图阻止你碰到他的屁股！你和他扭打起来，最终把他弯下腰！肛塞的顶端抵在他的屁眼上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c71.405": {
+      "target": "\"嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c73.405": {
+      "target": "他扭动屁股抗议，试图挣脱！你迅速扇了他一巴掌，命令他保持不动。然后，一旦他受控，你将震动的肛塞直接塞入他体内，愉悦地看着震动开始刺激他的前列腺~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c77.405": {
+      "target": "打开震动功能，你走向他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c79.405": {
+      "target": "\"那、那是..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c85.405": {
+      "target": "认出你手中的物品，更重要的是，它可能要去的地方，基蒂坐在他的床垫上，试图阻止你碰到他的屁股！你和他扭打起来，最终把他弯下腰！肛塞的顶端抵在他的屁眼上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c87.405": {
+      "target": "\"啊！它碰到我屁股了！要进去了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c89.405": {
+      "target": "他扭动屁股抗议，试图挣脱！你迅速扇了他一巴掌，命令他保持不动。然后，一旦他受控，你将震动的肛塞直接塞入他体内，愉悦地看着震动开始刺激他的前列腺~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c4.405": {
+      "target": "你趴在他的胯部上，将他的阴茎夹在他身体和你的屁股之间。你用全身的重量压下去，紧紧夹在两人之间。基蒂感受到直接压在他阴茎上的压力，呼吸一滞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c6.405": {
+      "target": "然后，你开始扭动臀部，在他身上来回摩擦。你的屁股夹在他粗壮的肉棒之间，被丰满的臀瓣包裹着。它跳动得如此强烈……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c9.405": {
+      "target": "\"嗯嗯……嗯嗯嗯……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c13.405": {
+      "target": "\"嗯嗯……这……感觉好棒……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c25.102.0": {
+      "target": "继续直到他射精",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e44.p0.c25.102.1": {
+      "target": "把他的肉棒插进去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e44.p0.c25.102.2": {
+      "target": "做点别的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c3.405": {
+      "target": "你把基蒂弯下腰，把他的脸按进床垫，把他紧致的小屁股高高翘起！你告诉他保持这个姿势，否则会有惩罚~。他呻吟着抗议，但还是尽力服从。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c10.405": {
+      "target": "你把手滑进他小短裤的裤腿里，抚摸他紧绷的屁股。它如此柔软丰满……光是捏一捏就让你兴奋不已！它的主人呻吟着，试图扭动逃脱！他的臀部开始下沉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c15.405": {
+      "target": "你后退一步，拍打他的屁股，让他尖叫起来！你命令他挺直身子，把屁股献给你！他立刻照做，可怜地呜咽着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c18.405": {
+      "target": "\"嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c22.405": {
+      "target": "\"但是保持这个姿势好累啊..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c24.405": {
+      "target": "正是如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c28.405": {
+      "target": "如果他想舒服，就得付出努力。你伸手再次揉捏他的屁股，每次他屁股下沉超过一英寸就打一巴掌。他呼吸沉重，脸紧贴着床垫。你可以看到他的肉棒在小短裤前面鼓胀起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c33.102.0": {
+      "target": "玩弄他的肛塞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c33.102.1": {
+      "target": "做点别的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e45.p0.c37.405": {
+      "target": "你把手掌按在他短裤臀部位置震动的肛塞底座上，转动它，把肛塞往基蒂的肛门里推！他倒吸一口气，在你身下扭动，无法忍受！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c40.405": {
+      "target": "\"唔唔..！唔唔唔唔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c44.405": {
+      "target": "\"我的屁股..！你在搞乱我的屁股！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c46.405": {
+      "target": "没错~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c50.405": {
+      "target": "你要让他用这个震动的肛塞射精……你把肛塞向下倾斜，让震动的顶端正好对准他的前列腺！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c54.405": {
+      "target": "剧烈的震动迅速刺激了他的高潮按钮，让他毫无抵抗之力！他很快就射了，精液直接射进了他的短裤里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c56.405": {
+      "target": "过了一会儿，他高潮结束，瘫倒在地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c1.405": {
+      "target": "你开始隔着内裤抚摸他紧实的臀部。丝滑的布料让你的手轻松滑过他的曲线。如此柔软丰满……光是捏一捏就让你兴奋不已！它的主人呻吟着想要扭身躲开！他的臀部开始下沉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c6.405": {
+      "target": "你后退一步，拍打他的屁股，让他惊叫起来！你命令他挺直身体，把屁股呈给你！他立刻照做，温柔地呜咽着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c9.405": {
+      "target": "“嗯嗯..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c13.405": {
+      "target": "“但是保持这个姿势好累..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c15.405": {
+      "target": "正是如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c19.405": {
+      "target": "如果他想舒服，就得付出努力。你伸手再次揉捏他的屁股，每次他臀部下沉超过一寸，你就拍打他的臀瓣。他脸埋在床垫里，呼吸沉重。你能看到他的阴茎鼓起，在小内裤前面紧绷着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c23.405": {
+      "target": "然后，你伸出一根手指，隔着丝滑的内裤布料抚摸他的肛门。他倒吸一口气，扭身想躲！你用手臂环住他的大腿，让他保持不动。接着，你继续隔着内裤挑逗他的肛门，用指尖反复揉搓，享受着他呻吟喘息的样子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c26.405": {
+      "target": "“嗯嗯嗯嗯嗯..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c30.405": {
+      "target": "“请、请停下……你让我的屁股感觉好奇怪..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c32.405": {
+      "target": "很好~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c36.405": {
+      "target": "看看他能坚持多久。你继续用手指玩弄他的肛门，看着他因兴奋而扭动呻吟。如此敏感紧缩的肛门，无助地承受着你隔着内裤的反复挑逗和揉搓……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c38.405": {
+      "target": "你持续了几分钟，直到他明显崩溃，瘫倒在床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c45.102.0": {
+      "target": "玩弄他的肛塞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e47.p0.c45.102.1": {
+      "target": "做点别的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e47.p0.c49.405": {
+      "target": "你把手掌按在他内裤臀部位置的震动肛塞底座上，转动它，往基蒂的肛门里推！他喘息着在你身下扭动，无法忍受！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c52.405": {
+      "target": "“嗯嗯..！嗯嗯嗯嗯！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c56.405": {
+      "target": "“我的屁股..！你在搞乱我的屁股！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c58.405": {
+      "target": "没错~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c62.405": {
+      "target": "你要用这个震动肛塞让他射出来……你把肛塞向下倾斜，让震动的尖端正好对准他的前列腺！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c66.405": {
+      "target": "剧烈的震动迅速刺激着他的高潮按钮，让他毫无抵抗之力！他很快就射了，精液直接喷进了内裤里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c68.405": {
+      "target": "过了一会儿，他高潮结束，瘫倒下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c1.405": {
+      "target": "你开始抚摸他赤裸的屁股，享受着他肌肤的触感。如此柔软丰满……光是捏一捏就让你兴奋不已！它的主人呻吟着，试图扭动逃脱！他的臀部开始下沉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c9.405": {
+      "target": "你后退一步，一巴掌拍在他赤裸的屁股上，让他尖叫起来！你命令他挺直身子，把屁股呈给你！他立刻照做，温柔地呜咽着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c12.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c16.405": {
+      "target": "\"但是保持这个姿势好累啊..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c18.405": {
+      "target": "正是如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c22.405": {
+      "target": "如果他想舒服，那就得付出努力。你伸手再次揉捏他的屁股，每当他臀部下沉超过一英寸，你就拍打他的臀瓣。没过多久，你的手印就红红地印在他光裸的屁股上，看起来非常诱人。他脸埋在床垫里，呼吸沉重。你能看到他的阴茎在抽动，一小股前液滴落在床垫上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c26.405": {
+      "target": "你用指尖摩擦他赤裸的肛门上方，看着它敏感地收缩。他倒吸一口气，扭动着躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c29.405": {
+      "target": "\"嗯嗯嗯嗯嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c33.405": {
+      "target": "\"哦不，别碰我的肛门..！如果你直接挑逗它，我会..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c37.405": {
+      "target": "你用胳膊环住他的大腿，让他保持不动。然后，你继续挑逗他的肛门，用指尖反复摩擦，享受着他呻吟喘息的样子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c41.405": {
+      "target": "\"嗯嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c45.405": {
+      "target": "\"求、求你了……你把我的屁股弄得怪怪的..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c49.405": {
+      "target": "很好~。看看他能坚持多久。你继续用手指玩弄他的肛门，看着他因兴奋而扭动呻吟。如此敏感收缩的肛门，在你的手指直接挑逗摩擦下，毫无抵抗之力……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c51.405": {
+      "target": "你持续了几分钟，直到他明显崩溃，瘫倒在床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c64.102.0": {
+      "target": "玩弄他的肛塞",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e48.p0.c64.102.1": {
+      "target": "把手指伸进他体内",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e48.p0.c64.102.2": {
+      "target": "干他的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e48.p0.c64.102.3": {
+      "target": "做点别的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e48.p0.c68.405": {
+      "target": "你把手掌按在振动肛塞的底部，转动它，把它往基蒂的屁眼里推！他倒吸一口气，在你身下扭动，无法忍受！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c71.405": {
+      "target": "\"唔唔..！唔唔唔唔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c75.405": {
+      "target": "\"我的屁股..！你把我的屁股搞乱了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c77.405": {
+      "target": "没错~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c81.405": {
+      "target": "你要让他因为这个振动肛塞射精……你把它向下倾斜，把振动肛塞的尖端直接对准他的前列腺！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c85.405": {
+      "target": "剧烈的振动迅速刺激了他的高潮按钮，让他毫无反抗的机会！他很快就射了，把精液直接射在了床垫上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c87.405": {
+      "target": "过了一会儿，他瘫软下来，高潮结束了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c93.405": {
+      "target": "涂上润滑剂，你挤了一根手指进他的屁眼，四处探索刺激他的前列腺！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c96.405": {
+      "target": "\"唔唔！唔唔唔唔..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c100.405": {
+      "target": "\"啊嗯！求你了，别..！你会让我……射、射出来的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c104.405": {
+      "target": "你感觉到基蒂的肛门在你的手指周围反复收缩！他的臀部不停颤抖，忍受着你手指深埋在他体内，连一秒钟都停不下来。你用一只胳膊把他固定在你身上，继续用手指一遍又一遍地探索和刺激他的前列腺，逼他射精！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c107.405": {
+      "target": "\"唔唔唔....！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c111.405": {
+      "target": "\"`N-Name，我……我受不了了！如果你继续碰那里……我会……我会..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c117.405": {
+      "target": "基蒂叫出声来，弓起背，把精液直接喷在了床垫上！他继续射出精液，不在乎弄脏了自己的床单，甚至可能还乐在其中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c119.405": {
+      "target": "等他射完，你把手指从他体内抽出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c129.405": {
+      "target": "让他摆好姿势，你掏出鸡巴，涂上润滑剂后，猛地插入基蒂张开的屁眼！他倒吸一口气，感觉到你进入了他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c132.405": {
+      "target": "\"唔唔！唔唔唔唔..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c136.405": {
+      "target": "\"`Name..！你在操我的屁股..！你在操我紧致的小`trap屁眼！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c140.405": {
+      "target": "当你开始在他体内抽插时，你伸手环握住他完全勃起的肉棒！然后，你一边在他体内活塞运动，一边给他手淫！他的脸完全埋进了床垫，呼吸沉重，几乎无法承受你对他的鸡巴和屁股的双重攻击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c142.405": {
+      "target": "他多肉的内部包裹着你的肉棒，让它迅速升温。每次你抽插时，他的肛门括约肌都会紧箍着你的茎身，带来强烈的挤压快感！同时，看着他在你的手和肉棒下扭动挣扎，真是无比刺激..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c146.405": {
+      "target": "你将精液射入基蒂的屁眼，灌满了滚烫的精液！同时，他也射了，白色的种子喷在床垫上，染出一片污渍！你们俩一起享受高潮，直到感觉消退。你从他体内拔出，让你的精液从他收缩的屁眼里滴落出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c4.405": {
+      "target": "你把他推倒在床垫上，让他面朝上。然后，在他反应过来之前，你跨坐在他上方，一屁股直接坐在他脸上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c6.405": {
+      "target": "\"唔唔..！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c12.405": {
+      "target": "你丰满的臀瓣压在他身上，用你柔软的肥臀让他窒息！你感觉到他在你身下挣扎，鼻子蹭着你的臀瓣。他的呼吸搔痒着你的屁股，让你微微扭动。看来他在下面呼吸困难。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c14.405": {
+      "target": "看来他也因此硬起来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e49.p0.c20.102.0": {
+      "target": "玩弄他的乳头",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e49.p0.c20.102.1": {
+      "target": "挠他痒痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e49.p0.c20.102.2": {
+      "target": "做点别的",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e51.p0.c5.405": {
+      "target": "你伸手探进他的上衣，找到了藏在那里的乳头。你放置在那里的跳蛋正辛勤工作，不停地嗡嗡震动刺激着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c9.405": {
+      "target": "你伸手到他的乳头，急切地想玩弄它们。你放置在那里的跳蛋正辛勤工作，不停地嗡嗡震动刺激着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c13.405": {
+      "target": "你用掌心将跳蛋压在他的胸口，以画圈的方式揉动。基蒂呻吟着，感受到嗡嗡的刺激感在身体上加剧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c15.405": {
+      "target": "\"嗯嗯嗯...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c18.405": {
+      "target": "你感觉到他在你身下的呼吸加深，你移动跳蛋，将它们对准他乳晕的不同部位。你慢慢地绕着敏感发红的皮肤画圈，听着他的呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c21.405": {
+      "target": "你看到他的肉棒在短裤里抽动，把前面顶得鼓鼓的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c26.405": {
+      "target": "你看到他的肉棒在内裤里抽动，把前面顶得鼓鼓的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c30.405": {
+      "target": "你看到他的肉棒向上抽动，挺向空中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c36.405": {
+      "target": "真是个小变态，玩个乳头就兴奋了~...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c42.405": {
+      "target": "你低头看着基蒂的乳头，上面挂着乳夹。哎呀，看起来挺疼的，不是吗？你伸手拨弄一个夹子的手柄。他倒吸一口气，感觉夹子短暂地拉得更紧。你懒洋洋地用一根手指拨弄拍打手柄，迫使他忍受夹子紧夹着迅速变红的乳头带来的拉扯和刺痛感。时不时地，你拉扯其中一个，给他的乳头带来尖锐的拉扯感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c44.405": {
+      "target": "\"唔唔..！嗯嗯...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c47.405": {
+      "target": "他在你身下剧烈地抗议。很疼，对吧？但看他两腿之间的反应，一定也很舒服……你揉搓着他的乳晕，用快感伴随着压迫的疼痛，越来越地挑逗他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c49.405": {
+      "target": "然后，你开始拨弄。拨弄夹子让它们移动，并直接弹拨他敏感的皮肤。随着你的动作，夹子扭动拉扯着他的乳头，凯蒂呻吟着，感到疼痛传遍全身。你继续这样，玩弄他的夹子好一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c55.405": {
+      "target": "你把手伸进他的上衣，寻找藏在他衣服里的乳头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c59.405": {
+      "target": "你伸手向下触碰他的乳头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c63.405": {
+      "target": "嗯，已经这么硬挺了~。你用指尖在它们上面挑逗，用短暂的瘙痒刺激它们，极其轻柔地揉搓着敏感的皮肤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c65.405": {
+      "target": "“嗯……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e51.p0.c67.405": {
+      "target": "凯蒂在你的屁股下呻吟，他温暖的呼吸挑逗着你的皮肤。你继续揉搓他的乳头，拉扯和捏弄它们，刺激他兴奋起来，而他在你身下挣扎着呼吸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c4.405": {
+      "target": "让他再痛苦一点吧~。你伸手下去，开始快速在他的身体两侧上下摆动手指，毫无预警地挠他痒痒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c6.405": {
+      "target": "“嗯嗯嗯嗯！？嗯嗯嗯嗯！！！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c8.405": {
+      "target": "他立刻开始挣扎，对着你的屁股叫喊！看来他的两侧痒得受不了~。你继续对他身体进行折磨般的攻击，指尖在他痒处上下滑动，而他的腿踢蹬着，对着你肉感的屁股尖叫大笑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c11.405": {
+      "target": "你停了一秒，让他喘口气。然后，当他在你身下挣扎着呼吸时，你告诉他你又要挠他痒痒了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c13.405": {
+      "target": "“嗯嗯..！嗯嗯嗯……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c15.405": {
+      "target": "听起来他好像在下面求饶。真可爱~。你邪恶地笑了笑，等了一会儿，让期待感积累起来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c20.405": {
+      "target": "然后，你突然又开始挠他痒痒！他疯狂地扭动，无法控制地挣扎尖叫，而你无情地用指尖抚摸他的弱点！幸运的是，你的屁股是个相当有效的消音器，否则邻居可能会来敲门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e52.p0.c22.405": {
+      "target": "……他不会在下面昏过去吧？也许你应该放松一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c2.405": {
+      "target": "你压紧屁股，继续揉搓他，只缓慢而刻意地移动臀部。你告诉他忍住。既然你动得这么慢，他应该能控制住自己，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c5.405": {
+      "target": "“嗯嗯嗯……嗯嗯……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c7.405": {
+      "target": "听起来他好像想告诉你什么。但戴着口塞你听不懂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c9.405": {
+      "target": "算了，大概不是什么重要的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c13.405": {
+      "target": "“不行……凯蒂忍不住……如果你那样做的话..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c15.405": {
+      "target": "那是什么？听起来像个变态小恶魔在胡言乱语。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c20.405": {
+      "target": "你不理会他的抗议，继续前后扭动臀部……前后扭动……他的阴茎在你身下搏动，越来越兴奋。看来他撑不了多久了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c24.405": {
+      "target": "然后基蒂的头向后仰，弓起身体，臀部向上顶着你。你感到屁股上湿了一片。这是什么？看来有人出了点小意外~。你一边继续用屁股磨蹭他的阴茎，榨出他剩余的高潮，一边取笑他。还没插进去就射了，他不觉得羞耻吗？他有没有试着抵抗？看来他只是个控制不住自己的变态~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c27.405": {
+      "target": "\"嗯嗯……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e53.p0.c31.405": {
+      "target": "\"哈……对不起……我太变态了……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c8.405": {
+      "target": "前戏够了。你把他的阴茎对准你的屁股，坐了下去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c13.405": {
+      "target": "你立刻感到阴茎环上的振动器在你的肛门里嗡嗡震动！感觉太棒了……他的阴茎把那些振动器紧紧压在你的直肠壁上。作为回报，你把振动器更紧地夹在他的龟头上。照这样下去，你们两个都撑不了多久……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c17.405": {
+      "target": "他的阴茎摩擦着你的内壁，紧紧压着你的前列腺！该死，真舒服……而且它搏动得这么厉害……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c23.405": {
+      "target": "你自己的阴茎变得又硬又挺。你抓住它，用力套弄，同时用屁股骑着基蒂的阴茎，上下夹紧它！基蒂呻吟着，尽力忍耐。他不可能忍得住。现在你的屁股把他夹得这么紧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c25.405": {
+      "target": "不过你也开始难受了。骑在他身上，他的阴茎在你屁股里，自己手淫……你把他越骑越接近高潮时他脸上的表情……太刺激了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c30.405": {
+      "target": "就这样，你高潮了！你把精液射在面前基蒂的脸上和胸口！这引发了基蒂自己的高潮，他射进你的屁股，用他的白色种子灌满你！你感到它在你体内填满，又黏又暖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c32.405": {
+      "target": "高潮结束后，你让他从你体内滑出，然后清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c38.405": {
+      "target": "你立刻感到阴茎环上的振动器在你的肛门里嗡嗡震动！感觉太棒了……他的阴茎把那些振动器紧紧压在你的直肠壁上。作为回报，你把振动器更紧地夹在他的龟头上。照这样下去，你们两个都撑不了多久……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c42.405": {
+      "target": "他的阴茎摩擦着你的内壁，紧紧压着你！该死，真舒服……而且它搏动得这么厉害……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c48.405": {
+      "target": "你自己的阴蒂变得又硬又挺。你抓住它，用力揉捏，同时用屁股骑着基蒂的阴茎，上下夹紧它！你另一只手伸到下面，一边用手指插自己的小穴，一边用屁股干这个淘气的小`trap。基蒂呻吟着，尽力忍耐。他不可能忍得住。现在你的屁股把他夹得这么紧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c50.405": {
+      "target": "不过你也开始难受了。骑在他身上，他的阴茎在你屁股里，抚摸自己……你把他越骑越接近高潮时他脸上的表情……太刺激了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c55.405": {
+      "target": "就这样，你高潮了！你喷在面前基蒂的胯部！这引发了基蒂自己的高潮，他射进你的屁股，用他的白色种子灌满你！你感到它在你体内填满，又黏又暖。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e54.p0.c57.405": {
+      "target": "高潮结束后，你让他从你体内滑出，然后清理干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c6.405": {
+      "target": "你决定到此为止，但不打算解开基蒂。你告诉他你现在要走了，但会把他的手铐钥匙留在地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c9.405": {
+      "target": "\"嗯嗯……！？嗯嗯嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c13.405": {
+      "target": "\"哈？你不打算给我解开手铐吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c19.405": {
+      "target": "尽管他的手被铐在背后，但如果他足够坚定，最终应该能自己挣脱。好吧，最坏的情况，他只需要等到室友回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c22.405": {
+      "target": "在那之前，他可以好好享受那些跳蛋在他身上的感觉~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c28.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e55.p0.c32.405": {
+      "target": "\"不——会——吧..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c12.405": {
+      "target": "你决定就此打住，给基蒂松绑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c16.405": {
+      "target": "\"嘿等等，我们还没做什么呢？……啊呜。基蒂好伤心……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c22.405": {
+      "target": "\"嗯嗯，挺有趣的，但基蒂还能再玩一会儿，你知道吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c28.405": {
+      "target": "\"太好玩了！基蒂今晚会睡个好觉~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e56.p0.c33.405": {
+      "target": "\"……好吧……基蒂……动不了了，所以请你……走的时候关上门。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c4.405": {
+      "target": "你跨坐在他腿上，他的阴茎直挺挺地立在你面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c6.405": {
+      "target": "你告诉他最好忍住。如果忍不住，你就要惩罚他~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c9.405": {
+      "target": "\"嗯嗯……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c13.405": {
+      "target": "\"……我尽量……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c19.405": {
+      "target": "然后，你紧紧握住他勃起的阴茎，开始慢慢地上下套弄。基蒂绷紧了身体，感受到快感开始在腹股沟积聚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c21.405": {
+      "target": "你一边套弄，一边嘲弄他，说他被这样绑着、完全任你摆布的样子有多淫荡~。你感觉到他的阴茎因你的话而抽动，变得更加兴奋。你提醒他，如果他射了，就会有不好的事发生~。他咽了口唾沫，阴茎变得更硬了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c25.405": {
+      "target": "当你继续套弄他时，他身上的跳蛋无情地攻击着他的弱点。即使你动作缓慢，他也无法抵抗这些持续的震动……这一点很快就从他逐渐升级的呻吟和抽搐中显现出来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c28.405": {
+      "target": "\"嗯嗯..！嗯嗯嗯嗯嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c32.405": {
+      "target": "\"嗯嗯..！这些震动……我再也忍不住了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c38.405": {
+      "target": "你带着缓慢而刻意的目的，继续套弄他坚硬的阴茎，保持稳定的节奏。向上……然后向下……再向上……向下……基蒂扭动的动作逐渐加剧，不久他的呻吟就开始暴露出高潮即将来临！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c41.405": {
+      "target": "\"嗯嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c45.405": {
+      "target": "\"...我...我再也忍不住了..！我要射了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c54.405": {
+      "target": "突然，基蒂弓起背，臀部向上挺起！一大股精液从他的龟头喷出，溅满了你的手指！他的身体颤抖着，发出强烈的快感呻吟，继续喷出越来越小的精液，直到高潮结束，他瘫倒下来，喘着粗气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c61.405": {
+      "target": "那么，既然他在你明确命令他不许射的时候射了，惩罚是必须的~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c64.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c68.405": {
+      "target": "\"等、等一下..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c72.405": {
+      "target": "基蒂躺在那儿喘不过气来，什么也做不了，而你的手伸到了他的两腿之间..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e57.p0.c77.102.0": {
+      "target": "轻挠蛋蛋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e57.p0.c77.102.1": {
+      "target": "折磨蛋蛋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e57.p0.c77.102.2": {
+      "target": "折磨鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e57.p0.c77.102.3": {
+      "target": "放过他",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e57.p0.c89.405": {
+      "target": "你告诉他这次不惩罚他了……基蒂松了口气，庆幸暂时逃过了惩罚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c3.405": {
+      "target": "\"`Name！我真不敢相信你真的把我一个人丢在那里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c5.405": {
+      "target": "他玩得开心吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c8.405": {
+      "target": "\"哼！我才不会告诉你你走后我射了多少次！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c10.405": {
+      "target": "...但我可以说次数很多~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c14.405": {
+      "target": "\"太吓人了！虽然我的室友知道我是个变态，但我还是不想让她看到我那个样子！你太残忍了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c16.405": {
+      "target": "...但这就是我爱你的地方~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c21.405": {
+      "target": "总之，我现在把这些还给你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c23.405": {
+      "target": "基蒂把你留给他的玩具还了回来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e58.p0.c27.405": {
+      "target": "总之，怎么了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c4.405": {
+      "target": "你把手指伸到他的蛋蛋下面，开始快速挠痒！基蒂立刻弓起身子尖叫起来！他的腿在你身下乱踢乱蹬，差点把你甩下去！你趴到他身上稳住自己，继续用指尖在他敏感的蛋蛋下挠痒，刺激着高潮后敏感的皮肤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c6.405": {
+      "target": "这些就是忍不住射精的坏蛋蛋吗？即使你告诉他不要射？这么不听话的小骚货就该被按住，一遍又一遍地挠他的蛋蛋，他难道不这么认为吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c9.405": {
+      "target": "\"嗯嗯！嗯嗯嗯！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c13.405": {
+      "target": "\"啊！不要！求你别挠那里！现在太敏感了！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c17.405": {
+      "target": "即使被按住，基蒂还是忍不住挣扎求饶！看着他疯狂的反应真是令人兴奋，仅仅是用指尖在他敏感的蛋蛋下挠几下而已。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c23.405": {
+      "target": "有趣的是，尽管他刚射过，他的鸡巴又开始硬了。你继续挠他的蛋蛋，同时问他为什么这么快又硬了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c26.405": {
+      "target": "\"嗯嗯嗯！嗯嗯嗯！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c28.405": {
+      "target": "嗯，看来他没法好好回答，对吧？既然如此，你只能替他回答了。看看他是在你开始挠那里之后才又硬起来的……你只能认为他其实很喜欢被挠蛋蛋，并且希望你多挠挠他~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c30.405": {
+      "target": "\"嗯嗯嗯嗯！嗯嗯嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c32.405": {
+      "target": "基蒂疯狂地摇头。你无视他的沟通尝试，继续在他蛋蛋下挠啊挠，他挣扎着，在口塞里尖叫！你继续了一会儿，直到他看起来真的受不了了才停下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c36.405": {
+      "target": "\"我不知道！请停下停下停下！我受不了了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c38.405": {
+      "target": "那可不行哦~。要是他没给你一个满意的答复，你就只能一直挠他这里了，对吧？直到他承认自己是个变态`trap boy，喜欢被你挠`trap boy的蛋蛋，否则你绝不会停手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c40.405": {
+      "target": "\"什么？那不可能是真的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c42.405": {
+      "target": "那是什么？听起来有人在对你撒谎。而撒谎的人绝对应该在他们无助的小蛋蛋上多挠几下~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c45.405": {
+      "target": "\"啊！好好好，行！我承认被你挠蛋蛋让我兴奋！我承认！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c47.405": {
+      "target": "他得把整句话说完，否则你不会停~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c49.405": {
+      "target": "\"啊，不要！我，啊，我承认我是个变态`trap boy，喜欢被`name挠`trap boy的蛋蛋！我是个变态`trap boy，喜欢被`name挠`trap boy的蛋蛋！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c52.405": {
+      "target": "你停止挠他的蛋蛋。终于得到片刻喘息，基蒂放松下来，大口喘着气，试图平复呼吸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c56.405": {
+      "target": "……好吧，既然他似乎这么喜欢，你就只能继续多挠他的蛋蛋了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c58.405": {
+      "target": "\"等等，不——！你知道我不是那个意思——！！！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e59.p0.c60.405": {
+      "target": "你发出虐待狂般的咯咯笑声，再次开始挠基蒂的蛋蛋，无视他求饶的哀嚎！你继续了一会儿，直到他看起来真的受不了了才停下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c4.405": {
+      "target": "你抓住他身上的一个蛋夹，开始拉扯，起初很轻柔，但逐渐加大力度。基蒂畏缩了一下，刚高潮完的他还没准备好承受这种对待。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c7.405": {
+      "target": "\"嗯嗯……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c11.405": {
+      "target": "\"啊！好痛……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c15.405": {
+      "target": "你开始玩弄夹子，拉扯并松开，扯动基蒂的蛋皮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c19.405": {
+      "target": "你双手抓住基蒂的蛋蛋，开始慢慢挤压，逐渐增加压力。基蒂畏缩了一下，刚高潮完的他还没准备好承受这种对待。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c22.405": {
+      "target": "\"嗯嗯……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c26.405": {
+      "target": "\"啊！别那么紧……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c30.405": {
+      "target": "你开始快速挤压和松开，在他的掌心里滚动和揉捏他的蛋蛋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c33.405": {
+      "target": "振动器在你的手上快速震动，更重要的是，它们紧贴着他敏感的蛋蛋，不停地刺激着它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c47.405": {
+      "target": "然后，你松开它们，准备好手指去弹他的蛋蛋。因为他看不见，他完全无法预料你要做什么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c51.405": {
+      "target": "你弹了一下基蒂的一颗蛋蛋，让他跳起来尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c54.405": {
+      "target": "\"嗯嗯嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c58.405": {
+      "target": "\"啊！别、别这样，求你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c62.405": {
+      "target": "看来效果不错呢~。你看着他扭动身体，试图用大腿夹住蛋蛋。真没用~。你抓住他的腿分开，用膝盖挡住它们不让再合拢。你又弹了他一下，他开始呜咽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c65.405": {
+      "target": "你告诉他你还要弹他的蛋蛋3下。当然，你不会告诉他什么时候弹。话音刚落，你就弹了一下。他措手不及，再次畏缩尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c67.405": {
+      "target": "他重新控制住自己，躺在那里，等待你的下一次弹击。你看着他的脸，享受着他口塞和眼罩下恐惧与期待交织的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c70.405": {
+      "target": "口塞和眼罩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c74.405": {
+      "target": "眼罩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c78.405": {
+      "target": "你再次弹了他的蛋蛋，这次瞄准了另一颗。他尖叫着跳了起来！他呼吸急促，满脸通红。但他没有反抗。他知道自己无法反抗。再说，只剩一次弹击了，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c81.405": {
+      "target": "你让他煎熬一会儿，让期待感再次累积。他扭动着身体，手臂在背后的镣铐里不安地乱动。不知道下一次弹击何时到来，一定很折磨人吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c86.405": {
+      "target": "你发出了最后一次弹击，指甲击中了柔软敏感的阴囊！基蒂喘着气跳了起来！但这次他忍住了没有出声。真是个勇士~。也许你应该再弹他三次？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c89.405": {
+      "target": "\"嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c93.405": {
+      "target": "\"不——不要！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c97.405": {
+      "target": "开玩笑的~。不过，你忍不住注意到他的阴茎在听到这个建议时抽动了一下……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c102.405": {
+      "target": "然后，你松开它们，举起手指，开始做出弹击的动作，邪恶地笑着。当你慢慢将手指移向他的蛋蛋时，基蒂脸色发白，畏缩着躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c105.405": {
+      "target": "\"嗯嗯嗯！嗯嗯嗯嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c107.405": {
+      "target": "听起来他对这个有些不满。可惜他没法好好说出来~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c111.405": {
+      "target": "\"不，求你了！不要那里！不要碰那里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c113.405": {
+      "target": "就是要那里，事实上~。就。在。这。里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c119.405": {
+      "target": "你弹了基蒂的一颗蛋蛋，他跳起来尖叫！看来效果不错~。你看着他扭动身体，试图用大腿夹住蛋蛋。真没用~。你抓住他的腿分开，用膝盖挡住它们不让再次合拢。你又弹了他一下，他开始呜咽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c122.405": {
+      "target": "你准备好弹击的手指，放在他的蛋蛋旁边，每颗蛋对应一根手指。基蒂绷紧了身体，预期着即将到来的疼痛。但你还没有弹他。你只是把手停在那里不动，准备弹击，但就是不弹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c124.405": {
+      "target": "意识到你在做什么，基蒂不安地扭动着，显然很紧张。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c127.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c131.405": {
+      "target": "\"不——不..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c136.405": {
+      "target": "就在他发出声音的那一刻，你开始连续弹他的蛋蛋，一根手指接着另一根！你的指甲一个接一个地撞击在基蒂柔软的阴囊上，在他最敏感的地方传递着痛苦的冲击！他尖叫着喘着气，跳来跳去试图逃离你，但你的手指紧追不舍，让他那可怜无助的蛋蛋承受一切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c140.405": {
+      "target": "最后，你放过了它们。基蒂躺在那里，慢慢恢复。他的蛋蛋看起来又红又嫩~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c143.405": {
+      "target": "\"嗯嗯...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c147.405": {
+      "target": "\"哈啊... 真过分...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e60.p0.c149.405": {
+      "target": "但你知道他其实很喜欢这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c3.405": {
+      "target": "你握住他的阴茎，用掌心开始在他的龟头周围画圈揉搓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c6.405": {
+      "target": "\"嗯嗯！嗯嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c8.405": {
+      "target": "基蒂立刻开始扭动身体，呻吟着求你停下。看来高潮后的他那里真的很敏感呢~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c12.405": {
+      "target": "\"不，求你了！那里太敏感了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c14.405": {
+      "target": "基蒂立刻开始扭动身体，尖叫着求你停下。你猜也是，高潮后的他那里当然敏感~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c18.405": {
+      "target": "这就是他射精的惩罚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c20.405": {
+      "target": "你继续在他敏感的龟头周围画圈揉搓，看着他畏缩着在你掌下喘息。不过看起来敏感度正在慢慢消退，尽管他的阴茎又开始勃起变硬。看来你得调整一下了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c26.405": {
+      "target": "你继续握着他的阴茎，准备好指尖，然后弹了一下他的龟头！这立刻让他有了反应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c29.405": {
+      "target": "\"嗯嗯嗯！？嗯嗯嗯嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c31.405": {
+      "target": "他似乎在抗议什么。你好奇他在抗议什么呢~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c35.405": {
+      "target": "\"啊！等等，别弹那里！别弹龟头！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c40.405": {
+      "target": "你残忍地笑着，按住基蒂的阴茎，一遍又一遍地弹它。每次你弹的时候，他都会猛地一抽，极度不适地尖叫。但他的阴茎却一直硬着，还在抽动，这让你觉得很有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e61.p0.c42.405": {
+      "target": "最后，你放过了他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c3.405": {
+      "target": "这么顽皮又叛逆的女仆确实需要好好惩罚一下！你在他试图逃跑时抓住了他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c5.405": {
+      "target": "\"呀！想惩罚我，你得先抓住我才行！呸——！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c9.405": {
+      "target": "基蒂从房间跑进他的公寓。不过地方不大，他没多少地方可跑，你很快就在浴室里把他逼到了角落。你和他扭打在一起，把他拖回卧室，他一边挣扎一边兴奋地尖叫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c17.405": {
+      "target": "你把他扔到床上，爬到他身上，把他按住！他在你身下咯咯笑，顽皮地想扭动逃脱。你告诉他最好配合，否则只会更糟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c19.405": {
+      "target": "\"才不要！主人是个大笨蛋！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c24.102.0": {
+      "target": "打他屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e62.p0.c24.102.1": {
+      "target": "挠他痒痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e62.p0.c31.405": {
+      "target": "你把他推倒，让他趴在地上，掀起他的裙摆，露出他穿着内裤的屁股！你抬起手，一巴掌拍在他的臀瓣上，发出响亮的啪声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c33.405": {
+      "target": "\"哎呀！主人你怎么敢打我的屁股！我不会放过你的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c39.405": {
+      "target": "谁能阻止你？他吗？你嘲弄着他，又给了他一巴掌，他的屁股在你的力道下颤抖着。他可爱地踢着腿，扭动着想挣脱。你伸手把他拽回来，不让他的屁股逃脱你的惩罚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c41.405": {
+      "target": "\"不——！对不起，主人！我从现在起会做个好女仆！请别再打我的屁股了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c43.405": {
+      "target": "不行，这个厚脸皮的屁股还需要更多管教。你轻轻揉着它，让他放松警惕。然后，你一巴掌拍了下去！小猫跳了起来，因可怜的受虐臀部而痛苦地嚎叫。你看到他的内裤下脸颊泛红，他试图伸手保护自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c47.405": {
+      "target": "又打了几下后，你停了下来。那么，他有没有从中学到什么，还是你需要再给这个丰满的女仆屁股来几下？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c49.405": {
+      "target": "\"不不不！不用了，真的！我现在是个好女仆了，我保证！我会服从你的命令，所以请别再打我了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c56.405": {
+      "target": "他自找的。你坐在他的胯上，开始快速捏他的腰侧，戳他的肋骨，隔着女仆裙！小猫很快就歇斯底里了，在你按住他不停挠痒时咯咯笑着尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c58.405": {
+      "target": "\"不要，求你了！我受不了了！哈哈哈！！！别挠我了——！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c62.405": {
+      "target": "那么，他下次最好三思而后行，别在肋骨这么怕痒好捏的时候耍脾气~。你又挠了几下，然后把手指滑进他的腋窝，扭动着，让他夹紧手臂试图保护自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c64.405": {
+      "target": "\"好了好了，对不起！对不起！我从现在起会做个好女仆，我保证——！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c68.405": {
+      "target": "你不确定能不能相信他。你怎么知道他不是为了逃避更多腋下挠痒才这么说的？他有没有好好反省自己的行为？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c70.405": {
+      "target": "\"是的是的，我反省了！你看，这双无辜的眼睛会骗你吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c72.405": {
+      "target": "你低头看着他的脸，判断他是否在说实话。他可爱地笑着，尽量显得悔过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c78.405": {
+      "target": "不~。你才不信。这么调皮不听话的女仆绝对值得更多挠痒！你再次把手指伸进他的腋窝扭动，让他尖叫着又开始扭动！他在你身下滚来滚去，笑出眼泪，徒劳地试图逃离你挠痒的手指！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c80.405": {
+      "target": "\"啊哈哈！！！不——！我是无辜的——！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c84.405": {
+      "target": "最终，你放过了他。这个厚脸皮的女仆学到教训了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c86.405": {
+      "target": "\"是的是的，主人，我学到了！我为我的无礼道歉。请原谅这个愚蠢的女仆！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c92.405": {
+      "target": "好吧，你现在原谅他了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c94.405": {
+      "target": "\"呼……谢谢你，主人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c98.405": {
+      "target": "但你感觉他身体里还有某个地方需要管教。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c100.405": {
+      "target": "\"诶？主人在说什么呀？小猫可不知道呢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c102.405": {
+      "target": "他眨了眨眼，在你身下狡黠地笑着。好像他早就知道似的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c107.405": {
+      "target": "你伸手探进他的裙子，一把抓住了他的胯下！他兴奋地尖叫起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c109.405": {
+      "target": "\"呀！主人，那里不能碰啦！……开玩笑的，小猫身上每一处都属于主人哦~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c113.405": {
+      "target": "你没理会他的话，继续揉捏那里。他呻吟起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c115.405": {
+      "target": "……果然不出所料。硬得像石头一样。这样他可没法好好履行职责。说真的，这个女仆到底在想什么，居然给主人添更多麻烦？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e62.p0.c123.102.0": {
+      "target": "用嘴给他榨出来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e62.p0.c123.102.1": {
+      "target": "让他自己手淫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e62.p0.c123.102.2": {
+      "target": "用你的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e63.p0.c12.405": {
+      "target": "看来你得亲自出马了。或者说，用你的嘴唇。你撩起他的裙摆，钻到下面。拉下他的内裤，掏出他硬挺的阳具！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c14.405": {
+      "target": "\"呀！好粗暴！但小猫不能违抗主人呢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c16.405": {
+      "target": "没错。正因为他这么疏忽，你才不得不做到这一步。女仆必须好好服侍主人的需求。既然他没给你端茶，你就只好从这里取茶了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c20.405": {
+      "target": "你用手握住他肉棒的根部，固定住它，然后舔舐那圆润的龟头。小猫呻吟着，你感觉到他抓紧了床单。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c22.405": {
+      "target": "接着，你将他的肉棒整个含入你温热的口中！小猫绷紧了身体，你开始为他口交，用嘴唇和舌头取悦他的阳具，同时用手玩弄他的睾丸。你听到他一遍又一遍地呻吟着你的名字。你看到他纤细的大腿随着你的动作抽搐扭动。仅仅是这样吸吮他的勃起，就让他欲火焚身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c24.405": {
+      "target": "\"嗯啊，它在吸我……嗯嗯~..！看着我……！我被吸得好爽……！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c29.405": {
+      "target": "\"……啊嗯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e63.p0.c31.405": {
+      "target": "你感到小猫在你口中释放，充满了你口腔的奶油般的白色精液！你咽了下去，即使他还在喷出更多咸味的汁液，你也将他的龟头舔舐干净。从他呻吟的叹息和颤抖的动作来看，他似乎对这次高潮相当兴奋……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c5.405": {
+      "target": "你从他身上起来，他也坐了起来。这画面绝对有问题。本该是他付出努力，而不是让你做所有的工作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c7.405": {
+      "target": "\"你什么意思？我坐在这里这么可爱还不够吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c9.405": {
+      "target": "不，这次不行。既然他才是那个因此兴奋得不行的人，就该由他来处理那玩意儿。字面意思。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c14.405": {
+      "target": "你让他站在衣柜镜子前。从那里，他可以清楚地看到自己穿着你的女仆装，看起来非常漂亮和女孩子气。你站在他身后，双臂环住他的肩膀，在他耳边低语，命令他开始干活。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c16.405": {
+      "target": "\"好吧……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c22.405": {
+      "target": "他伸手慢慢拉下裙子，露出一条非常饱满的内裤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c30.405": {
+      "target": "然后，他把它滑下来。一条悸动的蛇从束缚中探出头来，从裙子底下窥视。多么伤风败俗……它抽动着，滴着口水，看起来既格格不入又如此自然。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c34.405": {
+      "target": "然后，他用手握住它，手上还戴着你的荷叶边手套。他开始上下套弄，同时用另一只手揉捏晃荡的睾丸。你从镜子里注视着他，看着他穿着你的衣服在你面前自慰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c36.405": {
+      "target": "\"嗯哼……啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c41.405": {
+      "target": "小猫咪射了，把精液喷到了镜子上！溅在他的倒影上，看起来就像直接射在了自己身上。他喘着粗气，把剩下的射在地板和戴着手套的手指上。真下流~……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e64.p0.c43.405": {
+      "target": "\"没错……小猫咪是个下流的男孩……嘻嘻……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c5.405": {
+      "target": "你站起来，把脚踩在他的裤裆上，隔着裙子和内裤踩他！这样低贱可耻的女仆只配被你踩在脚下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c7.405": {
+      "target": "\"呀！好脏啊，主人！别踩我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c9.405": {
+      "target": "尽管他这么说，你能感觉到他在你脚下变大了。真丢脸！你用脚碾着他的勃起，让他呻吟扭动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c17.405": {
+      "target": "你趴到床上。把脚滑进他的裙子底下，再次压在他的裤裆上，隔着内裤摩擦他。你抬起另一只脚，朝他的脸压过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c19.405": {
+      "target": "\"呕！住手，主人！小猫咪不想让你臭烘烘的脚踩在他漂亮的脸上！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c22.405": {
+      "target": "可惜，它就是要到那儿去~。既然他打扫得这么差，现在就该练习一下，把你的脏脚弄干净。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c24.405": {
+      "target": "\"不嘛！主人欺负人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c27.405": {
+      "target": "你命令他舔它，另一只脚踩着他的鸡巴。小猫咪用双手捧起你的脚，开始舔脚底，起初很不情愿，然后变得相当卖力。他的鸡巴向上抽动，显然被强迫做这种事让他很兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c29.405": {
+      "target": "你一边用脚压着他的鸡巴，一边评论说他一开始那么抗拒，现在却这么投入。小猫咪呻吟着回应，继续舔你的光脚，同时你取悦着他。多么伤风败俗的小骚货，用这么漂亮的脸蛋做这么下流的事~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c34.405": {
+      "target": "小猫咪高潮了，弓起身子，用裤裆和脸压向你的脚！你感觉到他的内裤变湿了，精液被丝滑的布料吸收。他因快感和兴奋而颤抖，深深吸入你脚上的气味，然后瘫倒在床上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e65.p0.c36.405": {
+      "target": "\"那真是……太下流了，主人……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c12.405": {
+      "target": "你把基蒂的胳膊铐在背后，把他按倒在床上。脱下他的短裤和内裤，你命令他抬起臀部，用腿尽量抬高。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c14.405": {
+      "target": "\"像这样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c16.405": {
+      "target": "他照你的指示做了，很快看起来非常淫荡，他的阴茎高高翘起，突出在前，睾丸就在下面晃荡。这是进行一些顽皮的伪娘挑逗的完美姿势~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c20.405": {
+      "target": "你伸手到包里，拿出你的羽毛，在空中挥舞着，露出威胁的笑容。基蒂咽了口唾沫，睁大眼睛看着你下一步要做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c22.405": {
+      "target": "你命令他保持姿势，双腿张开，然后自己坐在他面前。他勃起的阴茎完全展现在你面前……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c25.405": {
+      "target": "你拿起羽毛，用尖端沿着他的大腿内侧向上拖。他倒吸一口气，扭动着身体，但仍然保持着姿势。你慢慢地、挑逗地在他柔软多肉的大腿上来回逗弄，靠近他晃荡的睾丸，'不小心'擦过它们一两次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c27.405": {
+      "target": "\"嗯..！哦——哦……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c31.405": {
+      "target": "嗯，看来当你用羽毛碰触基蒂非常可爱的睾丸时，他扭动得特别厉害~。他喜欢你这样做吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c33.405": {
+      "target": "\"很痒……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c35.405": {
+      "target": "是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c40.405": {
+      "target": "毫无预兆地，你开始用羽毛在他的睾丸上来回拨弄！他僵住了，在突然的强烈瘙痒感下喘息着绷紧身体，他的睾丸非常敏感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c42.405": {
+      "target": "\"啊嗯！基——基蒂受不了了！太痒了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c46.405": {
+      "target": "他最好忍着~。这些顽皮的睾丸活该受罚，竟敢躲在他小小的内裤里，让别人以为他是个女孩！你用羽毛在他敏感的皮肤上来回拨弄，让他可爱地尖叫扭动，努力忍耐！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c48.405": {
+      "target": "\"啊啊嗯..！基——基蒂的睾丸……要疯了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c53.405": {
+      "target": "如果他现在就觉得糟糕，那他最好准备好迎接接下来要发生的事……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c61.405": {
+      "target": "你停止用羽毛逗弄他一会儿，拿出你的束缚眼罩。你凑近基蒂可爱的脸，依偎上去。同时，你把眼罩系在基蒂的眼睛上，蒙住了他的视线。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c63.405": {
+      "target": "基蒂呜咽着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c67.405": {
+      "target": "视线被阻，双臂被缚在背后，又硬又大的阴茎和睾丸暴露在空气中，基蒂只能希望自己能忍受你接下来对他做的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c72.405": {
+      "target": "……也就是继续用羽毛逗弄他敏感的睾丸~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c74.405": {
+      "target": "\"呃啊！不——不要！又来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c76.405": {
+      "target": "小猫弓着身子，显然当你看不见他用羽毛攻击他时，他敏感得多。你不停地抚摸，每当他被你挑逗和搔痒的睾丸部位时，他都会扭动身体，你毫不留情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c80.405": {
+      "target": "\"啊，天哪..！求——求你了，它好硬..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c82.405": {
+      "target": "你看得出来~。那么他想让你摸他的鸡巴吗？他想让你用温暖柔软的手握住它，一遍又一遍地抚摸，直到他像喷泉一样射精吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c84.405": {
+      "target": "\"是的，求你了！小猫好想射！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c87.405": {
+      "target": "嗯...不！你明明很满足于用这根蓬松的羽毛一遍又一遍地挑逗他的睾丸，为什么要那么做呢~？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c89.405": {
+      "target": "\"不——要..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c91.405": {
+      "target": "小猫的鸡巴滴着无法抑制的欲望。你擦掉它，把他的体液抹在他的腿上，同时继续用羽毛折磨他的睾丸。真有趣！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c98.405": {
+      "target": "\"求——求你了，别再挑逗了！我受不了了！别碰我的睾丸！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c100.405": {
+      "target": "小猫跳来跳去，臀部往下沉。你坐在他身上，用体重压住他，不让他的睾丸逃脱，同时用羽毛搔痒那里。他兴奋的哀求声听起来真刺激！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c107.405": {
+      "target": "话说回来，如果他不能表达自己的欲望，也许会更刺激。而你正好有办法~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c109.405": {
+      "target": "你暂时放下羽毛，抓起口球塞进他嘴里！你毫不耽搁地固定好，然后立刻回到他的睾丸上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c111.405": {
+      "target": "\"唔唔..！唔唔唔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c115.405": {
+      "target": "小猫继续呻吟和哀求，尽管什么都说不清楚。你告诉他，如果他好好求你，也许你会停止挑逗，真的给他打手枪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c117.405": {
+      "target": "\"唔唔唔！唔唔唔唔！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c119.405": {
+      "target": "那是什么？你没听清他说了什么。他是说他受不了被羽毛搔痒睾丸吗？你不知道他这么享受！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c123.405": {
+      "target": "好吧，既然他这么喜欢，你觉得可以再继续用羽毛搔他的睾丸一两个小时？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c125.405": {
+      "target": "\"唔唔唔唔唔！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c131.405": {
+      "target": "之后你继续用羽毛挑逗他的睾丸很长时间，不肯罢休，也不让他得到任何缓解。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c139.405": {
+      "target": "终于，在你玩够之后，你停下来解开他的手铐。他立刻抓住自己的鸡巴，开始猛烈地自慰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e66.p0.c141.405": {
+      "target": "你让他继续，自己悄悄离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c5.405": {
+      "target": "你告诉他没关系。他想休息就休息吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c7.405": {
+      "target": "\"嗯？这是什么？主人你也太好说话了。你真的要让小猫咪就这么蒙混过关吗？照这样下去，小猫咪可要把你吃得死死的了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c9.405": {
+      "target": "不过话说回来，也许这正是你想要的吧~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c11.405": {
+      "target": "他露出一副狡黠顽皮的表情，朝你走过来，试图把你推倒在床上……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e67.p0.c26.102.0": {
+      "target": "还是管教他一下",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e67.p0.c26.102.1": {
+      "target": "被踩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e67.p0.c26.102.2": {
+      "target": "让他上位",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e68.p0.c2.405": {
+      "target": "\"肚子左右摇摆……然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e68.p0.c4.405": {
+      "target": "不对，全错了！那位女士是怎么动的？难道是我的肚子还不够大？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c9.405": {
+      "target": "小猫咪把你推倒在床上！他",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c12.405": {
+      "target": "扒掉你的衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c17.405": {
+      "target": "站在你上方，居高临下地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c19.405": {
+      "target": "\"嘿嘿嘿……傻主人。小猫咪现在真的要踩你了！主人就乖乖被这双丝滑白丝包裹的脚底踩踏吧~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c21.405": {
+      "target": "还是说主人更喜欢小猫咪的赤脚？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c24.102.0": {
+      "target": "长筒袜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e69.p0.c24.102.1": {
+      "target": "赤脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e69.p0.c30.405": {
+      "target": "他抬起一只脚，脚趾灵动地动了动，然后踩在你的胸口上！你能感受到他温热的脚掌在你身上摩擦的重量。丝袜的材质滑过你的皮肤，感觉好极了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c38.405": {
+      "target": "小猫咪弯下腰，脱下丝袜，扔在你脸上。他抬起一只脚，脚趾灵动地动了动，然后踩在你的胸口上！你能感受到他温热的脚掌在你身上摩擦的重量。赤脚摩擦着你的胸口，感觉真棒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c43.405": {
+      "target": "他抬起另一只脚，将全身重量压在你身上！一只脚踩在胸口，另一只踩在胯部！尽管他那么瘦，你依然能感受到他的重量把你牢牢压在床垫上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c45.405": {
+      "target": "\"怎么了，主人？试着反抗这双可爱女仆的脚丫子啊~。如果你能做到的话……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c50.405": {
+      "target": "他把脚伸到你脸上！微微散发着汗水和香水的味道。这只小狐狸精是不是提前涂好了，料到会发生这种事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c52.405": {
+      "target": "你来不及多想。他把脚趾塞进你嘴里！温暖的脚趾在你的舌头上拨弄，尝起来又咸又甜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c57.405": {
+      "target": "你感到下面有什么东西在抬头……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c59.405": {
+      "target": "\"啊哈哈！主人因为小猫咪的脚在`their嘴里而兴奋了呢~。真是个变态的主人……否认也没用！如果你否认，小猫咪会惩罚你！就算你不否认……小猫咪还是会惩罚你~。尤其是这里……这里~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c64.405": {
+      "target": "他的脚离开了你的嘴。另一只脚挪过来碰触你的肉棒！他用脚趾拨弄着，然后压在你的胯部上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c66.405": {
+      "target": "小猫咪的脚把你的肉棒压在你身上！每次他用脚掌碾压你时，你都感到一阵强烈的快感直冲脑门！胯部的压力在不断积聚，同时他的脚也在向下施压……！快要爆发了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c73.405": {
+      "target": "小猫咪的脚压在你的肉棒上，你射精了！他兴奋地尖叫一声，感受到你滚烫的精液浸湿了他柔软的脚掌！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c75.405": {
+      "target": "\"Kya！主人，你把我的脚底弄脏了！真是个愚蠢的主人，居然对着`their女仆的可爱脚脚高潮了~。小猫咪要捉弄你哦！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c77.405": {
+      "target": "小猫咪像个小恶魔一样坏笑着，用沾满精液的脚掌在你身上摩擦，把黏糊糊的液体涂满你的胯部。他这样玩弄了你一会儿，然后才从你身上下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c83.405": {
+      "target": "他的脚离开了你的嘴。另一只脚挪过来碰触你的阴蒂！他用脚趾拨弄着，然后压在你的胯部上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c85.405": {
+      "target": "小猫咪的脚在你的阴蒂上碾压！每次他用脚掌摩擦你时，你都感到一阵强烈的快感直冲脑门！胯部的压力在不断积聚，同时他的脚也在向下施压……！你快要爆发了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c90.405": {
+      "target": "小猫咪的脚压在你的阴蒂上，你高潮了！他兴奋地尖叫一声，看着你在极度的快感中绷紧身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c92.405": {
+      "target": "\"呀！主人，你高潮了吗？真是个愚蠢的主人，对着女仆的可爱脚丫就高潮了~。小猫咪要好好戏弄你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e69.p0.c94.405": {
+      "target": "小猫咪像个小恶魔一样坏笑着，继续用脚掌摩擦你，即使你的高潮仍在体内激荡，他依然让你兴奋不已。他这样玩弄了你一会儿，然后才从你身上下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c14.405": {
+      "target": "小猫咪把你推倒在床上！他",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c17.405": {
+      "target": "扒掉你的衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c22.405": {
+      "target": "跨坐在你的肚子上，膝盖夹紧你的两侧，把你牢牢压在床垫上！他坚硬的肉棒在跳动，为有机会对主人进行一些顽皮的报复而兴奋不已！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c24.405": {
+      "target": "\"小猫咪通常更喜欢在下面。但今天小猫咪要在上面，因为主人对女仆小猫咪太~没有抵抗力了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c39.102.0": {
+      "target": "被猥亵",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e70.p0.c39.102.1": {
+      "target": "被挠痒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e70.p0.c47.405": {
+      "target": "基蒂俯下身，用指尖戏弄着你的乳头！你绷紧身体，感受着他用丝质指尖在你敏感的、起鸡皮疙瘩的皮肤上描绘出细腻的轨迹。他那张漂亮脸上带着多么狡黠的表情..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c49.405": {
+      "target": "\"我该怎么欺负你的弱点呢，主人？也许你想让我碰这里？或者这里~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c54.405": {
+      "target": "他抚过你的腋下，在敏感处挑逗你，让你因快感而颤抖喘息！你试图用手保护自己，但他拨开你的手，继续戏弄你的身体，丝毫不肯放过你..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c56.405": {
+      "target": "\"主人享受吗？可爱的女仆正在给你做舒服的按摩~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c65.405": {
+      "target": "基蒂突然伸手开始挠你的腰侧！你惊讶地一抽，抓住他的手想阻止他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c67.405": {
+      "target": "\"啊，主人怕痒吗？真可爱~！挠痒痒！小心咯！女仆基蒂要来抓你啦，嘻嘻嘻！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c69.405": {
+      "target": "他不停地挠你，手指反复戳进你敏感的腰侧！你试图拉开他的手，但他抗拒你的尝试！他想用力的时候力气大得惊人..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c74.405": {
+      "target": "\"主人笑得这么开心！`They一定很喜欢被挠痒痒！别担心，小猫咪会给你很多挠痒痒！咕叽咕叽咕！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c76.405": {
+      "target": "他继续挠你，顽皮的手指钻进你的腰侧，又偷偷摸到你的腋下！你在他的身下扭动，笑得上气不接下气，他不停地挠啊挠，你根本甩不掉他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c85.405": {
+      "target": "然后，他伸手到身后，开始触碰玩弄你的那包东西！你试图抬起身体，却被他的手按了回去！他用一只手抓着你的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c88.405": {
+      "target": "肉棒和睾丸，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c92.405": {
+      "target": "茎身，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c96.405": {
+      "target": "一边抚摸一边低头对你微笑。如果他继续这样揉弄，你就要..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c98.405": {
+      "target": "\"啊哈哈，怎么了，主人？你不想把它们放出来吗？你可爱的小精子们~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c100.405": {
+      "target": "他继续用戴着丝质手套的手揉捏挤压你！温暖和压力涌入你的肉棒，让你想要全部释放出来..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c107.405": {
+      "target": "然后，他伸手到身后，开始触碰玩弄你的爱豆！你试图抬起身体，却被他的手按了回去！他用一只手揉搓你的阴蒂，一边抚摸一边低头对你微笑。如果他继续这样玩弄你，你就要..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c109.405": {
+      "target": "\"啊哈哈，怎么了，主人？你不想把它放出来吗？你可爱的小呻吟~...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c111.405": {
+      "target": "他继续用戴着丝质手套的手揉捏挤压你！温暖和压力涌入你的阴蒂柱，让你想要全部释放出来..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c118.405": {
+      "target": "\"...如果你不肯射，基蒂可能只好为主人表演一场，用他身体的其他部分~...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c120.405": {
+      "target": "他带着顽皮的笑容，伸手握住自己裙子下的肉棒！他下面没穿内裤，肉棒直接挺立起来！隔着裙子的布料突了出来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c122.405": {
+      "target": "\"嘻嘻...就算主人能忍住，基蒂也快到极限了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c127.405": {
+      "target": "你拿出史莱姆球。它抬头看着基蒂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c129.405": {
+      "target": "\"嗯……嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c131.405": {
+      "target": "基蒂闭上眼睛，咬住下唇。很明显他要射了。他隔着裙子用力抽动阴茎，漂亮的脸因快感和兴奋而绷紧..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c133.405": {
+      "target": "你受不了了……看到他这个样子，你感觉自己也要高潮了..！你再也忍不住了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c139.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c141.405": {
+      "target": "基蒂绷紧身体，显然正在高潮，一块深色污渍开始在他的裙子上扩散！他握住你阴茎的手收紧，用力挤压你，迫使你达到极限！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c146.405": {
+      "target": "基蒂用手指按压并挤压你阴茎的同时，你在他的指间射精！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c148.405": {
+      "target": "\"啊哈哈，主人射了~！耶！看到基蒂高潮也让主人高潮了吗？基蒂好开心~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c155.405": {
+      "target": "\"嗯嗯..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c157.405": {
+      "target": "基蒂绷紧身体，显然正在高潮，一块深色污渍开始在他的裙子上扩散！他的手指按压并揉搓你的阴蒂，迫使你达到极限！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c162.405": {
+      "target": "基蒂用手指按压并挤压你的同时，你在他的指间高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c164.405": {
+      "target": "\"啊哈哈，主人高潮了~！耶！看到基蒂高潮也让主人高潮了吗？基蒂好开心~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e70.p0.c170.405": {
+      "target": "基蒂在你高潮时继续取悦你，同时享受自己的高潮。过了一会儿，他放开你，站起身来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c8.405": {
+      "target": "你拿出了史莱姆球。它抬头看着基蒂。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c10.405": {
+      "target": "“嗯……你想让基蒂和这个史莱姆玩？好吧，我想可以……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c12.405": {
+      "target": "他眯起眼睛看着它，开始脱衣服。是你多心了，还是他看起来不太热衷？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c19.405": {
+      "target": "“哼，基蒂不喜欢！基蒂不想有东西来抢你的注意力。只有基蒂需要可爱！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c21.405": {
+      "target": "基蒂对史莱姆嗤之以鼻。史莱姆好奇地扭动着，看起来确实会抢走基蒂作为房间里最可爱小宝贝的风头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c23.405": {
+      "target": "……这可能会很有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c27.405": {
+      "target": "你把史莱姆球抱在怀里，一边对着基蒂坏笑，一边依偎着它。他嫉妒地看着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c29.405": {
+      "target": "\"Keeee！住手！你应该和凯蒂亲热，不是那个黏糊糊的家伙！注意我呀！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c31.405": {
+      "target": "凯蒂跺着脚，大发脾气！他拽着你的胳膊，想让你放开史莱姆球！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c37.405": {
+      "target": "凯蒂摇晃着你，史莱姆球趁机从你手中挣脱！它跳到地上，窜到凯蒂脚边，钻到他两脚之间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c39.405": {
+      "target": "\"嗯？你干什么？离凯蒂远点！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c43.405": {
+      "target": "凯蒂跳着躲开史莱姆。史莱姆跟在他后面，一直待在他两脚之间！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c45.405": {
+      "target": "\"嘿！哇——？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c50.405": {
+      "target": "史莱姆球不断绊脚，凯蒂失去平衡，摔倒在床垫上，压在了史莱姆上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c52.405": {
+      "target": "\"啊，我的蛋蛋！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c58.405": {
+      "target": "凯蒂的蛋蛋泡在了史莱姆球里！它们深深地陷进蓝色史莱姆中，就像真正的茶包在浸泡一样！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c63.405": {
+      "target": "史莱姆立刻察觉，开始舔舐里面的蛋蛋，让他绷紧了身体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c65.405": {
+      "target": "\"救、救命，`name！它在舔凯蒂的蛋蛋！它要把它们吃掉！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c67.405": {
+      "target": "他伸手想把史莱姆推开，但史莱姆在反抗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c72.405": {
+      "target": "你上前抓住他的手，把它们从史莱姆上拉开！凯蒂叫了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c74.405": {
+      "target": "\"嘿——！？你为什么帮史莱姆！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c76.405": {
+      "target": "因为像他这样不乖的傲娇男孩，活该被史莱姆吃掉蛋蛋~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c80.405": {
+      "target": "\"不——要！我会乖的！求你别让它吃掉凯蒂的蛋蛋！啊，好敏感..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c82.405": {
+      "target": "不行，现在太晚了。它已经是史莱姆的财产了。如果他运气好，改天你会给他弄副新的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c86.405": {
+      "target": "凯蒂呜咽着，史莱姆球满足地吸着他的蛋蛋，他只能扭动身体。他的阴茎向上抽动，明显暴露了他的兴奋。这个小变态居然因为蛋蛋被吞而兴奋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c88.405": {
+      "target": "\"不，我没有！这不是真的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c90.405": {
+      "target": "他徒劳地抗议着，阴茎抽搐了一下。一串前液滴落，溅在史莱姆球上被吸收了。真是个小骗子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c93.405": {
+      "target": "\"基蒂才不是骗子！他一点都不喜欢这黏糊糊的东西！一点也不！哼！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c95.405": {
+      "target": "这么厚颜无耻地一个接一个撒谎……够了。你不放开他，直到他承认自己是个喜欢被黏糊糊的史莱姆怪物吸蛋蛋的大变态小混蛋！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c97.405": {
+      "target": "\"我不会说的！基蒂很诚实！基蒂永远不会说！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c100.405": {
+      "target": "他激烈地反抗着，扭动胳膊，试图挣脱你。他好弱！被吸蛋蛋一定让他失去了力气。或者也许他本来就没那么强壮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c102.405": {
+      "target": "不管怎样，不管他喜不喜欢，他都要被这黏糊糊的东西享用蛋蛋，直到你满意为止！基蒂明显颤抖着，看起来随时都会射精，尽管他的鸡巴甚至还没被碰过..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c104.405": {
+      "target": "\"……好吧，好吧！是真的！是真的！基蒂是个喜欢被黏糊糊的史莱姆怪物吸蛋蛋的大变态小混蛋！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c109.405": {
+      "target": "当他喊出坦白时，基蒂爆发了强烈的性高潮！他的鸡巴狂喷着被吸过的蛋蛋里的东西，搞得一团糟！史莱姆球剧烈地晃动着！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c117.405": {
+      "target": "之后，你放开了基蒂，取下了球体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c119.405": {
+      "target": "\"哼，基蒂还是不喜欢！但也许基蒂偶尔能忍受和它玩一玩。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e71.p0.c121.405": {
+      "target": "清理干净后，你向基蒂告别，离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

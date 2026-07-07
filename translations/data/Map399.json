@@ -1,0 +1,130 @@
+{
+  "_meta": {
+    "sourceFile": "Map399.json",
+    "entryCount": 17,
+    "translatedCount": 17,
+    "updatedAt": "2026-07-06T18:34:19.372Z",
+    "formattedAt": "2026-07-06T18:35:01.652Z"
+  },
+  "entries": {
+    "e6.p0.c0.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e8.p0.c3.405": {
+      "target": "这里有一道高耸的岩石峭壁。你听到上方传来呱呱叫声和翅膀扑腾的声音。抬头望去，偶尔能看到鹰身女妖从顶端起飞或降落。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c9.102.0": {
+      "target": "爬上去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c9.102.1": {
+      "target": "飞上去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c9.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c18.405": {
+      "target": "你爬上了岩壁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c31.405": {
+      "target": "借助翅膀，你轻松地攀上了岩壁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.320": {
+      "target": "鹰身女妖巢穴",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e9.p0.c12.405": {
+      "target": "这里是鹰身女妖的巢穴。你看到她们四处扑腾，互相争吵。有些在岩壁的阴影下打盹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c14.405": {
+      "target": "她们看起来相当愚蠢，但数量众多。绝对比你没有计划就能对付的要多……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.102.0": {
+      "target": "正面迎击",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c20.102.1": {
+      "target": "爬回去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c26.405": {
+      "target": "你走到开阔处，直面鹰身女妖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c30.405": {
+      "target": "短暂的混乱之后，她们向你冲来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c35.405": {
+      "target": "……好吧，结果和你预想的差不多。她们虽然愚蠢，但数量众多，很快便以数量优势压倒了您。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c54.405": {
+      "target": "最好别在她们的地盘上惹事。你迅速开始返回地面，以免被她们发现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "\"`name，我不想带来坏消息，但我100%确定我缺乏攀爬这堵墙的体能。而且，根据头顶飞过的鹰身女妖判断，我也100%确定我们不该爬这堵墙！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "_meta": {
+    "sourceFile": "Map228.json",
+    "entryCount": 52,
+    "translatedCount": 52,
+    "updatedAt": "2026-07-06T18:34:18.786Z",
+    "formattedAt": "2026-07-06T18:35:00.620Z"
+  },
+  "entries": {
+    "e3.p0.c4.405": {
+      "target": "\"这层楼锁着的门通向主卧室。我们大多数仆人从未进去过。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "\"这栋房子里所有仆人都受过徒手格斗训练。你可以把我们看作‘战斗管家’和‘战斗女仆’。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "\"嗯？你需要从洗衣房拿什么东西吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "你看到洗衣篮顶部放着一双女仆用的长筒袜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c14.102.0": {
+      "target": "索要长筒袜",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c14.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c17.405": {
+      "target": "\"什么，这些长筒袜？但它们很脏。你还想要吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c18.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c18.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c22.405": {
+      "target": "\"我是说，真的吗？其中一个女仆肯定穿着它们工作了一整天。它们肯定……超级汗湿又臭。你确定要这个？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c23.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c23.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p2.c3.405": {
+      "target": "\"这栋房子里所有仆人都受过徒手格斗训练。你可以把我们看作‘战斗管家’和‘战斗女仆’。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "你感觉到你的左臂在动！它似乎就在附近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "感觉……湿湿的？你的手指似乎卡在某个柔软温暖的东西里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.405": {
+      "target": "你听到一声微弱的喘息。听起来像是女性的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.405": {
+      "target": "你感觉到你的左臂在动！它似乎就在附近……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "感觉……湿湿的？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "喘息声似乎是从这扇门后传来的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c6.405": {
+      "target": "林妮小心翼翼地推开门，朝里面窥视。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "\"（我觉得里面有人……看起来像是个女仆？）\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c10.102.0": {
+      "target": "动动你的手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c10.102.1": {
+      "target": "闯进去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c14.405": {
+      "target": "你轻轻动了动手指。女仆又喘息了一声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c16.405": {
+      "target": "\"它……在动……？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c21.405": {
+      "target": "你用食指做出‘过来’的动作。女仆发出淫荡的呻吟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c23.405": {
+      "target": "“啊……那……感觉好棒..！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c28.405": {
+      "target": "你尽可能张开手指。女仆向后弓起身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "“哦！这是……嗯..！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c35.405": {
+      "target": "你开始找到节奏，手指在某个柔软洞穴里进进出出。女仆看起来如痴如醉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c37.405": {
+      "target": "“嗯……嗯……！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c42.405": {
+      "target": "突然，女仆猛地仰头，大声呻吟！你感到有湿湿的东西溅到手指上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c60.405": {
+      "target": "琳妮猛地推开门，吓了女仆一跳。她瘫坐在房间角落，内裤褪下，而……你的断手正夹在她双腿之间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c62.405": {
+      "target": "她呆坐片刻，显然处于高潮后的状态。然后她慢慢起身，拉上内裤，在你的手上擦了擦她的长袜，然后把手递还，说道：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c64.405": {
+      "target": "“谢谢你，太棒了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c66.405": {
+      "target": "她迅速逃离房间。琳妮一言不发，把你的左臂放进背包里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c90.405": {
+      "target": "琳妮猛地推开门，吓了里面的人一跳：一个女仆瘫坐在房间角落，内裤褪下，而……你的断手正夹在她双腿之间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c92.405": {
+      "target": "她呆坐片刻，显然被发现了很震惊。然后她慢慢起身，拉上内裤，在你的手上擦了擦她的长袜，然后把手递还，说道：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c94.405": {
+      "target": "“请别告诉别人。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c96.405": {
+      "target": "她迅速逃离房间。琳妮一言不发，把你的左臂放进背包里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "……你可真聪明。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "琳妮检查浴室柜台",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "“嗯，他们这里有些好闻的洗浴用品。不知道是不是自制的？”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "琳妮检查洗衣设施。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "“哈。这里所有的衣服都是仆人的制服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "……哦等等，还有别的。噢……一条丁字裤！真骚气~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "不过嘛，主要还是仆人的衣服。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "林妮检查了浴室。她找到了你的左臂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "\"找到了！估计是谁洗完后落在这儿了。指尖有点皱巴巴的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"哇，好吧。看来你手边没有干净的了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "等等，你连这个都穿不了？……算了，你真想要就拿去吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "\"哇，好吧。看来你手边没有干净的了……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

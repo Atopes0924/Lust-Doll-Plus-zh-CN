@@ -1,0 +1,578 @@
+{
+  "_meta": {
+    "sourceFile": "Map039.json",
+    "entryCount": 81,
+    "translatedCount": 81,
+    "updatedAt": "2026-07-06T18:34:18.199Z",
+    "formattedAt": "2026-07-06T18:34:59.605Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "这里摆着几张野餐桌。曾经可能有家庭在这里享用野餐午餐，但现在木制长椅上只有蜘蛛网和白蚁。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "卡西",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c5.405": {
+      "target": "\"坐下吧，`name！我们吃点东西。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "艾莉莎",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c6.405": {
+      "target": "\"我想和卡西待在这里，总比闷在我房间里好一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c8.405": {
+      "target": "...但也只是一点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "坐下吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c3.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c10.405": {
+      "target": "你在其他人旁边坐下。这真的是个好主意吗？这些长椅已经很久没人用过了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "突然，几只白蚁从桌子底下窜了出来！你们三个赶紧离开了座位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "\"喵！也许我们不该坐在这里。还好我带了一张野餐毯。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c23.405": {
+      "target": "卡西收起野餐篮，拿出一张毯子，铺在地上让大家坐。看来她做了三明治！嗯，金枪鱼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "艾莉莎坐在那里，安静地吃着她的三明治。她不再摆弄那条腰带，但看起来仍然很疲惫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c29.405": {
+      "target": "\"……那么，我得戴这个多久？什么时候才能恢复正常？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "难说。她还在产生不洁的念头吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c33.405": {
+      "target": "\"……是的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c35.102.0": {
+      "target": "轻声责备她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c35.102.1": {
+      "target": "斥责她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c40.405": {
+      "target": "那她还有很长的路要走。没人知道需要多久。但她不应该放弃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "\"嗯……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c48.405": {
+      "target": "她真是个傻瓜！你直接这么宣布，把她和卡西都惊呆了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c50.405": {
+      "target": "\"什——什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c52.405": {
+      "target": "她太松懈了！她应该全力以赴去压制这种念头！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c54.405": {
+      "target": "\"我——我在努力！我控制不住！别再说我了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.405": {
+      "target": "尽管如此，她确实失控攻击了卡西，这个事实不会改变。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c62.405": {
+      "target": "\"呃……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c64.405": {
+      "target": "艾莉莎面对自己的罪行，退缩了一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c68.405": {
+      "target": "\"没关系。她当时不是故意的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "卡西插话，原谅了她。艾莉莎无力地摇了摇尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c75.405": {
+      "target": "\"不过，我不知道我能不能对你也这么说……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c77.405": {
+      "target": "……糟了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c83.405": {
+      "target": "总之，有个主意。要不要试试一些健康的活动来帮助艾莉莎克服她的淫秽念头？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c85.405": {
+      "target": "\"健康的活动？你是说，像牵手那样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c92.405": {
+      "target": "是啊，就像……牵手……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c94.405": {
+      "target": "\"那应该可行。我们试试吧，Alissa，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c101.405": {
+      "target": "你们三个并排坐下，Alissa坐在中间。Alissa脱下手套，Cassie握住Alissa的手。你犹豫了一下，也照做了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c103.405": {
+      "target": "……还好。只是别让她们看出你兴奋了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c109.405": {
+      "target": "过了一会儿，Cassie开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c111.405": {
+      "target": "\"你感觉怎么样，Alissa？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c116.405": {
+      "target": "\"呃……我的手掌有点温热出汗……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c118.405": {
+      "target": "你倒吸一口气..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c120.405": {
+      "target": "\"……而且我还是很饥渴。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c125.405": {
+      "target": "\"嗯嗯，好吧。我们可以试试别的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c127.405": {
+      "target": "也-也许再久一点？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c131.405": {
+      "target": "\"哈？好吧。那就再久一点。为了Alissa。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c133.405": {
+      "target": "就-就是！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c138.405": {
+      "target": "你获得了一些宝贵的牵手加班时间，然后才需要换别的活动。时间过得太快了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c147.405": {
+      "target": "是啊，就像牵手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c149.405": {
+      "target": "\"那应该可行。我们试试吧，Alissa，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c155.405": {
+      "target": "你们三个并排坐下，Alissa坐在中间。Alissa脱下手套，Cassie握住Alissa的手。你也照做了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c159.405": {
+      "target": "过了一会儿，Cassie开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c161.405": {
+      "target": "\"你感觉怎么样，Alissa？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c165.405": {
+      "target": "\"呃……我的手心感觉又热又湿……而且我还是很饥渴。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c167.405": {
+      "target": "\"嗯，好吧。我们可以试试别的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c175.405": {
+      "target": "接下来，来点友好的、非浪漫的拥抱！你靠近艾丽莎，用双臂环抱住她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c177.405": {
+      "target": "……嗯呃，她身上确实有股味道……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c179.102.0": {
+      "target": "别抱紧她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c179.102.1": {
+      "target": "抱紧她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c179.102.2": {
+      "target": "紧紧抱住她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c184.405": {
+      "target": "你尴尬地抱着她站了一会儿，然后松开了她。你问她感觉如何。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c186.405": {
+      "target": "\"嗯，我觉得还行吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c188.405": {
+      "target": "艾丽莎害羞地移开视线，无疑也感到同样尴尬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c194.405": {
+      "target": "你安慰地抱了抱她，然后松开了她。你问她感觉如何。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c196.405": {
+      "target": "\"呃……其实感觉还不错？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c203.405": {
+      "target": "你把她紧紧搂在怀里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c205.405": {
+      "target": "\"哇！好紧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c209.405": {
+      "target": "你把她紧紧贴在自己身上，抱了几秒钟才松开！你问她感觉如何。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c211.405": {
+      "target": "\"有点刺激！我觉得我可能都尿出来一点了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c213.405": {
+      "target": "哦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c221.405": {
+      "target": "现在轮到卡西了。你看着她害羞地走近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c223.405": {
+      "target": "\"这、这不是什么下流的事！只是友谊的拥抱！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c225.405": {
+      "target": "\"好的！是、是的！当、当然！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c227.405": {
+      "target": "艾莉莎的尾巴肯定在摇。而且不止一种方式。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c232.405": {
+      "target": "她张开双臂抱住小猫娘，给了她一个大大的拥抱！天哪，这热情程度和她抱你时真是天差地别。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c234.405": {
+      "target": "\"嗯，嘻嘻……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c239.405": {
+      "target": "\"……艾莉莎，你上次洗澡是什么时候？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c241.405": {
+      "target": "\"呃……大概……一周前？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c246.405": {
+      "target": "卡西迅速和艾莉莎分开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c248.405": {
+      "target": "\"好吧，计划有变。我们带你回家，你得洗个澡，喵！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c251.405": {
+      "target": "就这样，你们三个回到了安全屋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

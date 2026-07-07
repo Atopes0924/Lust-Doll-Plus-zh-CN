@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "sourceFile": "Map385.json",
+    "entryCount": 19,
+    "translatedCount": 19,
+    "updatedAt": "2026-07-06T18:34:19.280Z",
+    "formattedAt": "2026-07-06T18:35:01.528Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"除了腰布，你在这里买的任何东西都可以带入岛上的战斗！自豪地穿上它们吧！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c0.108t": {
+      "target": "人字拖",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c2.405": {
+      "target": "\"欢迎来到岛屿泳装店！随意试穿任何吸引你的款式！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "凉鞋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "女式泳装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "男式泳装",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "卡西",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c9.405": {
+      "target": "\"哦！那件泳装..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "...喵啊...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "\"嗨，`name。你看到我们这里的房间了吗？一个人独占一间感觉有点奢侈。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c24.102.0": {
+      "target": "称赞她的泳装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c24.102.1": {
+      "target": "问她过得怎么样",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c24.102.2": {
+      "target": "让她长出一根鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c31.405": {
+      "target": "\"...喵啊啊啊啊...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c36.405": {
+      "target": "\"哦，谢、谢谢……我对自己的胸部没什么自信，所以很高兴有这种还算含蓄的款式可以穿。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c45.405": {
+      "target": "\"我有点担心这里的比赛。如果是普通战斗，我倒没问题。但是……色情战斗？喵啊……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c52.405": {
+      "target": "\"不、不行！那太羞人了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c55.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c0.108t": {
+      "target": "腰布",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

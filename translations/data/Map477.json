@@ -1,0 +1,186 @@
+{
+  "_meta": {
+    "sourceFile": "Map477.json",
+    "entryCount": 25,
+    "translatedCount": 25,
+    "updatedAt": "2026-07-06T18:34:19.570Z",
+    "formattedAt": "2026-07-06T18:35:01.992Z"
+  },
+  "entries": {
+    "e5.p0.c6.405": {
+      "target": "\"我的哥们是得知米哈伊尔所作所为后离开的人之一。他这人虽然蠢，但跟他待在一起挺有意思。希望他在外面能混得好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "……或者他掉头爬回来也行。我想他了，连他的蠢样一起想。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "\"那个米哈伊尔真把自己当大人物了，整天对我们发号施令。我该冲进他房间，让他看看自己到底有多窝囊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "\"得了吧，你一拳就得躺下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "\"那个米哈伊尔真把自己当大人物了，整天对我们发号施令。我该冲进他房间，让他看看自己到底有多窝囊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "\"得了吧，你一拳就得躺下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "\"米哈伊尔的所作所为让很多人离开了。他说有些前奴隶会加入我们，但他们真的可信吗？毕竟他们中很多人沦落至此都是因为我们。谁知道他们会不会趁我们睡觉时割断我们的喉咙？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "我说过会追随米哈伊尔，但说实话我现在对此很怀疑。可我也没别的地方可去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "\"我想去旅行，遇见一个美丽的女人！我要和她私奔，去一个没人认识我们的远方。我们会结婚、定居，至少生六个孩子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "……但这不可能，对吧？这个世界不会宽恕像我这样的人。我应该庆幸自己在这里，而不是像那些被我帮忙贩卖的可怜人一样戴着镣铐。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "你走进房间时，听到身后一阵骚动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "是奴隶贩子的车队。看来他们到了，要卸下一些俘虏。你看到他们被带进房间，双手反绑在背后，通过连接颈圈的锁链彼此拴在一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c25.405": {
+      "target": "……等等，那是卡西！她被奴隶贩子抓住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c27.405": {
+      "target": "她吓了一跳，显然认出了你。但她很快装作没看见你，无视你的存在。让奴隶贩子知道你认识她可能不太好，所以你也照做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c31.405": {
+      "target": "他们把每个被俘的奴隶带进隔壁房间，锁进笼子里。看来你没什么机会和卡西私下交谈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c33.405": {
+      "target": "你躲在后面等待。终于，奴隶贩子开始把被俘的奴隶带出来接受检查。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c39.405": {
+      "target": "一个大个子男人走了出来。其他奴隶贩子纷纷低头向他致意。看来那就是头目米哈伊尔。他等在房间中央，奴隶贩子们一个接一个地把被俘的奴隶带出来，呈到他面前。米哈伊尔逐一检查，仔细查看他们的外貌和表面特征，然后决定是训练成性奴还是劳工。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c45.405": {
+      "target": "经过几个奴隶后，卡西被带了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c47.405": {
+      "target": "\"……米……米哈伊尔！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c49.405": {
+      "target": "怎么回事？卡西似乎认识这个奴隶贩子头目。她认识他吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c54.405": {
+      "target": "\"卡西……我没想到还能再见到你。你为什么回来了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c56.405": {
+      "target": "卡西的目光短暂地扫过你站立的地方。但她没有回应。米哈伊尔凝视着她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c60.405": {
+      "target": "\"带她去我的房间。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c62.405": {
+      "target": "奴隶贩子点点头，护送她离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c66.405": {
+      "target": "米哈伊尔检查了其余新捕获的奴隶，分配了她们要训练的角色。处理完所有奴隶后，他离开，返回自己的房间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

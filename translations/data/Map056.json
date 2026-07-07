@@ -1,0 +1,361 @@
+{
+  "_meta": {
+    "sourceFile": "Map056.json",
+    "entryCount": 50,
+    "translatedCount": 50,
+    "updatedAt": "2026-07-06T18:34:18.242Z",
+    "formattedAt": "2026-07-06T18:34:59.670Z"
+  },
+  "entries": {
+    "e4.p0.c2.405": {
+      "target": "大门紧闭着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "大门打开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c9.405": {
+      "target": "大门紧闭着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"这里是上纽瓦克的入口。没有通行证不得入内。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c5.405": {
+      "target": "\"嘿，你拿着那武器想干什么！？我不能让你挥舞着那东西进去！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "他把你的通行证从窗口槽里接过去。扫描你的证件时，紧张地过了几分钟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.320": {
+      "target": "新方舟市",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c2.405": {
+      "target": "大门紧闭着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"从这里往下看，可以看到远处的城市贫民窟。不知道下面的人知不知道我们一直盯着他们？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "不过话说回来，我想住在我们上面的人也是一样。也许此刻就有人在看着我们。想想有点可怕。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "\"一切正常！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "门打开了，让你通过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c22.405": {
+      "target": "突然，门猛地关上了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c24.405": {
+      "target": "\"这张通行证是伪造的！别动，恶徒！已经通知了警察，他们马上就会来逮捕你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c26.405": {
+      "target": "无处可逃！你等着警察来把你带走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c50.405": {
+      "target": "你被带到警察局，将在牢房里过夜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c52.405": {
+      "target": "在拘留期间，一张熟悉的面孔来看你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c58.405": {
+      "target": "\"哎呀哎呀，这不是`name `last吗。早知道你会再来拜访我们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c60.405": {
+      "target": "是阿琳警官。你咽了口唾沫，不知道她来干什么。她打开牢门，示意你出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c71.405": {
+      "target": "你跟着她来到一个熟悉的房间，她",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c74.405": {
+      "target": "命令你脱掉衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c86.405": {
+      "target": "她把你铐在椅子上，让你坐在桌边。向附近另一名警官点头示意后，她关上了门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c88.405": {
+      "target": "她没有坐在对面，而是靠在桌上，居高临下地俯视着你。灯光在她周围投下昏暗的光晕，使她的面容隐没在阴影中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c90.405": {
+      "target": "“所以，在这里玷污公共财产还不够你受的，嗯？以为你可以在上纽瓦克干更多肮脏的勾当？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c95.405": {
+      "target": "她从桌上滑下来，一屁股坐在你腿上，面对着你。她脸上挂着扭曲的笑容，双臂环住你的肩膀，凑得很近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c97.405": {
+      "target": "“别费心否认了。我知道你们这种人怎么想。总是想干那些被禁止的事。要是你真上去了，你会做什么？别告诉我你只打算在他们的公共厕所里打飞机？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c105.405": {
+      "target": "她开始在你身上磨蹭，解开并扔掉上衣，用她丰满的乳房摩擦你的脸和胸膛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c107.405": {
+      "target": "\"当然不是。如果你要费心伪造通行证，那你肯定有什么大计划。你是打算在上面裸奔，还是就在一群无辜的人中间开始脱衣服？我敢打赌，所有那些眼睛看着你肯定会让你`hard，对吧？是啊，我打赌你会喜欢那样，你这个变态。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c109.405": {
+      "target": "她呼吸急促，脸上泛着红晕。你心想，如果她没有那副疯狂的笑容和狂野闪烁的眼神，在她指控你那些她脑子里已经认定你犯下的罪行时，她本可以更漂亮些。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c114.405": {
+      "target": "她抓住你的头发，把你拉过来，来了个又深又猛的法式舌吻，咬你的嘴唇直到出血！她舔掉血迹，然后顺着你的胸口又咬又吸，从你腿上滑下来，跪在你面前。接着，她伸手抓住你硬挺的勃起！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c116.405": {
+      "target": "“这就是你想向所有人炫耀的东西？这副可怜相？多么下流！多么可耻！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c118.405": {
+      "target": "到这一步，你说什么都没用了。她完全沉浸在自己的世界里..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c122.405": {
+      "target": "她抓住你的鸡巴，让它保持不动，然后俯身舔掉你龟头上的前液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c124.405": {
+      "target": "“恶心！连味道都令人作呕！”她贪婪地舔着嘴唇叫道。“肮脏，真肮脏！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c126.405": {
+      "target": "她把头凑过来，一口吞下你的鸡巴，直吞到根部！你能感觉到她的舌头在你身上流着口水，一边为你吸出‘恶心的精液’，她的口水顺着你的大腿流下，弄脏了你的座位！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c132.405": {
+      "target": "她根本不让你持久！使出浑身解数吸你，很快就让你达到高潮，迫使你把所有东西都射进她嘴里！你不由得注意到她吞下了每一滴，同时还想从你身上榨出更多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c138.405": {
+      "target": "她抓住你的头发，把你拉过来，来了个又深又猛的法式舌吻，咬你的嘴唇直到出血！她舔掉血迹，然后顺着你的胸口又咬又吸，从你腿上滑下来，跪在你面前。接着，她伸手抚摸你的湿润之处！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c140.405": {
+      "target": "“这就是你想向所有人炫耀的东西？这副可怜相？多么下流！多么可耻！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c142.405": {
+      "target": "到这一步，你说什么都没用了。她完全沉浸在自己的世界里..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c146.405": {
+      "target": "她凑过来，舔掉一舌头你的体液！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c148.405": {
+      "target": "“恶心！连味道都令人作呕！”她贪婪地舔着嘴唇叫道。“肮脏，真肮脏！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c150.405": {
+      "target": "她把头凑过来，开始热情地舔舐和吮吸你的阴蒂和阴部，舌头用上了惊人的力道！她弄得你浑身都是口水，唾液顺着你的大腿流下，弄脏了你的座位！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c156.405": {
+      "target": "她根本不让你坚持多久……！用尽全力吮吸着你，很快就让你达到了高潮，迫使你喷进她嘴里！你不由得注意到她把每一滴都咽了下去，同时还想从你身上再吸出一些来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c165.405": {
+      "target": "等你筋疲力尽后，她起身穿好衣服离开，全程没有理睬你。另一名警官进来帮你穿好衣服，然后把你押回牢房。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c179.405": {
+      "target": "你在监狱里过了一夜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c181.405": {
+      "target": "第二天早上，他们警告你不要再犯，然后释放了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c186.405": {
+      "target": "你被带到警察局，在监狱里过了一夜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c188.405": {
+      "target": "你被罚款250信用点。交完罚款后，他们警告你不要再犯，然后释放了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c192.405": {
+      "target": "你被带到警察局，在监狱里过了一夜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c194.405": {
+      "target": "你被罚款250信用点。但你钱不够，所以他们拿走了你所有的钱，还是释放了你，并警告你不要再犯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

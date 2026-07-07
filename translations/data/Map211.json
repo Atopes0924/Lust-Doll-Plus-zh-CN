@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map211.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.743Z",
+    "formattedAt": "2026-07-06T18:35:00.541Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "这是后门入口。主要供俱乐部员工使用。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"如果你要下楼，可以把东西留在这里。我们会确保没人拿走。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"这里有些女孩比我们可怕多了。我们只是看起来又大又吓人。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"该死的跟踪狂真多。他们就是学不乖，对吧？大概这就是我的'工作保障'吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "你在马桶上坐下。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.102.0": {
+      "target": "自慰（阴茎）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c6.102.1": {
+      "target": "自慰（阴部）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c6.102.2": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

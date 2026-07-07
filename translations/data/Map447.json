@@ -1,0 +1,802 @@
+{
+  "_meta": {
+    "sourceFile": "Map447.json",
+    "entryCount": 113,
+    "translatedCount": 113,
+    "updatedAt": "2026-07-06T18:34:19.484Z",
+    "formattedAt": "2026-07-06T18:35:01.843Z"
+  },
+  "entries": {
+    "e5.p0.c0.320": {
+      "target": "阳光，沙漠小镇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c4.405": {
+      "target": "你还不能离开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "大门打开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "门关着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "你还不能离开。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "大门打开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "门关着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c3.405": {
+      "target": "\"接下来，我们有'沙漠孤刃'对阵'`fighter'！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "你踏入了擂台！头顶上，人群狂热地欢呼着，尖叫着要看一场好戏！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "你面前就是你的对手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "\"加油`fighter！让他们看看你的本事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c15.405": {
+      "target": "你听到艾琳在人群中为你大声加油。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "\"你！就是你毁了我们金矿的生意！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c25.405": {
+      "target": "是金矿的一个守卫。很高兴看到他找到了更道德的赚钱方式。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "\"闭、闭嘴！我，'沙漠孤刃'，将击倒你，'`fighter'！这是为了我所有倒下的战友！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "\"我……认输……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.405": {
+      "target": "'沙漠孤刃'宣布投降，在你面前败下阵来。你赢得了第一场比赛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c41.405": {
+      "target": "你向欢呼的人群挥手致意，然后从原路返回。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.405": {
+      "target": "\"恭喜你首胜！你的下一场比赛很快就要开始了，所以别走太远！如果你想，可以上去看看其他比赛打发时间。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "一个……非常肌肉发达的猫女向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "\"嘿，`fighter！打得不错！你是想横扫锦标赛还是怎么的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c71.405": {
+      "target": "她搂住你的肩膀，表现得过于亲热。你问她是否认识你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c75.405": {
+      "target": "\"哎呀！抱歉，我有点得意忘形了。我叫菲尔吉亚，简称菲莉！不过在擂台上，你可能知道我是'擒拿精灵'，连续三届冠军，还在卫冕中！继续赢下去，我们说不定有机会较量一番！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c77.405": {
+      "target": "话说回来，我从没见过你打架。这是你第一次上擂台吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c79.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c79.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c87.405": {
+      "target": "\"不不，你可骗不了菲莉！有什么大不了的？招了吧！你不承认我就不放你走！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c95.405": {
+      "target": "\"呀哈哈，我就知道！那我们得庆祝一下！比赛结束后，我请客喝酒！别想跑！你要是跑我就追你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c97.405": {
+      "target": "菲莉笑着松开你，离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "\"下一场比赛开始！是'`fighter'对阵'Fighter S'！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c13.405": {
+      "target": "\"嘶嘶嘶！来打一架嘶嘶嘶！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.320": {
+      "target": "拉米亚",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e13.p0.c30.405": {
+      "target": "\"我输输输输了..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c32.405": {
+      "target": "你击败了'Fighter S'！解说员向欢呼的人群确认了你的胜利！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "你庆祝胜利，然后返回室内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c44.405": {
+      "target": "\"恭喜你获胜！你现在是半决赛选手了！下一场比赛要到明天。记得好好休息！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c50.405": {
+      "target": "你感觉到身后有一个巨大的存在。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c55.405": {
+      "target": "\"好了！今天的比赛全部结束！该喝酒了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c57.405": {
+      "target": "菲莉突然不知从哪里冒了出来！她固执地拉着你去和她喝酒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c66.405": {
+      "target": "你现在坐在一家本地酒吧里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c68.405": {
+      "target": "\"这是我最喜欢的潜水酒吧！我有账，尽管喝！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c70.405": {
+      "target": "你想点什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c74.102.0": {
+      "target": "啤酒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c74.102.1": {
+      "target": "伏特加",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c74.102.2": {
+      "target": "水",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c79.405": {
+      "target": "\"呀哈哈，没问题！两杯啤酒！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c87.405": {
+      "target": "\"哈？你在挑战我吗？我接受！两杯伏特加！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c95.405": {
+      "target": "\"什——么？别这么拘谨！好吧，那改天再说。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c102.405": {
+      "target": "菲莉接下了你的订单。她给你端来饮料，然后坐了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c104.405": {
+      "target": "\"为战斗的第一天干杯！Cheers！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c106.405": {
+      "target": "菲莉一口气喝光了杯子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c108.102.0": {
+      "target": "豪饮",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c108.102.1": {
+      "target": "小酌",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c108.102.2": {
+      "target": "不喝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c113.405": {
+      "target": "你也一口气喝光了杯子，跟上她的节奏！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c116.405": {
+      "target": "冰凉的液体滑过你干渴的喉咙，感觉如此舒畅！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c122.405": {
+      "target": "酒精下肚，一阵灼烧感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c128.405": {
+      "target": "……不过只是水而已。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c132.405": {
+      "target": "\"没错！我就喜欢这样！再来两杯！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c138.405": {
+      "target": "你小口抿了一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c152.405": {
+      "target": "你只是假装在喝。她似乎没有注意到。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c158.405": {
+      "target": "菲莉看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c160.405": {
+      "target": "\"所以你真名叫什么？你总不会想让我一直叫你'`fighter'吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c162.405": {
+      "target": "你告诉了她你的名字。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c165.405": {
+      "target": "\"你的斗士名和真名一样？你也太没想象力了，`name，我的朋友！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c169.405": {
+      "target": "\"喵哈哈！很高兴认识你，`name，我的朋友！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c175.405": {
+      "target": "她这么快就把你们俩称为朋友，是不是有点太快了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c177.405": {
+      "target": "\"才不呢！今晚我们一起喝酒，明天我们互相揍扁。如果这都不算朋友，那什么才算？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c181.405": {
+      "target": "所以她觉得你能打进决赛？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c183.405": {
+      "target": "\"你当然会进决赛。你是那个捣毁奴隶矿的队伍的一员，对吧？可不是件容易的事！所以你很强。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c187.405": {
+      "target": "她知道那件事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c189.405": {
+      "target": "\"喵哈哈！我很好奇你是个什么样的人！那么，你想喝什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c191.102.0": {
+      "target": "啤酒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c191.102.1": {
+      "target": "伏特加",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c191.102.2": {
+      "target": "水",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c196.405": {
+      "target": "\"再来两杯啤酒！喝，喝！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c205.405": {
+      "target": "\"对，两杯伏特加！无论是喝酒还是打架，都得有挑战性！就是这样！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c215.405": {
+      "target": "\"又是水！你伤透了菲莉的心！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c220.405": {
+      "target": "\"现在就喝水？你太死板了，朋友 `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c230.405": {
+      "target": "她把酒端过来，开始大口喝起来。你会怎么做？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c232.102.0": {
+      "target": "豪饮",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c232.102.1": {
+      "target": "小酌",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c232.102.2": {
+      "target": "不喝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c237.405": {
+      "target": "你也一口喝干了你的酒！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c240.405": {
+      "target": "冰凉的啤酒洗去了你的疲劳！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c246.405": {
+      "target": "辛辣的伏特加让你想吐！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c252.405": {
+      "target": "……这水还挺好喝的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c256.405": {
+      "target": "\"喵哈哈！好，好！多喝点！为明天的战斗补充水分！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c262.405": {
+      "target": "你小口喝着酒，慢慢来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c276.405": {
+      "target": "你假装喝了一点。菲莉似乎没发现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c293.405": {
+      "target": "她露出严肃的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c295.405": {
+      "target": "\"你知道吗，`name。我被称为‘格斗精灵’，是因为我能实现愿望。今晚你和我喝酒，所以明天我们战斗时，我会实现你的愿望。这是约定。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c299.405": {
+      "target": "那是什么愿望？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c301.405": {
+      "target": "\"喵哈哈！菲莉不知道！也不需要知道。别担心。今晚是个好夜晚。现在，喝吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c303.405": {
+      "target": "你想喝点什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c305.102.0": {
+      "target": "啤酒",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c305.102.1": {
+      "target": "伏特加",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c305.102.2": {
+      "target": "水",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c308.405": {
+      "target": "\"好！2杯啤酒！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c314.405": {
+      "target": "\"哇哇哇！2杯伏特加！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c320.405": {
+      "target": "\"喵哈哈！2杯水！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c327.405": {
+      "target": "你度过了夜晚的剩余时光",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c330.405": {
+      "target": "喝酒",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c334.405": {
+      "target": "\"喝\"着",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c338.405": {
+      "target": "和菲莉一起。某个时刻，你们分道扬镳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c3.405": {
+      "target": "\"以下是半决赛上半场的选手！`fighter'，对阵……'神秘小姐'！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c5.405": {
+      "target": "你进入擂台，面对你的对手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c10.405": {
+      "target": "是一只狐妖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.405": {
+      "target": "\"你觉得你能应付我和我神秘、迷人、玄妙、魔幻的魔法吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c23.405": {
+      "target": "\"哇啊！你破解了我的魔法！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c25.405": {
+      "target": "你的对手挥舞白旗投降！观众疯狂欢呼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c27.405": {
+      "target": "\"`fighter 是胜利者！`They 晋级决赛了！'\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c36.405": {
+      "target": "\"恭喜，`fighter！下一场比赛的胜者将决定你在决赛中的对手！不要错过！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

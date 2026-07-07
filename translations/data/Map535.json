@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map535.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:19.713Z",
+    "formattedAt": "2026-07-06T18:35:02.237Z"
+  },
+  "entries": {
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野逐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.320": {
+      "target": "宁芙",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c17.405": {
+      "target": "你遇到了`enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "一条蜿蜒的蛇的形象突然充满了你的视野！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c9.405": {
+      "target": "你麻痹了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

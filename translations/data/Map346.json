@@ -1,0 +1,1222 @@
+{
+  "_meta": {
+    "sourceFile": "Map346.json",
+    "entryCount": 173,
+    "translatedCount": 173,
+    "updatedAt": "2026-07-06T18:34:19.174Z",
+    "formattedAt": "2026-07-06T18:35:01.271Z"
+  },
+  "entries": {
+    "e3.p0.c6.405": {
+      "target": "这里的肉壁收得很紧。前方有一条隧道，通向某个地方。你或许能挤",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "过去，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c13.405": {
+      "target": "过去，如果你脱掉衣服的话，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c21.405": {
+      "target": "你瞥了一眼几步外的米丝蒂拉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c23.405": {
+      "target": "“……怎么了？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c25.405": {
+      "target": "她不会在你进去的时候捣乱吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.405": {
+      "target": "“嗯哼，也许我不会……如果你动作够快的话。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c30.405": {
+      "target": "你最好先确保自己准备好了。\\c[10]你有一种感觉，一旦进去，就很难轻易出来了……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c37.102.0": {
+      "target": "挤过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c37.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c45.102.0": {
+      "target": "继续",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c45.102.1": {
+      "target": "放纵自己",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c57.405": {
+      "target": "你责备自己竟有如此下流的念头。压下欲望，你奋力挤过最后几米，从另一边钻了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c60.405": {
+      "target": "至少计划是这样的，但是……你似乎就是挤不过去！肉壁紧压着你，阻挡着你，仿佛要把你留在这里，让它们尽情地摩擦、悸动你的身体！至少看起来是这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c62.405": {
+      "target": "……糟了。你在这里待得越久，就越觉得被不断摩擦的胯部撩起了欲望！你本没打算这样发泄欲望，但照这个势头，你连选择的机会都没有了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c63.102.0": {
+      "target": "放纵自己",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c87.405": {
+      "target": "你责备自己竟有如此下流的念头。压下欲望，你奋力挤过最后几米，从另一边钻了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c102.405": {
+      "target": "你看到米丝蒂拉等在那里。当然，对她来说，在这些肉壁走廊里随意穿行轻而易举。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c104.405": {
+      "target": "“嘻嘻，在里面玩得开心吗？我可是很开心哦~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c106.405": {
+      "target": "……哼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c114.405": {
+      "target": "你看到米丝蒂拉等在那里。当然，对她来说，在这些肉壁走廊里随意穿行轻而易举。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c118.405": {
+      "target": "是你的错觉，还是她的得意笑容比平时更甚？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c123.405": {
+      "target": "她短暂地瞥了一眼你的胯部，然后目光回到你脸上，嘴角的得意笑容微微扩大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c131.405": {
+      "target": "……该死的，说点什么啊..!",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c137.405": {
+      "target": "你看到米丝蒂拉等在那里。当然，对她来说，在这些肉壁通道里随意穿行轻而易举。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c139.405": {
+      "target": "\"你可算来了。你确定不是故意在里面磨蹭？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c141.405": {
+      "target": "如果她想让你快点，她本可以帮你过来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c143.405": {
+      "target": "\"那样做还有什么意思？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c152.405": {
+      "target": "然后你注意到她拿着你的衣服！她什么时候……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c154.405": {
+      "target": "\"哦，这些？你不需要穿它们，对吧？我是说，在这种地方你要衣服做什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c156.405": {
+      "target": "……你拒绝承认她可能说得有道理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c160.405": {
+      "target": "\"那么，我就把这些收起来了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c162.405": {
+      "target": "她把你的衣服卷起来，塞进肉壁里！肉壁吞没了它们，不留痕迹……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c164.405": {
+      "target": "\"那么，我们就一起裸着享受吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "……该死，为什么不呢？只要感觉好就行，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "你开始用胯部摩擦墙壁，感觉到墙壁也在回压你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "你的阴茎夹在胯部和柔软多肉的肉壁之间，你上下挺动臀部，在上面自慰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "片刻间，一股温暖的快感涌遍你的腹股沟，你射在了肉壁上，精液与覆盖你腹部的油脂混合在一起！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "柔软的肉壁摩擦着你的阴蒂，你上下挺动臀部，在上面自慰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c20.405": {
+      "target": "片刻间，一股温暖的快感涌遍你的腹股沟，你高潮在肉壁上，体液与覆盖你大腿的油脂混合在一起！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c26.405": {
+      "target": "好吧，这……确实是你用来取悦自己的方式。感觉有点脸红，但既然欲望已经解决，你继续挤过剩下的路，从另一边挤了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "挤回缝隙？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.102.0": {
+      "target": "挤过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c7.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c13.405": {
+      "target": "\"嗯？你真的打算让我等你这么久，然后再从那里回去？这可真是……'勇敢'啊~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c15.405": {
+      "target": "也许你最好别这么做，尤其是在米丝特拉跟着你的时候。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c24.405": {
+      "target": "你再次挤了回去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c6.405": {
+      "target": "突然，你面前的墙壁打开了，露出了米丝特拉！说曹操曹操到……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "\"快点，`name。我等得都快无聊死了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "你已经尽力在快了！再说了，要是她无聊，随时可以走啊！无论如何，你庆幸自己没有开始在墙上蹭。要是被她发现你靠那个来发泄，你这辈子都抬不起头了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "\"嗯哼，那可不一定。我敢打赌我能让你更快~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c16.405": {
+      "target": "……你不太喜欢这个说法。她打算在你处于这种不利姿势时对你做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "米丝特拉从你面前消失了。你站在那里，紧张地过了几秒钟，琢磨着她要干什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c25.405": {
+      "target": "你感到有什么东西戳了你的裆部，吓得你跳了起来！但肉壁阻碍了你的动作，你几乎没动。随着更多手指在你敏感的臀部、侧腰和屁股上上下戳弄，你的惊慌和困惑加剧了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "\"快点快点~，你要是不赶紧出去，我可要更过分了~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c30.405": {
+      "target": "你放下手臂试图保护自己，但没什么用！在这个狭窄的环境里，你一动就会碰到肉壁，阻力重重。而米丝特拉却能轻松分开它们，就像在水里游泳一样！太不公平了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "\"不公平的是你让我等这么久！要是你为浪费我的时间感到后悔，那就快点动起来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "又是一戳，你惊叫着想跳开！你意识到她会一直这样直到你出去。你感到脸上发烫，羞耻难当，于是重新努力挤过这条紧窄的肉通道！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "多亏了米丝特拉，你确实进展顺利！没有她的'帮助'，你本不会这么慌乱和疲惫，但除此之外，离出去只剩一点点了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "然后，事情发生了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c48.405": {
+      "target": "因为你只顾着往前挣扎，没注意脚下，等发现那个洞时已经晚了！你突然感到自己开始下坠，心提到了嗓子眼，双手猛地向上伸去想要撑住！但周围的肉壁太滑了！你根本停不住，直直地掉了下去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c50.405": {
+      "target": "幸运的是，你并没有掉得很深。不幸的是，你有点……卡住了。你所在的洞相当狭窄，你甚至惊讶自己居然能这么整齐地掉进来。但也因此，你没有足够的空间放下手臂，它们只能举在头顶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.405": {
+      "target": "你面前的肉壁微微打开，米丝特拉出现了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c58.405": {
+      "target": "\"哎呀，这下你可闯祸了。不是应该注意点吗？真是粗心大意~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.405": {
+      "target": "这怪谁啊！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c64.405": {
+      "target": "\"哦呵呵，你确定真要怪我？看这样子，你自己可出不来，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c66.405": {
+      "target": "你咽了口唾沫。她……不会就这么把你丢在这儿吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c68.405": {
+      "target": "\"嗯，我确实挺想这么做的。毕竟种什么因得什么果嘛~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "但……这确实是她害的。你要是更小心点，也不会掉进来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c74.405": {
+      "target": "\"哎呀，又怪我了。难道羚羊会怪狮子在它喝水时攻击它吗？我想不会吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c76.405": {
+      "target": "这比喻真的恰当吗？再说，如果她等你等得无聊，那你要是不出来，她肯定更无聊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c78.405": {
+      "target": "\"嗯……用我的话反击我。真聪明~。确实，要是那样的话就太无聊了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c81.405": {
+      "target": "她沉思了片刻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c83.405": {
+      "target": "\"好吧，我愿意帮你。但前提是你得承认，掉进来是你自己的错，不是我的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c85.405": {
+      "target": "她怎么得出这个结论的？话虽如此，现在可不是纠结这种事的时候……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c87.102.0": {
+      "target": "承认",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c87.102.1": {
+      "target": "不承认",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c101.405": {
+      "target": "接着，你感到周围的肉壁在把你往上推！虽然还是挤了一分钟，但你终于从另一边逃了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "你说这是你自己的错，不该盲目往前冲。你应该更小心的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c6.405": {
+      "target": "\"你不是为了让我帮你才这么说的吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "当然不是！你一点也不怪她！全是你一个人的错。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c12.405": {
+      "target": "\"嗯嗯，你投降得也太快了。我有点失望。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c14.405": {
+      "target": "……你知道吗，我看还是把你留在这儿算了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "等等，什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c20.405": {
+      "target": "\"嘻嘻，开玩笑的。我想你脸上那短暂的惊慌表情暂时就够我满足了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c22.405": {
+      "target": "她自顾自地咯咯笑着，从视野中消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "你保持沉默，清楚地表明你认为责任在谁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "\"……你不打算说吗？你似乎还没意识到自己在这里的处境，是吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "你两侧的肉壁向后滑开。低头一看，你看到她的双手伸了出来……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.405": {
+      "target": "\"嗯，我在想该怎么做才能让你明白……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c13.405": {
+      "target": "她的手指慢慢挑逗着你的侧腰，让你倒吸一口气，身体绷紧！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c15.405": {
+      "target": "\"你觉得呢？有什么好主意吗？\"她带着恶魔般的笑容问你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c20.405": {
+      "target": "你跳了起来，感觉到她试探的手指每一下都戳在你敏感的侧腰上！她开始认真地挠你痒痒，让你又跳又躲，想要逃离她！但无论你怎么移动，你都会滑回原位，正好回到她挑逗的指尖范围内！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c24.405": {
+      "target": "\"像那样举起手臂……你一定想让我挑逗这些淫荡的腋窝，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c26.405": {
+      "target": "她的手指向上移动，伸向你敞开的腋窝！你无法放下手臂，只能让它们完全暴露！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c28.405": {
+      "target": "\"咯吱咯吱~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c33.405": {
+      "target": "她的手指挑逗地在你腋窝里抚摸着！你倒吸一口气，感觉呼吸卡在喉咙里！她挠得极其缓慢，让你在原地扭动挣扎！她一根一根地用手指摩擦着你敏感的腋窝。如此令人抓狂的轻柔、痒痒的感觉……让你的心跳因兴奋而加速！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c35.405": {
+      "target": "\"哎呀，你喜欢这样吗？被困在这种地方，手臂放不下来，而我却在你的腋窝里挑逗……你一定过得很开心吧~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c39.405": {
+      "target": "米斯蒂拉无情地挑逗着你，悠闲地玩弄着你无助的身体。当她终于停下来时，你气喘吁吁，而且……下面有点欲火焚身……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c41.405": {
+      "target": "\"现在，有什么想说的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c43.102.0": {
+      "target": "说是你的错",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c43.102.1": {
+      "target": "说让她滚蛋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c4.405": {
+      "target": "你勉强咕哝着说，掉进这里是你自己的错。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "\"好吧，很好。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "她又用手指在你的腋窝里逗弄！你完全没有预料到，几乎要跳起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "\"哦，对不起。你以为承认错误就能得救吗？恐怕那艘船早就开走了。现在，如果你想要我的帮助……让我想想，你只能求我了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c15.405": {
+      "target": "她不会是认真的吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "\"我非常认真。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.102.0": {
+      "target": "求她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c19.102.1": {
+      "target": "让她滚蛋",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c25.405": {
+      "target": "一阵羞耻的屈辱感涌上心头。你结结巴巴地恳求她救你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c27.405": {
+      "target": "\"嗯？你说什么？我没听清~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c29.405": {
+      "target": "她自顾自地哼着歌，看起来非常开心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c31.405": {
+      "target": "你更大声地恳求。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "\"还是听不见~。怎么，你想让我继续挠你腋窝吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c37.405": {
+      "target": "她又用手指在里面拨弄。你愤愤不平地扭动着，抗议着，非常清晰地恳求她帮你离开这里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "\"啊哈哈！好吧，既然你问得这么诚恳~。也许我可以帮你离开这里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c43.405": {
+      "target": "她退后一步，为自己赢了你而得意地微笑着。你的脸颊因尴尬而继续泛红……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "你告诉她让她把那主意塞到哪儿去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "\"哎呀，真固执。你真是太骄傲了。不过我还挺喜欢你这点的~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "我得让你明白，你现在没资格坚持这些东西。让我想想，你想让我把它‘塞’到哪儿？是……这里吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "突然，你感到有什么东西在戳你的屁股！不是她的手指……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "\"是这个吗？你想让我把它塞到这里，对吧？没关系，你可以说实话~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c18.405": {
+      "target": "不管现在是什么东西在蹭你的屁股，它滑溜溜的，有弹性，感觉可疑地像触手，而且正在找路进去！你紧紧夹住屁股，对自己糟糕的挑衅选择感到一丝后悔！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c20.405": {
+      "target": "\"你以为你在干什么，夹紧你那可爱的屁股？快点张开，不然……我就这样做了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c26.405": {
+      "target": "她再次挠你的腋窝，让你猛地跳起来！你失神了一秒钟；正好让那条蠕虫般的肉触手滑了进去！它黏滑带棱纹的身体摩擦着你的肛门，开始在你体内进进出出，刺激着你的内部！无论你现在怎么夹紧，都没办法把它挤出来了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "\"这就对了，这样才像话~。说真的，你以为你那点抵抗能骗得了谁？别以为我没注意到你现在有多",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c31.405": {
+      "target": "硬！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "你确实硬得要命……但这并不意味着你想让她得逞！即使她玩弄你，至少你可以说你没有屈服于她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "当她继续用手指在你敏感的腋窝里挑逗时，你感觉到肉触手在你的屁股里进进出出。它刺激着你的前列腺，让你想射！你摇着头大声呻吟，感到非常不知所措……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c39.405": {
+      "target": "湿！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c41.405": {
+      "target": "你确实湿透了，而且不仅仅是因为肉触手的黏液……但这并不意味着你想让她得逞！即使她玩弄你，至少你可以说你没有屈服于她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c43.405": {
+      "target": "当她继续用手指在你敏感的腋窝里挑逗时，你感觉到肉触手在你的屁股里进进出出。它刺激着你的肛环，让你想高潮！你摇着头大声呻吟，感到非常不知所措……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c49.405": {
+      "target": "然后突然，所有感觉都停止了！米丝蒂拉不再挠你的腋窝，触手也从你体内滑了出来。你疑惑地看着她，感到非常不满足。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c51.405": {
+      "target": "\"那么，虽然我还想多玩一会儿，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c54.405": {
+      "target": "你的科学家朋友可能真的撑不了多久了。所以，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c58.405": {
+      "target": "我下次再继续吧。坚持到最后做得不错。作为奖励，我会帮你离开这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c60.405": {
+      "target": "...哦，怎么了？你有什么想问我的吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c62.102.0": {
+      "target": "请求高潮",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c62.102.1": {
+      "target": "保持沉默",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c67.405": {
+      "target": "你小声咕哝着想要她让你结束。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c69.405": {
+      "target": "\"...如果没有别的事，我想我现在就带你出去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c73.405": {
+      "target": "意识到她真的打算就这样结束，你急忙脱口而出让她继续。你……真的很想高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c75.405": {
+      "target": "米斯蒂拉的笑容更大了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c77.405": {
+      "target": "\"嗯？真的吗？即使现在，那个科学家可能正在为她的生命而战？或者只是她的肛门处女膜？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c79.405": {
+      "target": "……只差一点点就够了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c81.405": {
+      "target": "\"哎呀，看来这很能说明你的优先事项！好吧，如果你想要这样，我不介意~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c86.405": {
+      "target": "然后你再次感觉到她的指甲在你的腋窝里挑逗般地搔痒！但令你懊恼的是，这次并没有伴随着肉触手在你屁股里摩擦的感觉！你扭动身体，感到性挫败，结果变得过于敏感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c88.405": {
+      "target": "\"当然，这意味着我可以决定你什么时候高潮。所以希望你能理解，我更想再延长一会儿你的折磨~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c95.405": {
+      "target": "然后，很长一段时间里，米斯蒂拉挑逗、搔痒、抚摸你的身体，直到她满意为止。最终，她确实将一根肉质的触手伸进你体内，用它抚弄你直到高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c97.405": {
+      "target": "\"好了，感觉好多了，不是吗？希望这值得~。现在让我们把你弄出这个坑。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c105.405": {
+      "target": "你保持沉默。米斯蒂拉对你露出一个心知肚明的微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c107.405": {
+      "target": "\"……如果没有别的事，我想我现在就带你出去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c109.405": {
+      "target": "……没关系。和她在一起的这段时间里，你还能忍受……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c6.405": {
+      "target": "压下心中的疑虑，你脱掉衣服，侧过身，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c10.405": {
+      "target": "压下心中的疑虑，你侧过身，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.405": {
+      "target": "开始穿过通道。肉壁越来越近，直到开始擦过你的身体。它温暖得令人不安，并轻轻搏动，几乎就像墙壁本身在呼吸。你压下厌恶感，继续前进。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.102.0": {
+      "target": "继续",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c31.405": {
+      "target": "无法避免。墙壁现在紧贴着你。之前气味还能忍受，但现在你被迫与这些肉壁如此近距离移动，它肯定开始影响你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "你知道不这样是无法通过的，但这并没有让摩擦着它挤过去的感觉变得不那么令人不安。它在你的皮肤上滑动和搏动的方式……它柔软而紧实地贴在你身上……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "你将这些想法抛诸脑后，继续前进。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.102.0": {
+      "target": "继续",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c47.405": {
+      "target": "墙壁变得很紧。非常紧。就像试图挤在两块压在一起的凹凸不平的肉板之间。它压在你身体的每一部分，让你难以呼吸。每次搏动都会挤压你，引发小小的恐慌，直到你习惯这种感觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c49.405": {
+      "target": "你一定是在自欺欺人。不可能习惯这个。你的皮肤全身都感到油腻潮湿。至少这有助于你进一步滑行。但也让你感觉……奇怪。气味也开始影响你。即使你只用嘴呼吸，它仍然会进入你的身体，仍然让你的头脑陷入恍惚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.405": {
+      "target": "希望只差一点点……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.102.0": {
+      "target": "继续",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c60.405": {
+      "target": "好消息是，你觉得自己能看到通道在你前方更远处重新开阔起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c62.405": {
+      "target": "坏消息是，现在它变得很紧。非常紧。紧到几乎无法移动。即使你从头到脚都涂满了滑腻的肉液，你也发现自己很难再往前移动分毫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c64.405": {
+      "target": "不仅如此，而且……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "这……感觉很好。就像，真的很好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "当然会这样。像这样被包裹着，全身被摩擦……这是……很自然的，对吧？还是说你只是在为自己的感觉找借口？像现在这样兴奋，你不能说这看起来不像是一种相当堕落的发泄方式。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c72.405": {
+      "target": "除此之外，自从进来之后，你就没听到米丝蒂拉的一点动静。她现在实际上看不到你，对吧？即使有她的肉寄生虫能力，她是否仍然需要看着你才能知道你在做什么？也许你可以试着掩饰你在做什么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c76.405": {
+      "target": "……周围没有人。如果你决定……利用这种情况，没人会知道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "_meta": {
+    "sourceFile": "Map380.json",
+    "entryCount": 36,
+    "translatedCount": 36,
+    "updatedAt": "2026-07-06T18:34:19.265Z",
+    "formattedAt": "2026-07-06T18:35:01.498Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "Rinny",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p0.c9.405": {
+      "target": "\"天哪，你想让我在这里做什么下流的事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c11.405": {
+      "target": "...不过我不介意，嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c20.405": {
+      "target": "\"哦哦，你穿的这件泳衣...让我想直接把它撕下来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c27.405": {
+      "target": "\"嘿，`name，水里感觉棒极了！来和我一起玩吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c33.102.0": {
+      "target": "赞美她的泳衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c33.102.1": {
+      "target": "和她一起玩",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c33.102.2": {
+      "target": "要求扶她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c40.405": {
+      "target": "\"好了好了，我懂了！你很擅长这些岛屿战斗。不用再强调了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c46.405": {
+      "target": "\"真——的——吗？你现在真的只想着我的比基尼上衣吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c52.405": {
+      "target": "\"说真的，如果你撕我的，我就撕你的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c58.405": {
+      "target": "\"嘻嘻，你喜欢我穿的这件？告诉你，它非常容易脱掉~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c63.405": {
+      "target": "\"嘻嘻，你喜欢我穿的这件？是不是有点太暴露了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c77.405": {
+      "target": "\"耶！来吧，我跟你比赛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c79.405": {
+      "target": "你和Rinny在海里玩了一会儿（尽管有非常大的...干扰！）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c83.405": {
+      "target": "\"耶！来吧，我跟你比赛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c85.405": {
+      "target": "你和Rinny在海里玩了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c91.405": {
+      "target": "要求Rinny变成扶她？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c92.102.0": {
+      "target": "是，变成扶她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c92.102.1": {
+      "target": "不，不要变成扶她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c99.405": {
+      "target": "\"什么？你知道这么小的比基尼裤衩根本装不下那种东西吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c101.405": {
+      "target": "...嘻嘻，好吧，既然你问得这么客气~...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c118.405": {
+      "target": "\"嗯？你想让我变回普通的琳妮？当然可以，我能做到~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c134.102.0": {
+      "target": "没什么",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c0.108t": {
+      "target": "尼莫萨",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c7.405": {
+      "target": "尼莫萨正在海滩上晒日光浴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "\"嗯...要加入吗，`name？我有防晒霜。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.102.0": {
+      "target": "夸赞她的泳装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c11.102.1": {
+      "target": "和她一起放松",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c18.405": {
+      "target": "你夸赞了她的泳装。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c20.405": {
+      "target": "\"...真讨厌。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c25.405": {
+      "target": "你夸赞了她的泳装。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.405": {
+      "target": "\"...心动了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c36.405": {
+      "target": "你借了她的防晒霜，涂上后躺在她旁边，也晒起了日光浴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c38.405": {
+      "target": "过了一会儿，你们互相给对方后背涂了防晒霜，然后又趴着躺了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c41.102.0": {
+      "target": "没什么",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

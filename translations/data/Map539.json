@@ -1,0 +1,461 @@
+{
+  "_meta": {
+    "sourceFile": "Map539.json",
+    "entryCount": 64,
+    "translatedCount": 64,
+    "updatedAt": "2026-07-06T18:34:19.727Z",
+    "formattedAt": "2026-07-06T18:35:02.261Z"
+  },
+  "entries": {
+    "e2.p0.c5.405": {
+      "target": "你试图攻击精灵！你的攻击在精灵烟雾般的形态前落空了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c8.405": {
+      "target": "\\c[30]愚蠢的凡人。你的武器在这种形态下伤不了我。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c18.102.0": {
+      "target": "抓住她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c18.102.1": {
+      "target": "揉捏她的胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c18.102.2": {
+      "target": "挠她的腋窝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.405": {
+      "target": "当鹰身女妖俯冲而过时，你猛扑过去，抓住她的脚踝将她拽倒在地！你迅速骑到她身上，将她压在身下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.122": {
+      "target": "你跨坐在鹰身女妖身上，把她按住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're straddling the harpy, holding her down!\""
+    },
+    "e3.p0.c34.405": {
+      "target": "你试图在鹰身女妖俯冲时抓住她，但她躲开了你的手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c43.405": {
+      "target": "你揉捏着鹰身女妖的大胸！她抗议地嘎嘎叫！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c52.405": {
+      "target": "你将手指伸进鹰身女妖脆弱的腋窝，在她身下挣扎时挠痒痒！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c55.405": {
+      "target": "\"嘎哈哈哈！住手！把你的手指拿出来！嘎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c64.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.320": {
+      "target": "精灵",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c12.405": {
+      "target": "一股烟雾从地板升起，显现出一个强大的精灵形态！她俯视着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "\\c[30]愚蠢的凡人，竟敢觊觎法老的财富。准备受死吧。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你从鹰身女妖身下滑了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "\"给我回来！嘎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "你无法挣脱鹰身女妖！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c4.405": {
+      "target": "精灵变回了实体形态！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c25.405": {
+      "target": "精灵向你射出闪电！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c34.405": {
+      "target": "精灵悬浮在那里，上下飘动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.405": {
+      "target": "精灵的形态变软，变得像烟雾一样！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "\\c[30]不赖嘛，凡人……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "精灵消散在空气中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.102.0": {
+      "target": "催眠自慰",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c11.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c28.405": {
+      "target": "被击败后，你昏了过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c3.405": {
+      "target": "精灵俯下身，用巨大的手掌捧住你的脸颊……！她凝视着你的眼睛，一眨不眨……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "然后精灵松开你，向后退去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c12.405": {
+      "target": "突然，你感到燥热。非常热。汗珠顺着额头流下，你开始喘息……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "你脱掉衣服，扔到一边想凉快一下。但，这还不够！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c24.405": {
+      "target": "然后你注意到另一种更迫切的需求占据了上风……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c31.405": {
+      "target": "你的肉棒弹了起来，剧烈地搏动着，你能清晰地感觉到。它很烫，仿佛全身的血液都涌向了那里……！而且……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c33.405": {
+      "target": "你伸手轻轻握住它。膝盖因这感觉而发软。它很敏感。非常敏感。而且非常坚挺！你忍不住双手用力挤压，激烈地套弄着，脸上露出极度愉悦的表情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c35.405": {
+      "target": "感觉真他妈爽……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "你以创纪录的速度射了，精液喷溅在墙上！但你的肉棒并没有软下去，反而不停地搏动和抽搐！而且用手摩擦它依然感觉那么爽。不，甚至更爽了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c43.405": {
+      "target": "你第二次射精，在之前的污渍上又添新痕！你的肉棒继续搏动着渴望更多！到现在，你意识到有些不对劲。但即便如此，快感实在太强烈，无法抗拒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c46.405": {
+      "target": "\\c[30]待在那里，像你这种被性欲驱使的渺小凡人一样射个够吧。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c48.405": {
+      "target": "精灵开始离开！你大声呼喊，求她等等，解除她对你施下的咒语。但你的恳求被置若罔闻。她在一阵烟雾中消失，留下你维持着现在的状态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c50.405": {
+      "target": "当你第三次射精时，你的眼珠翻白，快感如此强烈，令人无法承受。你感到自己屈服于反复手淫的欲望，直到摆脱这个诅咒……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c64.405": {
+      "target": "最终，咒语消退了。你躺在那里，喘息着，下身感到非常酸痛。休息了一会儿后，你起身继续赶路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c74.405": {
+      "target": "你的阴蒂在搏动。它搏动得如此剧烈，你能清晰地感觉到。它很烫，仿佛全身的血液都涌向了那里……！而且……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c76.405": {
+      "target": "你伸手轻轻用指尖捏住它。膝盖因这感觉而发软。它很敏感。非常敏感。而且非常挺立！你忍不住用力按压它，另一只手伸进自己体内，激烈地抠弄着内壁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c78.405": {
+      "target": "感觉真他妈爽..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c82.405": {
+      "target": "你以创纪录的时间高潮，液体喷溅在地板上！但你的敏感度并未消退。你的阴蒂仍在不停地跳动和抽搐！而且抚摸它依然感觉那么爽。不，甚至比之前更爽了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c86.405": {
+      "target": "你第二次高潮，在之前的污渍上又添新痕！你的小穴仍在渴望更多！此时你意识到有些不对劲。但即便如此，快感实在太强烈，无法抗拒……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c89.405": {
+      "target": "\\c[30]待在那里，像你这种被性欲驱使的可怜凡人一样高潮吧。\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c91.405": {
+      "target": "精灵开始离开！你大声呼喊，求她等等，解除她对你施下的咒语。但你的恳求被置若罔闻。她在一阵烟雾中消失，留下你处于当前的状态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c93.405": {
+      "target": "当你第三次高潮时，你的眼睛翻白，快感如此强烈，令人难以承受。你感到自己屈服于一次又一次自慰的欲望，直到摆脱这个诅咒..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c111.405": {
+      "target": "最终，咒语消退。你躺在那里，喘着粗气，感觉下面非常酸痛。休息一会儿后，你起身继续赶路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c5.405": {
+      "target": "看到精灵已经离开，艾琳急忙赶到你身边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c7.405": {
+      "target": "\"`Name，我恳求你控制住自己！你不能再这样堕落下去了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "他抓住你的手，试图把它们从你身上掰开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "你告诉他你需要这个！触摸自己的欲望如此强烈……简直要把你撕裂！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c16.405": {
+      "target": "“那只是因为精灵的邪恶魔法！你必须抵抗它，`name！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c18.405": {
+      "target": "他与你挣扎，直到你们绊倒，跌在一起！他疯狂地抓住你的手，用身体压住你！你在他身上摩擦，用你的`cock蹭着他的身体！虽然不如自己撸那么有效，但足以让你满足！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c36.405": {
+      "target": "你与艾琳这样扭打了很长时间。最终，精灵的咒语失效，你得以冷静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c38.405": {
+      "target": "“你恢复理智了吗，`name？我这就下来，让你站起来。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c44.405": {
+      "target": "他松开你的手，站起身来。他的袍子上有不少`name的污渍。你红着脸道歉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c46.405": {
+      "target": "“啊哈哈……用水和用力搓洗就能弄干净！而且，能帮助我的恩人，这点代价微不足道！好了，如果你感觉好些了，我们别在这里耽搁太久！谁知道这黑暗的地方还会有什么东西找上我们？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c52.405": {
+      "target": "他太弱了，拦不住你！你甩开他，继续撸动自己！你知道不该这样，但你就是控制不住..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c69.405": {
+      "target": "最终，咒语消退，你得以冷静下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c71.405": {
+      "target": "“多么可怕的咒语！幸好似乎已经过去了。好了，如果你感觉好些了，我们别在这里耽搁太久！谁知道这黑暗的地方还会有什么东西找上我们？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

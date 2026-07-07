@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map189.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.644Z",
+    "formattedAt": "2026-07-06T18:35:00.394Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "这里有一座坟墓。你要打开它吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c3.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c3.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    }
+  }
+}

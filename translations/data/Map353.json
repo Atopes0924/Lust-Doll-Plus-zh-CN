@@ -1,0 +1,1495 @@
+{
+  "_meta": {
+    "sourceFile": "Map353.json",
+    "entryCount": 212,
+    "translatedCount": 212,
+    "updatedAt": "2026-07-06T18:34:19.191Z",
+    "formattedAt": "2026-07-06T18:35:01.298Z"
+  },
+  "entries": {
+    "e8.p0.c13.405": {
+      "target": "\"哦！看来有一场新的锦标赛正在进行。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c17.405": {
+      "target": "你知道吗。你就在其中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "\"哇！你在战斗吗，`name？太令人兴奋了！我会为你加油的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "艾琳去找座位了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p1.c0.108t": {
+      "target": "金",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p2.c0.108t": {
+      "target": "金",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c1.405": {
+      "target": "你走上一个大斗坑的看台。下面，你看到两名战士在激烈搏斗，而人群在为他们欢呼。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c3.405": {
+      "target": "他们似乎很震惊。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "他们焦急地等待着比赛开始。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c12.405": {
+      "target": "他们一边观看比赛一边欢呼。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c4.405": {
+      "target": "当你接近城市时，你听到一个响亮的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c6.405": {
+      "target": "\"听好了！听好了！竞技场正在为即将到来的锦标赛招募战士！快来与阳光城最强大的勇士一较高下吧！海量的名声、财富和荣耀在等着你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c6.405": {
+      "target": "\"嗯……好吧，我想我已经决定了。是的，一定是……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c12.405": {
+      "target": "\"刚才那个很漂亮……他会很合适，是的……但我们现在还是耐心点吧。也许还有更漂亮的~..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c17.405": {
+      "target": "\"嗯……不不不……那个不行。太丑了。实在太丑了……漂亮的人什么时候出来？如果没有漂亮的人怎么办？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c0.108t": {
+      "target": "艾琳",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e36.p0.c8.405": {
+      "target": "\"你要跟着女巫进入传送门吗？你真是个勇敢的`doll，`name。我会祈祷你平安归来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c12.405": {
+      "target": "\"那到底是什么鬼东西？那个生物移动的方式……就像目睹了我最可怕的噩梦中的东西！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c20.405": {
+      "target": "\"干得好，`name！我全程都紧张得坐立不安！……当然不是怀疑你能成功。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c26.405": {
+      "target": "\"今天是决赛！我兴奋得几乎睡不着。你呢，`name？感到紧张吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c30.405": {
+      "target": "你可能有点不舒服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c32.405": {
+      "target": "“哇……哇哦。你没事吧？要是感觉不舒服，也许该认输。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c40.405": {
+      "target": "“刚才那场比赛太精彩了，`name？‘金’比对手小那么多，却拼尽全力赢得了胜利！多么鼓舞人心的意志与勇气故事啊！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c45.405": {
+      "target": "“看这种比赛真是让人热血沸腾！……只要我不是那个站在擂台上的人就行。那样的话，我热血沸腾的原因可就完全不同了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c3.405": {
+      "target": "下一场比赛即将开始。你要观看吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c4.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c4.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c1.405": {
+      "target": "你坐下来观看下一场比赛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c3.405": {
+      "target": "“接下来出场的两位斗士……‘碎骨者’对阵‘金’！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c19.405": {
+      "target": "嘿，你认识那只猫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c23.405": {
+      "target": "是金！他的对手是个体型巨大的家伙，几乎有他两倍大！那个大块头挥舞着一把巨大的战锤，毫无疑问这就是他‘碎骨者’名号的由来。相比之下，金只有他的爪子。他能行吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c36.405": {
+      "target": "坑里站着一只体格相当健壮的野猫。他的对手是个体型巨大的家伙，几乎有他两倍大！那个大块头挥舞着一把巨大的战锤，毫无疑问这就是他‘碎骨者’名号的由来。相比之下，‘金’只有他的爪子。他能行吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c38.405": {
+      "target": "……还有，为什么他的斗士名是一种酒精饮料？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c47.405": {
+      "target": "比赛开始！碎骨者高举战锤，发起冲锋！金压低身形，当巨锤砸下时，他向前闪避，险险躲过危险区域，并在那庞大的对手身上留下了几道爪痕！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c49.405": {
+      "target": "……似乎没造成多大伤害。碎骨者毫不在意地抖了抖身子。他缓缓转身面对野猫，自信地微笑着，仿佛在说他没什么好担心的。金保持警惕，依然依赖他那双爪子——他唯一的武器！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c53.405": {
+      "target": "你来我往，双方互有攻防！金压低身形，一有机会就向碎骨者挥爪！而碎骨者则把一切赌在他的巨锤上，疯狂挥舞，试图侥幸击中！只要一记重击就足以让金彻底倒下！他在锤击之间闪转腾挪，深知一步走错就可能万劫不复！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c58.405": {
+      "target": "但无论碎骨者如何挥锤，金总能抢先一步！起初无效的爪击，现在似乎开始对那个笨重的巨人产生效果，他疲惫地摇晃着，跟不上这个更小更灵活的对手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c66.405": {
+      "target": "突然，当金再次试图接近时，碎骨者踢起一堆沙子，直扑猫的眼睛！金后退着，拼命揉眼想清除沙子。这是一个碎骨者绝不会错过的绝佳机会！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c72.405": {
+      "target": "锤子击中了！金及时抬起手臂保护自己，但这显然不够。他被冲击力击飞，撞在竞技场墙壁上！那一击看起来真疼……他可能真的就此倒地不起了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c79.405": {
+      "target": "……不，他挣扎着站了起来。看来他还没放弃！不过，他挨的那一击很重。受了那样的伤，他不可能再指望灵活闪避了。下一回合必将决出胜负……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c84.405": {
+      "target": "金再次压低身形，向碎骨者冲去！碎骨者用战锤一记凶狠的下撩迎击冲来的野猫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c90.405": {
+      "target": "就在那一瞬间，金消失了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c95.405": {
+      "target": "或者至少，从碎骨者的角度来看，情况一定是这样。但从观众席上，你可以看到金抓住了战锤的末端，顺势挥舞，利用它的动量将自己高高抛向空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c102.405": {
+      "target": "金从天而降，直接砸在碎骨者的头顶，将全身重量倾注于一记雷霆万钧的下劈！冲击力将碎骨者击倒在地，脸朝下犁入沙地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c104.405": {
+      "target": "碎骨者抽搐了一下。他没有站起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c111.405": {
+      "target": "\"结束了！'金'是胜者！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c113.405": {
+      "target": "金高举双臂庆祝胜利！观众疯狂欢呼！多么精彩的一场比赛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c5.405": {
+      "target": "你在艾琳旁边坐下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c7.405": {
+      "target": "\"终于，冠军赛的时间到了！你知道吗，她在过去三届锦标赛中保持不败？她的降服技巧无人能及！我为她的对手感到遗憾，但他绝无胜算！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c9.405": {
+      "target": "如果你还记得，她在半决赛的对手应该是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c14.405": {
+      "target": "你坐下观看下一场比赛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c28.405": {
+      "target": "\"这是你们期待已久的时刻！在东门，我们有'金'！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c31.405": {
+      "target": "是金！他说他一直在训练。但他现在足够强大，能挑战冠军吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c35.405": {
+      "target": "是之前那只野猫！看看他表现如何……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c39.405": {
+      "target": "\"而在西门，不败冠军，'擒拿精灵'！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c46.405": {
+      "target": "菲莉走进擂台。她似乎还没从宿醉中恢复过来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c49.405": {
+      "target": "\"……哇，冠军看起来状态不佳！她出什么事了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c59.405": {
+      "target": "比赛开始！金与菲莉对峙，他小心翼翼地移动，观察她的攻击。他摆出标志性的低姿态，几乎四肢着地蹲伏着，审视对手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c61.405": {
+      "target": "\"抱歉，小猫。菲莉想享受比赛，但菲莉现在感觉不太好，而且她有承诺要遵守，所以——……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c68.405": {
+      "target": "菲莉扑向金！她扑得如此之快，即使金已经做好准备，仍然来不及反应！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c70.405": {
+      "target": "\"喵嗷！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c75.405": {
+      "target": "任何关于她处于劣势的想法都烟消云散，她将他拉近，粗暴地把他扭成几个看起来非常痛苦的降服姿势！野猫关节的嘎吱声和他痛苦的呜咽很快被观众雷鸣般的欢呼声淹没！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c77.405": {
+      "target": "没过多久，金就脸朝下趴在地上，身体扭曲抽搐着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c83.405": {
+      "target": "\"就这样，我们有了胜者！'擒抱精灵'将晋级决赛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c85.405": {
+      "target": "菲莉向天空举起拳头，回应着人群对她的欢呼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c87.405": {
+      "target": "\"好了，这下我可清醒了！来吧，`name！菲莉在这儿等着你呢！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c93.405": {
+      "target": "菲莉自信地走进擂台，向热情的观众挥手致意！从竞技场气氛的升温可以明显看出，谁是这场比赛的热门人选！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c98.405": {
+      "target": "比赛开始！金与菲莉对峙，他小心翼翼地移动，观察着她的进攻。他摆出了标志性的低姿态，几乎是四肢着地蹲伏着，审视着对手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c100.405": {
+      "target": "而菲莉则站得笔直，几乎有些傲慢，她一边微笑着，一边掰响指关节。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c102.405": {
+      "target": "\"你是要来找我呢，小猫咪？还是让我去找你？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c107.405": {
+      "target": "金没有回应她的挑衅。他全神贯注于战斗，深知哪怕一次判断失误都会导致他的失败。他只有爪子可用，这将是一场苦战..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c109.405": {
+      "target": "\"...看来还是我去找你吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c111.405": {
+      "target": "菲莉悠闲地走向金。作为回应，金后退着，与他们之间保持着适当的距离。他确实很谨慎，这很好，但如果不拉近距离，他根本无法结束战斗...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c117.405": {
+      "target": "突然，菲莉扑向金！他迅速反应，跳开并快速用爪子击中了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c119.405": {
+      "target": "\"哦嚯！反应不错嘛。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c121.405": {
+      "target": "菲莉毫不在意，转身面对金，后者再次蹲伏着，做好了准备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c126.405": {
+      "target": "她也蹲了下来...然后再次扑向金！金迅速躲闪，然后...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c131.405": {
+      "target": "...不，是假动作！菲莉转身迅速追向后退的猫！她的手伸出去，试图在空中抓住他！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c133.405": {
+      "target": "在最后一刻，金扭动身体，勉强躲过了被抓，甚至还又击中了一次！不过，那还真是惊险。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c138.405": {
+      "target": "菲莉吹了声口哨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c140.405": {
+      "target": "\"不错。感官很敏锐。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c142.405": {
+      "target": "金匆忙逃开，退回到相对安全的地方。他呼吸急促，看起来比对手压力大得多。尽管到目前为止他击中所有攻击，但感觉他才是那个处于劣势的人..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c146.405": {
+      "target": "\"喵哈哈！好滑溜的小猫咪！小马现在抓住你了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c148.405": {
+      "target": "小马也压低身子，模仿着金恩的姿势……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c156.405": {
+      "target": "她四肢着地冲了过来，像头野兽一样跳跃！金恩跳开，但小马迅速调整方向追了上去！她不会让他跑掉的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c158.405": {
+      "target": "金恩很清楚，如果被她抓住就死定了，于是四肢着地狂奔！身后，小马紧追不舍！与其说是两位半决赛选手之间的较量，不如说更像是在看一头野兽追捕猎物！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c165.405": {
+      "target": "\"喵哈！抓住你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c167.405": {
+      "target": "小马一只手抓住了金恩的脚踝！她轻松地把他拉过来，抓住金恩的手腕，控制住他慌乱挥舞的双手！金恩拼命想挣脱，但他显然不在状态，而小马却游刃有余！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c172.405": {
+      "target": "\"晚安，小猫咪~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c174.405": {
+      "target": "小马用强壮的手臂锁住金恩的脖子。没过多久，这只可怜的野猫就屈服了，倒在地上不省人事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c179.405": {
+      "target": "\"这样一来，我们的胜者诞生了！'擒拿精灵'将晋级决赛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c181.405": {
+      "target": "小马向天空举起一只拳头，回应着观众对她的欢呼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c183.405": {
+      "target": "\"来吧，`name！小马在这里等你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c8.405": {
+      "target": "那是谁？有个你不认识的人走进了擂台。她朝小马走去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c10.405": {
+      "target": "\"日安，冠军小姐。看你在这次锦标赛中战斗，真是一场精彩的表演。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c15.405": {
+      "target": "小马停了下来，好奇地打量着这位新来者。这似乎不在剧本之内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c17.405": {
+      "target": "\"你是谁？不是竞技场的人派来的吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c21.405": {
+      "target": "新来者行了个屈膝礼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c23.405": {
+      "target": "\"请允许我自我介绍。我是沙漠女巫。我来这里，是为了让你成为我的人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c27.405": {
+      "target": "小马轻笑了一声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c29.405": {
+      "target": "\"受宠若惊。但你来错地方表白了，小姐。这擂台是用来打架的，不是谈情说爱的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c31.405": {
+      "target": "沙漠女巫也报以微笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c33.405": {
+      "target": "\"有人可能会说这两者之间没什么区别。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c36.405": {
+      "target": "\"哈！真诗意。那么，小姐，你是来寻欢作乐的吗？就算你是位女士，也不意味着菲莉会温柔对待。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c38.405": {
+      "target": "女巫的笑容更大了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c40.405": {
+      "target": "\"没错，我确实是位女士。你能认出这点真是太好了……我越来越喜欢你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c43.405": {
+      "target": "菲莉皱起眉头。这感觉有点不对劲……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c45.405": {
+      "target": "\"这不是玩笑，小姐。你在亵渎锦标赛。如果你想要战斗，菲莉很乐意在正式比赛中与你较量。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c47.405": {
+      "target": "\"啊，恐怕我没兴趣理会这种琐事。我更像那种'想去哪就去哪，想拿什么就拿什么'的女士，你明白的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c50.405": {
+      "target": "\"呵呵，真是合我胃口的女人！好吧！菲莉不明白，但如果你想要战斗，那就来吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c52.405": {
+      "target": "菲莉摆好架势，面对这位新来者。像她这样看起来弱不禁风的人……她不会真的认真跟她打吧？不过，外表可能具有欺骗性……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c57.405": {
+      "target": "菲莉冲了上去！女巫没有反抗，任由她锁住自己的脖子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c59.405": {
+      "target": "\"让你睡一觉吧，女士！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c61.405": {
+      "target": "她用力压迫她的脖子，切断了她的血液循环！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c70.405": {
+      "target": "*咔嚓*",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c72.405": {
+      "target": "一声令人骨寒的声音。女巫的头耷拉下来，以一个不可能的角度悬着……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c77.405": {
+      "target": "\"什么……！？我……我不是故意的……她……她只是……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c79.405": {
+      "target": "菲莉迅速松开了手。你可以从她的声音中听出恐慌，她试图理解刚才发生了什么。观众席上传来尖叫声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c83.405": {
+      "target": "女巫的身体瘫软在她怀里。她尽可能轻柔地把她放下，尽管已经太迟了。她的脸色惨白。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c85.405": {
+      "target": "人群陷入了沉默。没人知道该怎么办。所有人都僵住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c90.405": {
+      "target": "在那死寂中，一个声音开始大笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c92.405": {
+      "target": "\"呵呵呵呵……好强……真的好强。多么美妙……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c97.405": {
+      "target": "菲莉向后一缩，女巫的身体动了！她坐起来，抬起手臂，把头推回原位！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c99.405": {
+      "target": "她站起身，调整了一下帽子，拍了拍身上的灰尘，然后转向菲莉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c103.405": {
+      "target": "“那是……把戏？很有趣。你是个熟练的玩笑家，女士。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c105.405": {
+      "target": "与她的话相反，菲莉完全没有笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c107.405": {
+      "target": "“哎呀，你生气了？我只不过站在这里，脖子被扭断了而已。如果说哪一方受了委屈，那也应该是我，你不觉得吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c109.405": {
+      "target": "她开始咯咯地笑，以一种真正令人不安的方式转动着头。真是个 creepy 的生物..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c112.405": {
+      "target": "菲莉怒目而视。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c114.405": {
+      "target": "“够了。决赛很快就要开始了。我不想再搞这些无聊的把戏。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c118.405": {
+      "target": "她开始走开，但女巫跟在她身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c120.405": {
+      "target": "“都这样了，你就打算这么走了？得了吧，粗野也要有个限度，你知道吗……没人教过你吗？一旦开始跳舞，就有义务跳到结束~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c122.405": {
+      "target": "她伸手抓住菲莉的手腕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c129.405": {
+      "target": "菲莉立刻做出反应！她反手抓住女巫的手腕，将其扭成一个凶狠的臂锁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c131.405": {
+      "target": "“别。惹。我。菲莉现在非常生你的气。如果你想跳舞，那就自己跳吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c133.405": {
+      "target": "女巫的手臂被扭成一个可怕的角度。那肯定不舒服……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c138.405": {
+      "target": "“不然呢？你会……折断我的手臂？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c140.405": {
+      "target": "女巫向菲莉的臂锁靠过去，压在自己被困的手臂上..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c142.405": {
+      "target": "“嘿！住手！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c147.405": {
+      "target": "又是一阵令人揪心的声音。观众中有人晕倒了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c149.405": {
+      "target": "女巫的手臂松松垮垮地垂在身侧，明显脱臼了。然而她却疯狂地咯咯笑着，仿佛没有承受剧痛一般！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c153.405": {
+      "target": "“……你……是什么？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c155.405": {
+      "target": "菲莉皱起眉头，看起来恶心欲吐。她后退几步，意识到这不是一个可以轻视的对手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c160.405": {
+      "target": "\"哦不。不不不。你不能后退。如果你后退，我可能会觉得你怕我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c162.405": {
+      "target": "如果你害怕，那我可能就会开始把你当成'猎物'。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c164.405": {
+      "target": "如果那样的话，那么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c168.405": {
+      "target": "\\c[10]……我可能会变成'捕食者'……\"\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c173.405": {
+      "target": "她邪恶地笑着，手臂无力地垂着，开始朝菲莉走去。菲莉尽管刚刚听到那些话，还是本能地行动……后退了一步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c178.405": {
+      "target": "\"啊……你又这样了。你怕我，对吧？就像其他所有人一样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c180.405": {
+      "target": "尽管……我是个淑女……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c187.405": {
+      "target": "然后，她邪恶地咯咯笑着，扑向菲莉，四肢张开，像一只扭曲的蜘蛛！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c189.405": {
+      "target": "\"呃啊..！滚开！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c191.405": {
+      "target": "菲莉试图把女巫推开！她试图把她摔倒在地并压制住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c195.405": {
+      "target": "女巫的肢体可怕地在菲莉身上爬行！她的胳膊和腿似乎在伸长，以不自然的角度弯曲，缠绕住她的猎物！即使从你所在的位置，你也能看到菲莉眼中的恐惧，她正努力控制住这股难以理解的力量！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c197.405": {
+      "target": "\"嘎啊！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c199.405": {
+      "target": "女巫的四肢收紧，将菲莉碾碎在它们扭曲的怀抱中！冠军面对这个邪恶的敌人无能为力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c205.405": {
+      "target": "\"猎物……捕获了~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c207.405": {
+      "target": "竞技场内出现了一个闪烁的传送门！女巫朝它走去，带着被缠住的菲莉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c209.405": {
+      "target": "她一个敏捷的动作跳进传送门，消失在视线中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c214.405": {
+      "target": "慢慢地，随着人们回过神来，竞技场恢复了声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e40.p0.c216.405": {
+      "target": "既然冠军被绑架了，锦标赛会怎么样呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c4.405": {
+      "target": "\\c[4]开发者注：下一部分还没完成。请在未来版本中再来！\\c[0]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c7.405": {
+      "target": "进入传送门？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c8.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c8.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c24.405": {
+      "target": "\"嗯？你也要进去吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c26.405": {
+      "target": "野猫满怀希望地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c28.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c28.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c33.405": {
+      "target": "\"好、好吧！那我也来！我叫金。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c35.405": {
+      "target": "不是'金大人'？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c41.405": {
+      "target": "\"不、不是，那是口误。就是金。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c43.405": {
+      "target": "你告诉了他你的名字。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c48.405": {
+      "target": "\"好的！随时可以出发，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c55.405": {
+      "target": "\"哦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c61.405": {
+      "target": "\"嗯？老师也要进去吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c63.405": {
+      "target": "金满怀希望地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c65.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c65.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e41.p0.c70.405": {
+      "target": "\"好、好吧！那我也来！我跟在你后面，老师！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c77.405": {
+      "target": "\"哦。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c94.405": {
+      "target": "看起来你可以穿过这个传送门。但也许你应该先去看看`term。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c9.405": {
+      "target": "\"随时可以出发，老师！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c13.405": {
+      "target": "\"随时可以出发，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c22.405": {
+      "target": "\"我必须面对恐惧……我必须面对恐惧……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c34.405": {
+      "target": "`term躺在这里。你扶他起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c41.405": {
+      "target": "\"哎哟喂……！我以为我要死了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c43.405": {
+      "target": "他看到发生了什么吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c47.405": {
+      "target": "\"是、是的……那真是太吓人了。那是什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c49.405": {
+      "target": "你不知道。但是，传送门还在那里。如果你想的话，大概可以跟着他们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c55.405": {
+      "target": "\"……作为一个战士，我无法原谅那个女人！她把比赛搞得一团糟，像那样搅乱了所有事！作为决赛选手之一，你也这么觉得，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c57.102.0": {
+      "target": "感同身受",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e42.p0.c57.102.1": {
+      "target": "不这么觉得",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e42.p0.c62.405": {
+      "target": "你也不能原谅她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c64.405": {
+      "target": "\"没错！我们不能让她就这么跑了！我们应该跟着她，救出冠军！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c69.405": {
+      "target": "那就这么定了。你和金要追那个女巫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c71.405": {
+      "target": "\"我跟在你后面，老师！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c84.405": {
+      "target": "\"……作为一个战士，我无法原谅那个女人！她把比赛搞得一团糟，像那样搅乱了所有事！作为决赛选手之一，你也这么觉得，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c86.102.0": {
+      "target": "感同身受",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e42.p0.c86.102.1": {
+      "target": "不这么觉得",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e42.p0.c91.405": {
+      "target": "你也不能原谅她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c93.405": {
+      "target": "\"没错！我们不能让她就这么跑了！我们应该跟着她，救出冠军！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c99.405": {
+      "target": "那就这么定了。你和那个金要追那个女巫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c101.405": {
+      "target": "\"啊，其实只是金，没有'那个'。那是我的真名。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c107.405": {
+      "target": "你告诉了他你的名字。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e42.p0.c109.405": {
+      "target": "\"好了！随时可以出发，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c3.405": {
+      "target": "你不能说自己对此有什么特别强烈的感受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c5.405": {
+      "target": "\"什……？你……你的战士精神呢？别告诉我你满足于不战而胜！明明你这么强！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c9.405": {
+      "target": "好……好吧……但我不能就这么算了。即使……我可能完全不是对手。我……我还是要去追他们……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e43.p0.c11.405": {
+      "target": "他看起来像是在鼓起勇气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c0.108t": {
+      "target": "金",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e44.p0.c6.405": {
+      "target": "\"我会看你的比赛，老师！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

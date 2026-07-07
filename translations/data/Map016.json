@@ -1,0 +1,333 @@
+{
+  "_meta": {
+    "sourceFile": "Map016.json",
+    "entryCount": 46,
+    "translatedCount": 46,
+    "updatedAt": "2026-07-06T18:34:18.087Z",
+    "formattedAt": "2026-07-06T18:34:59.460Z"
+  },
+  "entries": {
+    "e1.p0.c0.108t": {
+      "target": "废弃实验室",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.320": {
+      "target": "废弃小镇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e4.p0.c8.405": {
+      "target": "你走出实验室，来到街上。这里……看起来不太妙。汽车横七竖八地散落在路上，许多都撞上了建筑物、路灯或其他车辆。建筑物本身也处于不同程度的失修状态，许多窗户要么被木板封住，要么破碎不堪。坑洼遍布街道，向下通往漆黑的深渊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "你检查了几辆车，看有没有有用的东西；有些锁着，有些开着或因为窗户破损可以打开，绝大多数都被洗劫一空或装着垃圾，而且所有车要么油量不足，要么油箱空空。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "你周围看不到任何人。但你感觉这里并非只有你一人。不过，谁会住在这样的地方呢，他们又是你想遇到的那种人吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.405": {
+      "target": "一个衣着暴露的女孩从阴影中走出，挥舞着一把刀。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c9.405": {
+      "target": "“要钱还是要命！”她喝道！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.102.0": {
+      "target": "对抗她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c11.102.1": {
+      "target": "说服她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c20.405": {
+      "target": "等等，你认出了那张厚脸皮！那不是艾莉莎吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "“呃！`n-name`！？你在这里干什么！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "这正是你想问她的！她以为自己是在干什么，又在抢劫别人？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c28.405": {
+      "target": "“嘿，我做什么是我的事！账单要付，你知道的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c30.405": {
+      "target": "什么账单？她明明一直白吃白喝卡西的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "“所以我得赚点钱来付我那份！看，我不是白吃白喝的！我也能派上用场！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "啊，原来她是想这么做。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "那她应该不介意你把这事告诉卡西吧？她肯定会为艾莉莎选择的为家庭做贡献的方式感到兴奋的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "“啊！？你不会吧！？你知道她一点也不会兴奋的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "……反正她把钱给卡西的时候，卡西不会问她钱是从哪来的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "“我就说我在哪里捡到的！别告诉她！你……你这个告密者！你这个叛徒！……你这个假正经！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "你开始朝卡西的安全屋走去。艾莉莎迅速丢下刀，扑倒在你脚边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c53.405": {
+      "target": "“等等等等，不，求你了！对不起，我什么都愿意做！只要别告诉她这些事！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c55.405": {
+      "target": "嗯，你可以考虑闭上嘴……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c56.102.0": {
+      "target": "假装你会告诉她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c63.405": {
+      "target": "……不，你应该把这件事告诉卡西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c65.405": {
+      "target": "\"哇！？但你刚才还说你会考虑不这么做！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c67.405": {
+      "target": "没错，经过仔细考虑，你决定还是告诉她比较好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c69.405": {
+      "target": "\"为什么！？事情不该是这样的！你应该考虑不这么做，然后就不做了！你这是在倒退！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c73.405": {
+      "target": "……也许她说得有道理。好吧，那你不告诉她了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c75.405": {
+      "target": "\"啊！真、真的吗？你总算说人话了！好好好。只要我们达成一致！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c79.405": {
+      "target": "其实，转念一想，你必须告诉她。没错。毫无疑问。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c81.405": {
+      "target": "\"哇啊啊啊！？你又改变主意了！你是故意的吧！你就是故意的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c83.405": {
+      "target": "当你准备离开时，艾丽莎抱住你的脚踝，抽泣着，哀求着，看起来可怜极了。继续这样戏弄她也没关系，对吧？这不会让你变成坏人，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c89.405": {
+      "target": "突然，她跳了起来，看起来像是恍然大悟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c91.405": {
+      "target": "\"我知道了！如果你不告诉她，我就把我赚的一半分给你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c93.405": {
+      "target": "她到现在赚了多少？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c99.405": {
+      "target": "\"……可、可能有好几百！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c101.405": {
+      "target": "但实际上呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c104.405": {
+      "target": "\"……还没赚到！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c109.405": {
+      "target": "\"你大概太在意我最后说的那句话了，所以让我提醒你，我还说了‘可能有好几百！’想想看！到一天结束我可能就有很多钱了！我充满了无限的潜力！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c113.405": {
+      "target": "……你那同情的眼神是什么意思！？别这样！立刻停下！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c119.405": {
+      "target": "她就不能找个更正当的赚钱方式吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c121.405": {
+      "target": "“但我没有别的办法。抢劫差不多是我唯一会做的事了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c123.405": {
+      "target": "她连那件事都做不好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c127.405": {
+      "target": "“呃！你干嘛要说这么刻薄的话！？好吧！我抢劫确实很烂！我再也不抢劫了！我这辈子就当个没用的、白吃白喝的宠物好了！主人心地善良，就算我又没用又白吃白喝，她也不会把我赶出去挨冻的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c131.405": {
+      "target": "说完，艾莉莎跑开了，愤怒地大喊着自己没用、没有技能。看来她已经彻底放弃做任何有用的事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

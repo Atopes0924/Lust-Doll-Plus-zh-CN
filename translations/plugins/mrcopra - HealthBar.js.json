@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "sourceFile": "mrcopra - HealthBar.js",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:19.836Z"
+  },
+  "entries": {
+    "L284#0": {
+      "source": "Str",
+      "target": "力",
+      "line": 284,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L295#0": {
+      "source": "Nim",
+      "target": "敏",
+      "line": 295,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L306#0": {
+      "source": "Spe",
+      "target": "速",
+      "line": 306,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L317#0": {
+      "source": "Sen",
+      "target": "感",
+      "line": 317,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L327#0": {
+      "source": "Mys",
+      "target": "魔",
+      "line": 327,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L338#0": {
+      "source": "Res",
+      "target": "抗",
+      "line": 338,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L349#0": {
+      "source": "Ins",
+      "target": "意",
+      "line": 349,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L360#0": {
+      "source": "Ero",
+      "target": "色",
+      "line": 360,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L463#0": {
+      "source": "Credits",
+      "target": "金钱",
+      "line": 463,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    },
+    "L472#0": {
+      "source": "Location",
+      "target": "位置",
+      "line": 472,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    }
+  }
+}

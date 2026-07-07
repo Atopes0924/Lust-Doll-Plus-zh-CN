@@ -1,0 +1,580 @@
+{
+  "_meta": {
+    "sourceFile": "Map151.json",
+    "entryCount": 79,
+    "translatedCount": 79,
+    "updatedAt": "2026-07-06T18:34:18.504Z",
+    "formattedAt": "2026-07-06T18:35:00.182Z"
+  },
+  "entries": {
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.320": {
+      "target": "萨米",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣扎着从`enemy身下挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你无法挣脱`enemy的魔爪！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "不过她的抓握似乎正在减弱！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "`Enemy顾及你的状况，轻轻踢了一脚！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c21.405": {
+      "target": "`Enemy重重踢了一脚！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "`Enemy正弯腰俯身..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "`Enemy拍了拍自己的屁股，嘲弄着你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "\"来吧，你就这点本事吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c53.405": {
+      "target": "`enemy扑向你的双腿！你在最后一刻躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c56.405": {
+      "target": "\"哦？不错嘛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c67.405": {
+      "target": "`enemy扑向你的双腿！她把你摔倒，扭成四字形锁腿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c70.405": {
+      "target": "\"你现在是我的了，`name！认输吧，我会手下留情的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c77.122": {
+      "target": "你被`enemy的腿部锁住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're caught in `enemy's leglock!\""
+    },
+    "e13.p0.c13.405": {
+      "target": "`Enemy轻轻踢了一脚！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy重重踢了一脚！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.405": {
+      "target": "`Enemy正弯腰俯身..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "`Enemy抓住你的屁股，用力捏了一把！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c39.405": {
+      "target": "\"来啊，谁怕谁，你这色鬼！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c54.405": {
+      "target": "`enemy扑向你的双腿！你在最后一刻躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c57.405": {
+      "target": "\"哦？不错嘛！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c68.405": {
+      "target": "`enemy 扑向你的双腿！她把你拽倒，扭成一个四字形锁腿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c71.405": {
+      "target": "\"你现在是我的了，`name！叫叔叔，我就饶了你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c78.122": {
+      "target": "你被`enemy的腿部锁住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're caught in `enemy's leglock!\""
+    },
+    "e15.p0.c4.405": {
+      "target": "你转过身，对着萨米拍了拍屁股，邀请她来试试你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c8.405": {
+      "target": "你转过身，对着萨米扭了扭屁股，邀请她来试试你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c13.405": {
+      "target": "\"是不是太嚣张了？我会让你收回那些话！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c9.405": {
+      "target": "你和萨米扭打在一起，试图突破她的防守将她压制！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "...萨米失误了！你抓住机会，拉近距离将她绊倒，她翻滚着摔倒在地！你迅速绕到她身后骑在她身上，将她面朝下压制！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c14.405": {
+      "target": "\"啊！你从哪学的这招！？放开我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c21.122": {
+      "target": "你把Sammy面朝下按住，从后面抱住她！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're pinning Sammy face down, holding her from behind!\""
+    },
+    "e16.p0.c30.405": {
+      "target": "你和萨米扭打在一起，试图突破她的防守将她压制！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c32.405": {
+      "target": "...不行，她对你太谨慎了，你的摔倒尝试都被化解了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c35.405": {
+      "target": "\"想得美，但你可没那么容易抓住我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c4.405": {
+      "target": "萨米试图挣脱！你迅速将她牢牢压在身下！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c10.405": {
+      "target": "萨米躺在你身下，试图缓过气来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c17.405": {
+      "target": "萨米挣脱了你的压制！她迅速逃脱并站了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c20.405": {
+      "target": "\"太险了……我绝对不会再让你压制我了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c27.122": {
+      "target": "你与`enemy对峙！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e19.p0.c16.102.0": {
+      "target": "挑衅她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c16.102.1": {
+      "target": "和她摔跤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c24.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c14.405": {
+      "target": "`Enemy 脱下你的`term，露出你赤裸的双脚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c17.405": {
+      "target": "\"哎呀！这是什么？一双可爱的脚底，正等着被惩罚呢~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c33.405": {
+      "target": "`Enemy 用指尖搔痒你被困住的脚底！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c36.405": {
+      "target": "\"嘻嘻，痒痒痒！叫叔叔我就停手~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c53.405": {
+      "target": "`Enemy 撑住她的腿，痛苦地拉伸你的腿！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c56.405": {
+      "target": "\"你受得了吗？别担心，我不会弄坏的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c24.102.0": {
+      "target": "挠她的侧腰",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c24.102.1": {
+      "target": "挠她的腋窝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c24.102.2": {
+      "target": "脱掉她的上衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c24.102.3": {
+      "target": "揉她的胸部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c24.102.4": {
+      "target": "摸她的胯部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c24.102.5": {
+      "target": "按住她的腿",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e22.p0.c38.405": {
+      "target": "你手指滑到她裸露的侧腰，开始戳弄挠痒！她惊讶地弓起身子，尖叫着回应你的突袭！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c41.405": {
+      "target": "\"咿！这不公平！住手！啊哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c61.405": {
+      "target": "你按住她的手臂举过头顶，无情地挠她的腋窝！她在你身下挣扎，试图逃脱你挠痒的手指！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c64.405": {
+      "target": "\"嘿等等！不行！这是作弊！停——哈哈哈！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c79.405": {
+      "target": "你抓住萨米的胸罩，一把扯掉，让她的乳房弹了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c82.405": {
+      "target": "\"啊！搞什么鬼！？你完蛋了，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c97.405": {
+      "target": "你伸手隔着胸罩揉捏萨米的乳房！她在你的触碰下扭动身体，顽皮地抵抗着。 `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c103.405": {
+      "target": "你伸手揉捏萨米裸露的大乳房！她呻吟着回应你的触碰，装出一副恼火的样子。 `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c113.405": {
+      "target": "你把手滑进萨米的短裤里，隔着内裤揉搓她的阴蒂！她僵住了，无法控制地回应你对最私密处的刺激！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c116.405": {
+      "target": "\"嗯嗯！嘿——嘿，那里不能碰！该死，`name，你这个色鬼……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c128.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c4.102.0": {
+      "target": "挠她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c4.102.1": {
+      "target": "崇拜她的脚",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e23.p0.c18.405": {
+      "target": "你紧紧抓住萨米的赤脚，用指甲在她敏感的脚底上下搔刮！她扭动身体，尖叫着，歇斯底里地大笑！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c21.405": {
+      "target": "\"停下，停下！啊哈哈！别碰脚！别碰脚！！！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c28.122": {
+      "target": "脚",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"feet\""
+    },
+    "e23.p0.c36.405": {
+      "target": "你把脸埋进萨米柔软的脚底，舔舐和轻咬着棉花糖般的皮肤！她绷紧身体，忍不住因愉悦的感觉而呻吟！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c39.405": {
+      "target": "\"等等，停下……我的脚很敏感！你要是继续，我会……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c46.122": {
+      "target": "脚",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"feet\""
+    },
+    "e23.p0.c49.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c2.122": {
+      "target": "你被`enemy按住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're held down by `enemy!\""
+    },
+    "e26.p0.c4.405": {
+      "target": "你按住萨米，重新调整位置，趴在她腿上，用双臂环抱住她的腿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c7.405": {
+      "target": "\"什么！？这个姿势……等、等等，`name..！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c14.122": {
+      "target": "你把Sammy面朝下按住，抓住她的腿！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're pinning Sammy face down, holding her legs!\""
+    }
+  }
+}

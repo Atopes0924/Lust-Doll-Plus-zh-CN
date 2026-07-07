@@ -1,0 +1,657 @@
+{
+  "_meta": {
+    "sourceFile": "Map202.json",
+    "entryCount": 92,
+    "translatedCount": 92,
+    "updatedAt": "2026-07-06T18:34:18.690Z",
+    "formattedAt": "2026-07-06T18:35:00.465Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c5.405": {
+      "target": "你将魔力注入双眼，试图催眠 `enemy！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.405": {
+      "target": "`eThey似乎没有眼睛可以让你催眠！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野逐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.320": {
+      "target": "墓手",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c8.405": {
+      "target": "你面前的地面异常松软，看起来最近被人翻动过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c21.102.0": {
+      "target": "小心穿过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c21.102.1": {
+      "target": "贸然踏过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c21.102.2": {
+      "target": "让林尼背你",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c21.102.3": {
+      "target": "飞过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c27.405": {
+      "target": "你小心翼翼地选择路径，走在看起来安全坚实的地方。不久，地面变得稳固。你离开了那片松软的地面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c33.405": {
+      "target": "地下传来隆隆的轰鸣声！地面塌陷，你掉了下去！四周，可怕的鬼手从黑土中伸出，抓住了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c42.405": {
+      "target": "地下传来隆隆的轰鸣声！地面塌陷，你掉了下去！四周，可怕的鬼手从黑土中伸出，抓住了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c49.405": {
+      "target": "你让林尼背你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c51.405": {
+      "target": "她一直背着你，直到地面变得坚实，你们俩可以安全行走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c57.405": {
+      "target": "你让林尼背你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c59.405": {
+      "target": "……她不小心失手，把你摔了下来！你刚碰到泥土，鬼手就猛地伸出，抓住了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c66.405": {
+      "target": "你飞过那片可疑的土壤，将其抛在身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你竭尽全力挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "你挣脱了鬼手的束缚，迅速爬到了安全的地方！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "你竭尽全力挣扎扭动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c14.405": {
+      "target": "……你挣脱不了它们！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`enemy 用爪子抓向你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "许多只手抓住你的腿和裆部！它们在你挣脱之前好好摸了你一番！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "`enemy 四处走动，越来越近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "`enemy 四处走动，靠得非常近……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.405": {
+      "target": "`Enemy 试图抓住你！你迅速躲开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c49.405": {
+      "target": "`Enemy 抓住你的脚踝猛拉！你失去平衡摔倒在地，瞬间被更多只手淹没！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c50.122": {
+      "target": "多只手正把你按住！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"Multiple hands are holding you down!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy 看起来慌乱不安。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公、公平竞争！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy 用爪子抓伤了你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "最后一只墓穴之手缩回土中。片刻间，隆隆声消失，墓地重归寂静。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c17.102.0": {
+      "target": "与林尼一起的手群",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c17.102.1": {
+      "target": "手群",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c27.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e20.p0.c6.405": {
+      "target": "`enemy 剥光了你的衣服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c12.405": {
+      "target": "`enemy 剥光了你下半身的衣物！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c22.405": {
+      "target": "手抓住你的鸡巴和`balls，玩弄你最敏感的部位！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c26.405": {
+      "target": "手指伸进你的小穴，沿着内壁摩擦！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c38.405": {
+      "target": "`enemy 剥光了你的衣服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c45.405": {
+      "target": "无数只手抚摸揉捏你暴露的胸部，一边猥亵你，另一边让你应接不暇！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c55.405": {
+      "target": "手在你裆部和屁股周围又捏又揉……让你兴奋起来……`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c64.405": {
+      "target": "无数只手捏着你的大腿内侧和臀部，还在你的腋窝里挠痒痒！你扭动着身体， uncontrollably 大笑起来！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c69.405": {
+      "target": "你受不了了！那些手不停地戳弄和捏弄你敏感的部位，迫使你扭动和翻滚！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c11.405": {
+      "target": "片刻之间，你和林妮就被无数只手包围，它们把你们俩拖倒在地，撕掉你们的衣服，紧紧贴在你们身上。林妮挣脱开来，试图飞起来，但手很快抓住了她的脚踝和尾巴，把她摔在你身上，把你压得仰面朝天。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c13.405": {
+      "target": "\"啊！对、对不起，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c15.405": {
+      "target": "她试图站起来，但很快发现自己动弹不得，多只手缠绕着她，把她紧紧地压在你身上。你感觉到她的乳房在你身上挤压，她挣扎着想要摆脱束缚，却无法让它们松开。公平地说，你自己也好不到哪去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c19.405": {
+      "target": "\"哦天哪，我的尾巴！别碰我的尾巴！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c21.405": {
+      "target": "林妮突然叫出声来，脸上露出矛盾而愉悦的表情。她开始更剧烈地扭动，当这也没能让她获得自由时，她开始用力地把脸蹭在你的胸口，试图忍受那些手此刻对她的尾巴所做的一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c23.405": {
+      "target": "当然，那些手也没有忘记你。你的四肢都被多只强壮的手和手指按住，无论你怎么挣扎似乎都无法撼动它们。尽管如此，你还是忍不住扭动和挣扎，因为有那么多手在你那么多敏感的地方戳弄和捏弄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c25.405": {
+      "target": "更糟的是，它们似乎在学习在哪里戳弄和捏弄能引起你更强烈的反应。有几只手已经发现快速捏你的腰侧和臀部会让你弓起身子尖叫，现在它们就不放过那些地方了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c27.405": {
+      "target": "它们还令人不适地执意要摸你的裆部和揉搓你的生殖器，从她脸上的表情来看，林妮也是如此。一只手在你的会阴和大腿内侧上下抚摸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c30.405": {
+      "target": "另一只手快速地捏弄和拉扯你的睾丸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c34.405": {
+      "target": "其他的手抓住并玩弄你的性器，互相争夺那里的空间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c39.405": {
+      "target": "你的阴茎，仅仅因为身体受到刺激而勃起，被手不断地抓握和撸动。一只手捏住你的包皮，把它拉到龟头上面，然后被另一只手推开，那只手撸动并摇晃你的肉棒，接着又来了一只手也开始玩弄它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c43.405": {
+      "target": "你的肛门和阴道被无数根手指侵入，它们插入你的腔道，一遍又一遍地抠弄，然后被其他也想对你做同样事情的手推开。手指在你的入口处挑逗，手指尽可能深地插入，手指离开你的身体，只为另一组手指来攻击你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c50.405": {
+      "target": "突然，林妮的脸皱了起来，然后她爆发出大笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c52.405": {
+      "target": "\"嘎哈哈！不——不要！别碰脚！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c54.405": {
+      "target": "你只困惑了一瞬间。然后，手指在你脚底挠痒痒的感觉让你猛地一颤，接着也笑了起来。你立刻试图抑制住自己的反应，但为时已晚。好像你们俩的麻烦还不够多似的，现在又有手按住你和林妮的脚踝，挠你们的脚底。它们沿着你的足弓和脚跟爬行，钻进脚趾间的缝隙。一只手把你的脚趾向后扳，拉伸你脚底的皮肤，让其他手用粗糙的指尖在上面乱画，让你哭喊着求饶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c61.405": {
+      "target": "在被手猥亵和林妮不断在你身上磨蹭之间，你的身体做出了非常自然的反应。也就是说，它很快就兴奋起来，几分钟内就准备高潮。尽管那些手很笨拙，但它们轻易地让你们俩达到了高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c63.405": {
+      "target": "然后，令你们俩懊恼的是，它们继续在你们高潮后的恍惚中猥亵你们，很快又朝着下一次高潮进发。无论你怎么挣扎，你们俩都无法挣脱它们的掌控，只能被迫忍受，它们一次又一次地猥亵你们直到高潮，丝毫没有停下来的迹象。你越来越惊恐地意识到，尽管这些手表现出了一点智能，但它们只是被附魔的构造体，很可能只会一直做它们正在做的事情，直到附魔它们的魔法耗尽。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c65.405": {
+      "target": "就你们俩所知，那可能还要很久……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c76.405": {
+      "target": "过了一会儿，他们放你们俩走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c78.405": {
+      "target": "“呃……真是场锻炼……我浑身酸痛……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "转眼间，你被无数只手按倒在地，它们撕扯你的衣服，紧紧缠住你，让你无法爬走。它们把你仰面按住，抓住你的四肢、头部和躯干各处，而其他手则汇聚到你身上，随意摆弄你被困住的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c9.405": {
+      "target": "你睁大眼睛看着，它们爬上来一把抓住你，从四面八方挤压、摆弄、拉扯你。你感到它们戳弄你，抚摸你的全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c13.405": {
+      "target": "你的乳房立刻被淫邪的手袭击，用力抓扯、挤压、掐捏。你感到它们的手指按压，抓得你喘不过气来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c18.405": {
+      "target": "你的阴茎很快被众多手攻击，被挤压揉搓到勃起。它们粗暴地抓住你的茎身，笨拙地套弄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c23.405": {
+      "target": "无数手指在你的小穴里外戳刺，不给你片刻休息，持续按压，似乎永不疲倦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c28.405": {
+      "target": "你的睾丸不断被挤压拉扯，成为攻击你的众多手的易得目标。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c32.405": {
+      "target": "你被这么多手包围，身上根本容不下它们全部。就连你的头顶也被一只找不到其他地方骚扰你的手粗鲁地抚摸着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c36.405": {
+      "target": "然后事情发生了。一只手戳到你侧腰一个特别敏感的地方，你发出一声咯咯的尖叫。你没当回事，但当同样的动作让你再次退缩尖叫时，所有手都暂时停了下来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c38.405": {
+      "target": "起初你很困惑。按住你的手没有松开。但其他手放开了你，而且奇怪地后退了一小段距离。你看着，不明白为什么你的行为导致了这种反应，但也抱有一丝希望，也许它们要放你走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c40.405": {
+      "target": "一只静止的手开始移动，手指以明显的方式扭动。然后另一只，又一只。它们一个接一个都开始做同样的动作。你很快明白了它们打算做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c43.405": {
+      "target": "你惊恐地睁大眼睛，摇头恳求它们不要这样做。这是徒劳的。它们不给你任何准备时间，扑向你无助的身体，但这次不是抓扯，而是挠痒。挠你的臀部、侧腰、脖子、手臂和腿。它们抬起你的手臂，把骨感的手指伸进你的腋窝。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c46.405": {
+      "target": "它们向后扳你的脚趾，像蜘蛛一样用指甲在你伸展开的脚底上下刮擦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c50.405": {
+      "target": "它们逗弄你的耳朵、大腿和膝弯，以及它们能碰到的几乎所有地方。你甩动头和四肢，疯狂地咯咯笑，感觉难以忍受的痒感快让你发疯。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c52.405": {
+      "target": "在挠痒引发的疯狂中，你辨认出",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c55.405": {
+      "target": "你勃起的阴茎被快速抽动",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c59.405": {
+      "target": "你的小穴被快速指插",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c63.405": {
+      "target": "来自一只不挠痒的手。当全身被恶毒的挠痒手攻击时，很难从中感到快感。你也不确定是否想以这种方式达到高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c67.405": {
+      "target": "无论如何，快感开始压倒痒感，所有抚摸你的手指，虽然仍有些痒，也开始变得愉悦。你的笑声让位给呻吟，音调迅速升高。直到一切突然达到顶峰，你猛烈高潮，身体折磨得到无比幸福的解脱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c70.405": {
+      "target": "但……这只是暂时的。它们并没有停止挠你，没过多久，难以忍受的感觉又回来了，而且在高潮后的敏感状态下，感觉更加难以忍受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c72.405": {
+      "target": "你紧闭双眼，屈服于自己无助的笑声，祈祷它们很快就会厌倦折磨你。它们总得停下来的……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c74.405": {
+      "target": "……对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c79.405": {
+      "target": "这一切都非常笨拙，与其说是挑逗，不如说是粗暴。然而，仅仅是被抓和揉搓的频率之高，就开始让你感到愉悦和兴奋。你试图坚持，但很快，这开始提升你的性欲，直到你的身体不由自主地做出反应。之后没过多久，粗暴的",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c82.405": {
+      "target": "抽动你的阴茎让你达到高潮，你将精液射入无情猥亵你的那堆手中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c86.405": {
+      "target": "手指插入你的小穴让你达到高潮，你喷溅到无情猥亵你的那堆手中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c90.405": {
+      "target": "你的解脱只持续了一小会儿。令你沮丧的是，它们并没有放开你，而是继续摆弄你，不给你任何恢复的时间。无法逃脱，你别无选择，只能任由它们对你为所欲为，并希望这一切能尽快结束……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c102.405": {
+      "target": "最终，你从它们的掌握中被释放出来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

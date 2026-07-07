@@ -1,0 +1,697 @@
+{
+  "_meta": {
+    "sourceFile": "Map212.json",
+    "entryCount": 98,
+    "translatedCount": 98,
+    "updatedAt": "2026-07-06T18:34:18.746Z",
+    "formattedAt": "2026-07-06T18:35:00.546Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "锁着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "锁着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "睡觉",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c5.405": {
+      "target": "你最好先上楼看看你的食物情况会怎样。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c9.405": {
+      "target": "去睡觉？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c10.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c17.405": {
+      "target": "你试着睡觉，但你实在太饿了……！你需要吃点东西！什么都行！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c21.405": {
+      "target": "你安顿下来睡觉。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c66.405": {
+      "target": "你的胃在你准备好之前就叫醒了你。你……真的需要吃点东西。非常需要。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c82.405": {
+      "target": "你有一阵子没洗澡了。感觉有点脏兮兮的，不舒服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c84.405": {
+      "target": "也许你应该问问卡西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "你被某人轻轻推醒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "“嘿，`name……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c11.405": {
+      "target": "是卡西。你坐起来转向她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c13.405": {
+      "target": "“我得到了堂主的许可来看你。你还好吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c15.405": {
+      "target": "你没事，至少现在没事。你问她怎么样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c17.405": {
+      "target": "“我没事。对不起把你卷进来了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c19.405": {
+      "target": "嗯，是你搞砸了，把自己弄被抓了。你们俩有没有办法逃出去？肯定有办法，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c21.405": {
+      "target": "“我不知道……我之前是利用堂主对我宽容才逃走的。我觉得不会再有机会了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c25.405": {
+      "target": "你也做不了什么，你的东西被拿走了，手臂几乎一直被绑着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c27.405": {
+      "target": "“对不起……坚持住。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "她依偎在你身边的小床上。你重新躺下，思考着你和她的未来会怎样……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "当你醒来时，卡西已经不在了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "你也感到饿了。如果他们要把你关在这里当囚犯，至少会给你吃的吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c4.405": {
+      "target": "你被牢房门打开的声音惊醒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c8.405": {
+      "target": "又是那两个门卫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.405": {
+      "target": "\"起床了，`name！准备好再来点乐子了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c14.405": {
+      "target": "……有两个暴徒。你急忙坐起来。你认出了他们。你试图潜入藏身处时，他们正在门口守卫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c16.405": {
+      "target": "\"你上次可把我们整惨了，是吧？嘿嘿，该报仇了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c23.405": {
+      "target": "他们扑向你，按住你，轮流干你的屁股直到满足。作为囚犯，你只能忍受……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c25.405": {
+      "target": "完事后，他们把你留在那里恢复。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "墙边放着一个靠垫，旁边有一盒纸巾。上方墙上有一个腰部高度的小软洞。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.102.0": {
+      "target": "与唐的手下一起使用",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c5.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c2.405": {
+      "target": "……看着这个，你产生了一个非常恶心的想法，或许能减轻卡西的负担。但非常时期需要非常手段。精液大部分是蛋白质，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c9.405": {
+      "target": "你上楼去问唐，是否可以用那个欢愉洞房间和他的手下一起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "\"嘿嘿，怎么了？喉咙痒了？当然可以，你想用就用吧。我允许了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "卡西好奇地看着你，无疑在想你在打什么主意。但她什么也没说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "现在，你可以尝试用这种方法让自己……'吃饱'。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c3.405": {
+      "target": "他进了对面的房间。片刻后，他的鸡巴从洞里向你伸出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.102.0": {
+      "target": "不情愿地做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c4.102.1": {
+      "target": "充满爱意地做",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c14.405": {
+      "target": "尽管你非常不想这么做，但为了生存你需要食物……如果这能被称为‘食物’的话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c16.405": {
+      "target": "你跪下来，把脸凑近面前那根抽搐着的恶心鸡巴。它的样子和臭味让你皱起鼻子。你闭上眼睛，尽力压下作呕的冲动。最好赶紧完事……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "不知怎的，你竟然能忍受把他那根肮脏的鸡巴含在嘴里，直到完成任务。之后你费了很大意志力才没把他咸腥的白浊吐出来，并提醒自己这可能是接下来一段时间里唯一的食物。这个念头让你咽了下去，但也让你迅速消沉……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "完事后，那个暴徒回到了楼上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "没理由不让自己享受一下。你扑向那根搏动的大肉棒，用湿吻和唇部按摩来取悦它！你把那根肉棒含进嘴里，用舌头打磨它，直到它被你的口水弄得闪闪发亮，然后你继续下去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c36.405": {
+      "target": "你对这件事的热情很快感染了这个幸运的家伙。他立刻在你嘴里爆发了！你贪婪地全部吞下，然后继续吸他，直到全部榨干。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c38.405": {
+      "target": "完事后，那个暴徒回到了楼上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "今天就到这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "你上楼去，试图魅惑某人和你一起下楼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.405": {
+      "target": "……似乎没人想接受你的提议。你应该晚点再试一次吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.102.0": {
+      "target": "暂时放弃",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c20.102.1": {
+      "target": "乞求",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c27.405": {
+      "target": "饥饿的绞痛告诉你不能再等了。如果不尽快吃点东西进去，你的胃可能会开始消化自己……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "你只能等到有人愿意被伺候为止。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c41.405": {
+      "target": "你还没吃够！你四处游荡，用疯狂的眼神纠缠着男人们！这里总有人想要被口交吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c43.405": {
+      "target": "不管你想哄谁，都没人有兴致。最后，有个人把吃剩的饭菜给了你，大概只是想让你闭嘴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c44.102.0": {
+      "target": "吃掉",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c44.102.1": {
+      "target": "不要",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c49.405": {
+      "target": "终于有真正的食物了！虽然是剩饭，但在目前饥饿到神志不清的状态下，你根本不在乎。你埋头狼吞虎咽，很高兴肚子里终于有了点实在的东西。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.405": {
+      "target": "吃完后，你回到了楼下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c56.405": {
+      "target": "你要的是鸡巴，不是剩饭！看来今天没人会和你做了，你最好等到明天再试。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c64.405": {
+      "target": "你放下自尊，开始恳求跟她一起下楼。刚一开口，你就感到脸颊发烫。这……真是丢人丢到家了。为什么你非得求着给这些恶心的暴徒口交不可？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c66.405": {
+      "target": "但你还是得吃饭。而且你现在就得吃，越快越好。你告诉自己，这只是为了生存；不代表别的什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c69.405": {
+      "target": "看到你如此可怜的模样，其中一个暴徒起了恻隐之心，跟你一起下了楼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c79.405": {
+      "target": "过了一会儿，其中一个暴徒决定跟你走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "你在牢房里打发时间时，卡西来看你了。她……看起来状态不太好。她脸颊泛红，汗涔涔的。她似乎连站着都很困难。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "\"嘿——嘿，`name……抱歉打扰你了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "嗯，你现在也没什么要紧事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c14.405": {
+      "target": "\"对……嗯……也是。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c17.405": {
+      "target": "她在入口处局促不安地站着，似乎不确定该不该进来。你向她招手，邀请她坐在你旁边。她犹豫了一下，然后接受了你的邀请。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "\"`Name，我呃...需要问你...-一些事情。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c21.405": {
+      "target": "她脸涨得通红。你问她还好吗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.405": {
+      "target": "\"是——是的！……不，我不好……我真的……需要你帮我。非常需要……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c25.405": {
+      "target": "你看得出来。而且……你大概知道是什么事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c29.405": {
+      "target": "你依偎过去，用上半身把她推倒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c31.405": {
+      "target": "\"`N-Name..！我-\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c33.405": {
+      "target": "你用嘴唇让她安静下来。无需言语。她应该放松，让你来处理这件事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c35.405": {
+      "target": "\"好吧……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c37.405": {
+      "target": "你凑近，亲吻她的脖子。你赤裸的身体贴着她，感受着她柔软颤抖的身躯。她真的太小了，你几乎怕会压坏她。但她紧紧抱着你，也许她也害怕，怕你会这么想而试图离开她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c42.405": {
+      "target": "你和她做爱，让她暂时逃离这个地方。之后，两人在小床上相拥而眠……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c51.405": {
+      "target": "你从睡梦中被叫醒。一个暴徒站在那里。他摇晃着卡西，把她弄醒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c53.405": {
+      "target": "\"嘿，起来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c55.405": {
+      "target": "\"……怎么回事？`Name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c62.405": {
+      "target": "你问他这是怎么回事。他扔给你和卡西几件破旧斗篷，然后让你们转身，好解开你的手铐。接着，他解开了卡西的项圈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c64.405": {
+      "target": "\"我带你们俩离开这里。快点，我们时间不多了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c66.405": {
+      "target": "……等等，你没听错吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c68.405": {
+      "target": "\"闭嘴，跟我来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c79.405": {
+      "target": "你和卡西迅速穿上斗篷，跟了上去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c87.405": {
+      "target": "你从睡梦中被叫醒。其中一个暴徒在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c89.405": {
+      "target": "\"嘿，起来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c93.405": {
+      "target": "你问他这是怎么回事。他扔给你一件破旧斗篷，然后让你转身，好解开你的手铐。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c95.405": {
+      "target": "\"我带你离开这里。快点，我们时间不多了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c97.405": {
+      "target": "……等等，你没听错吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c99.405": {
+      "target": "\"闭嘴，跟我来。卡西已经在外面了。她在等你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c108.405": {
+      "target": "你迅速穿上斗篷，跟了上去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

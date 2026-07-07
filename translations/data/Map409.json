@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map409.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:19.396Z",
+    "formattedAt": "2026-07-06T18:35:01.701Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "电梯现在不工作。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"所有楼层都收回来了，可我们还没把浴室弄回来。每次我要上厕所，都得下三层楼去公共厕所，然后回来，再爬那三层楼。照这样下去，我可能得带个尿瓶来上班了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "还有，为什么这栋楼的浴室在六楼？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"好吧，第一次还挺好笑，但适可而止。出去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "...还有，别在里面尿尿！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"好吧，第一次还挺好笑，但适可而止。出去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "...还有，别在里面尿尿！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

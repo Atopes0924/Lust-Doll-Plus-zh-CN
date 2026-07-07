@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map069.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:18.266Z",
+    "formattedAt": "2026-07-06T18:34:59.722Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "纹身店",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "快乐按摩",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c0.108t": {
+      "target": "恶魔之饮",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c11.405": {
+      "target": "你注意到有人走在你前面。她身上的衣服看起来异常眼熟……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.405": {
+      "target": "那是小鹿，对吧？她在贫民窟做什么？看起来她正要走进西南方向的那栋楼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c20.405": {
+      "target": "如果没看错的话，那是……“刑架”俱乐部的大楼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"也给我按摩一下吧，琳琳……❤️\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

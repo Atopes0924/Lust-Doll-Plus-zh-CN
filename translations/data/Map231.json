@@ -1,0 +1,1159 @@
+{
+  "_meta": {
+    "sourceFile": "Map231.json",
+    "entryCount": 164,
+    "translatedCount": 164,
+    "updatedAt": "2026-07-06T18:34:18.817Z",
+    "formattedAt": "2026-07-06T18:35:00.653Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "小精灵",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e2.p0.c27.102.0": {
+      "target": "交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c27.102.1": {
+      "target": "握住她的手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c27.102.2": {
+      "target": "和琳妮一起握住她的手",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c45.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c7.405": {
+      "target": "你来到主卧室。不过，唯一像卧室的部分只有角落里那张床。房间的其他地方摆满了书架，上面堆满典籍和魔法材料。窗户被厚重的遮光布盖住。房间中央刻着一个魔法阵。这一切都莫名地眼熟……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c9.405": {
+      "target": "小精灵在里面等你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.405": {
+      "target": "\"把`them放在中心，`their的四肢放在它们将要连接的地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c13.405": {
+      "target": "琳妮在你耳边低语。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c15.405": {
+      "target": "（\"你确定我们能信任她吗？\"）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c17.405": {
+      "target": "你并不确定，但事实是：她可能是唯一能把你重新拼凑起来的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c19.405": {
+      "target": "（\"说得对。\"）",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c25.405": {
+      "target": "琳妮按照小精灵的指示，把你放在魔法阵中央，四肢放在相应的位置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c27.405": {
+      "target": "小精灵开始吟唱一段非人的咒语。黑暗的阴影在房间中摇曳。魔法阵发出炽热的光芒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c29.405": {
+      "target": "你感到残肢处一阵刺痒。慢慢地，你的四肢末端重新接回身体，关闭了分隔它们的传送门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c41.405": {
+      "target": "你站起身来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c43.405": {
+      "target": "\"`Name！你又完整了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c45.405": {
+      "target": "琳妮跑过来，张开双臂抱住你。你问她是不是还没抱够你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c47.405": {
+      "target": "\"嘻嘻，永远抱不够~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c53.405": {
+      "target": "突然，门被推开。伊迪丝怒气冲冲地闯进房间，脸上带着愤怒的苦相。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c55.405": {
+      "target": "你和琳妮做好战斗准备。但……她似乎根本没在看你们俩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c57.405": {
+      "target": "\"你终于现身了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c59.405": {
+      "target": "“……皮克茜主人。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c63.405": {
+      "target": "皮克茜没有回应。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c65.405": {
+      "target": "“嘿，怎么回事？你不是主人吗，伊迪丝？”林尼问道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c67.405": {
+      "target": "“别荒谬了。皮克茜才是这座庄园的主人。现在她来了，所有棋子都已就位，她将……成为神！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c69.405": {
+      "target": "“不。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c71.405": {
+      "target": "“别固执了！想想看……你可以统治世界！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c73.405": {
+      "target": "“不想。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c78.405": {
+      "target": "她们就这样来回争执了好一会儿，完全无视了你和林尼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c80.405": {
+      "target": "“我、我们是不是该做点什么，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c82.405": {
+      "target": "具体做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c84.405": {
+      "target": "“我不知道……也许插到她们中间？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c88.405": {
+      "target": "终于，伊迪丝似乎对她失去了耐心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c90.405": {
+      "target": "“你知道你无法拒绝。不管你想不想，我都会让你履行你的职责！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c92.405": {
+      "target": "她拿出一本典籍。它看起来和你见过的其他典籍一样，但从皮克茜的反应来看，它似乎有些特别。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c97.405": {
+      "target": "“……！你怎么会有那个……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c99.405": {
+      "target": "“这本典籍的内容对你来说相当重要，对吧？我实在不明白这些……‘短语’有什么价值。不过，它确实是个有用的胁迫工具，不是吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c108.405": {
+      "target": "“……不公平……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c110.405": {
+      "target": "皮克茜咬紧牙关，表现出前所未有的情绪。房间里的阴影疯狂闪烁，变得越来越大。你感到某种不祥的存在充满了周围的空间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c115.405": {
+      "target": "就连伊迪丝也后退了一步，额头上渗出汗水。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c117.405": {
+      "target": "“这、这是为你好！你难道不在乎这本典籍会怎样吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c119.405": {
+      "target": "她迅速拿起一把刀，将刀尖抵在书册的书页上，准备将其一分为二。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c126.405": {
+      "target": "阴影消散了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c128.405": {
+      "target": "“我认输。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c130.405": {
+      "target": "“……好、很好。你一开始就该这么做。你知道我会用尽一切必要手段，确保你的名字名垂千古！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c132.405": {
+      "target": "“嘿！搞什么鬼，小精灵！？”林尼插嘴道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c134.405": {
+      "target": "“那本书很重要。我不能失去它……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c136.405": {
+      "target": "她低下头，显然斗志全无。看来……你不能再指望她做任何事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c142.405": {
+      "target": "伊迪丝转向你们俩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c144.405": {
+      "target": "“那么，我想是时候收拾这些烂摊子了……我可不是比喻。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c146.405": {
+      "target": "她那熟悉的红色镰刀在她手中显现。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c148.405": {
+      "target": "\"真可惜，在我费心把你切碎之后，你这么快就把自己复原了。但别担心，我会再切一次。这次，你，Rinny，也可以加入`them！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c150.405": {
+      "target": "你和林尼做好了准备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c152.405": {
+      "target": "“别看她的眼睛，`name！来吧！就算赤身裸体，我们联手也能赢！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c1.102.0": {
+      "target": "战斗！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c1.102.1": {
+      "target": "（跳过战斗）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c6.405": {
+      "target": "跳过伊迪丝战斗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c7.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c36.405": {
+      "target": "伊迪丝的镰刀一闪，将你切碎，结束了战斗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c41.405": {
+      "target": "镰刀将你切碎的那一刻，战斗就结束了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.405": {
+      "target": "林尼奋力抵抗，但最终也碎成了几块，躺在地上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c48.405": {
+      "target": "小精灵移开视线，不敢直视你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c50.405": {
+      "target": "“嘿！你不是真要放弃吧？帮帮我们！”林尼恳求道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c52.405": {
+      "target": "她没有回应。那本典籍真的那么重要吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c54.405": {
+      "target": "仆人们过来带走了你和林妮，把你们俩都带走了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c56.405": {
+      "target": "坏结局 - 被伊迪丝捕获",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c75.405": {
+      "target": "伊迪丝倒在地上，被击败了。林妮欢呼起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c77.405": {
+      "target": "\"耶！就算光着身子，我们也很棒！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c90.405": {
+      "target": "\"谢谢你。我已经把伊迪丝关起来了。她从我出生前就为我家服务，一心要让我的名字掌权。虽然我并不渴望统治，但她还是抓住了我的弱点，并利用它来对付我。我会……管教她的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c92.405": {
+      "target": "我已经释放了被囚禁的镇民。……请再来玩。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c105.405": {
+      "target": "林妮看向你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c107.405": {
+      "target": "\"嗯，真是一场疯狂的冒险！我想我准备好回家放松了。你呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c109.405": {
+      "target": "你完全同意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c8.405": {
+      "target": "小精灵注意到你靠近了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c12.405": {
+      "target": "你抓住她的手，打了她一个措手不及！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c16.405": {
+      "target": "……或者你是这么以为的。你的手抓了个空。看来她预料到了你的动作，在最后一刻把手移开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c19.405": {
+      "target": "你不为所动，再次尝试，猛地伸出手去抓她的手。她又一次把手移开，连眼睛都没眨一下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c21.405": {
+      "target": "第三次尝试结果类似。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c25.405": {
+      "target": "你召唤出内心的北斗神拳之力，大喊一声战吼，以闪电般的速度伸出手，精准地瞄准她的手掌！但她轻松躲过了你每一次尝试；你的手不断挥空！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c27.405": {
+      "target": "令人沮丧的是，她甚至一步都没移动过。她就站在那里，每次你的手靠近时就把手移开。你似乎根本抓不住她……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c31.405": {
+      "target": "你灵机一动，抓住她兜帽的顶部，拉下来遮住她的眼睛！她措手不及，完全没料到这新招！你抓住机会，手伸了出去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "……抓住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c38.405": {
+      "target": "终于，她的手任你温柔地握住了！品味着胜利，你轻轻捏了捏她的手，感受着她柔软的掌心贴着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c41.405": {
+      "target": "不过，确实感觉有点凉，还有点潮湿。而且相当大。以皮克茜那么小的体型，你根本想不到她的手会这么大……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c43.405": {
+      "target": "等等……她的皮肤是不是……在你手掌上蹭掉了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c67.405": {
+      "target": "在经历了一段非常痛苦的经历后，你决定暂时放弃皮克茜，及时止损。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "看来光靠你一个人握住皮克茜的手可能太难了。如果你想抓住她那只纤细苍白的手掌，你需要找些帮手……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "“嗯？怎么了，`name？你想握皮克茜的手？嘻嘻，听起来很有趣~！好啊，我来帮你！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "你知道可以信赖瑞妮。你把计划告诉她，然后去面对皮克茜……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c23.405": {
+      "target": "如果皮克茜怀疑什么，她也没有表现出来；她的脸一如既往地毫无表情。不过，经验告诉你绝不能低估她。这可是你在猎杀的一个非常高级的猎物。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c25.405": {
+      "target": "当你小心翼翼地靠近她时，她的眼睛注视着你。如此锐利的眼睛……给你施加了巨大的压力。你感觉自己像一只田鼠，试图躲避鹰的眼睛。也许你应该取消这次任务。你能侥幸逃脱一次已经很幸运了。可不敢保证还能再幸运第二次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c27.405": {
+      "target": "……不，你必须坚持下去！她的手那么近。就在触手可及的地方！眼前就有这样的宝藏，你怎么能退缩呢？你要去做。你必须去做！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c30.405": {
+      "target": "你扑向她的手，伸手去抓！……只抓到了空气。和上次一样，她在最后一刻躲开了，不费吹灰之力就避开了你！你又试了一次，结果类似！她的眼睛俯视着你，清楚地告诉你，想困住她，你还差得远呢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c35.405": {
+      "target": "幸运的是，你早有准备！当皮克茜专注于你时，她没有注意到瑞妮偷偷溜到她身后！瑞妮一靠近，就跳到皮克茜身上，从后面抱住了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c37.405": {
+      "target": "“我抓住她了，`name！快动手！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c39.405": {
+      "target": "你伸出手，充分利用瑞妮给你创造的机会！这种情况下，皮克茜绝对躲不开了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c43.405": {
+      "target": "成功了！你牢牢抓住了她的手！……不，还不能放松警惕！你得仔细检查！这……是皮克茜的手，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c53.405": {
+      "target": "是……是的！你做到了！在瑞妮的帮助下，你完成了不可能的事！你真的……把皮克茜的手握在了自己手中！你得好好品味这一刻！你可能再也不会有这样的机会了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c55.405": {
+      "target": "你用手掌摩擦着她的手掌，感受着她纤细的手指与你的手指交缠。这种感觉美妙绝伦，前所未有。要是时间能停在这一刻该多好！这份温暖……这份柔软的温柔……有种如此亲切和熟悉的感觉。几乎就像……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c59.405": {
+      "target": "……就像你以前握过这只手似的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c65.405": {
+      "target": "“嘻嘻，来吧，`name！我知道你喜欢这样，但我以为我们是要抓皮克茜呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c67.405": {
+      "target": "是瑞妮。你握着的是瑞妮的手。但是……这怎么可能！？你明明抓住了皮克茜的手，可不知怎么，你如此温暖而温柔地握着的却是瑞妮的手！她是什么时候调换的！？你一点感觉都没有！难道说……你从一开始就根本没握住皮克茜的手！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c73.405": {
+      "target": "你猛地转过身，仍然握着瑞妮的手！皮克茜就在几米外。她的眼睛闪着红光。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c75.405": {
+      "target": "\"你做了个好梦吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c81.405": {
+      "target": "你跪倒在地，败下阵来，仍紧握着林妮的手。即使那样也无法突破她的防御……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c83.405": {
+      "target": "\"啊，别这么沮丧。来，你可以继续握着我的手，直到你感觉好点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c85.405": {
+      "target": "你接受了林妮的提议。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "林妮",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c5.405": {
+      "target": "\"嘿，`name。只是和皮克茜一起享受美好时光。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c7.102.0": {
+      "target": "加入",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c7.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c2.405": {
+      "target": "\"伊迪丝在地下监狱里。如果你愿意，可以去探望她。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.102.0": {
+      "target": "询问锁着的门",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c12.102.1": {
+      "target": "询问冰箱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c12.102.2": {
+      "target": "请求学习魔法",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c23.405": {
+      "target": "皮克茜的厨房相当大。你想知道她是否有多余的冰箱，不介意你拿来用于牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c25.405": {
+      "target": "不过话说回来，即使她有，农场现在也没有合适的地方放置。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c3.405": {
+      "target": "皮克茜的厨房相当大。你想知道她是否有多余的冰箱，不介意你拿来用于牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "\"我有。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "太棒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "你和庄园的工作人员一起把冰箱运回农场。最终，你把它搬了回去，并安装在侧室里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "牛奶农场的牛奶储存容量增加了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"那里禁止入内。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "你等她继续说下去，但她显然对这个话题已经无话可说了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "你告诉她你和伊迪丝谈过这件事。这似乎引起了她的注意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "……尽管她仍然一言不发。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c13.405": {
+      "target": "你问她是否有敏感的一面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c22.405": {
+      "target": "房间里的阴影摇曳不定。小精灵的表情没有变化，但你为什么突然有种非常不好的预感……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c24.405": {
+      "target": "\"还需要进一步的管教。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c28.405": {
+      "target": "感觉到某种迫在眉睫的危险，你赶紧告诉她伊迪丝没有告诉你锁着的房间里有什么！只是说如果你想知道，你需要打动她的‘敏感面’。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c36.405": {
+      "target": "小精灵的表情柔和下来。……不，它没有变化，但你那种不祥的感觉似乎减轻了一点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c38.405": {
+      "target": "\"我的敏感面……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c40.405": {
+      "target": "小精灵思考了一会儿这句话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c42.405": {
+      "target": "然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c52.405": {
+      "target": "小精灵转过身去！虽然只有一瞬间，但你看到了……她脸红的样子！你觉得自己刚刚目睹了一个罕见的奇景。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c57.405": {
+      "target": "\"够了。锁着的房间里的东西不是给外人看的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c59.405": {
+      "target": "说完，她又恢复了平时那种冷漠的性格。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c63.405": {
+      "target": "\\c[4]开发者注：这部分还没完成。请期待未来的版本！\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c5.405": {
+      "target": "小精灵摇了摇头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "\"够了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "小精灵摇了摇头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c15.405": {
+      "target": "\"你还没准备好。至少10级。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "\"……你看起来是可教的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "她停顿了一下，然后用审视的目光看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "“你不会深入探究吧？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.102.0": {
+      "target": "告诉她你不会",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c37.102.1": {
+      "target": "告诉她你不会，但暗地里你会",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c37.102.2": {
+      "target": "告诉她你会",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e12.p0.c47.405": {
+      "target": "她眯起了眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c49.405": {
+      "target": "“不要过度追求神秘技艺。否则你将面临危险。在间隙之中，存在着无法理解的存在。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c52.405": {
+      "target": "是守望者，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c54.405": {
+      "target": "“……给它们命名是个错误。名字意味着定义。但它们无法被定义。只能避开。即便如此，也未必可靠。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c59.405": {
+      "target": "她闭上眼睛，权衡着局势，然后看向了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c61.405": {
+      "target": "“……我会教你。准备好了就开口。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c66.405": {
+      "target": "“……你似乎不可教。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c5.405": {
+      "target": "小精灵点了点头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c7.405": {
+      "target": "“我会教你一种分散注意力的方法。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "她召唤出一道通往暗影界的传送门！无数暗影触手从黑暗中伸出，触须以令人不安的方式扭动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c18.405": {
+      "target": "然后，她让你也这样做，反复练习直到你也能召唤它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "“触手可以缠住敌人，阻碍其行动。或许在其他方面也有用……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "你学会了如何使用暗影触手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

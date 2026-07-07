@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map315.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:19.065Z",
+    "formattedAt": "2026-07-06T18:35:01.077Z"
+  },
+  "entries": {
+    "e3.p0.c2.405": {
+      "target": "\"你看到对面那幅画了吗？那是我的岛。它真是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "*唉……*\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p1.c2.405": {
+      "target": "\"……再坚持一会儿……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"这幅画：《被杀手兔袭击的男人》，是艺术家的最后作品，之后他就死于一场涉及杀手兔的悲剧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "有人说他为了出名自导自演。真相究竟如何？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"这也算艺术？不就是一堆矩形吗！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

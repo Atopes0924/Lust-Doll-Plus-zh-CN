@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "sourceFile": "Map328.json",
+    "entryCount": 9,
+    "translatedCount": 9,
+    "updatedAt": "2026-07-06T18:34:19.097Z",
+    "formattedAt": "2026-07-06T18:35:01.159Z"
+  },
+  "entries": {
+    "e2.p0.c0.108t": {
+      "target": "帽子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c2.405": {
+      "target": "\"老实说，我真不知道这地方是怎么维持下去的，更别说还能像这样租下自己的店面了。而这话还是出自一个见过我们这里销售额的人之口！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"欢迎来到‘疯帽子’！我们出售新奇别致的帽子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "...我们也卖鞋子和 footwear。大概是因为光卖帽子不足以维持生意吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.108t": {
+      "target": "有檐帽",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "凉鞋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "无檐便帽",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "鞋子",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c2.405": {
+      "target": "\"来这里购物的大多数人都是从隔壁睡衣店溜过来的大学生。这很奇怪，因为当你有了那些可爱的动物连帽衫时，为什么还需要帽子呢？大概这就是这家店卖鞋子的原因吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

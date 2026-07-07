@@ -1,0 +1,445 @@
+{
+  "_meta": {
+    "sourceFile": "Map424.json",
+    "entryCount": 62,
+    "translatedCount": 62,
+    "updatedAt": "2026-07-06T18:34:19.437Z",
+    "formattedAt": "2026-07-06T18:35:01.778Z"
+  },
+  "entries": {
+    "e1.p0.c6.405": {
+      "target": "一只狐妖向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c8.405": {
+      "target": "\"亲爱的客人，请不要走太远！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"我再也离不开这里了。真的，我是认真的。我就是没有意志力。告诉我的朋友和家人，我爱他们，但只有我爱这个澡堂的一半。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"我们的澡堂很棒，对吧？一旦进去，你真的不想出来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "洗澡水是玫瑰粉色的。你看不到水面以下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c5.405": {
+      "target": "下水？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c7.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c7.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c19.405": {
+      "target": "你和其他人进入澡堂。在水中泡了一段时间后，你感到焕然一新！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c21.405": {
+      "target": "\"嗯……这澡不错……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c27.405": {
+      "target": "……你也觉得待在这里挺舒服的。到时候很难让自己出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "\"客人，您洗得如何？接下来，我们准备了一顿美味的餐点。请前往大堂对面的餐厅。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "她在澡堂里吹泡泡。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "\"我们的洗澡水用了秘方。想知道是什么吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c5.405": {
+      "target": "……太……可惜了！既然是秘密，当然有原因！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"我听说狐族和猫族联手打造了这个地方。它们关系并不总是很好，所以听说它们能搁置分歧，真让人惊讶！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "洗澡水是玫瑰粉色的。你看不到水面以下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c5.405": {
+      "target": "泡一泡？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c33.102.0": {
+      "target": "泡一泡",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c33.102.1": {
+      "target": "和尼莫莎一起洗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c33.102.2": {
+      "target": "和宁芙一起洗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c43.405": {
+      "target": "你放松地泡了个澡！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c60.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c5.405": {
+      "target": "你邀请尼莫萨一起洗澡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.405": {
+      "target": "\"...好吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c19.405": {
+      "target": "她脱掉衣服，和你一起进了浴池。随着她庞大的身躯加入，你感到水位上升了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c21.405": {
+      "target": "\"很舒服。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c25.405": {
+      "target": "当她坐稳后，你挪到她身边。你的手伸下去，在玫瑰色水面的掩护下，轻轻抚摸尼莫萨丰满的大腿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c29.405": {
+      "target": "她没有反应。你进一步深入，爱抚她的大腿内侧，挑逗地接近她的私处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c33.405": {
+      "target": "她用眼角余光看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c35.405": {
+      "target": "\"你在使坏。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c37.405": {
+      "target": "没错，她能拿你怎么办？你调皮地笑着，继续用手在她双腿间摩擦。周围，其他人各自享受着沐浴，对你们浴池里发生的事浑然不觉。也就是说，只要你们俩保持安静...。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c44.405": {
+      "target": "突然，你感到她肥厚的大手抓住了你双腿间的肉棒！从她的眼神中你能看出来。她在挑战你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c46.405": {
+      "target": "你转移注意力，集中精力挑逗她的阴蒂和阴道内部。你感到她开始套弄你的肉棒，动作缓慢，以免过多搅动水面。毕竟，你们不能让周围的人发现...。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c50.405": {
+      "target": "不过，你开始有点受不了了。尼莫萨肥厚的手包裹着你的肉棒，感觉太棒了！她的肉摩擦着你的茎身，上下套弄，每一个动作都让你愉悦。她做得如此缓慢而小心，反而更令人兴奋..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c52.405": {
+      "target": "另一方面，很难判断你是否也让她动情了。她仍然是一贯的坚忍表情。她额头上的汗水可能只是浴池的热气所致。真的，她不可能没有兴奋起来，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c57.405": {
+      "target": "..！她绷紧了！她很快放松下来，但你确实感觉到她的大腿在无意识地移动，回应着双腿间发生的事。看来你终究还是让她动情了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c59.405": {
+      "target": "不过，这可能不妙。看到尼莫萨那样反应，然后又立刻试图控制...太刺激了！你感到肉棒在她手掌中勃起。她肯定注意到了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c64.405": {
+      "target": "你感到她握得更紧了，施加压力让你射精！哦，糟了，就是现在。如果她在几秒钟内不高潮，那你肯定会先射！你做好准备，拼命移动手指，想在她让你缴械之前先让她达到高潮..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c70.405": {
+      "target": "你射在了浴池里！幸运的是，你的精液迅速被浴水吸收，从肉棒释放的瞬间就抹去了高潮的证据。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c72.405": {
+      "target": "不过，仍然无法掩饰快感传遍全身，让你弓起身体、肌肉紧绷。尼莫萨得意地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c76.405": {
+      "target": "\"差一点。但还不够。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c78.405": {
+      "target": "该死，再坚持一下，你就能让她高潮了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c85.405": {
+      "target": "突然，尼莫萨绷紧了身体，她的手在半空中停住了！她身体颤抖的动作绝不会错。她高潮了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c89.405": {
+      "target": "你在她的高潮中取悦她，得意地微笑着！最后关头相当惊险，但你搞定了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c91.405": {
+      "target": "\"……哼。打得不错，`name。你技术很好。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c97.405": {
+      "target": "突然，你感觉到她那只粗壮多肉的手伸到了你的两腿之间！从她的眼神中你能看出来。她在向你挑战！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c99.405": {
+      "target": "你转移注意力，专注于挑逗她的阴蒂和阴道内部。你感觉到她的手指摩擦着你的阴蒂和阴道，动作缓慢，以免过分搅动水面。毕竟，你们俩不能让周围任何人知道……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c103.405": {
+      "target": "不过，这开始影响到你了。尼莫萨的手指插入你体内感觉太棒了！她的手指在你的阴道壁内摩擦，每一个动作都让你愉悦。她做得如此缓慢而小心，这反而更令人兴奋……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c105.405": {
+      "target": "另一方面，很难判断你是否影响到了她。她仍然是一如既往的坚忍表情。她额头上的汗水可能只是浴池的热气所致。真的，她不可能没有兴奋起来，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c110.405": {
+      "target": "……！她绷紧了！她很快放松下来，但你肯定感觉到了她的大腿在无意识地移动，回应着双腿之间发生的事。看来你终究还是影响到她了~。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c112.405": {
+      "target": "不过，这可能不妙。看到尼莫萨那样反应，然后立刻试图控制住……太性感了！你感到腹股沟的肌肉绷紧，准备迎接高潮……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c117.405": {
+      "target": "你感觉到她夹得更紧了，施加压力让你高潮！哦，糟了，就是现在。如果她在接下来几秒内不高潮，那你肯定会高潮！你咬紧牙关，拼命移动手指，要在她搞定你之前搞定她……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c123.405": {
+      "target": "你高潮在浴池水中！你的双腿夹紧尼莫萨的手，快感贯穿你的身体，让你弓起身体、绷紧肌肉！尼莫萨得意地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c127.405": {
+      "target": "\"接近了。但还不够。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c129.405": {
+      "target": "该死，就差一点点，你就能搞定她了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c136.405": {
+      "target": "突然，尼莫萨绷紧了身体，她的手在半空中停住了！她身体颤抖的动作绝不会错。她高潮了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c140.405": {
+      "target": "你在她的高潮中取悦她，得意地微笑着！最后关头相当惊险，但你搞定了她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c142.405": {
+      "target": "\"……哼。打得不错，`name。你技术很好。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c151.405": {
+      "target": "你们俩收拾干净，洗完澡后起身离开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c7.405": {
+      "target": "你邀请宁芙和你一起洗澡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "看来他还没有完全信任你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

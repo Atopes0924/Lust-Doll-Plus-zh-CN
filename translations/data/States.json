@@ -1,0 +1,459 @@
+{
+  "_meta": {
+    "sourceFile": "States.json",
+    "entryCount": 64,
+    "translatedCount": 64,
+    "updatedAt": "2026-07-06T18:34:19.798Z",
+    "formattedAt": "2026-07-06T18:35:02.363Z"
+  },
+  "entries": {
+    "1.name": {
+      "target": "不雅",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "2.name": {
+      "target": "裸体",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "4.name": {
+      "target": "疲惫",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "5.name": {
+      "target": "兴奋",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "6.name": {
+      "target": "高度兴奋",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "7.name": {
+      "target": "极度兴奋",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "9.name": {
+      "target": "怀孕：早期",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "10.name": {
+      "target": "怀孕：晚期",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "12.name": {
+      "target": "欲望人偶",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "13.name": {
+      "target": "泌乳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "15.name": {
+      "target": "正式",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "16.name": {
+      "target": "武装",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "18.name": {
+      "target": "警觉",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "19.name": {
+      "target": "放松",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "20.name": {
+      "target": "精力充沛",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "21.name": {
+      "target": "精神焕发",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "22.name": {
+      "target": "微醺",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "23.name": {
+      "target": "专注",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "24.name": {
+      "target": "满足",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "25.name": {
+      "target": "祝福",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "26.name": {
+      "target": "巨乳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "28.name": {
+      "target": "异常敏感",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "29.name": {
+      "target": "多产",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "31.name": {
+      "target": "失明",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "32.name": {
+      "target": "失聪",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "33.name": {
+      "target": "失语",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "34.name": {
+      "target": "双臂受限",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "35.name": {
+      "target": "双腿受限",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "36.name": {
+      "target": "翅膀受限",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "37.name": {
+      "target": "尾巴受限",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "38.name": {
+      "target": "胯部受限",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "39.name": {
+      "target": "胸部受限",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "40.name": {
+      "target": "臀部受限",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "42.name": {
+      "target": "宿醉",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "43.name": {
+      "target": "肮脏",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "45.name": {
+      "target": "困倦",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "46.name": {
+      "target": "非常困倦",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "47.name": {
+      "target": "极度困倦",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "49.name": {
+      "target": "醉酒",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "50.name": {
+      "target": "黏滑",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "51.name": {
+      "target": "怀孕：史莱姆怪物",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "53.name": {
+      "target": "驱散遇敌",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "54.name": {
+      "target": "颜射",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "55.name": {
+      "target": "灌满",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "56.name": {
+      "target": "超敏感乳头",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "57.name": {
+      "target": "精液覆盖",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "58.name": {
+      "target": "黏液（白色）",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "59.name": {
+      "target": "肛门怀孕：肉寄生虫",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "61.name": {
+      "target": "同伴：魅魔琳妮",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "62.name": {
+      "target": "同伴：猫娘凯茜",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "63.name": {
+      "target": "同伴：大学生小鹿",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "64.name": {
+      "target": "同伴：科学家琳达",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "65.name": {
+      "target": "同伴：肉寄生虫魔女米丝蒂拉",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "66.name": {
+      "target": "同伴：强盗女孩艾莉莎",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "67.name": {
+      "target": "同伴：村妈尼莫莎",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "68.name": {
+      "target": "同伴：村猎手宁芙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "69.name": {
+      "target": "同伴：商人艾琳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "70.name": {
+      "target": "同伴：奶牛娘贝尔",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "81.name": {
+      "target": "瘙痒",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "82.name": {
+      "target": "蘑菇生长",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "83.name": {
+      "target": "魅魔烙印",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "84.name": {
+      "target": "法老诅咒",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "85.name": {
+      "target": "好害羞！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "86.name": {
+      "target": "臀部怀孕：拉米亚之卵",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    }
+  }
+}

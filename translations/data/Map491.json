@@ -1,0 +1,536 @@
+{
+  "_meta": {
+    "sourceFile": "Map491.json",
+    "entryCount": 75,
+    "translatedCount": 75,
+    "updatedAt": "2026-07-06T18:34:19.605Z",
+    "formattedAt": "2026-07-06T18:35:02.044Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c2.405": {
+      "target": "被堵住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "尼莫萨",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "宁芙",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c2.405": {
+      "target": "要走过藤蔓吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.102.0": {
+      "target": "开始走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c3.102.1": {
+      "target": "先不走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c16.405": {
+      "target": "你开始走过狭窄的藤蔓。尽管这走钢丝般的行走非常危险，但实际上……保持平衡并不难？只要你不往下看……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "另一边，宁芙也相对轻松地走了过来。不过，如果这是试炼的话，不可能这么简单吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "你听到身后传来吱吱声。你转身回头看去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c24.405": {
+      "target": "蜘蛛！巨大的吱吱叫的蜘蛛从你刚才所在的平台下面爬了出来！它们正沿着藤蔓朝你快速爬来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "你看到类似的蜘蛛从宁芙身后的平台冒了出来！但他没有逃跑，而是继续小心地走着……他没注意到身后的危险吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c28.405": {
+      "target": "你没时间多想了。蜘蛛来了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c34.405": {
+      "target": "你开始走过狭窄的藤蔓。尽管这走钢丝般的行走非常危险，但实际上……保持平衡并不难？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c36.405": {
+      "target": "另一边，尼莫萨也走了过来。藤蔓在她的重量下有些下垂，但看起来还算结实。不过，如果这是试炼的话，不可能这么简单吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c38.405": {
+      "target": "你听到身后传来吱吱声。你转身回头看去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.405": {
+      "target": "蜘蛛！巨大的吱吱叫的蜘蛛从你刚才所在的平台下面爬了出来！它们正沿着藤蔓朝你快速爬来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c44.405": {
+      "target": "你看到类似的蜘蛛从尼莫萨身后的平台冒了出来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c51.405": {
+      "target": "“呀啊——！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c53.405": {
+      "target": "尼莫萨发出一声惊叫！她开始在藤蔓上不顾一切地奔跑！那不是很危险吗？她随时都可能滑倒掉下去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c55.405": {
+      "target": "你没时间看她了。蜘蛛来了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c59.102.0": {
+      "target": "赶紧逃命！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c59.102.1": {
+      "target": "小心继续走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c59.102.2": {
+      "target": "赶紧逃（但摔倒了）！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c69.405": {
+      "target": "你疯狂地冲向远处的平台！脚下的藤蔓可怕地摇晃着，但你稳住了脚步！看到你匆忙的样子，宁芙也开始跑了起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c76.405": {
+      "target": "你一跃到了对面！宁芙也成功过来了！石门滑开，你们俩挤了进去。然后门及时关上，把蜘蛛困在了另一边！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c80.405": {
+      "target": "你疯狂地冲向远处的平台！脚下的藤蔓可怕地摇晃着，但你稳住了脚步！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c87.405": {
+      "target": "你一跃到了对面！尼莫莎已经在那里焦急地等着了！石门滑开，你们俩挤了进去。然后门及时关上，把蜘蛛困在了另一边！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c101.405": {
+      "target": "你必须保持冷静……否则会掉下去！你继续小心地走钢丝，把平衡看得比蜘蛛的威胁更重要。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c108.405": {
+      "target": "……蜘蛛爬上了你的身体！你感觉到它们细腿触碰你的身体，又痒又麻！你的呼吸急促起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c111.102.0": {
+      "target": "疯狂地拍掉它们然后跑！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c111.102.1": {
+      "target": "无视它们，小心走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c3.405": {
+      "target": "走回藤蔓上？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.102.0": {
+      "target": "行走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c4.102.1": {
+      "target": "不走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e13.p0.c17.405": {
+      "target": "你现在站在一个小岩架上，俯瞰着一个巨大的露天深坑！太暗了，看不清下面有多深。你捡起附近的一块小石头扔了下去。几秒钟后，你听到一声非常微弱的溅水声……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c19.405": {
+      "target": "你面前是一根藤蔓钢丝。`term那边也有一根类似的。两根都通向深坑的另一边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c26.405": {
+      "target": "宁芙向你喊话。你看着他尽力用手势和担忧的表情与你交流。尽管交流方式原始，但很容易理解他想努力传达的意思：“别。掉。下去。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c28.405": {
+      "target": "你想知道是什么让他这么激动。你又不是故意要掉进坑里，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "尼莫莎向你喊话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c36.405": {
+      "target": "“`Name，我很担心你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c38.405": {
+      "target": "为什么？发生了什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c41.405": {
+      "target": "“双生试炼非常严肃。非常危险。不应该……‘闹着玩’。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c43.405": {
+      "target": "……嗯。你会看看自己能做些什么。你总不会故意掉进坑里吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c2.405": {
+      "target": "你疯狂地冲向另一边！藤蔓在你脚下可怕地摇晃，向两边剧烈摆动！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c4.405": {
+      "target": "它摇晃得太厉害了！你试图恢复平衡，但……脚下一滑！你在坠落！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "下落时，你设法抓住了藤蔓，拼命 clinging！蜘蛛几乎要扑到你身上了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c14.102.0": {
+      "target": "拼命往上爬！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c14.102.1": {
+      "target": "小心地爬",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c14.102.2": {
+      "target": "爬（但会掉下去）！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c28.405": {
+      "target": "你把自己拉回藤蔓上，像逃命一样匆忙爬行！你能感觉到蜘蛛在咬你的脚后跟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c41.405": {
+      "target": "另一边，`term已经过去了。你爬上石门前的平台！石门开始缓缓滑开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c43.405": {
+      "target": "你转过身，用跺脚威胁蜘蛛，将它们挡在远处，直到你和`term能溜进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c48.405": {
+      "target": "石门关闭，挡住了蜘蛛。你现在安全了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c58.405": {
+      "target": "你试图爬上去，但手一滑！你坠入深渊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c72.405": {
+      "target": "尽管蜘蛛正朝你冲来，你还是小心地爬了上去！你成功爬了回去，但蜘蛛已经扑到你身上了！它们正在爬上你的腿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c75.102.0": {
+      "target": "疯狂地甩掉它们然后跑！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c75.102.1": {
+      "target": "无视它们，小心地走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e19.p0.c92.405": {
+      "target": "你试图爬上去，但手一滑！你坠入深渊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c8.405": {
+      "target": "下落时，有什么东西接住了你！你幸运地没有撞到地面。但从救你之人的身体触感——滑溜溜、黏糊糊的触手——你很快明白自己根本没有得救……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c14.405": {
+      "target": "越来越多的触手缠绕着你，将你挟持。根本无法反抗……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c16.405": {
+      "target": "没有任何反抗的余地，你被拖入了黑暗之中……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c18.405": {
+      "target": "~结束~",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c8.405": {
+      "target": "你用手扫腿并踢腿，成功保持平衡，同时清除了身上的蜘蛛！然后你肾上腺素飙升，沿着藤蔓冲了下去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c23.405": {
+      "target": "另一边，`term已经过去了。你爬上石门前的高台！石门开始缓缓打开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c25.405": {
+      "target": "你转过身，用踩踏威胁蜘蛛，将它们挡在远处，直到你和`term能溜进去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c30.405": {
+      "target": "石门关闭，挡住了蜘蛛。你暂时安全了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c41.405": {
+      "target": "你踢腿并用手刷腿，试图清除蜘蛛！蜘蛛太多了！你惊慌失措！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c43.405": {
+      "target": "你想跑，但脚下一滑！你摔倒了，坠入深渊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c6.405": {
+      "target": "你鼓起勇气，尽力保持冷静和稳定，尽管蜘蛛正爬上你的身体，用它们毛茸茸的腿触碰你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "你不知怎么地保持了冷静，尽可能盯着目标。你稳步向另一边移动，即使多只蜘蛛爬过你的背、手臂、大腿和脖子！那么多蜘蛛腿在你身上爬，你的皮肤又痒又麻！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c23.405": {
+      "target": "终于，你到达了平台！`term也到了`his那边。你迅速开始清除身上的蜘蛛，同时石门开始缓缓打开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c28.405": {
+      "target": "门一开到足够宽，你和`term就溜了进去！门在你们身后关闭，挡住了剩下的蜘蛛。你暂时安全了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c39.405": {
+      "target": "你想忽略它们……但怎么可能！？它们是蜘蛛！它们正爬上你的身体！它们用毛茸茸的腿触碰你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c41.405": {
+      "target": "你想象它们在头上欢快地吱吱叫着跳舞……太可怕了！你彻底吓坏了，开始疯狂拍打手臂和腿，短暂忘记了自己正站在一个非常危险的地方！脚下一滑，你坠入了深渊！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

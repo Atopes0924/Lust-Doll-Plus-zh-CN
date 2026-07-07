@@ -1,0 +1,354 @@
+{
+  "_meta": {
+    "sourceFile": "Map006.json",
+    "entryCount": 49,
+    "translatedCount": 49,
+    "updatedAt": "2026-07-06T18:34:18.066Z",
+    "formattedAt": "2026-07-06T18:34:59.411Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "玻璃管是空的。它似乎没有在运作。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "玻璃管是空的。它似乎没有在运作。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "这里有几排较小的玻璃管。其中许多已经破碎。每个管子的表面都覆盖着一层灰尘，表明这些管子已经很长时间没有使用了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "[\\c[4]生命维持系统故障。请进行维护检查。\\c[0]]``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "你以前的牢房就在这里，和你离开时一样。你猜测它曾被用来让你处于停滞状态，但谁知道有多久呢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "你不记得自己为什么会被封在里面。你从中获得的唯一有用信息是你的名字：`fullname.``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c3.405": {
+      "target": "调整睡眠时移除或保留的衣物。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c42.102.0": {
+      "target": "保留上身内衣（胸罩）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c42.102.1": {
+      "target": "保留下身内衣（内裤）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c42.102.2": {
+      "target": "保留脚部内衣（袜子）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c42.102.3": {
+      "target": "保留所有衣物",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c42.102.4": {
+      "target": "使用自定义套装作为睡衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c59.405": {
+      "target": "将自定义套装用作睡衣？这将优先于其他睡衣设置。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c60.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c60.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c60.102.2": {
+      "target": "查看当前套装睡衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c60.102.3": {
+      "target": "将当前衣物设为睡衣",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c73.405": {
+      "target": "这是你当前的睡衣套装。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c88.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c5.405": {
+      "target": "你试图入睡，但过于兴奋了！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "你试图入睡，但宿醉太严重了！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "“这就是你醒来的房间吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "琳达走到控制台前，仔细查看。然后她检查了那些胶囊舱，凑近摆弄着各处的面板。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c16.405": {
+      "target": "你问她正在找什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.405": {
+      "target": "“哦，我只是在比较这和实验室里的设备。我很想说这是同一台机器，但除非能把它们放在一起对比，或者亲眼看到它运作，否则我不能确定。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c20.405": {
+      "target": "她知道这机器是做什么的吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "“嗯，假设它和实验室里那台一样，那它可以用来保存标本，让它们浸泡在特定液体中。你甚至可以用它培育标本，比如让胚胎发育成熟。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c24.405": {
+      "target": "至于你从里面醒来……也许你之前被保存在这里？我从没听说过有人亲自进去，但我想这也不是完全不可能。不幸的是，我们对这些装置还有很多不了解的地方。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c28.405": {
+      "target": "这确实很有信息量。但这并不能解释你为什么失去记忆从里面醒来。她说从胚胎培育？那不可能发生在你身上，对吧？你绝不可能是……在这里被‘创造’出来的，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c30.405": {
+      "target": "\"嗯，我们培育的样本要小得多，也简单得多。我不知道能否在里面培育出一个真正的`human，不过我想我也不能完全排除这种可能性。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "我不介意进一步研究，但这个地方本身就没剩多少电力了，没有设备我也做不了什么。如果科学实验室塔能重新运作，我可以带一些这里的科技回去分析。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "也许你能帮忙？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "“嗯，有道理。你确实比我最初预期的要足智多谋得多。如果你愿意帮助我们，那将是一大助力。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c39.405": {
+      "target": "我们回去后再详谈。我想我们暂时在这里能做的都做了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "当你调整到舒适的姿势，闭上眼睛准备入睡时，你立刻想起了……那些正在骚扰你身体的东西。你真的打算穿着这些睡觉吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c23.405": {
+      "target": "你感到一股沉重的压力挤压着你的乳房。就像一双大手在不停地揉捏挤压它们。那双大手的掌心布满舌头，在你乳房被挤压时，它们探出并舔舐着你挺立的乳头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.405": {
+      "target": "你感到一股沉重的压力挤压着你的胸部。就像一双大手在不停地揉捏按摩它。那双大手的掌心布满舌头，在你胸部被挤压时，它们探出并舔舐着你挺立的乳头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c34.405": {
+      "target": "你的胯部",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c37.405": {
+      "target": "也",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c41.405": {
+      "target": "被这些肉质的生物挤压着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c44.405": {
+      "target": "它们缠绕着你的肉棒，反复收缩和放松，让它一直处于兴奋状态。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c49.405": {
+      "target": "它们在你的小穴里进进出出，挤压着你的阴唇，在你最敏感的内部不断抚弄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c53.405": {
+      "target": "它们还在你敏感的屁股和会阴处爬来爬去，用它们柔软的部分不断挤压和摩擦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c58.405": {
+      "target": "你的双脚被不停地舔舐和吮吸。你能感觉到这些湿漉漉的可怕东西在你每个脚趾间的缝隙里爬行，在你的脚底上下滑动，让你的身体不断颤抖，它们不知疲倦地舔舐和抚弄着你的脚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c62.405": {
+      "target": "很难入睡。你甚至无法思考任何事情。每当你试图分散注意力，你的思绪就会飘回想要高潮的念头，想着你现在多么想高潮，高潮的感觉会有多棒，然后……然后……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c66.405": {
+      "target": "尽管感觉如此兴奋，却也出奇地放松。不知怎的，你最终还是睡着了。醒来后你休息得很好，但有一些非常迫切的需求……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c0.320": {
+      "target": "废弃实验室",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e15.p0.c3.405": {
+      "target": "夜里，你感觉到干草摩擦着你敏感的皮肤。这……让你兴奋起来。你最终还是睡着了，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c7.405": {
+      "target": "夜里，你感觉到床单摩擦着你敏感的皮肤。这……让你兴奋起来。你最终还是睡着了，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

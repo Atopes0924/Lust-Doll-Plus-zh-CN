@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map452.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:19.496Z",
+    "formattedAt": "2026-07-06T18:35:01.864Z"
+  },
+  "entries": {
+    "e2.p0.c3.405": {
+      "target": "这里有个洞。如果你跳下去，就能到达下层。\\c[10]不过你可能不容易再爬上来……\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.102.0": {
+      "target": "跳下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c4.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e2.p0.c13.405": {
+      "target": "这是什么！？你落进的房间覆盖着某种奇怪的肉状生长物！它恶心地搏动着，散发出一股刺鼻的怪味。你不确定是不是自己的错觉，但看起来那肉正在慢慢向外蔓延。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c15.405": {
+      "target": "某个地方传来奇怪的声音，像是……肉在肉上滑动。看来这下面不止你一个人……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

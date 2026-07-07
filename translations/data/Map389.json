@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map389.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.311Z",
+    "formattedAt": "2026-07-06T18:35:01.570Z"
+  },
+  "entries": {
+    "e5.p0.c1.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e5.p0.c12.405": {
+      "target": "突然，一座高耸的白色塔楼从虚空中显现！纯白的墙壁直插云霄，一眼望不到顶。如果你退后足够远，塔楼就会消失。它一定被某种近距魔法隐藏了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c14.405": {
+      "target": "……似乎没有入口。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

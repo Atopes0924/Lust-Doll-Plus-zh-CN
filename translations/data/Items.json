@@ -1,0 +1,1243 @@
+{
+  "_meta": {
+    "sourceFile": "Items.json",
+    "entryCount": 176,
+    "translatedCount": 176,
+    "updatedAt": "2026-07-06T18:34:18.023Z",
+    "formattedAt": "2026-07-06T18:34:59.354Z"
+  },
+  "entries": {
+    "2.name": {
+      "target": "随地贩卖机",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "2.description": {
+      "target": "随时随地出售可卖物品换取积分",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "3.name": {
+      "target": "日志本",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "3.description": {
+      "target": "记录当前任务。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "6.name": {
+      "target": "鱼汤（难喝）",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "6.description": {
+      "target": "一碗难喝的鱼汤",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "7.name": {
+      "target": "鱼汤（尚可）",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "7.description": {
+      "target": "一碗鱼汤",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "8.name": {
+      "target": "鱼汤（美味！）",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "8.description": {
+      "target": "一碗美味的鱼汤！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "9.name": {
+      "target": "鱼汤（？？？）",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "9.description": {
+      "target": "一碗别有风味的鱼汤……",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "11.name": {
+      "target": "耐力饮料",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "11.description": {
+      "target": "赋予持久活力的饮品。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "12.name": {
+      "target": "魔力药水",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "12.description": {
+      "target": "注入神秘力量的苦涩液体。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "13.name": {
+      "target": "春药",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "13.description": {
+      "target": "保证能激发性欲的催情液体。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "15.name": {
+      "target": "驱散喷雾",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "15.description": {
+      "target": "降低随机遇敌概率。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "16.name": {
+      "target": "恶魔奶",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "16.description": {
+      "target": "来自邪恶来源的营养奶。喝下后会让你更加情欲高涨。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "17.name": {
+      "target": "天使奶",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "17.description": {
+      "target": "来自纯洁来源的营养奶。喝下后会让你减少邪念。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "18.name": {
+      "target": "你的奶",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "18.description": {
+      "target": "从你自己胸部挤出的奶。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "19.name": {
+      "target": "你的精液",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "19.description": {
+      "target": "从你自己阴茎中射出的精液。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "21.name": {
+      "target": "蠕虫",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "21.description": {
+      "target": "黏糊糊又恶心，但有些人很喜欢",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "22.name": {
+      "target": "小鱼",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "22.description": {
+      "target": "即使很小，关键是怎么用",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "23.name": {
+      "target": "鱼",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "23.description": {
+      "target": "油炸后很美味，但小心小刺",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "24.name": {
+      "target": "大鱼",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "24.description": {
+      "target": "常在小池塘里发现",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "25.name": {
+      "target": "怪鱼",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "25.description": {
+      "target": "这条鱼露出令人不安的微笑",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "26.name": {
+      "target": "海草",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "26.description": {
+      "target": "黏滑而有弹性，但有营养。记得先煮熟",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "27.name": {
+      "target": "垃圾",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "27.description": {
+      "target": "没什么用……？",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "28.name": {
+      "target": "森林公园钥匙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "28.description": {
+      "target": "用于打开森林公园的大门",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "29.name": {
+      "target": "瓶子",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "29.description": {
+      "target": "可以装很多东西",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "30.name": {
+      "target": "妖精之尘",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "30.description": {
+      "target": "调皮妖精的魔法粉尘",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "31.name": {
+      "target": "苹果",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "31.description": {
+      "target": "营养丰富，口感酥脆",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "32.name": {
+      "target": "金苹果",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "32.description": {
+      "target": "稀有的美味！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "33.name": {
+      "target": "墨水笔",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "33.description": {
+      "target": "可以用来在东西上写字",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "34.name": {
+      "target": "按摩油",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "34.description": {
+      "target": "让皮肤变得光滑闪亮",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "35.name": {
+      "target": "恶臭怪鱼",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "35.description": {
+      "target": "你永远摆脱不了它。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "36.name": {
+      "target": "甜味残留",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "36.description": {
+      "target": "来自巨型猪笼草的甜味汁液",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "37.name": {
+      "target": "紫色蘑菇",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "37.description": {
+      "target": "上面有绿色斑点，似乎在释放大量孢子",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "39.name": {
+      "target": "忠诚戒指",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "39.description": {
+      "target": "承诺永远忠诚的誓言",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "40.name": {
+      "target": "精液提取物",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "40.description": {
+      "target": "从男性身上挤出的精液",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "41.name": {
+      "target": "生育药丸",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "41.description": {
+      "target": "保证下一次内射后怀孕",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "42.name": {
+      "target": "吸奶器",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "42.description": {
+      "target": "泌乳时使用以缓解不适",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "43.name": {
+      "target": "剃毛与生长套装",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "43.description": {
+      "target": "可以在马桶上用来剃除或生长阴毛",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "44.name": {
+      "target": "口红套装",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "44.description": {
+      "target": "包含多种颜色的口红",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "45.name": {
+      "target": "沙漠地图",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "45.description": {
+      "target": "在沙漠中为你指明方向",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "46.name": {
+      "target": "羽毛",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "46.description": {
+      "target": "一根长而尖的羽毛",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "48.name": {
+      "target": "小鹿的契约",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "48.description": {
+      "target": "你和小鹿之间的协议",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "49.name": {
+      "target": "贞操带钥匙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "49.description": {
+      "target": "需要用来解锁你的贞操带",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "50.name": {
+      "target": "小鹿的卡片",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "50.description": {
+      "target": "一张精致的卡片，用于“刑架”俱乐部。上面有小鹿的名字",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "51.name": {
+      "target": "卡西救援笔记",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "51.description": {
+      "target": "一份关于从唐手中救出卡西的笔记清单",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "52.name": {
+      "target": "长笛",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "52.description": {
+      "target": "可以控制你的活体衣物",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "53.name": {
+      "target": "缚绳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "53.description": {
+      "target": "你和小鹿一起准备的红色染色束缚绳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "54.name": {
+      "target": "毛绒玩偶",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "54.description": {
+      "target": "上面有一个写着“乔纳森”的标签。一定有人非常想念它",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "55.name": {
+      "target": "稀有虫饵",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "55.description": {
+      "target": "吸引“害羞”的虫子",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "56.name": {
+      "target": "瓶装虫毒",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "56.description": {
+      "target": "来自刺虫的珍贵毒液",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "58.name": {
+      "target": "肉触手",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "58.description": {
+      "target": "来自沙漠基地的活体肉寄生虫标本。它还在抽搐……",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "59.name": {
+      "target": "废弃基地钥匙A",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "59.description": {
+      "target": "在废弃基地找到的一把钥匙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "60.name": {
+      "target": "废弃基地钥匙B",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "60.description": {
+      "target": "在废弃基地找到的一把钥匙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "61.name": {
+      "target": "粗糙的伪造通行证",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "61.description": {
+      "target": "一张可能让你进入新方舟上区的纸……",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "62.name": {
+      "target": "简陋的伪造通行证",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "62.description": {
+      "target": "一张可能让你进入新方舟上区的纸……",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "63.name": {
+      "target": "皱巴巴的伪造通行证",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "63.description": {
+      "target": "一张可能让你进入新方舟上区的纸……",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "64.name": {
+      "target": "扭曲的伪造通行证",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "64.description": {
+      "target": "一张可能让你进入新方舟上区的纸……",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "65.name": {
+      "target": "精良的伪造通行证",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "65.description": {
+      "target": "一张能让你进入新方舟上区的纸。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "67.name": {
+      "target": "奶酪",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "67.description": {
+      "target": "牛奶精炼而成的奶酪。一种美味。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "68.name": {
+      "target": "你的奶酪",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "68.description": {
+      "target": "你的牛奶精炼而成的奶酪。一种美味。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "69.name": {
+      "target": "奶酪片",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "69.description": {
+      "target": "一片薄奶酪。比整块奶酪更容易吃，但没那么顶饱。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "70.name": {
+      "target": "你的奶酪片",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "70.description": {
+      "target": "一片你的薄奶酪。比整块奶酪更容易吃，但没那么顶饱。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "72.name": {
+      "target": "耐力饮料+",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "72.description": {
+      "target": "赋予持久活力的饮料。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "73.name": {
+      "target": "魔力药水+",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "73.description": {
+      "target": "注入神秘力量的苦涩液体。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "74.name": {
+      "target": "欲火补剂+",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "74.description": {
+      "target": "保证能激发性欲的催情液体。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "76.name": {
+      "target": "阴茎套",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "76.description": {
+      "target": "一种用于自慰勃起阴茎的橡胶套。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "77.name": {
+      "target": "自动假阳具",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "77.description": {
+      "target": "安装在机械臂上的假阳具。只要有电，就能在孔洞内反复抽插。用于私人地牢。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "78.name": {
+      "target": "自动阴茎套",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "78.description": {
+      "target": "安装在机械臂上的阴茎套。只要有电，就能反复套弄阴茎。用于私人地牢。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "80.name": {
+      "target": "脚趾绑绳",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "80.description": {
+      "target": "用于在脚踝枷中绑住脚趾。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "82.name": {
+      "target": "乳房挤奶器",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "82.description": {
+      "target": "用于在颈手枷中挤压乳房。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "83.name": {
+      "target": "催乳剂",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "83.description": {
+      "target": "用于诱导泌乳。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "85.name": {
+      "target": "眼睛大师",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "85.description": {
+      "target": "一种能够改变眼睛、眉毛形状和颜色的装置。可以从其他来源记忆新样式。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "86.name": {
+      "target": "发型大师",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "86.description": {
+      "target": "一种能够改变发型和颜色的设备。可以从其他来源记忆新样式。",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "88.name": {
+      "target": "稀有装置",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "88.description": {
+      "target": "看起来可以用于某种复杂用途",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "89.name": {
+      "target": "指南针",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "89.description": {
+      "target": "在广阔地形中提供X、Y坐标。配合地图使用",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "90.name": {
+      "target": "金矿石",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "90.description": {
+      "target": "可以高价出售",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "91.name": {
+      "target": "奴隶贩子勋章",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "91.description": {
+      "target": "免疫被沙漠奴隶贩子捕获",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "92.name": {
+      "target": "铁处女遥控器",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "92.description": {
+      "target": "用于控制铁处女",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "93.name": {
+      "target": "自动鞭打器",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "93.description": {
+      "target": "安装在机械臂上的鞭子。只要有电，就可以反复鞭打某物。用于私人地牢",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "94.name": {
+      "target": "自动挠痒器",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "94.description": {
+      "target": "安装在机械臂上的羽毛。只要有电，就可以反复挠痒某物。用于私人地牢",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "96.name": {
+      "target": "性奋锁红宝石",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "96.description": {
+      "target": "可以防止失去性奋值",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "97.name": {
+      "target": "粘液球",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "97.description": {
+      "target": "似乎在脉动？",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "98.name": {
+      "target": "探矿杖",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "98.description": {
+      "target": "能指向最近水源的神秘金属棒",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "100.name": {
+      "target": "金字塔遗物",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "100.description": {
+      "target": "古时法老的人民所用之物。应该很值钱吧？",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "101.name": {
+      "target": "法老宝藏",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "101.description": {
+      "target": "精美的宝石和珠宝。应该很值钱！",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "102.name": {
+      "target": "生命之水小瓶",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "102.description": {
+      "target": "据说能治愈任何诅咒或疾病的水",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "104.name": {
+      "target": "透视镜片",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "104.description": {
+      "target": "能穿透织物的结构",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "105.name": {
+      "target": "外星钥匙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "105.description": {
+      "target": "打开外星门",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "106.name": {
+      "target": "纸板箱",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "106.description": {
+      "target": "用于运输大件物品的大箱子",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    },
+    "107.name": {
+      "target": "反重力水晶",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "107.description": {
+      "target": "携带时感觉身体更轻了",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "description"
+    }
+  }
+}

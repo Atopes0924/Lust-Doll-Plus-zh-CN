@@ -1,0 +1,1212 @@
+{
+  "_meta": {
+    "sourceFile": "Map050.json",
+    "entryCount": 171,
+    "translatedCount": 171,
+    "updatedAt": "2026-07-06T18:34:18.229Z",
+    "formattedAt": "2026-07-06T18:34:59.646Z"
+  },
+  "entries": {
+    "e3.p0.c24.102.0": {
+      "target": "在他身上磨蹭",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.1": {
+      "target": "脱掉他的短裤",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.2": {
+      "target": "抓住他的鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c24.102.3": {
+      "target": "抚摸他的鸡巴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c31.405": {
+      "target": "你用屁股在野猫身上磨蹭，发出挑逗的呻吟！他动摇了！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c35.405": {
+      "target": "你用屁股在野猫赤裸的身体上磨蹭，发出挑逗的呻吟！他完全硬了！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c51.405": {
+      "target": "你抚摸着野猫的鸡巴！上下，上下！他瘫倒在地，无法忍受快感！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c54.405": {
+      "target": "\"啊..！不，我受不了了..！我投降，求你了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c63.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "野猫从你松开的钳制中逃脱了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c18.405": {
+      "target": "野猫紧张地站在那里，当你抓住他的鸡巴时，他什么都做不了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视线逐渐模糊...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c8.320": {
+      "target": "野猫",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c11.405": {
+      "target": "当你穿过树林时，一种不安的感觉笼罩着你，仿佛有什么地方在注视着你...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.102.0": {
+      "target": "环顾四周",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c14.102.1": {
+      "target": "逃跑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c14.102.2": {
+      "target": "无视它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e10.p0.c20.405": {
+      "target": "你环顾四周，寻找不安的来源，但尽量不显得明显。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "...那里！一个野猫男孩蹲在灌木丛中！他低伏着身子，在你以为他没注意时慢慢潜行靠近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c26.405": {
+      "target": "你等他靠近。然后，就在他扑过来时，你蹲下！他从你头顶飞过，在几英尺外的地上稳住身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c28.405": {
+      "target": "\"喵嗷！你看见我了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c30.405": {
+      "target": "他迅速调整位置，向你冲来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "你环顾四周，不动声色地寻找不安的来源。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c39.405": {
+      "target": "……突然，你感觉有什么巨大的东西把你扑倒了！那是一个正在狩猎的野猫男孩，他的目标就是你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c41.405": {
+      "target": "“喵呜！午餐时间到了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c53.405": {
+      "target": "你拔腿就跑！身后传来追逐的声音，但你没有回头去看是什么！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c55.405": {
+      "target": "过了一会儿，追逐的声音渐渐消失了。看来你成功逃脱了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c59.405": {
+      "target": "你拔腿就跑！身后传来追逐的声音，但你没有回头去看是什么！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c63.405": {
+      "target": "声音越来越近！突然，你从背后被扑倒，摔在地上！那是一个正在狩猎的野猫男孩，他的目标就是你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c65.405": {
+      "target": "“喵呜！这下你跑不掉了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c73.405": {
+      "target": "你觉得自己只是多疑了，于是继续赶路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c77.405": {
+      "target": "接下来，你从背后被扑倒，摔在地上！那是一个正在狩猎的野猫男孩，他的目标就是你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c79.405": {
+      "target": "“喵呜！午餐时间到了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣扎着从`enemy身下挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你无法挣脱`enemy的魔爪！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c12.405": {
+      "target": "`Enemy用爪子抓伤了你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c19.405": {
+      "target": "`Enemy的尾巴来回摆动，围着你转圈。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c26.405": {
+      "target": "`Enemy正在向后仰……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c33.405": {
+      "target": "`Enemy向你扑来！你迅速闪身躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c38.405": {
+      "target": "`Enemy扑到你身上，把你按倒在地！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "“这下你跑不掉了！”他傲慢地夸口道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱不安。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公、公平战斗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子抓伤了你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "`Enemy瘫倒在地，虚弱地呜咽着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "\"我、我错了，请放我走好吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c14.102.0": {
+      "target": "手淫并拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c14.102.1": {
+      "target": "操小穴",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c24.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c7.405": {
+      "target": "`Enemy把你按住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c9.405": {
+      "target": "\"喵呜……看看你干的好事！你把我弄得发情了！所以如果我用你来泄欲，你可别抱怨！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c14.405": {
+      "target": "`Enemy剥光你的衣服，把你按住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.405": {
+      "target": "\"喵呜……看看你干的好事！你把我弄得发情了！所以如果我用你来泄欲，你可别抱怨！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c33.102.0": {
+      "target": "用鸡巴操（小穴）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c33.102.1": {
+      "target": "用鸡巴操（屁眼）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c43.102.0": {
+      "target": "(跳过)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c4.405": {
+      "target": "是时候和这个自大的小猫男玩玩了。你把他推倒在地，开始扒他的短裤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c6.405": {
+      "target": "\"喵呜！！你、你在干什么！？\"他尖叫着，羞得满脸通红。他想阻止你，但显然没有力气反抗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c8.405": {
+      "target": "他的短裤很快就脱下来了。你得意地笑着，看着他试图藏起勃起。你告诉他，你要惩罚他那根胆敢攻击你的淘气玩意儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c10.405": {
+      "target": "\"不、不要..！你不能这样！我才是捕食者，不是你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c14.405": {
+      "target": "是时候和这个自大的小猫男玩玩了。你把他推倒在地，傲慢地站在他面前。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "\"喵呜！！你、你在干什么！？\"他尖叫着，羞得满脸通红。你得意地笑着，看着他试图藏起勃起。你告诉他，你要惩罚他那根胆敢攻击你的淘气玩意儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c18.405": {
+      "target": "\"不、不要..！你不能这样！我才是捕食者，不是你！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "你邪恶地咧嘴一笑，推开他的手，一把抓住他的阴茎！你紧紧握住，让他瞬间僵硬！它在你的手中狂野地搏动，感觉非常炽热。他的眼睛睁得更大了，脸更红了。他喘得那么厉害，你怀疑他会不会当场就射出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c25.405": {
+      "target": "你开始缓慢而有条不紊地套弄他。他的阴茎上有小小的棱纹凸起，阻碍着你的动作，但你仍然能够上下滑动你的手，挤压并施加压力，让他射精。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c27.405": {
+      "target": "他不再试图阻止你，而是躺在那里，顺从地呻吟着，屈服于你的技巧。你盯着他的脸，观察即将高潮的迹象。然后，当他的呻吟加快，开始向上挺动时，你停止了套弄并松开了手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c30.405": {
+      "target": "“嘿——嘿！你为什么停下来？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "他试图伸手去够自己的胯部，但你推开了他的手。你把他按倒在背上，跨坐在他的躯干上，用膝盖压住他的手臂两侧，屁股对着他的脸。当你开始再次揉搓他的勃起时，你告诉他，他不会那么轻易就得到高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "他轻声呜咽，试图挣扎，但你用力一捏他的睾丸，他立刻又变得温顺了。你的手在他的阴茎杆上下套弄，挤出大量的前列腺液，汇聚在你的掌心凹陷处。你的另一只手抚摸并按摩他的睾丸，滚动它们，让他满足地呻吟和叹息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c37.405": {
+      "target": "就在他的高潮即将开始的那一刻，你再次松开了手。他发出一声尖锐的抗议哭喊，在你身下猛烈扭动。但你牢牢按住他，直到他筋疲力尽，停止挣扎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "然后，你再次开始套弄他……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c44.405": {
+      "target": "重复了大约八次之后，你问他是否真的想射精。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c46.405": {
+      "target": "“是——是的……求你了……我的阴茎要爆炸了！我再也受不了了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c48.405": {
+      "target": "真的吗？你觉得他还能再坚持几次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c50.405": {
+      "target": "“不不，求你了！我真的快死了！我很抱歉攻击了你，真的！求求你，让我射吧！！！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c52.405": {
+      "target": "看着他真正疯狂的状态，你满意地微笑着，用指尖挑逗他疯狂搏动的勃起，让他可怜地嚎叫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c54.405": {
+      "target": "如果你有个瓶子，就能把他的精液收集起来……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c56.102.0": {
+      "target": "让他射出来",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c56.102.1": {
+      "target": "收集他的精液",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c56.102.2": {
+      "target": "留他自己手淫",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c59.405": {
+      "target": "你收紧握力，快速套弄。他立刻挺出臀部，随着一声大喊，猛烈地射精，将浓稠的精液射向空中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c61.405": {
+      "target": "你继续挤压他直到高潮结束，直到他再也射不出精液。然后，在他的皮毛上擦干净手，你离开那里，让他反思自己的决定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c67.405": {
+      "target": "你把瓶子对准他的阴茎，收紧握力，快速套弄。他立刻挺出臀部，随着一声大喊，猛烈地射精，射出浓稠的精液，直到装满你的容器！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c69.405": {
+      "target": "你继续挤压他，直到他高潮结束，再也射不出东西。然后，在他的皮毛上擦干净手，你把他留在那里，让他好好想想自己的决定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c73.405": {
+      "target": "玩够了。你从他身上下来，站起来，告诉他你现在放他走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c75.405": {
+      "target": "“什么？可是，可是……”他呜咽着，眼睛盯着自己还在抽动的勃起。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c77.405": {
+      "target": "你邪恶地咧嘴一笑，告诉他他可以自慰，或者做别的什么。你这边完事了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c79.405": {
+      "target": "他眼里含着泪，抓住自己的阴茎，可怜地开始手淫。你看着他射精，然后把他留在那里，让他好好想想自己的决定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "你把野猫按倒，跨坐在他身上。得意地咧嘴一笑，你拉下他的短裤，露出一根非常僵硬、抽动的家伙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.405": {
+      "target": "“呜——喵！嘿，下去！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c13.405": {
+      "target": "他起身想把你甩下去，但当你伸手到身后抓住他的睾丸并挤压时，他僵住了。他的阴茎兴奋地顶着你的屁股抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "你把野猫按倒，跨坐在他身上。得意地咧嘴一笑，你戳了戳他那根非常僵硬、抽动的家伙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "“呜——喵！嘿，住手！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c21.405": {
+      "target": "他起身想把你甩下去，但当你伸手到身后抓住他的睾丸并挤压时，他僵住了。他的阴茎兴奋地顶着你的屁股抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "你把野猫按倒，跨坐在他身上。得意地咧嘴一笑，你拉下他的短裤，露出一根非常僵硬、抽动的家伙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c27.405": {
+      "target": "“呜——喵！嘿，下去！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "他起身想把你甩下去，但当你伸手到身后抓住他的睾丸并挤压时，他僵住了。他的阴茎兴奋地顶着你的屁股抽动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c32.405": {
+      "target": "你把他推回去，让他放松。你只想要他一样东西，而且从他阴茎那么兴奋地抽动来看，他也非常想要。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "你抬起臀部，将他的龟头对准自己下方，然后……坐到他身上。他火热的肉棒在你体内搏动，带着强烈的欲望抽动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "你握住他的手掌，用你的小穴夹紧他，然后慢慢抬起臀部。他的阴茎上有倒刺，但倒刺的末端是圆形的，旨在刺激而非伤害。结果，当它们摩擦你的阴道壁时，感觉极其愉悦，你差点当场高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "你让自己冷静下来，小心地放下臀部，尽量不刺激自己太多。野猫皱着脸，无疑也在努力控制自己。你并非故意用缓慢谨慎的动作挑逗他。但他这么难受的事实……让你更想挑逗他了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c43.405": {
+      "target": "你诱惑地微笑着，慢慢旋转臀部，搅动体内的他的肉棒。只要你不让他的快感倒刺摩擦你的阴道壁，你大概就能忍住不射。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c45.405": {
+      "target": "“呜喵……这不……公平！让我……射吧！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c48.405": {
+      "target": "他试图给你个惊喜，用臀部向上顶你，然后迅速落下！倒刺摩擦着你的内壁，让你倒吸一口气，几乎又要失控。你也落下臀部，把他推回你体内，然后用膝盖夹住他，试图阻止他再来一次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c50.405": {
+      "target": "他又一次挺动，试图在你体内进出。即使你夹紧了他，也无法完全阻止他的肉棒在你体内移动。他的倒刺摩擦着你，让你的脸因极度的快感而扭曲。你觉得你撑不了多久了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c54.405": {
+      "target": "然后野猫叫出声来，在你体内射精！感觉到他在你体内爆发，把你推向了高潮，你也弓起背呻吟着，强烈的快感席卷全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c56.405": {
+      "target": "你享受着高潮的余韵，然后小心地把他从你敏感的小穴里抽出来，让他的精液从你体内滴落到他的胯部。在他脸颊上亲了一下，你起身离开，把他留在那里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c65.405": {
+      "target": "你感觉有点不一样……刚才他射在你体内的时候……难道他..？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c17.405": {
+      "target": "“喵嗷！你怎么回事！？”野猫尖叫着，摔倒在地，四肢着地向后退去。“这应该是打架！你不能在打架时做那种事！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "做什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c21.405": {
+      "target": "“你知道！你……你对我做的那些……让我变成这样的事！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "他得说得更具体点，你一边告诉他，一边走近他，双手举起，威胁性地摸索着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c26.405": {
+      "target": "“停下，停下！这不对！你不能这样赢！这是不允许的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c28.405": {
+      "target": "真的吗？因为看起来没什么能阻止你。你开始缩短你和他之间的距离。他又尖叫一声，转身要跑，但你扑向他，从后面抱住他，防止他逃跑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c30.405": {
+      "target": "\"啊！放开我！你……你这个`witch！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c34.405": {
+      "target": "当他在你怀里挣扎时，你伸手抓住他短裤前面的凸起，然后一捏！他僵住了，发出一声尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c36.405": {
+      "target": "“等等！别捏我！如果你捏，我可能会..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c38.405": {
+      "target": "可能会怎样？你问道，紧紧抱住他让他无法逃脱，同时你……慢慢地……收紧……你的手……他挣扎着尖叫着，然后弓起背发出猫叫声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c43.405": {
+      "target": "你感觉到手掌上有湿湿的东西，拿开手发现他的裤裆上有一片明显的湿痕。你放开他，他瘫倒在地板上，脸红红的，看起来很羞愧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c45.405": {
+      "target": "\"你……你这个邪恶的`witch！我真不敢相信你做了那种事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c47.405": {
+      "target": "不过感觉很好，不是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c49.405": {
+      "target": "“那……那不是重点！我受不了性……性攻击！普通打架可以，但不要性……性攻击！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c53.405": {
+      "target": "嗯，那很好知道~。你邪恶地笑了笑，他害怕地缩了缩。他那已经射过精的肉棒，又开始翘起来了，在他弄脏的短裤上鼓起一个包。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c55.405": {
+      "target": "然后，你想到一个有趣的主意。你蹲下来，与他面对面。你问他是否想克服自己的弱点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c57.405": {
+      "target": "\"当-当然！这样被打败太丢人了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c61.405": {
+      "target": "当他在你怀里挣扎时，你伸手抓住他的阴茎和睾丸，用力一捏！他僵住了，发出一声尖叫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c63.405": {
+      "target": "\"等等！别捏我！你要是捏的话，我可能会……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c65.405": {
+      "target": "可能会怎样？你问道，紧紧抱住他让他无法逃脱，同时你……慢慢地……收紧……你的手……他挣扎着，叫喊着，然后向后弓起身体，发出呜咽声。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c70.405": {
+      "target": "你感到手掌上有什么湿湿的东西，拿开一看，发现手掌上沾满了白色的精液。你放开他，他瘫倒在地板上，满脸通红，羞愧难当。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c72.405": {
+      "target": "\"你……你这个邪恶的`witch！我真不敢相信你做了那种事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c74.405": {
+      "target": "不过感觉很好，不是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c76.405": {
+      "target": "\"那-那不是重点！我受不了性……性攻击！普通战斗没问题，但性-性-性攻击不行！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c80.405": {
+      "target": "嗯，知道了也好~。你邪恶地笑了笑，他吓得缩成一团。他那已经射过精的阴茎，又开始翘起来了，看起来精力充沛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c82.405": {
+      "target": "然后，你想到一个有趣的主意。你蹲下来，与他面对面。你问他是否想克服自己的弱点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c84.405": {
+      "target": "\"当-当然！这样被打败太丢人了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c89.405": {
+      "target": "那样的话，你就得训练他，让他能够承受那种攻击，不是吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c91.405": {
+      "target": "\"什么？训练？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c93.405": {
+      "target": "没错。除非他想继续以这种方式被击败。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c95.405": {
+      "target": "\"不-不！我愿意。我愿意训练！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c97.405": {
+      "target": "很好~。你告诉他在森林入口处等你。他急切地点点头，一溜烟跑开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c14.405": {
+      "target": "`Enemy aggressively nuzzles into your chest! His face and whiskers tickle horribly, making you laugh and squirm! `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c17.405": {
+      "target": "\"喵呜！投降吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c29.405": {
+      "target": "`Enemy低头看着你，为自己的扑击技巧得意洋洋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c37.405": {
+      "target": "`Enemy咬了你的脖子！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c4.405": {
+      "target": "他拉下短裤，绕到你身后，骑上了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "他绕到你身后，骑上了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "他坚硬的肉棒挤入你的肉缝，一插到底，瞬间填满了你！好……好烫！而且疯狂地跳动着！你大声喘息，感到心跳因性兴奋而加速。它顶撞着你的阴道壁，刺激你兴奋起来。你能感觉到他的茎身上有一排排小凸起，每次移动都紧紧摩擦着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "\"惊讶吗？像我这样的猫男有进化过的鸡巴。没有倒刺，取而代之的是这些光滑的凸起，它们会摩擦你的肉，让你爽得尖叫！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c17.405": {
+      "target": "他双手抓住你的臀部，开始在你体内抽插。他的凸起不断摩擦你的内壁，让你清晰地感受到它们在你体内的存在。他说得对，它们摩擦你小穴的感觉简直刺激极了！你抓紧地面，在他一次次插入时大声呻吟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c21.405": {
+      "target": "终于，他用力一顶，猛烈地射进了你的小穴！他浓稠温热的精液填满了你的甬道，当他抽出鸡巴时，精液溢了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c23.405": {
+      "target": "他满足了自己的欲望后，留下你清理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c27.405": {
+      "target": "你感觉有点不对劲……刚才他射在你体内的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c4.405": {
+      "target": "他拉下短裤，绕到你身后，骑上了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c8.405": {
+      "target": "他绕到你身后，骑上了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c12.405": {
+      "target": "他坚硬的肉棒挤入你的臀缝，一插到底，瞬间填满了你！好……好烫！而且疯狂地跳动着！你大声喘息，感到心跳因性兴奋而加速。它顶撞着你的肛壁，刺激你兴奋起来。你能感觉到他的茎身上有一排排小凸起，每次移动都紧紧摩擦着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c14.405": {
+      "target": "\"惊讶吗？像我这样的猫男有进化过的鸡巴。没有倒刺，取而代之的是这些光滑的凸起，它们会摩擦你的肉，让你爽得尖叫！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c17.405": {
+      "target": "他双手抓住你的臀部，开始在你体内抽插。他的凸起不断摩擦你的内壁，让你清晰地感受到它们在你体内的存在。他说得对，它们在你肛门里摩擦的感觉简直刺激极了！你抓紧地面，在他一次次插入时大声呻吟！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c21.405": {
+      "target": "终于，他用力一顶，猛烈地射进了你的屁股！他浓稠温热的精液填满了你的直肠，当他抽出鸡巴时，精液溢了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c23.405": {
+      "target": "他满足了自己的欲望后，留下你清理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c1.122": {
+      "target": "你被`enemy按住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're held down by `enemy!\""
+    },
+    "e26.p0.c8.405": {
+      "target": "你伸手去抓野猫的短裤！把他扑倒，抓住裤脚，用力一扯！裤子被拽了下来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c11.405": {
+      "target": "\"喵呜！还给我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c24.405": {
+      "target": "你伸手去抓野猫的短裤！他躲开了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c7.405": {
+      "target": "你伸手去抓野猫的鸡巴！他想跑，但你追上去，一把抓住了他滚烫跳动的肉棒！他僵住了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c9.405": {
+      "target": "\"啊！不，求你了，等等！别摸它！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c10.122": {
+      "target": "你抓住了野猫挺立的`cock！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're holding the wildcat by his erect cock!\""
+    },
+    "e27.p0.c19.405": {
+      "target": "你伸手去抓野猫的鸡巴！他躲开了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c10.405": {
+      "target": "野猫渴望地看着他丢下的短裤！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c16.405": {
+      "target": "野猫试图遮住他裸露的下体！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c24.405": {
+      "target": "野猫抓起短裤，迅速穿了回去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

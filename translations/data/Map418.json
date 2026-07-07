@@ -1,0 +1,256 @@
+{
+  "_meta": {
+    "sourceFile": "Map418.json",
+    "entryCount": 35,
+    "translatedCount": 35,
+    "updatedAt": "2026-07-06T18:34:19.424Z",
+    "formattedAt": "2026-07-06T18:35:01.752Z"
+  },
+  "entries": {
+    "e3.p0.c3.405": {
+      "target": "\"这条路通往狐仙的私人住所。如果你没有事要办，请离开。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c6.405": {
+      "target": "\"等等，你和守卫寺庙猫族一侧的猫娘谈过了吗？也许你能帮我个忙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c8.405": {
+      "target": "你看，那只偷东西的猫偷了我的口红套装！幸好我戴着面具，否则你就能看到我裸露的、没有颜色的嘴唇了。如果你帮我拿一套回来，你就不是陌生人，而是狐仙的朋友了，这样我就能让你上楼。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c11.405": {
+      "target": "给她口红套装？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c12.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c12.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c15.405": {
+      "target": "\"啊，干得好。好吧，一言为定。请随意上楼！另外，我想那只猫娘在找这个。你能把它还给她吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "你听到贝尔在门后低语。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c7.405": {
+      "target": "\"求、求、求求你救救我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c11.405": {
+      "target": "里面有人。你听到门把手被疯狂扭动的声音。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c15.405": {
+      "target": "你听到门后传来一个声音。……等等，那不是贝尔的声音吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c17.405": {
+      "target": "\"救命救命！有人吗？请救救我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c19.102.0": {
+      "target": "回答",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c19.102.1": {
+      "target": "不回答",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c23.405": {
+      "target": "你问贝尔在里面做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c25.405": {
+      "target": "\"哦！`Miss `name！请帮帮我！我被困在这里了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c27.405": {
+      "target": "她到底是怎么进去的？她不是一直跟着你吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c29.405": {
+      "target": "我不知道！我本来以为我跟着你。但后来我发现我跟着的人根本不是你的！于是我又想找到你，还没等我反应过来，我就被锁在这里了！求求你，放我出去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c32.405": {
+      "target": "好吧，随便了。话说回来，她不能自己开门吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c34.405": {
+      "target": "\"我打不开！不管我怎么转门把手，它就是打不开！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c39.405": {
+      "target": "然后突然之间，她停止了说话。发生什么事了？她还在吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c42.405": {
+      "target": "终于，她开口了，声音结结巴巴，几乎低语。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c44.405": {
+      "target": "\"……哦、哦、哦不！救救我，求你了！这、这、这里面还有别人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c46.405": {
+      "target": "好吧？那就找个人帮你开门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c49.405": {
+      "target": "\"不不不！刚才这里还没人！但现在，有有有个人站在角落里！就站在那儿，面朝墙角！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c51.405": {
+      "target": "这确实挺奇怪的。他们长什么样？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c54.405": {
+      "target": "\"我我我不知道！我吓得不敢睁眼！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c56.405": {
+      "target": "……好吧，待着别动。你从这边看看能做什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c58.405": {
+      "target": "\"请请请快点！我好害怕..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c64.405": {
+      "target": "你决定不回答。贝尔继续在门后哭着求救。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c74.405": {
+      "target": "有人。或者至少……你是这么想的？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "有人。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "\"怎么了？那扇门？是啊，它老是卡住。有个窍门能打开，但我不知道怎么弄。不过有个猫娘知道，也许你可以去问问她们？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "\"嗯，我的嘴唇现在又漂亮又有光泽了。我现在是不是更有气质了？……你说没什么区别是什么意思？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.108t": {
+      "target": "贝尔",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

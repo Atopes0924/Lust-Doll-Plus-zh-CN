@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "sourceFile": "Map015.json",
+    "entryCount": 5,
+    "translatedCount": 5,
+    "updatedAt": "2026-07-06T18:34:18.084Z",
+    "formattedAt": "2026-07-06T18:34:59.455Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "\"我们现在回去吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.102.0": {
+      "target": "回去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c7.102.1": {
+      "target": "还没",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c14.320": {
+      "target": "科学实验室塔",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e6.p0.c0.320": {
+      "target": "废弃实验室",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

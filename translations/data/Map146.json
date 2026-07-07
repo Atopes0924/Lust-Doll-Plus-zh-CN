@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map146.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.492Z",
+    "formattedAt": "2026-07-06T18:35:00.159Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "里面有很多婴儿。你不应该打扰他们。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "“这些尿布简直荒谬！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "“当然，这里的每个婴儿都表现得非常好，和他们在一起很开心。怎么会不呢？”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

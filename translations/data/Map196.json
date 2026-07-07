@@ -1,0 +1,867 @@
+{
+  "_meta": {
+    "sourceFile": "Map196.json",
+    "entryCount": 122,
+    "translatedCount": 122,
+    "updatedAt": "2026-07-06T18:34:18.666Z",
+    "formattedAt": "2026-07-06T18:35:00.429Z"
+  },
+  "entries": {
+    "e3.p0.c14.102.0": {
+      "target": "假装冷漠",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c14.102.1": {
+      "target": "亲他一口",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c14.102.2": {
+      "target": "抚摸他的胯部",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c26.405": {
+      "target": "你伸手抓住梦魔的那话儿，彻底揉捏了一番！它……又硬又……在跳动！哇！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c29.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野渐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.320": {
+      "target": "梦魇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c10.405": {
+      "target": "一个高大粗犷的男人向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c12.405": {
+      "target": "“琳妮！穿成这样在这里晃悠，要是我比平时更主动，你可别怪我~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c14.405": {
+      "target": "“哈哈，嘿，别动手动脚！管好你的裤子，行不行？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "聊了一会儿后，男人离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c20.405": {
+      "target": "一个高大粗犷的男人向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c22.405": {
+      "target": "“嘿，这不是琳妮和她的客人吗。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c24.405": {
+      "target": "“你好！和往常一样漂亮！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c26.405": {
+      "target": "聊了一会儿后，男人离开了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c35.405": {
+      "target": "一个高大粗犷的男人向你走来。他的眼睛有种迷人的特质：你似乎忍不住要盯着它们看。因此，过了一会儿你才注意到他身后的翅膀和尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c37.405": {
+      "target": "“一个人在这种危险的城镇里。别担心，我会陪着你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣扎着从`enemy身下挣脱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c10.405": {
+      "target": "你无法挣脱`enemy的魔爪！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "不过他的抓握似乎正在减弱！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "`Enemy轻轻抚摸你的脸……你变得非常慌乱..！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c23.405": {
+      "target": "`Enemy 深情地凝视着你。你的心跳漏了一拍，脸颊微微发烫。 `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c32.405": {
+      "target": "`enemy 剥光了你的衣服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c37.405": {
+      "target": "\"把你美丽的胸部藏起来可是犯罪哦~。让我向世界展示它吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c50.405": {
+      "target": "`enemy 揉捏你的胸部！一阵快感从他触碰的地方涌遍全身！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c54.405": {
+      "target": "`enemy 用指尖挑逗你的胸部！一阵快感从他触碰的地方涌遍全身！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy 看起来慌乱而犹豫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "\"喵嗷！公、公平战斗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy 用爪子抓伤了你！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c1.405": {
+      "target": "\"非常令人印象深刻。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c3.405": {
+      "target": "梦魔向你投降了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.102.0": {
+      "target": "内射双插",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c6.102.1": {
+      "target": "干他的屁股",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c16.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c22.405": {
+      "target": "你看到他的影子朝镇子的西南方向移动……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c16.405": {
+      "target": "你似乎无法控制地盯着他的眼睛。不知不觉间，战斗的意志离开了你的身体，你心甘情愿地步入他的怀抱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c18.405": {
+      "target": "\"那么，我们开始吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c22.102.0": {
+      "target": "用鸡巴操（小穴）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c22.102.1": {
+      "target": "用鸡巴操（屁股）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c22.102.2": {
+      "target": "与你做爱",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c36.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c5.405": {
+      "target": "你把他推倒，跨坐在他腰间，告诉他你想要他的鸡巴。就现在。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "\"真是贪婪！不过我不能说我不喜欢玩伴的果断。而你绝对不缺这个！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c9.405": {
+      "target": "你把手指放在他的唇上。少说话，多操屌。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c14.405": {
+      "target": "他好笑地笑了笑，顺从地让你身下的衣服消失。你跨坐在他坚挺的肉棒上，缓缓坐下去，将他粗大的阴茎纳入体内。你感觉到它在你阴道壁内急切地搏动，准备大干一场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c16.405": {
+      "target": "他的尾巴也抬起来，沿着你的臀缝轻轻摩擦。尾巴上沾满了润滑液，在你的皮肤上留下一道黏滑的痕迹。你兴奋地咧嘴一笑，掰开臀瓣，让它进入。他不需要进一步的邀请。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c19.405": {
+      "target": "同时容纳着阴茎和淫魔的尾巴，你开始骑他，在他的肉棒上上下弹动，同时他的尾巴愉悦地在你的肛门里进进出出。两种工具的巨大尺寸同时挤压着你的阴道和肛壁，摩擦着你，给你带来无与伦比的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "淫魔也快把持不住了。他的呼吸变得急促，不停地呻吟扭动。他看起来随时都会射精！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "“不——不可能。我怎么可能比你先高潮，你不觉得吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c26.405": {
+      "target": "听起来像是个挑战。你用力夹紧他的肉棒，收缩阴道和括约肌，试图让他失控！他倒吸一口气，无疑感受到了你技巧的效果。作为回应，他的尾巴开始在你体内反复旋转，带来一种全新的钻孔般的快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c28.405": {
+      "target": "操，太爽了……真的爽翻了！这样下去，你根本撑不住！你加倍努力，试图坚持到最后一刻！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c32.405": {
+      "target": "你大声叫喊着高潮了！感受着他的阴茎和尾巴在你体内旋转，巨大的快感席卷全身！同时，他向后弓起身体，用力呻吟，将精液射进你体内！看来他也撑不住了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c34.405": {
+      "target": "“干得漂亮，太棒了。”他称赞道。清理干净后，他向你鞠了一躬，然后消失在夜色中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c38.405": {
+      "target": "你感觉有点不一样……刚才他射在你体内的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "你的衣服眨眼间就消失了。你惊讶地倒吸一口气，遮住身体。淫魔笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c10.405": {
+      "target": "“现在，你为什么要藏起这么美丽的东西呢？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c14.405": {
+      "target": "他走近你，把你逼到墙边。他靠得很近，近到你能闻到他身上松木般的麝香味。你只能看到他的眼睛，锐利地回望着你的眼睛。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "你的手垂下来，将身体展露在他面前。他性感地笑着，用灵巧的手指抚摸你的臀部。他触碰你的瞬间，微小的快感火花射遍你的身体，让你僵住并倒吸一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "当他的手滑过你的身体时，更多的火花在你体内荡漾。仿佛他的手指能直接刺激你身体的快感神经，即使是最简单的抚摸也能让你无法控制地呻吟扭动。你不由自主地随着他指尖的旋律舞动，主动追寻他的触碰，感受它们触及你的肌肤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c22.405": {
+      "target": "然后他的脸凑过来，吻住了你的嘴。快感直接涌入你的嘴唇和舌头，几乎让你当场高潮。你根本无法抗拒这种诱惑。原始的欲望在你体内涌起，让你忘记一切，只沉浸在这放纵情欲的时刻。他令人愉悦的触碰让你想要沉入他的灵魂，消失在他体内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "他的眼睛轻易读懂了你的欲望。他的衣服也消失了。没有说话，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c32.405": {
+      "target": "他把你抱起来，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c36.405": {
+      "target": "他让你弯下腰，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "并与你融为一体。他抚摸、爱抚、拥抱你，与你做爱，回应你的欲望和需求，以最愉悦的方式满足你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c46.405": {
+      "target": "\"下次再见，我的爱人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c48.405": {
+      "target": "给你一个告别之吻后，他消失在夜色中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c52.405": {
+      "target": "你感觉有些不一样了……刚才他进入你的时候……难道他……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c6.405": {
+      "target": "你胜利地微笑着，让他靠墙弯腰，因为你想独享他那火辣、淫荡的屁股！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c8.405": {
+      "target": "\"等、等等，别太着急..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c10.405": {
+      "target": "不。你想要，作为这场小比赛的胜利者，你就要得到它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c12.405": {
+      "target": "\"真、真是任性……好吧……至少，请允许我帮你做准备。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c17.405": {
+      "target": "他施了一个法术，在你的肉棒上变出一层润滑液。然后他脱下裤子，把臀部暴露在你面前。你得意地注意到，尽管他有所保留，但他实际上相当硬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c19.405": {
+      "target": "你在他身后摆好姿势，分开他的臀瓣，将自己压入他体内，享受着他的肛壁紧贴你坚硬肉棒的感觉。你一边在他体内活塞运动，一边拍打他的屁股，尽情享受。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c21.405": {
+      "target": "然后你抓住了他的尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "\"哇！等、等等，别这么快！尾巴是..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c26.405": {
+      "target": "你从他声音中听出了软弱，这让你更硬了。你狞笑着，开始挤压并抚摸他的尾巴。效果立竿见影，令人兴奋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c28.405": {
+      "target": "\"啊！你这恶魔..！那是..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c31.405": {
+      "target": "他喘得太厉害，连话都说不完整了。膝盖在颤抖，双手握拳抵在墙上，忍受着你的折磨。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c33.405": {
+      "target": "是时候收尾了。你伸手用另一只手抓住他的肉棒。同时撸动他的肉棒和尾巴，并用你自己的肉棒摩擦他的前列腺，逼他猛烈射精！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c37.405": {
+      "target": "看着他愉悦的反应，看着他滚烫的白色精液射到地板上，很快触发你自己的高潮。你猛力插入，粗重地喘息着，将你的种子灌满他的屁股，快感贯穿全身，直到最后一滴精液从你体内挤出。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c40.405": {
+      "target": "你从他体内拔出，让精液从他屁股里流出来。你们俩休息了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c42.405": {
+      "target": "\"这……超出了我的预期……但我想还不算太糟。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c44.405": {
+      "target": "等他恢复过来，梦魔起身消失在夜色中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c8.405": {
+      "target": "`Enemy 侵略性地将脸埋进你的胸口！他的脸和胡须痒得厉害，让你又笑又扭！ `dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c11.405": {
+      "target": "\"喵呜！认输吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c23.405": {
+      "target": "`Enemy 俯视着你，为自己的扑击技巧洋洋得意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c31.405": {
+      "target": "`Enemy 咬住了你的脖子！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c7.405": {
+      "target": "你温柔地红着脸点点头，不在乎那个“它”是什么意思。他把你拉近，托着你的下巴让你凝视着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c13.405": {
+      "target": "等等，你的衣服去哪儿了？他的也是？算了，反正它们也碍事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c17.405": {
+      "target": "他的双手爱抚着你的身体，沿着你赤裸的曲线向下滑行，激起一阵阵刺痛的快感涟漪，沿着你的皮肤扩散开来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c19.405": {
+      "target": "他把手放在你的臀部，将你向上推向他，抚摸揉捏，用他强壮而充满爱意的双臂拥抱你。你完全任他摆布，身体无法抗拒，他俯身吻住你的唇，品尝你的味道，而你也品尝他的。你无助地呻吟着，感觉到他的指尖在你的臀部挑逗抚弄，向下滑向你的……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c22.405": {
+      "target": "他停下了手指。但只是为了调整他自己的男根，它正为你而搏动，蓄势待发。你睁大了眼睛，他把你举起来放到他身上，慢慢放下，直到他的阴茎深深插入你的小穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c24.405": {
+      "target": "他开始在你体内抽插，他那尺寸可观的分身以原始的力量抚慰和取悦着你的肉壁。与此同时，黑暗魔法的火花涌入你的身体，加剧了你的快感，让你叫出声来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c28.405": {
+      "target": "你紧紧抓住他，拼命坚持着，他一次又一次地插入你，让你的身体欢唱。终于，随着一声不可思议的呻吟，你高潮了，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c31.405": {
+      "target": "你的阴茎射出大量精液，同时他将精液射入你体内。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c35.405": {
+      "target": "你的下身在节奏性的狂喜中收紧，他的阴茎在你体内释放。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c39.405": {
+      "target": "结束后，他笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c41.405": {
+      "target": "\"下次再见，我的爱人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c43.405": {
+      "target": "他消失在夜色中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c47.405": {
+      "target": "你感觉有点不一样……刚才他射在你体内的时候……他会不会……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "你温柔地红着脸点点头，不在乎那个“它”是什么意思。他把你拉近，托着你的下巴让你凝视着他。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c13.405": {
+      "target": "等等，你的衣服去哪儿了？他的也是？算了，反正它们也碍事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c17.405": {
+      "target": "他的双手爱抚着你的身体，沿着你赤裸的曲线向下滑行，激起一阵阵刺痛的快感涟漪，沿着你的皮肤扩散开来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c19.405": {
+      "target": "他将手放在你的臀部，把你拉向他，抚摸揉捏，用他强壮而充满爱意的双臂拥抱着你。你完全任他摆布，身体无法抗拒，他俯身吻住你的唇，品尝你的味道，你也品尝他的。你无助地呻吟着，感觉到他的指尖在你的臀部挑逗摩挲，向下滑向你的……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c22.405": {
+      "target": "他停下了手指。但只是为了摆好自己那根为你而勃起、蓄势待发的阳具。你睁大了眼睛，他把你抬起来放到他身上，慢慢放下，直到他的阴茎深深没入你的后穴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c24.405": {
+      "target": "他开始在你体内抽插，他那粗大的家伙以原始的力度摩擦取悦着你的肠壁。与此同时，黑暗魔法的火花沿着他的动作渗入你的身体，加剧了你的快感，让你忍不住叫出声来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c28.405": {
+      "target": "你紧紧抓住他，拼命抱住，他一次又一次地顶入你体内，让你的身体欢愉地歌唱。终于，随着一声难以置信的呻吟，你高潮了，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c31.405": {
+      "target": "你的阴茎射出大量精液，同时他的精液也灌满了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c35.405": {
+      "target": "你的下体在节奏性的狂喜中收紧，他的阴茎在你体内释放。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c39.405": {
+      "target": "结束后，他笑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c41.405": {
+      "target": "\"下次再见，我的爱人。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c43.405": {
+      "target": "他消失在夜色中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c0.122": {
+      "target": "ignored",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 12,
+      "rawScript": "\"ignored\""
+    },
+    "e24.p0.c3.405": {
+      "target": "你假装对梦魔那火辣的身材不感兴趣！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c6.405": {
+      "target": "他正凑到你脸前！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c9.405": {
+      "target": "\"嘿`doll，你还要无视我多久？你让我好伤心……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c21.405": {
+      "target": "他现在靠得非常近了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c26.405": {
+      "target": "他开始向你靠近！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c6.405": {
+      "target": "你抓住梦魔，开始热情地亲吻他！他被你打了个措手不及，在你松开之前，你给了他许多深情的吻！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c10.405": {
+      "target": "\"啊！好狡猾的计谋！不过并不讨厌~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c20.405": {
+      "target": "你想亲吻梦魔，但他的脸离你的嘴唇太远了！你最后只是亲到了空气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

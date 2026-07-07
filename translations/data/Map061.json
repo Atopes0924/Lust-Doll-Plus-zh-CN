@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map061.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:18.250Z",
+    "formattedAt": "2026-07-06T18:34:59.692Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "澡堂",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c3.405": {
+      "target": "去澡堂有种莫名的舒适感。也许是温暖宜人的氛围；也许是浴客们泡过热水澡后精神焕发、轻松愉快的低语；又或许是玫瑰香皂的芬芳弥漫在空气中，带来愉悦的气息。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "罗克西餐厅",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c3.405": {
+      "target": "热腾腾的熟食香气扑鼻而来。从规模和熙熙攘攘的顾客来看，这家餐厅似乎很受欢迎。也许你也可以在这里吃点东西。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c0.320": {
+      "target": "新方舟市",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e6.p0.c2.405": {
+      "target": "\"哦，宝贝，再跟我说点脏话嘛~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"搅拌沙拉...加入小番茄...晃动碗...\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

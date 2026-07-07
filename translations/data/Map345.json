@@ -1,0 +1,256 @@
+{
+  "_meta": {
+    "sourceFile": "Map345.json",
+    "entryCount": 35,
+    "translatedCount": 35,
+    "updatedAt": "2026-07-06T18:34:19.170Z",
+    "formattedAt": "2026-07-06T18:35:01.265Z"
+  },
+  "entries": {
+    "e6.p0.c5.405": {
+      "target": "前方的道路急剧变窄，变得狭窄而险峻，就像一条紧绷的绳索。下方是一个巨大的深坑，挤满了蠕动起伏的肉触手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "看起来没有别的路可以过去……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "\"我绝不会走这条路，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c15.405": {
+      "target": "真的吗？其实没那么难。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.405": {
+      "target": "\"对你来说也许吧。我不想这么说，但我可不是什么‘运动型’。该死，看看这些赘肉就知道了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c19.405": {
+      "target": "好吧。也许还有别的路可以走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c22.102.0": {
+      "target": "尝试通过",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c22.102.1": {
+      "target": "俯冲跳入深坑",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c22.102.2": {
+      "target": "不过去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c26.405": {
+      "target": "你开始慢慢地向前走，尽量不去看下方密密麻麻的触手。险峻的道路蜿蜒向前……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c40.405": {
+      "target": "稳扎稳打。你灵巧地走过越来越窄的路，保持平衡，直到安全通过！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c46.405": {
+      "target": "当你正在通过时，脚在肉地板上特别滑的地方滑了一下！你迅速试图稳住身体，双臂张开，左右摇晃！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c48.102.0": {
+      "target": "恢复平衡！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c48.102.1": {
+      "target": "摔下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c64.405": {
+      "target": "你前后摇晃，降低重心，直到稳定下来！真是千钧一发……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c66.405": {
+      "target": "你小心翼翼地爬完剩下的路，直到安全到达另一边才松了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c73.405": {
+      "target": "……没用的。你站不稳了！缓慢但不可避免地，你倾斜……再倾斜……直到最后，你摔倒了，坠入敞开的深坑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c81.405": {
+      "target": "……没用的。你站不稳了！缓慢但不可避免地，你倾斜……再倾斜……直到最后，你摔倒了，坠入敞开的深坑！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c91.405": {
+      "target": "你后退几步，给自己一个良好的助跑，然后冲向深坑！一到边缘，你纵身跃入空中，四肢伸展，就像跳向一张舒适的床垫！只不过，你落下的不是柔软蓬松的床垫，而是一大团蠕动着的、令人毛骨悚然的肉触手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c11.405": {
+      "target": "触手急切地欢迎你进入它们黏滑的怀抱！大群触手蜂拥而上，抓住你赤裸的身体，迅速从头到脚把你涂满黏液！你扭动挣扎，与庞大的触手群搏斗！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c13.405": {
+      "target": "……它们实在太多了！你拼命反抗，却无法抵挡如此压倒性的数量！很快，你便筋疲力尽，只能任由无数触手摆布。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c15.405": {
+      "target": "而且，这感觉开始有点舒服了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c19.405": {
+      "target": "粗壮的蠕虫状触手侵入你的小穴！它们的粘液如同天然润滑剂，轻易滑过你的肉褶，钻入你的体内！你能感受到那些美妙的凸起和沟壑摩擦着你敏感的内壁……真是太他妈刺激了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c21.405": {
+      "target": "但这还没完，它们还缠绕着你那坚挺的`cock，挑逗并摩擦着那些凸起和纹路，遍布你同样敏感的`cock杆！你忍不住呻吟扭动，无力抵抗同时侵袭着`cock、`balls和`pussy的极致快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c26.405": {
+      "target": "粗壮的蠕虫状触手缠绕着你那坚挺的`cock，挑逗并摩擦着它们凸起和纹路，遍布你敏感的`cock杆！你忍不住呻吟扭动，无力抵抗侵袭着你的`cock和`balls的极致快感！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c30.405": {
+      "target": "粗壮的蠕虫状触手侵入你的小穴！它们的粘液如同天然润滑剂，轻易滑过你的肉褶，钻入你的体内！你能感受到那些美妙的凸起和沟壑摩擦着你敏感的内壁……真是太他妈刺激了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c37.405": {
+      "target": "它们从四面八方钻进你的身体，拉扯并滑过你的手臂和腿，抚摸你的`breasts，塞进你的`asshole，在你的腋下和所有脚趾间扭动，甚至挤进你的嘴巴和耳朵！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c39.405": {
+      "target": "你感到疯狂失控，无法抗拒这些诱人的触手，却又忍不住试图抵抗！那持续不断的滑腻、潮湿、蠕动的感觉侵袭着你身体所有最脆弱的地方……这正把你推向高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c44.405": {
+      "target": "你高潮了！你忍不住射了，喷出你的精液",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c48.405": {
+      "target": "你高潮了！你忍不住潮吹了，喷出",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c52.405": {
+      "target": "狂乱地，你的身体被无数肉触手一次又一次地袭击！这快感如此强烈，让你感觉快要失去理智！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c55.405": {
+      "target": "终于，高潮退去。但这并不意味着结束。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c57.405": {
+      "target": "触手没有自己的意识。它们只知道扭动、蠕动、抓住附近任何温暖有肉的东西。而现在，那个温暖有肉的东西恰好是你那处于高潮后极度敏感状态的娇嫩身体……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c60.405": {
+      "target": "它们抓住并摩擦你敏感的部位，让你挣扎消耗体力，试图反抗！它们爱抚你的身体，挑逗你的乳头，惩罚你胆敢落入这个施虐的触手快感之坑！你尖叫呻吟，无助地看着触手将你带向另一个令人崩溃的高潮！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c67.405": {
+      "target": "但这还没结束。而且很长一段时间内都不会结束。当你达到第三次高潮时，你已经没有力气了。触手继续玩弄你，一次次挑逗出你的高潮，直到你完全干涸……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

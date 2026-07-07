@@ -1,0 +1,200 @@
+{
+  "_meta": {
+    "sourceFile": "Actors.json",
+    "entryCount": 27,
+    "translatedCount": 27,
+    "updatedAt": "2026-07-06T18:34:17.972Z",
+    "formattedAt": "2026-07-06T18:34:59.290Z"
+  },
+  "entries": {
+    "1.name": {
+      "target": "名称",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "2.name": {
+      "target": "姓氏",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "3.name": {
+      "target": "区域名称",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "4.name": {
+      "target": "对手",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "5.name": {
+      "target": "主人名称",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "6.name": {
+      "target": "名称备份",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "8.name": {
+      "target": "安全词",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "8.profile": {
+      "target": "用于臣服的安全词",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "profile"
+    },
+    "9.name": {
+      "target": "伪娘",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "9.profile": {
+      "target": "指伪娘/异装者等角色的自定义术语",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "profile"
+    },
+    "10.name": {
+      "target": "人类",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "10.profile": {
+      "target": "指你种族的术语",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "profile"
+    },
+    "11.name": {
+      "target": "扶她",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "11.profile": {
+      "target": "指扶她/双性人的术语",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "profile"
+    },
+    "12.name": {
+      "target": "斗士名称",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "18.name": {
+      "target": "不能使用19或20",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "19.profile": {
+      "target": "19是备份",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "profile"
+    },
+    "20.profile": {
+      "target": "20是自定义存档名称",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "profile"
+    },
+    "21.name": {
+      "target": "卡西",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "22.name": {
+      "target": "林尼",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "23.name": {
+      "target": "福恩",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "24.name": {
+      "target": "艾莉莎",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "25.name": {
+      "target": "琳达",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "26.name": {
+      "target": "金",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "27.name": {
+      "target": "宁芙",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "28.name": {
+      "target": "尼莫萨",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    },
+    "29.name": {
+      "target": "史莱米",
+      "tier": "ui",
+      "reason": "database-or-system",
+      "type": "database",
+      "field": "name"
+    }
+  }
+}

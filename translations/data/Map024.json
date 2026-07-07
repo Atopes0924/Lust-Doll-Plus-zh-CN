@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map024.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:18.101Z",
+    "formattedAt": "2026-07-06T18:34:59.484Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "这是小镇边缘的一座森林公园。与城镇废墟形成对比的是，这里几乎没有受到灾难的波及。你听到小动物在林间穿梭的声音，它们经过时带起落叶沙沙作响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "还有，那是……微小的、咯咯的笑声吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "大门锁着。一块牌子上写着：森林公园``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "大门锁着。一块牌子上写着：森林公园",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "你用森林公园钥匙打开了锁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c18.405": {
+      "target": "大门锁着。一块牌子上写着：森林公园``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c0.320": {
+      "target": "废弃小镇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

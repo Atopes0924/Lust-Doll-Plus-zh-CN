@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "sourceFile": "Map320.json",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:19.076Z",
+    "formattedAt": "2026-07-06T18:35:01.106Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"你有没有想过我们的耳朵为什么长这样？真是太奇怪了！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"哦不！……它破了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "也许我该把它放回架子上，然后赶紧溜走..！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"由于这里的生活成本太高，大多数人住在下面的城市里，通勤上班。这导致每个人同时上下班时，排起长队，交通堵塞。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c4.405": {
+      "target": "这恰恰说明，即使在没有道路和汽车的时代，我们仍然保留了高峰时段交通的概念。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "紧身裤",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c0.108t": {
+      "target": "舒适裤",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e10.p0.c0.108t": {
+      "target": "夹克与上衣",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c0.108t": {
+      "target": "衬衫",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c2.405": {
+      "target": "\"欢迎光临'独角兽服装店'！请随意浏览，试穿任何你喜欢的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

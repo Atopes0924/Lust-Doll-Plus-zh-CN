@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map285.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.985Z",
+    "formattedAt": "2026-07-06T18:35:00.936Z"
+  },
+  "entries": {
+    "e5.p0.c2.405": {
+      "target": "\"那是美术馆。有时候我走进去看那些画，会感觉自己真的在那里，就在画作里面。那真是个充满神秘感的地方。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.108t": {
+      "target": "美术馆",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

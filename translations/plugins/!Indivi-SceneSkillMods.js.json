@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "sourceFile": "!Indivi-SceneSkillMods.js",
+    "entryCount": 1,
+    "translatedCount": 1,
+    "updatedAt": "2026-07-06T18:34:19.830Z"
+  },
+  "entries": {
+    "L54#0": {
+      "source": "(No usable skills)",
+      "target": "（无可用技能）",
+      "line": 54,
+      "col": 16,
+      "quote": "\"",
+      "kind": "drawText",
+      "tier": "ui",
+      "reason": "plugin-ui",
+      "type": "pluginString"
+    }
+  }
+}

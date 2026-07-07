@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "sourceFile": "Map137.json",
+    "entryCount": 8,
+    "translatedCount": 8,
+    "updatedAt": "2026-07-06T18:34:18.465Z",
+    "formattedAt": "2026-07-06T18:35:00.111Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"保持健康的秘诀不仅在于刻苦训练，还要注意身体摄入的营养。我已经122天没吃过快餐了。身体感觉很好，但每次路过以前最喜欢的快餐店时，我总会忍不住渴望地看过去，同时回忆起廉价汉堡的味道。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"其实我真的很、很喜欢被人粗暴对待，像垃圾袋一样被对待。所以我需要让身体更强壮，这样才能承受我渴望的这些折磨。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"靠，我的储物柜密码是什么来着？……哭泣的小狗数量……借位四……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"好吧，就算我开着门小便，也不代表你可以过来跟我说话。我有幽闭恐惧症，行了吧？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "这里有个淋浴间。你要洗个澡吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c3.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c10.405": {
+      "target": "你在健身房的淋浴间里泡了个澡。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

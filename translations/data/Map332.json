@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "sourceFile": "Map332.json",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:19.117Z",
+    "formattedAt": "2026-07-06T18:35:01.179Z"
+  },
+  "entries": {
+    "e2.p0.c3.405": {
+      "target": "你喝了绿洲的水。感到神清气爽！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "艾琳",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c2.405": {
+      "target": "\"好了，停一站！接下来，我们应该向西走4个街区，然后向北走3个街区！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"接下来是……呃……向西1个街区？然后向北5个街区……！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c4.405": {
+      "target": "\"啊，我想是向东1个街区，不是向西。好吧，那就说得通了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "接下来是……嗯……我们向北走3个街区。然后向西！试试向西3个街区？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "\"好了，我们找到了，谢天谢地！我是说……呃，我一点都不担心！有你在身边我才不担心呢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c6.405": {
+      "target": "现在是……呃……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "……我不得不承认，这里的地图质量明显变差了。我不确定该往哪个方向走。我们可以试着向东或向西走4个街区……然后向北或向南走2个街区……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c13.405": {
+      "target": "不过我们现在应该离金字塔很近了。所以不要放弃希望！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

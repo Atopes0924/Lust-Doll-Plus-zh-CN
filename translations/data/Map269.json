@@ -1,0 +1,1434 @@
+{
+  "_meta": {
+    "sourceFile": "Map269.json",
+    "entryCount": 201,
+    "translatedCount": 201,
+    "updatedAt": "2026-07-06T18:34:18.920Z",
+    "formattedAt": "2026-07-06T18:35:00.822Z"
+  },
+  "entries": {
+    "e3.p0.c8.102.0": {
+      "target": "熊抱她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c13.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c28.102.0": {
+      "target": "挤压她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c28.102.1": {
+      "target": "亲吻她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c28.102.2": {
+      "target": "放开她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e3.p0.c38.405": {
+      "target": "你低下头，亲吻并吮吸着米丝蒂拉的嘴唇、脖颈和后颈！她似乎那里非常敏感，在你的唇下绷紧身体，喘息不止！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c44.405": {
+      "target": "你放开了米丝蒂拉，迅速退到安全距离！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c47.405": {
+      "target": "“怎么了？这么快就要走？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c54.122": {
+      "target": "你与`enemy对峙！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e3.p0.c59.102.0": {
+      "target": "(返回)",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e5.p0.c14.122": {
+      "target": "`enemy正在从你的电击攻击中恢复！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 114,
+      "rawScript": "\"`enemy is recovering from your shock attack!\""
+    },
+    "e5.p0.c16.405": {
+      "target": "你抓住`enemy并电击她！米丝蒂拉退缩着后退！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c19.405": {
+      "target": "“啊！呃……！这可真卑鄙，`name……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c29.405": {
+      "target": "你抓住`enemy并电击她，试图让她眩晕，但她硬扛了过去！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "“嘎啊！一次又一次地电我……你完了！绝不手下留情！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c37.122": {
+      "target": "`enemy被激怒了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"`enemy is pissed!\""
+    },
+    "e6.p0.c8.405": {
+      "target": "你拔腿就跑，把`enemy甩在身后！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c11.405": {
+      "target": "突然，肉质地面上隆起一块，正好绊住了你迈出的脚！你摔倒在地，让米丝蒂拉轻松追上了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "“啊哈哈，真可惜。这就是你总逃跑的下场。这次你可别想轻易从我手里溜走~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c17.405": {
+      "target": "趁你还没缓过神来，她放出肉寄生虫束缚你！它们缠住你的身体，把你牢牢钉住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c18.122": {
+      "target": "你被Mistyra的肉触手束缚住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're bound by Mistyra's meat tentacles!\""
+    },
+    "e6.p0.c27.405": {
+      "target": "你拔腿就跑，把`enemy甩在身后！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c29.405": {
+      "target": "“快跑吧，`name~。不然我可要抓住你了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c31.405": {
+      "target": "你拔腿就跑时，米丝蒂拉在后面喊道。不过她似乎并没有真的追上来。你很快就把她甩在了身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c35.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "当你走向出口时，听到有人靠近的声音！听起来不像这里感染者那种拖沓的脚步声……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "你准备好面对新的入侵者。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c17.405": {
+      "target": "米斯蒂拉从阴影中出现！看到你后，她微笑着稳步向你走来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c19.405": {
+      "target": "\"又要转身逃跑吗，`name？我不怪你。我也不想和我自己打。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c23.405": {
+      "target": "米斯蒂拉从阴影中出现！看到你后，她微笑着稳步向你走来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c29.320": {
+      "target": "米斯蒂拉",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e11.p0.c5.405": {
+      "target": "你挣脱了`enemy的肉束缚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c9.405": {
+      "target": "米斯蒂拉收回触手，对你的逃脱似乎并不在意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c11.405": {
+      "target": "\"很擅长逃跑，不是吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c22.405": {
+      "target": "你无法挣脱`enemy的肉束缚！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c13.405": {
+      "target": "`enemy甩出一条肉鞭抽向你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c22.405": {
+      "target": "`enemy微笑着用手指示意你靠近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c29.405": {
+      "target": "`enemy得意地笑着，用手指示意你靠近。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c36.405": {
+      "target": "`enemy后退一步，释放出一波肉触手！你在最后一秒跳开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c40.405": {
+      "target": "\"嗯，反应不错……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c51.405": {
+      "target": "`enemy后退一步，释放出一波肉触手，缠住了你的身体和四肢！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c52.122": {
+      "target": "你被Mistyra的肉触手束缚住了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You're bound by Mistyra's meat tentacles!\""
+    },
+    "e13.p0.c20.405": {
+      "target": "米斯蒂拉用她的肉触手疯狂地抽打你！你退到安全距离，躲开了她的攻击！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.405": {
+      "target": "米斯蒂拉用她的肉触手疯狂地抽打你！你被击飞出去！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c40.405": {
+      "target": "米斯蒂拉让你胯部的寄生虫向内挤压！痛苦与快感刺穿你的身体，让你踉跄！`dmg `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c49.405": {
+      "target": "米斯蒂拉让你胸部的寄生虫向内挤压！随着压力增大，你的呼吸被强行挤出肺部！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c56.405": {
+      "target": "米斯蒂拉的寄生虫停止了。看来她冷静下来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c57.122": {
+      "target": "你与`enemy对峙！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e15.p0.c3.405": {
+      "target": "感觉到自己已经输了，米斯蒂拉撤退，不再管你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c5.405": {
+      "target": "\"你也许赢了这一局，但别以为你能永远逃掉……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.102.0": {
+      "target": "追她",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c18.102.1": {
+      "target": "请求实验室帮助",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c18.102.2": {
+      "target": "让她跟你一起走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c18.102.3": {
+      "target": "放她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c24.405": {
+      "target": "你追了上去，防止她逃跑！你的手臂伸出，想要抓住她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c32.405": {
+      "target": "却抓到了……空气？在最后一刻，她沉入肉地消失不见。几米外，她又浮出水面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c34.405": {
+      "target": "\"我可不会让你得逞。抱歉了`name，我需要时间从我们……那场小冲突中恢复过来。如果你想再跟我较量，别担心，我很快就会再来找你的~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c36.405": {
+      "target": "她对你微笑眨眼，手指轻摆道别，然后慢慢沉入视线之外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c9.405": {
+      "target": "米丝蒂拉朝你抬起手。一根肉质的触手从黑暗中射出，伸过来裹住了你的头！你的呼吸道突然被堵住，你惊慌失措地开始抓挠那块肉，想把它弄下来！但它紧紧贴在你脸上，让你窒息！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c11.405": {
+      "target": "片刻之间，你失去了意识……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c5.405": {
+      "target": "成功了！你抓住她的手腕，把她拉停了下来！她回头看你，眼睛因惊讶而睁大。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c7.405": {
+      "target": "\"哎呀，真强硬。我自认是捕食者而非猎物，但不得不承认，被追逐的感觉还挺刺激的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c9.405": {
+      "target": "你让她闭嘴！你不会让她这么轻易逃掉的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c11.405": {
+      "target": "\"哦，你要阻止我吗？在这种状态下还敢做这种事，胆子不小啊。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c15.405": {
+      "target": "起初，你不明白她的意思。然后你感觉到了。肉挤压皮肤的感觉，诡异得像无数小舌头在舔舐。糟了，你忘了这个。这下麻烦了。非常麻烦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c21.405": {
+      "target": "突然间，你`breasts上的寄生虫收紧，越缠越紧，让你弯下腰来！然后突然，它们松开了……但随即再次收紧。一次又一次。每一次都让紧缚感和快感的浪潮席卷你的全身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c23.405": {
+      "target": "你的奶子正在被蹂躏……！小牙齿啃咬着你硬挺的乳头，把它们拉来扯去。舌头舔舐着从兴奋的乳头到乳晕边缘，再到乳房与胸部相连的敏感交界线，每一寸都不放过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c25.405": {
+      "target": "你能感觉到乳房每一寸皮肤上的触感，但乳头尤其严重。它们同时被坚硬和柔软的触感挑逗和玩弄。这绝对让人崩溃，让你的双腿颤抖，膝盖发软。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c39.405": {
+      "target": "就在此时，你没有注意到米丝蒂拉正朝你比划着某种手势。但你确实注意到的是，巨大的肉质触手从墙壁射出，紧紧贴附在你的下体上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c45.405": {
+      "target": "你感到你的小穴被进入，肉块轻松滑入将其填满。舌头沿着你通道的整个圆周舔舐，刺激着它的整个长度。然后一股压力波开始挤入，从你的入口开始，一直延伸到小穴的尽头，沿途轻松地抚摸着你的G点。一遍又一遍地挤压，每次都推动你的肉壁，测试你小穴的弹性。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c51.405": {
+      "target": "在你的胯部周围，你感到你的阴茎被包裹住，肉块从四面八方合拢。舌头沿着你阴茎的整个圆周舔舐，轻松地让它勃起。然后一股压力波开始挤压它，从根部开始，一直延伸到龟头的尖端。一遍又一遍地挤压，仿佛故意在为你射精而抽动。这种反复刺激带来的快感……难以置信！以至于你几乎无法控制自己松开抓住米斯蒂拉的手，用你自己的双手去抓住你的阴茎来加速这个过程。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c54.405": {
+      "target": "但就在你感觉快要射精的那一刻，感觉停止了。事实上，你阴茎周围的所有感觉都消失了。惊慌之下，你用空着的手抓住覆盖着阴茎的肉块，试图抽动它。但尽管肉块在你的手掌和手指间被挤压，这种感觉却没有传递到你真正的阴茎上！无论你怎么触摸它，甚至拍打它，都没有感觉。就好像你的阴茎突然麻木了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c56.405": {
+      "target": "然后压力波再次开始，快感和宽慰涌上心头，你的阴茎又能感觉到了。又一次，射精的冲动不断累积。你闭上眼睛，沉浸在快感中，暂时忘记了自己身在何处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c60.405": {
+      "target": "与此同时，你感到阴蒂受到强烈的按摩。当你……“分心”的时候，肉块分开了你的阴唇，紧紧包裹着你的爱之按钮。现在它们扭动蠕动着，从各个方向挑逗它，摩擦它，总之让你非常清楚地意识到它们的存在。感觉太棒了，你几乎忍不住要因快感而叫出声来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c63.405": {
+      "target": "而你真的叫了出来，但并非因为快感。就在你感觉快要高潮的那一刻，感觉停止了。事实上，你生殖器周围的所有感觉都消失了。惊慌之下，你用空着的手抓住覆盖胯部的肉块，试图用它来摩擦自己。但尽管肉块随着你的手被挤压移动，这种感觉却没有传递到你的胯部！无论你怎么摆弄它，都没有感觉。就好像你的胯部突然麻木了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c65.405": {
+      "target": "然后压力波再次开始，小穴上的刺激重新出现。一股宽慰感涌上心头，你的性欲再次开始高涨。你闭上眼睛，沉浸在快感中，暂时忘记了自己身在何处。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c70.405": {
+      "target": "直到它再次停止。又一次，就在你快要高潮的时候，感觉又消失了！这太令人沮丧了，你简直想尖叫哭泣。当这个过程再次重复时，你试图把它们扯掉，但根据经验，你知道这完全是徒劳的。你从未意识到，一次又一次被带到高潮边缘，却每次都被拒绝，这种感觉有多糟糕。寄生虫们当然很会挑逗你，但它们从来没有这么过分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c72.405": {
+      "target": "米斯蒂拉的存在让它们产生了反应。或者也许是她自己在控制它们。不管怎样，毫无疑问是她的错，它们才会这样。这一切发生在你身上的时候，她只是一直等在那里，带着得意的笑容看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c76.405": {
+      "target": "你抓住她手腕的力量减弱了，她几乎漫不经心地挣脱了。你朝她挥了一拳，但动作又慢又弱，她轻松地抓住了你的手腕。她把你的手腕扭到背后，绕到你身后，靠在你身上，她丰满的胸部压着你的后背。你喘着粗气，身体和四肢感觉完全无力。她几乎是用自己的身体支撑着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c78.405": {
+      "target": "“你知道吗，如果我能赢得这么轻松，狩猎的刺激感就没了，所以我本来没打算像这样用那些寄生虫，”她诱惑地在你耳边低语。“但如果你现在来找我，那就是另一回事了，不是吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c82.405": {
+      "target": "她放开你，推了你一把。你不体面地瘫倒在地板上，双腿拒绝支撑你的重量。你翻身仰面摊开，只能躺在那里喘着气，泪水刺痛你的眼睛，你试图应对这令人绝望的、使人虚弱的性欲。你看到她站在你身体上方，带着恶意的喜悦俯视着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c84.405": {
+      "target": "“让我开心一下，`name，也许我会让你得到一些缓解。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c103.405": {
+      "target": "她胯部的肉寄生虫缩回，露出她湿透的小穴。她跪下，直接把胯部坐到你的脸上，用她丰满的肉体几乎让你窒息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c105.405": {
+      "target": "她给了你一个简单的命令。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c107.405": {
+      "target": "“舔。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c109.102.0": {
+      "target": "舔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c109.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c117.405": {
+      "target": "你等在那里，一动不动。米斯蒂拉用手示意。突然，你胯部的感觉加剧了，让你陷入情欲的发作。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c119.405": {
+      "target": "她重复了她的命令。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c121.405": {
+      "target": "“舔。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c123.102.0": {
+      "target": "舔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c123.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c131.405": {
+      "target": "你坚持着，从内心深处汲取力量来忍受米斯蒂拉的折磨。她眼中闪过一丝狂野的光芒。你不知道这怎么可能，但挑逗的感觉变得更糟了，让你的视线模糊，一片空白。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c133.102.0": {
+      "target": "舔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c133.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c141.405": {
+      "target": "米丝蒂拉直直地盯着你的眼睛，眼神中带着疯狂。你什么都没做，可她的阴户却越来越湿。尽管在这里被折磨的是你，但却是她气喘吁吁，看起来随时可能失控。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c143.405": {
+      "target": "你仍然欲火焚身，痛苦不堪，但不知怎的，感觉你可能会比她撑得更久……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c145.102.0": {
+      "target": "舔",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c145.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c155.405": {
+      "target": "突然，米丝蒂拉弯下腰，无法保持平衡。她的双手落在你的头顶上方，撑住自己以免摔倒。她剧烈地颤抖着，脸涨得通红。汗珠顺着她的脸颊流下，汇聚起来滴落在你身上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c157.405": {
+      "target": "\"我——我受不了了！天哪……你……`name……你简直太……棒了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c159.405": {
+      "target": "她转过身，面向你的胯部，疯狂地打着手势，让你的寄生虫四散奔逃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c164.405": {
+      "target": "你还没来得及反应，她就直接坐到了你勃起的阴茎上，一插到底！她的阴道肌肉紧紧收缩。她开始兴奋地上下摆动臀部，宽大的屁股以惊人的力量撞击着你，她的阴户紧夹着你，榨取着你的一切！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c166.405": {
+      "target": "你连5秒都没撑过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c168.405": {
+      "target": "但好在，她也没撑过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c174.405": {
+      "target": "她高潮时，一声淫荡的哭喊从她唇间逸出，与此同时你也在她体内爆发，用你浓稠的精液灌满她。一股巨大的快感充满了你的核心，不仅来自强烈的高潮，也来自终于从禁欲折磨中解脱的解脱感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c178.405": {
+      "target": "你还没来得及反应，她就将一根坚硬的肉棒塞进你体内，然后坐了下去，把她湿透的阴户紧贴在你的上面！她疯狂地向下压并研磨着你，眼中充满狂野的欲望！你稳住自己，尽力回磨，你的需求和欲望战胜了身体每一处感受到的虚弱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c180.405": {
+      "target": "你连5秒都没撑过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c182.405": {
+      "target": "但好在，她也没撑过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c188.405": {
+      "target": "她高潮时，一声淫荡的哭喊从她唇间逸出，与此同时你也爆发了，星光充满你的视野，让你头晕目眩、喘不过气。一股巨大的快感充满了你的核心，不仅来自强烈的高潮，也来自终于从禁欲折磨中解脱的解脱感。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c194.405": {
+      "target": "之后，你们俩都气喘吁吁，需要一些时间来恢复。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c196.405": {
+      "target": "\"那一下就把你榨干了吗，`name？看看你这副可怜样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c198.405": {
+      "target": "她虽然这么说，但显然也累坏了。你们俩在原地待了一会儿，休息着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c206.405": {
+      "target": "最终，米丝蒂拉从你身上下来，你站了起来。你仍然感到有些疲惫，但至少应该能自己走出这里了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c208.405": {
+      "target": "\"呵呵，你让我玩得很开心~。最好把你的屁股保持好身材，等我们下次见面。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c210.405": {
+      "target": "她张开双臂抱住你，给了你一个吻。然后，她离开你，打开肉地板跳了进去，并在身后关上了它。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c2.405": {
+      "target": "你别无选择。你再也无法忍受这可怕的折磨了。对高潮的迫切渴望正在摧毁你的理智，把你的意志力化为软泥。如果能早一秒钟得到解脱，那么——！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c6.405": {
+      "target": "你开始舔舐她的阴部，啜饮她溢出的花蜜。那味道令人陶醉，让你头晕目眩。她开始随着你的舌头摆动臀部，愉悦地叹息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c8.405": {
+      "target": "\"嗯~。所以这就是你忍耐的极限，嗯？令人失望，但我猜你终究只是`human。只要时间足够，每个人最终都会屈服于自己的欲望。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c10.405": {
+      "target": "她说什么都不重要。什么都不重要，除了你要得到解脱。你的思绪专注于这个唯一的目标，而达成它的唯一方法就是尽快取悦她。想到这里，你抛弃了自尊和自爱，拼命地舔舐，仿佛你的生命就靠它了，因为从很多方面来说，确实如此。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c16.405": {
+      "target": "她已经如此兴奋，没过多久她就仰头高声呻吟，胯部因强烈的高潮而剧烈颤抖。你继续工作，直到她满足为止，她最终起身离开你，示意结束。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "\"嗯，我想还不错。承诺就是承诺。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c31.405": {
+      "target": "她用手势示意，你的肉寄生虫从你体内抽出。你立刻开始疯狂自慰，不在乎自己在哪里，也不在乎她还在那里看着你，脸上带着 amused 的笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c37.405": {
+      "target": "\"也许你更希望我用赤裸的脚直接踩你？你喜欢那样吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c39.405": {
+      "target": "等你感觉有力气站起来时，米丝蒂拉早已不见踪影。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c9.405": {
+      "target": "米丝蒂拉站在你上方，表情既得意又愤怒。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c11.405": {
+      "target": "“刚才给我添了不少麻烦，是吧？我很享受捕获你的过程……但首先，要讨回点利息！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c14.405": {
+      "target": "她弯下腰抓住你的脚踝，抬起你的双腿并分开，暴露你的胯部！然后她抬起裹着肉的高跟鞋，一脚踩在你的裆部！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c20.405": {
+      "target": "肉块被压扁，将她鞋跟的压力直接传递到你的阴茎上！你尖叫着踢腿想要挣脱，但她紧紧抓住，并且用脚碾磨！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c22.405": {
+      "target": "“是这根鸡巴吗？这根自以为是的鸡巴，以为可以不停放那些烦人的电击？就是这根鸡巴吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c24.405": {
+      "target": "她残忍地笑着，继续施加压力！虽然很疼，但那种柔软的压迫感也很舒服。你似乎无法控制地被她的虐待激起了欲望！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c28.405": {
+      "target": "“哦？这是什么？你想顶回来？”她问道，感觉到你的阴茎在她脚下搏动。“那让我们看看谁更用力！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c30.405": {
+      "target": "她更加热情地向下碾磨！你的阴茎因这种对待而狂喜地搏动，变得越来越硬！以这种羞耻的姿势被侵犯已经够丢人了，更别说还因此兴奋起来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c35.405": {
+      "target": "然后压力暂时停止了。你低头看到她的肉鞋跟滑落，只剩下赤裸的腿和脚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c37.405": {
+      "target": "\"也许你更希望我用赤脚直接踩你？你喜欢那样吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c41.405": {
+      "target": "还没等你做出任何回应，她就把赤裸的脚再次压在你的阴茎上！她的脚底湿滑，沾满了肉寄生虫的体液，让脚在你抽搐的肉棒上轻松滑动！她用力地摩擦着，一心要让你在她的脚下高潮！她性感纤细的脚趾夹住你龟头下的松弛皮肤，在趾间揉搓，快感的冲击传遍你的全身！这感觉和她穿着高跟鞋时不同，但快感丝毫不减。不，甚至更加愉悦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c49.405": {
+      "target": "你射了，滚烫的精液喷溅在她的脚趾间！她继续施压，碾磨着你直到再也射不出东西，然后松开你的腿，任其落在地上。你躺在那里，大口喘着气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c51.405": {
+      "target": "\"呵呵，这就是给你的教训！我们刚才说到哪儿了？哦对了，我得抓住你，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c55.405": {
+      "target": "肉块挤压着，将她的脚跟压力直接传到你的胯部！你尖叫着踢腿想挣脱，但她紧紧抓住，用脚碾磨着你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c57.405": {
+      "target": "\"是这个小阴蒂吗？这个厚脸皮的阴蒂以为它能一直放那些烦人的电击？就是这个阴蒂吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c59.405": {
+      "target": "她残忍地笑着，继续施加压力！虽然很疼，但那种柔软的压迫感也很舒服。你似乎无法控制地被她的虐待激起了欲望！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c63.405": {
+      "target": "\"哦？这是什么？你还想要更多？\"她问道，感觉到你的阴蒂顶着她。\"那就再给你一些！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c65.405": {
+      "target": "她更加热情地碾磨着你！你的阴蒂因这种对待而狂喜地搏动，变得越来越硬！以这种羞耻的姿势被袭击已经够丢人了，更别提还因此高潮了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c70.405": {
+      "target": "然后压力暂时停止了。你低头看到她的肉鞋跟滑落，只剩下赤裸的腿和脚。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c72.405": {
+      "target": "\"也许你更希望我用赤脚直接踩你？你喜欢那样吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c76.405": {
+      "target": "你还没来得及回应，她就再次将赤裸的脚压在你的胯部！她的脚底湿滑，沾满了肉寄生虫的体液，让脚在你的腹股沟上轻松滑动！她用力地在你身上摩擦，一心要让你在她的脚下高潮！她性感纤细的脚底在你的爱豆上上下摩擦，快感冲击着你的身体！这感觉和她穿着鞋跟时不同，但同样愉悦。不，甚至更愉悦！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c84.405": {
+      "target": "你高潮了，将体液喷溅在肉地板上！她继续施加压力，碾磨着你直到你结束，然后松开你的腿，让它们落在地上。你躺在那里，大口喘气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c86.405": {
+      "target": "\"呵呵，这就是给你的教训！我们刚才说到哪儿了？哦对了，我得抓住你，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c16.405": {
+      "target": "`enemy撕碎了你的衣服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c32.405": {
+      "target": "`Enemy召唤出肉寄生虫，它们紧贴在你的身体上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c35.405": {
+      "target": "\"给你，这是我的一点心意~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c54.405": {
+      "target": "`enemy用肉鞭抽打你的背部和臀部，而你无助地悬吊着！ `dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c62.405": {
+      "target": "`enemy对你的困境咯咯笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c66.405": {
+      "target": "\"你无处可逃了，`name。乖乖做个好`girl，放弃吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c3.405": {
+      "target": "你让她等等，然后解释了在新方舟科学实验室发生的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c5.405": {
+      "target": "\"什么？你想让我……帮你那个？你知道你在跟谁说话吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "非常时期需要非常手段。你几乎只能求她了。而且，你确实是光明正大赢的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c10.405": {
+      "target": "\"你胆子不小，敢跟我提这个。不过，听起来确实诱人又有趣……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "米斯蒂拉看起来像是在权衡利弊。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "\"好吧，我帮你一点忙。首先，跟我来。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c24.405": {
+      "target": "米斯蒂拉带你来到废弃基地深处的一个房间。这里完全被肉块覆盖，看不出房间原本的结构。中央是一个巨大的球状肉块，由肉触手悬挂着，这些触手也包裹着基地的其他部分。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c26.405": {
+      "target": "\"这是肉核。肉寄生虫传播的唯一方式就是有一个这样的核心在控制一切。所以自然，如果你摧毁它，那么与它相连的寄生虫就会停止扩散。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c30.405": {
+      "target": "你惊讶地听到她这么轻易就告诉你如何阻止它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c32.405": {
+      "target": "\"呵呵，你是不是在想什么鲁莽的事？虽然看着确实有趣，但我得警告你，任何伤害核心的企图都会触发它的自卫机制。面对这种规模的寄生虫，你觉得自己能撑多久？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c34.405": {
+      "target": "……看来如果你想走那条路，最好做好准备。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c37.405": {
+      "target": "\"现在，如果寄生虫像你说的那样在塔里扩散，那么里面应该有一个核心。它应该还相对不成熟，所以如果你抓紧时间，也许还能做点什么。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c39.405": {
+      "target": "那么，带路吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c41.405": {
+      "target": "你开始带着米斯蒂拉返回城市。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c45.320": {
+      "target": "科学实验室塔",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e22.p0.c51.405": {
+      "target": "你到达科学实验室塔内。不出所料，科学家们看到米斯蒂拉都吓了一跳。她无视他们的目光，径直上楼查看肉块感染。你跟在她身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c56.405": {
+      "target": "楼上，她很快发现了被肉块堵住的门口，走过去查看。见她分心，琳达迅速过来把你拉到一边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c58.405": {
+      "target": "\"她是谁？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c62.405": {
+      "target": "'一个能帮忙的人……' 这个解释暂时应该够了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c64.405": {
+      "target": "\"一个能帮忙的人……长成那样？\" 她怀疑地看着你。\"她看起来更像是想帮肉块进一步扩散。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c66.405": {
+      "target": "好吧，她的怀疑并非毫无道理。但眼下，她是最好的选择了。至少，她能打开通路。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c73.405": {
+      "target": "她确实做到了。不到一分钟，她挥了挥手，肉墙便分开，露出通往楼上的楼梯通道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c75.405": {
+      "target": "\"好了，我的部分完成了。现在，看看楼上有什么……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c79.405": {
+      "target": "\"等等，什么？！\" 琳达插话道。\"慢着，楼上的实验室是机密！'平民'不能上去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c81.405": {
+      "target": "米丝蒂拉得意地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c83.405": {
+      "target": "\"哦，你是要阻止我吗？那就试试看吧~。我真的很想见识一下。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c86.405": {
+      "target": "她傲慢地笑着，上楼去了。琳达看起来很恼火，但她没有阻拦米丝蒂拉。相反，等米丝蒂拉走远后，她转向了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c88.405": {
+      "target": "\"……我们真的能信任那样的人吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c90.405": {
+      "target": "……你也在想。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c7.405": {
+      "target": "你扑向米丝蒂拉，双臂环抱住她！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c10.405": {
+      "target": "\"哦，你是在靠近我吗？你觉得靠这么近会发生什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c17.122": {
+      "target": "你给了Mistyra一个熊抱！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You've got Mistyra in a bear hug!\""
+    },
+    "e23.p0.c26.405": {
+      "target": "你扑向米丝蒂拉，试图用双臂环抱住她！但你的手臂使不上力，她挣脱了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c29.405": {
+      "target": "\"哦，你是在靠近我吗？你觉得靠这么近会发生什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "你收紧手臂，将米丝蒂拉的身体紧紧压向自己！她在你的怀抱中扭动，感受到压力不断增加！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c14.405": {
+      "target": "\"咕……不错嘛。你挺有力气的……是吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c28.405": {
+      "target": "你收紧手臂，将米丝蒂拉的身体紧紧压向自己！……似乎没什么效果！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c31.405": {
+      "target": "\"真可爱~。你就那么想抱我吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c12.405": {
+      "target": "米丝蒂拉的寄生虫在你的臀部上又拍又打！你抱着她，无法好好防御！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c21.405": {
+      "target": "米丝蒂拉召唤出一根肉触手，猛地撞向你，把你从她身边击飞！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c23.122": {
+      "target": "你与`enemy对峙！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You face off against `enemy!\""
+    },
+    "e25.p0.c30.405": {
+      "target": "米丝蒂拉注视着你，眼神像母狮盯着下一顿美餐……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c40.405": {
+      "target": "米丝蒂拉让你的寄生虫暴走！你感到它们在你全身摩擦！太刺激了……！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c3.405": {
+      "target": "你请求米丝蒂拉和你一起走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c5.405": {
+      "target": "\"嗯？你为什么想要那样？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c8.405": {
+      "target": "……好吧，行。但你最好别指望你遇到麻烦时我会救你。相反，我可能只会给你添更多麻烦，嘻嘻~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c10.405": {
+      "target": "说完，米丝蒂拉开始跟在你身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

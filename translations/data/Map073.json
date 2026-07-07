@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "sourceFile": "Map073.json",
+    "entryCount": 15,
+    "translatedCount": 15,
+    "updatedAt": "2026-07-06T18:34:18.280Z",
+    "formattedAt": "2026-07-06T18:34:59.747Z"
+  },
+  "entries": {
+    "e3.p0.c5.405": {
+      "target": "这个小市场里挤满了几个帐篷摊位。小贩们大声叫卖，竭力说服路人停下来花些信用点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c7.405": {
+      "target": "由于这个市场不受政府管辖，这里可能会找到稀有甚至非法的商品。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c0.108t": {
+      "target": "鱼",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e5.p0.c2.405": {
+      "target": "“嘘，别这么大声说话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "我有你要的东西。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.108t": {
+      "target": "衣服",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c0.108t": {
+      "target": "药水",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c0.108t": {
+      "target": "垃圾",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e9.p0.c2.405": {
+      "target": "“请买点东西吧，我还有孩子要养……”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "“不从我这儿买你会后悔的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "错过这些超值优惠你会后悔的！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "“这里的一切都卖！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "……连我也是❤️。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "摊位之间有什么东西……它被商贩的货物部分遮挡着，但你刚好能辨认出一个通往某栋建筑的入口。你走了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p1.c2.405": {
+      "target": "摊位之间有什么东西……它被商贩的货物部分遮挡着，但你刚好能辨认出一个通往某栋建筑的入口。你走了进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "sourceFile": "Map090.json",
+    "entryCount": 18,
+    "translatedCount": 18,
+    "updatedAt": "2026-07-06T18:34:18.320Z",
+    "formattedAt": "2026-07-06T18:34:59.850Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"你好，欢迎来到罗克茜的餐厅！我们的汉堡多汁，牛排更多汁，果汁更是最最最多汁！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c4.405": {
+      "target": "……抱歉，他们逼我们对每个进来的客人都说这句傻话。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"如果你像我一样天天在外面吃，很快就会变胖。那我怎么保持这火辣身材呢？秘诀是每顿饭前喝两大杯冰水！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "我经常这么做，这里的服务员现在都不用我说就直接给我端两杯水了。看来我已经是熟客了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "这是厨房。几位厨师忙忙碌碌，为饥饿的顾客准备餐点。连经理也在力所能及地帮忙。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"那边那个女孩总是一个人坐在这里。我想知道为什么没人跟她一起吃饭？我有点想邀请她来我们桌，但不知道……我不想显得没礼貌。也许她只是喜欢一个人吃。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c0.108t": {
+      "target": "坐下",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e8.p0.c4.405": {
+      "target": "你已经饱了！不能再吃了！``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c9.405": {
+      "target": "一位女服务员过来为你点单。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c10.102.0": {
+      "target": "点一份餐",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c10.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e8.p0.c14.405": {
+      "target": "你为自己点了一份美味的餐点。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"我总是被安排在房间中间，这样每个人都能看到我可怜兮兮地独自吃饭。也许我应该掏出手机假装在跟朋友聊天。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c4.405": {
+      "target": "等等，不行，我试过一次，结果手机真的响了。更糟的是，那通电话是个推销员的骚扰电话。我恨我的生活。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"不好意思服务员，我的汤里有根头发。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c4.405": {
+      "target": "哦等等，你不是服务员。那你为什么跟我说话？你能做点有用的事，去叫个服务员来吗？快点快点。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "\"你是那种喜欢在别人嘴里塞满食物时问问题的人吗？我就知道你是。所以我看到你走过来时赶紧咽下了食物。看来这轮我赢了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"他们可能有个很老套的口号，但这里的牛排确实特别多汁。我的盘子都快溢出来了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

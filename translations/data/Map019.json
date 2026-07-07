@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "sourceFile": "Map019.json",
+    "entryCount": 4,
+    "translatedCount": 4,
+    "updatedAt": "2026-07-06T18:34:18.093Z",
+    "formattedAt": "2026-07-06T18:34:59.469Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "安全屋",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c22.405": {
+      "target": "\"喵啊啊！！！\" *嘶嘶嘶！* \"退后！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c24.405": {
+      "target": "你听到里面传来愤怒的嘶嘶声！是卡西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c0.320": {
+      "target": "废弃小镇",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "sourceFile": "Map188.json",
+    "entryCount": 6,
+    "translatedCount": 6,
+    "updatedAt": "2026-07-06T18:34:18.642Z",
+    "formattedAt": "2026-07-06T18:35:00.388Z"
+  },
+  "entries": {
+    "e6.p0.c2.405": {
+      "target": "这里有一座坟墓。你要打开它吗？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c3.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c3.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e6.p0.c10.405": {
+      "target": "里面有一张纸条：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c12.405": {
+      "target": "'这些墓穴有点不对劲。我似乎就是搞不懂这些蜿蜒的通道是如何连接在一起的。我试着画出布局，但得到的几何图形完全说不通！我是不是疯了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c14.405": {
+      "target": "我看见一个披着斗篷的身影在外面的地面上徘徊。我试图跟踪他们，但在进入下一部分墓穴的入口前就跟丢了。奇怪的是，从第一个墓穴的出口到第二个墓穴的入口是一条单行道，但我很确定没看到他们进入第二个墓穴。他们去哪儿了？是不是还有第三个出口？还是我眼花了？'``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

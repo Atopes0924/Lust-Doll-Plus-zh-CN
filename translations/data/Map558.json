@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map558.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:19.766Z",
+    "formattedAt": "2026-07-06T18:35:02.325Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "这里有一个特殊的平台，但你看不出如何操作它。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p1.c0.108t": {
+      "target": "前往牛奶农场",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e3.p0.c0.320": {
+      "target": "U. F. O.",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

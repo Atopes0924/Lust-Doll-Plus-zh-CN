@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "sourceFile": "Map068.json",
+    "entryCount": 3,
+    "translatedCount": 3,
+    "updatedAt": "2026-07-06T18:34:18.265Z",
+    "formattedAt": "2026-07-06T18:34:59.717Z"
+  },
+  "entries": {
+    "e2.p0.c7.405": {
+      "target": "你来到了城市的贫民窟。空气潮湿而发霉。昏暗的灯光微弱地照亮肮脏的街道。这里的人看起来都像混混、强盗，或者干脆就是无家可归者。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c9.405": {
+      "target": "这里看起来确实不是久留之地。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.320": {
+      "target": "新方舟下水道",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    }
+  }
+}

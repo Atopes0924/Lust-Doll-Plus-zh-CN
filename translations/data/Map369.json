@@ -1,0 +1,3938 @@
+{
+  "_meta": {
+    "sourceFile": "Map369.json",
+    "entryCount": 561,
+    "translatedCount": 561,
+    "updatedAt": "2026-07-06T18:34:19.241Z",
+    "formattedAt": "2026-07-06T18:35:01.385Z"
+  },
+  "entries": {
+    "e1.p0.c3.405": {
+      "target": "\"琳达回来了我当然高兴，但她现在更吓人了。不过，奇怪的是她也没那么严格了，所以我想这算是往好的方向改变？至少现在我可以偷懒，不用被她盯着了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c9.405": {
+      "target": "\"我想我们现在可以上去了？……但还是太危险，所以我继续在这儿等着。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c14.405": {
+      "target": "\"想切开肉墙是没用的。它再生得太快了。有没有别的办法能过去？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c0.108t": {
+      "target": "移除肉块",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c3.405": {
+      "target": "\"我以前从没想过，但是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c5.405": {
+      "target": "首席科学家琳达……真的好可爱。就像……超级可爱。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "\"你说要是我抓一只那种寄生虫，能把它当宠物养吗？我可以训练它耍把戏，用它威胁我不喜欢的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c12.405": {
+      "target": "说不定它还能帮我洗衣服。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c3.405": {
+      "target": "\"胸部外星人还行吧。但有一天我想看到那种，又大又吓人的外星人，有凶残的爪子和锋利的牙齿，能几秒钟把你撕碎！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c10.405": {
+      "target": "\"别说我没警告过你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c18.405": {
+      "target": "\"把史莱姆球丢下不管可能不太负责任，但如今世界上到处都有危险的生物在游荡。再多一个又有什么区别？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c20.405": {
+      "target": "话虽如此，我们还是最好找到它。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c29.405": {
+      "target": "\"哎呀，这不是那个偷我眼镜又弄丢的`miss steals-my-glasses-and-loses-them `name吗。有什么事吗，嗯？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c36.405": {
+      "target": "\"你被感染了？很好，进机器里把它们取出来。那台机器幸好还没被污染，还能用。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c44.405": {
+      "target": "\"光是看着那些我就腰疼。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c53.405": {
+      "target": "你知道吗，我甚至不想理会。你就继续在那儿做你的事吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c60.405": {
+      "target": "\"……我该问吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c67.405": {
+      "target": "\"天啊，我这肚子现在真是藏不住了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c74.405": {
+      "target": "\"既然上层正在清理，我们这儿也能多干点活了。如果你想知道我们能为你做什么项目，就去地下室吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c81.405": {
+      "target": "\"再次感谢你，`name。很抱歉我对你做了那些事。如果你需要我帮忙，尽管告诉我。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c83.405": {
+      "target": "什么？是啊，多亏了我的寄生虫，现在穿衣服太不舒服了。而且既然我们在我身上做实验，反正大家都看过我裸体了。一开始真的很尴尬，但我想我已经习惯了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c90.405": {
+      "target": "那个裸女是怎么回事？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c92.405": {
+      "target": "……不过话说回来，上层早就被肉块占领了。我怀疑我们的工作还能抢救回来多少。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c98.405": {
+      "target": "该死……而且是我带他们进来研究的。这都是我的错……我该怎么办？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c13.405": {
+      "target": "要上去吗？我也去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c27.405": {
+      "target": "等等，你要上去吗？太危险了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c29.405": {
+      "target": "你对危险并不陌生。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c31.405": {
+      "target": "那倒是……毕竟是你发现了那些寄生虫并把它们带到这里来的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c34.405": {
+      "target": "好吧，那我也去。毕竟我也要为这烂摊子承担一些责任。只是，如果我们要对付那些东西，别指望我太多！我只是个科学家，不是冒险家！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c36.405": {
+      "target": "那么，就拜托你了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "你没有权限。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c7.405": {
+      "target": "这里有一座供奉科学家琳达的神社。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "琳达应该变成什么形态？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c11.102.0": {
+      "target": "人类",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c11.102.1": {
+      "target": "兽人",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c11.102.2": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e9.p0.c32.405": {
+      "target": "你感到变化在全世界回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c34.405": {
+      "target": "琳达现在变成毛茸茸的了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c38.405": {
+      "target": "你感到变化在全世界回响。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c40.405": {
+      "target": "琳达现在变成人类了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "“我还在这里。现在大家都习惯我在了，所以我最终没有离开。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "“我能说什么呢，我真的很、真的很庆幸没有离开。天哪！”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c11.405": {
+      "target": "“我想我终究没做什么事。也许我该在他们发现我不是真正的科学家之前离开。”``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c16.405": {
+      "target": "\"我其实不是科学家。我只是个随便穿上白大褂溜进来的路人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c18.405": {
+      "target": "……也许现在说这个不太合适，但既然发生了这一切，我真的觉得自己现在是团队的一员了！不知道有没有什么我能帮忙的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c0.108t": {
+      "target": "琳达",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e12.p0.c9.405": {
+      "target": "\"嘿，你没事吧？抱歉刚才情况不妙时我逃跑了，但我说过，我不太擅长战斗。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c11.405": {
+      "target": "再说了，你很厉害对吧？我觉得你能承受这种程度的惩罚。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c2.405": {
+      "target": "\"顺便说一句，别告诉别人上层的通行密码。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c4.405": {
+      "target": "或者告诉也行，我无所谓。反正现在也不会有人上去。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c2.405": {
+      "target": "向上的路被肉块封住了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c0.108t": {
+      "target": "实验体",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e16.p0.c38.102.0": {
+      "target": "交谈",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c38.102.1": {
+      "target": "去废墟实验室",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c38.102.2": {
+      "target": "去约会",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c38.102.3": {
+      "target": "给她点东西",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c38.102.4": {
+      "target": "换装",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c38.102.5": {
+      "target": "邀请去地牢",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c44.405": {
+      "target": "和琳达一起去废墟实验室？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c46.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c46.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c51.405": {
+      "target": "\"好吧。我们走。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c55.320": {
+      "target": "废弃实验室",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e16.p0.c64.405": {
+      "target": "你和琳达走进废墟实验室。自从上次来过后，这里似乎没什么变化。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c66.405": {
+      "target": "\"嗯，带路吧，`name。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c95.405": {
+      "target": "\"为什么？反正我也没有更多的眼镜让你偷走然后扔到什么地方了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c104.405": {
+      "target": "邀请琳达去你的私人地牢？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c105.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c105.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c111.405": {
+      "target": "\"呃……我？你想让我跟你一起去？……好吧，我想可以。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c132.102.0": {
+      "target": "接生",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c136.405": {
+      "target": "让琳达为你接生吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c137.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c137.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c147.102.0": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c49.102.0": {
+      "target": "询问塔的状况",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c49.102.1": {
+      "target": "询问楼上的胶囊",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c49.102.2": {
+      "target": "询问塔的回收",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c49.102.3": {
+      "target": "要回贞操锁钥匙",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c49.102.4": {
+      "target": "告诉她史莱姆球的事",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c49.102.5": {
+      "target": "询问外星平台",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c53.405": {
+      "target": "\"情况很糟，你大概也看得出来。我想我们该庆幸寄生虫造成的破坏没有更严重。但即便如此，我们在这里能做的也不多了。也许如果我们有资金和资源，就能想办法开始回收塔的部分区域。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c55.405": {
+      "target": "他们一开始是怎么运作的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c58.405": {
+      "target": "\"通过客户资助，为他们进行实验。不过，真正对我们工作感兴趣的上新方舟精英只有一小撮。不用说，最近发生的一切让所有资助都断了，所以我们基本上只能在这里自生自灭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c60.405": {
+      "target": "最初建立这一切的一个人，我们的首席主管。他负责了我们大部分初始资金和设备。但他也是不幸被肉寄生虫吞噬的人之一。其他人看到这里的情况后也大多离开了，所以只剩下我们几个人。到了这个地步，我们可能只能接受现实，关闭这里了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c66.405": {
+      "target": "\"我们的胶囊机器？它们怎么了？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c68.405": {
+      "target": "你向她解释自己是如何在一间废弃实验室里醒来，对自己的过去毫无记忆或线索。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c70.405": {
+      "target": "\"我不知道你经历了这样的事。你说你在其中一个胶囊里醒来？嗯，我想我可以跟你一起去调查一下。这是我至少能做的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c72.405": {
+      "target": "你想去的时候告诉我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c88.102.0": {
+      "target": "询问铁处女",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e17.p0.c93.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c4.405": {
+      "target": "\"对！如果我们想回收塔，就需要清除这些感染一切的肉寄生虫。为此，我们需要人手。还有机器。或者钱。钱可以买到人手和机器。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c6.405": {
+      "target": "两者都好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "\"最直接的办法就是给自己找个有钱的赞助人。就像我说的，我们以前有过几个，但一切都垮掉的时候他们就都跑了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.405": {
+      "target": "...对了，你该不会正好很有钱吧，`name?\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c18.102.0": {
+      "target": "你是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c18.102.1": {
+      "target": "你不是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c27.405": {
+      "target": "\"顺便说一句，我有没有说过你今天看起来真`handsome？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c29.405": {
+      "target": "现在才开始拍你马屁已经太晚了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c33.405": {
+      "target": "\"好吧。但听着，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c39.405": {
+      "target": "\"是啊，我就知道。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c41.405": {
+      "target": "你这是什么意思？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c45.405": {
+      "target": "\"嗯，没关系。听着，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c49.405": {
+      "target": "你想查明自己的过去，对吧？帮我们这里对你也有好处。我们越早让这个地方重新运转起来，就能越早开始调查你给我看的那个实验室。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c51.405": {
+      "target": "另外，如果你有什么想让我们做的实验或项目，你也可以捐款支持。跟楼下的服务员说就行。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c53.405": {
+      "target": "你现在可以资助科学实验室塔的项目了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c5.405": {
+      "target": "\"你在说什么？你怎么会觉得我穿成这样想跟你约会？或者说，脱成这样？就因为你无所谓，不代表我们其他人也无所谓，你知道吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e19.p0.c7.405": {
+      "target": "所以，算了吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c8.405": {
+      "target": "时间流逝。终于，琳达准备分娩你的孩子了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c10.405": {
+      "target": "你和她一起去新方舟托儿所。他们对她的外表有点担心，但还是让你们进去了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c17.405": {
+      "target": "你握着她的手，帮她度过整个过程……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c30.405": {
+      "target": "经过数小时的阵痛，婴儿出生了！看来肉寄生虫没有造成任何并发症。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c34.405": {
+      "target": "你们两个安排托儿所收养这个婴儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c36.405": {
+      "target": "\\c[4]（这是为了让故事继续下去，而不会因为需要照顾孩子而对其产生重大影响。稍后，如果你愿意，将有机会安定下来并与她一起抚养孩子！）\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c31.405": {
+      "target": "“不。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c54.405": {
+      "target": "“把它收起来！我们现在最不需要的就是这里再多一个这种东西。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c63.405": {
+      "target": "“哼，别以为你给我带了些好吃的我就会更喜欢你，知道吗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c65.405": {
+      "target": "琳达吃掉了奶酪片！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c74.405": {
+      "target": "“哼，别以为你给我带了些好吃的我就会更喜欢你，知道吗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c76.405": {
+      "target": "琳达吃掉了奶酪片！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c80.405": {
+      "target": "“说真的，你为什么那样看着我？怎么了？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c109.405": {
+      "target": "“什么？我不想要那个。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c3.405": {
+      "target": "“哈，这是给我的吗？这看起来确实像我会穿的衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c5.405": {
+      "target": "但是，呃……现在不行，我身上还有这些寄生虫。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c3.405": {
+      "target": "让琳达保管你的贞操带钥匙？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c5.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c5.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e24.p0.c9.405": {
+      "target": "“你给我这个干什么？让我保管？我明白了……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e24.p0.c11.405": {
+      "target": "好吧，给我吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c8.405": {
+      "target": "“你瞎了吗，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c12.405": {
+      "target": "“……等等，我想你确实是。总之，我现在绝对不需要再来一个那种东西了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c20.405": {
+      "target": "“万一你忘了，你已经给过我一个了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c26.405": {
+      "target": "“……你知道，如果我在被感染的情况下怀孕，可能会影响胎儿。如果发生那种事，你会负责吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c28.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c28.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e25.p0.c32.405": {
+      "target": "“哦，你还挺可靠的嘛？好吧，我会记住你的话的。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c34.405": {
+      "target": "琳达服用了生育药丸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c3.405": {
+      "target": "“哦，你现在想要回去？为什么？你要拿它做什么？你把它给我，不就是因为你控制不住自己吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c5.405": {
+      "target": "“好吧，如果你想要回去，我就还给你……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c7.405": {
+      "target": "“……但有一个条件。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c10.405": {
+      "target": "“什么条件？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c12.405": {
+      "target": "“我渴了。给我弄点喝的来~！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c23.405": {
+      "target": "“一位女士让你给她拿杯喝的，你就拿这种垃圾来？你到底怎么回事，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c31.405": {
+      "target": "“一位女士让你给她拿杯喝的，你就拿这种垃圾来？你到底怎么回事，`name？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c33.405": {
+      "target": "“而且不，就算这比普通货色好一点，也改变不了什么。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c40.405": {
+      "target": "“哦，牛奶是吧？行，我接受~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c42.405": {
+      "target": "琳达一口气喝完了牛奶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c44.405": {
+      "target": "“嗯，真清爽！谢了，`name。这是你的钥匙。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c58.405": {
+      "target": "“……什么？你为什么那样看着我？我嘴上沾了牛奶还是怎么的？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c69.405": {
+      "target": "“也许我该‘不小心’把这钥匙冲进马桶里？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c77.405": {
+      "target": "“鱼汤？你当我是什么，我奶奶吗？好吧，不管了，我收下。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c79.405": {
+      "target": "琳达小口喝着汤。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c84.405": {
+      "target": "她把汤递回给你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c86.405": {
+      "target": "“……我真不敢相信你居然让我喝这个。现在我更需要点东西来漱漱口了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c93.405": {
+      "target": "“嗯，抛开古怪不说，我觉得还不错。好吧，钥匙还你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c105.405": {
+      "target": "“呃，那个……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c112.405": {
+      "target": "“……好吧，我承认。你做得很好。这确实很好喝。我为我之前的判断道歉。给你，钥匙还你。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c123.405": {
+      "target": "\"这是什么味道？鱼应该是这个味道吗？我是说，也不算难吃。好吧，钥匙还给你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c125.405": {
+      "target": "……你为什么那样看着我？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e26.p0.c141.405": {
+      "target": "\"什么？我不想要那个。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c7.405": {
+      "target": "琳达接过眼镜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c9.405": {
+      "target": "\"哼，我可不会谢你。这本来就是你的错。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c11.405": {
+      "target": "尽管她这么说，但看起来确实没那么生气了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c55.405": {
+      "target": "\"我可不会在室内戴墨镜代替普通眼镜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c57.405": {
+      "target": "……虽然这副确实挺酷的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c72.405": {
+      "target": "\"……嗯，不行。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c85.405": {
+      "target": "\"……嗯，不行。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c108.405": {
+      "target": "\"看看我！我是个书呆子科学家！我喜欢电脑和那些宅玩意儿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c112.405": {
+      "target": "你想死吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c124.405": {
+      "target": "\"看看我！我是个书呆子科学家！我喜欢电脑和那些宅玩意儿！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e28.p0.c128.405": {
+      "target": "你想死吗，`name？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c2.405": {
+      "target": "\"唉……听着，你不能随便给我一副眼镜。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e29.p0.c4.405": {
+      "target": "我要我的眼镜。我的圆框眼镜。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c9.405": {
+      "target": "你把宝珠递给琳达。她吓了一跳。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c11.405": {
+      "target": "\"等等，你从哪儿弄来的？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c13.405": {
+      "target": "从楼上的水箱里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c18.405": {
+      "target": "\"好，我要你仔细听我说，`name……别轻举妄动……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c20.405": {
+      "target": "琳达焦虑地看着你手中的球体，说话缓慢，动作谨慎。你是不是捞出了什么不该捞的东西？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c22.405": {
+      "target": "\"我去找个容器来装这东西……在此期间，尽量保持不动……别刺激它……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c24.405": {
+      "target": "球体不安地颤动着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c31.405": {
+      "target": "突然，它从你掌心跳到了地板上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c33.405": {
+      "target": "\"不！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c35.405": {
+      "target": "琳达伸手去抓它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c41.405": {
+      "target": "她没抓住，脸朝下摔倒在地！球体迅速滚开，留下一道黏糊糊的蓝色痕迹！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c45.405": {
+      "target": "\"别光站着！抓住它！快！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c47.102.0": {
+      "target": "赶紧抓住它",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c47.102.1": {
+      "target": "就站着不动",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c53.405": {
+      "target": "你迅速追向球体，在它滚下楼梯前一把抓住！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c59.405": {
+      "target": "你抓住了它！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c63.405": {
+      "target": "突然，你感觉好几条舌头在舔你的手掌和指缝！你一惊，松开了手！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c67.405": {
+      "target": "球体迅速逃脱，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c77.405": {
+      "target": "……它从你指缝间滑了出去！你看着它",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c85.405": {
+      "target": "你站在原地，看着球体逃走。它",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c89.405": {
+      "target": "滚下楼梯，然后急转弯，消失在视野中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c94.405": {
+      "target": "\"啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c96.405": {
+      "target": "琳达大叫一声，跑向楼梯追去。但那时它早已不见踪影。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c100.405": {
+      "target": "你们两人跟着蓝色黏液痕迹下到地下室。痕迹很快带你们来到一个大型通风口，继续向内延伸。通风口看起来很窄，不过如果你手脚并用爬进去，应该能进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c102.405": {
+      "target": "\"我们中得有人进去追它！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c104.405": {
+      "target": "琳达急切地看着你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c106.102.0": {
+      "target": "追上去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c106.102.1": {
+      "target": "让琳达去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e30.p0.c117.405": {
+      "target": "所以，那东西到底是什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c119.405": {
+      "target": "\"呃……你看到了吧？那是一只史莱姆怪物。我们在这间实验室里培育的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c121.405": {
+      "target": "说起来，你在废弃实验室里是不是也见过类似的生物？不过那些更大，更像人形。而且更具攻击性，但也更迟缓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c125.405": {
+      "target": "\"嗯，那边的情况我不清楚，但我们是受赞助人委托研究它们的，那时候塔还没变成现在这样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c127.405": {
+      "target": "总之，如果我没记错，这些通风管道最终通向下水道。现在可能已经找不到它了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c131.405": {
+      "target": "真的不去追它吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e30.p0.c133.405": {
+      "target": "\"我当然更想抓住它。但它很可能已经逃进下水道了，可能在任何地方。你想去的话请便，但我觉得现在追它没什么意义。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c7.405": {
+      "target": "你知道接下来会发生什么。最好赶紧了事。你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c10.405": {
+      "target": "脱光衣服，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c15.405": {
+      "target": "四肢着地，开始爬进通风管道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c17.405": {
+      "target": "\"小心那东西！别弄坏它！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c19.405": {
+      "target": "很高兴她关心你的安全。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c27.405": {
+      "target": "你慢慢向前爬行，跟着蓝色残留物的痕迹。里面很黑。你能看到那黏糊糊的球体吗？它跑得那么快。你到底要怎么抓住这东西？用手吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c32.405": {
+      "target": "等等，那是什么？黑暗中……你感觉到有动静！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c34.102.0": {
+      "target": "主动出击！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e31.p0.c34.102.1": {
+      "target": "小心行事……",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e31.p0.c41.405": {
+      "target": "你向前猛冲，伸手抓向那个移动的物体！希望那不是一只老鼠或其他你不想抓到的活物！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c43.405": {
+      "target": "你的双手抓住了一个非常湿滑且扭动的东西！它在挣扎！感觉软软的，像个球体！它在舔你的手掌！就是它！它跑不掉了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c51.405": {
+      "target": "你试图抓住它，但那个球体突然从你的指缝间滑了出去！它逃到了你身后！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c53.405": {
+      "target": "……等等，不，它……在你下面！它在你两腿之间，发出挤压的声音，离你身体的某个部位极近！这……可不妙。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c56.405": {
+      "target": "你盯着那个球体，不敢动弹。你突然意识到，在这个封闭的空间里，这个神秘的生物就蜷缩在你身下，你的行动能力处于多么不利的地位……！目前，它似乎什么都没做。但是，如果你有任何突然的动作……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c60.405": {
+      "target": "当你试图保持不动时，你感到鼻子发痒。通风管道里的灰尘肯定是被你刚才的猛冲动作扬起来的……！灰尘钻进你的鼻子，让你想打喷嚏！但如果你打了，而那个黏糊糊的生物正蜷缩在你身下……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c62.102.0": {
+      "target": "忍住……！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e31.p0.c62.102.1": {
+      "target": "打喷嚏！",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e31.p0.c70.405": {
+      "target": "你调动起真正海格力斯般的意志力，忍住了喷嚏！你的眼睛湿润了，一股强烈的挫败感涌上心头。但你设法保持了镇定！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c72.405": {
+      "target": "黏糊糊的球体停了下来。它原地颤动了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c78.405": {
+      "target": "然后它开始从你身边挪开。你小心翼翼地跟着它，直到它到达一个小洞并掉了下去。看来你没法跟着它下去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c84.405": {
+      "target": "你试图忍住，但……不可能！鼻子里的瘙痒实在难以忍受！你要打喷嚏了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c98.405": {
+      "target": "你保持不动，紧盯着前方，观察是否有更多动静。就在你面前，你能辨认出那个黏糊糊的球体……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c102.405": {
+      "target": "它开始从你身边挪开。你小心翼翼地跟着它，直到它到达一个小洞并掉了下去。看来你没法跟着它下去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c115.405": {
+      "target": "你回到琳达那里，报告了发生的事情。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e31.p0.c117.405": {
+      "target": "“所以它逃走了……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c3.405": {
+      "target": "你后退一步，示意琳达过去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c5.405": {
+      "target": "“等等，我？等一下，你才是更擅长处理这种情况的人！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c7.405": {
+      "target": "你甚至不知道你在对付什么。你绝不可能和它一起钻进那么狭小的空间。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c13.405": {
+      "target": "“但是……我光着身子……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c15.405": {
+      "target": "那可能最好。不穿衣服的话里面会不那么挤。而且如果发生什么事，她还有她的肉寄生虫来救她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c17.405": {
+      "target": "“库唔……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c21.405": {
+      "target": "琳达一脸不情愿地趴下，四肢着地，开始爬进去。她回头朝你喊道。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c23.405": {
+      "target": "“别、别从后面看我！但也要准备好，万一它想从这边逃出来！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c25.405": {
+      "target": "所以别做，但也要做。明白了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c27.405": {
+      "target": "“闭嘴！准备好就行！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c31.405": {
+      "target": "她从视野中消失了。你能听到她向前挪动的声音，在狭窄的通道里缓慢爬行。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c33.405": {
+      "target": "……那个小球居然这么灵活。她在里面和它待着没问题吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c38.405": {
+      "target": "“……啊！你……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c40.405": {
+      "target": "你听到琳达的惊呼，紧接着通风管道深处传来疯狂移动的声音！她遇到那个球了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c42.405": {
+      "target": "“嘎！别动，你这扭来扭去的东西！……咿！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c45.405": {
+      "target": "听起来里面闹得不可开交，琳达无疑在拼命试图控制局面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c47.405": {
+      "target": "“等等，等等！别碰我……！我动不了……呀！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c49.405": {
+      "target": "“住手，你怎么敢！你只是个球……！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c51.405": {
+      "target": "“嘿——！等等，对不起！别、别！别碰那里！……啊啊啊呃啊！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c53.405": {
+      "target": "……看来她处理得挺好的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c61.405": {
+      "target": "过了一会儿，你听到琳达倒着爬回隧道的声音。她从通风口钻出来，看起来非常疲惫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c63.405": {
+      "target": "“它……逃走了。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e32.p0.c65.405": {
+      "target": "好吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c4.405": {
+      "target": "你打了个响亮的喷嚏，在通风管道里回荡！那个球被吓了一跳！它到处乱弹！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c12.405": {
+      "target": "然后，你感觉到它落在了你的裤裆上！它紧贴着你，用胶状的身体包裹住你最私密的地方！突然，你的胯下受到强烈刺激，仿佛好几条舌头一遍又一遍地舔舐那里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c14.405": {
+      "target": "你急忙伸手想把它扯下来，但手指抓不住它滑溜溜的膜！而且……尽管理智告诉你该停手，你却发现自己根本不想把它拿掉。尤其是在它让你这么舒服的时候..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c18.405": {
+      "target": "你跪在通风管道的黑暗中，感受着史莱姆球用整个黏糊糊的身体舔舐和吮吸你！你真该试着抓住它……但要是你一动，它就不吸了怎么办？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c20.405": {
+      "target": "\"嘿，你没事吧，`name？里面发生了什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c22.405": {
+      "target": "你听到琳达在外面喊你。你可以稍后再回答她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c27.405": {
+      "target": "史莱姆在你的肉棒上又吸又舔，你感到体内涌起一股射精的冲动..！要是真射了会怎样？你的精液会混进史莱姆球的黏液身体里吗？里面会不会漂浮着白色的丝状珍珠？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c29.405": {
+      "target": "光是想想就让人兴奋……尤其是想到之后可以给琳达看……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c33.405": {
+      "target": "你射进了史莱姆球里！你的精液立刻被凝胶状的黏液吸收……它贪婪地吸走了你的体液！每次射精，黏糊糊的精液都射进蓝色黏液里，在里面聚集，留下白色的斑块！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c38.405": {
+      "target": "史莱姆在你的阴蒂上又吸又舔，你感到体内涌起一股高潮的冲动..！要是真高潮了会怎样？你的体液会混进史莱姆球的黏液身体里吗？不会污染它吧？就算会，你也觉得自己现在受不了停下来..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c42.405": {
+      "target": "你高潮在史莱姆球里！你的体液立刻被凝胶状的黏液吸收……它贪婪地吸走了它们！你弓身顶进史莱姆里，头抵着通风管道的天花板，强烈的快感贯穿全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c54.405": {
+      "target": "高潮的产物在它体内旋转，史莱姆球从你的胯部脱落。它慢慢爬开，悠闲地消失在黑暗中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e33.p0.c60.405": {
+      "target": "等你感觉恢复过来，便跟了上去。最终，你来到一个小洞前，蓝色的痕迹到此为止。看来你没法跟着它钻进去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c4.405": {
+      "target": "你告诉琳达你找到了丢失的史莱姆球。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c6.405": {
+      "target": "\"真的？在下水道里？你抓住它了吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c8.405": {
+      "target": "还没有……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c12.405": {
+      "target": "\"等等，你什么意思？别告诉我你就放任它想干嘛干嘛？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c14.405": {
+      "target": "那有什么问题吗？它看起来并不危险。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c16.405": {
+      "target": "\"是啊，趁它还小！但它很可能会变大！然后..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c22.405": {
+      "target": "……算了，反正把它带回来也没什么意义。我们自己的麻烦已经够多了，外面本来就有很多奇怪的怪物在游荡。多一个又怎样？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c0.108t": {
+      "target": "路线跳过",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e36.p0.c6.405": {
+      "target": "你问琳达能不能来看看铁处女机器。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c8.405": {
+      "target": "\"哦？是啊，我可以看看。不过我不是工程师，只是让你知道一下。虽然我猜我已经很擅长修理这附近的机器了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c10.405": {
+      "target": "但说真的，我是个科学家，所以别对我期望太高！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c14.320": {
+      "target": "沙漠",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e36.p0.c22.405": {
+      "target": "你把她带到了沙漠。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c24.405": {
+      "target": "……她看起来不太好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c26.405": {
+      "target": "\"我当然不好……我没意识到……我们要穿越……一个该死的沙漠..！如果我被晒成干尸……都是你的错..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c30.405": {
+      "target": "在阳光城短暂休息后，你们俩乘坐大篷车走完了剩下的路，到达金矿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c32.320": {
+      "target": "金矿",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e36.p0.c39.405": {
+      "target": "你把她领到之前你留下的那台瘫痪的铁处女那里，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c46.405": {
+      "target": "被困在一堆岩石后面。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c48.405": {
+      "target": "\"呃，为什么它被卡在那么后面？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c54.405": {
+      "target": "为了安全。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c56.405": {
+      "target": "\"谁的安全？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c58.405": {
+      "target": "……是的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c64.405": {
+      "target": "你把铁处女挖出来，而琳达则在相对阴凉舒适的地方看着。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c66.405": {
+      "target": "\"饶了我吧。我这边已经快中暑倒下了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c68.405": {
+      "target": "你什么也没说。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c74.405": {
+      "target": "终于，铁处女被弄出来了。它大致和你离开时一样，只是上面撒了一层沙子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c80.405": {
+      "target": "在一片空地的中央被砸烂了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c82.405": {
+      "target": "\"……嘿，这不只是瘫痪，这完全是坏掉了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c87.405": {
+      "target": "它可能曾经具有敌意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c89.405": {
+      "target": "\"只要它现在没有敌意，我想……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c96.405": {
+      "target": "琳达挑剔地看着它，一边摆弄着少女的部件和铰链。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c98.405": {
+      "target": "\"嗯，不把它拆开看看内部，我也说不了太多。不过看起来挺有希望的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c102.405": {
+      "target": "好吧，我有点兴奋了！咱们把这个带回实验室。我那儿有些工具，应该能把这宝贝打开！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c104.405": {
+      "target": "太好了！那你们打算怎么把它运回去？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c108.405": {
+      "target": "\"你什么意思？那是你的活儿，不是吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c110.405": {
+      "target": "……也许米哈伊尔不介意借你几个人手。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c113.320": {
+      "target": "科学实验室塔",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e36.p0.c123.405": {
+      "target": "在米哈伊尔手下的帮助下，你终于把铁处女运出了沙漠。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c125.405": {
+      "target": "\"好了，终于回来了！这可能需要一段时间，你就交给我吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c127.405": {
+      "target": "你让她去忙了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c10.405": {
+      "target": "你问琳达能否研究一下外星人的反重力技术，并想办法让它变得便携。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c12.405": {
+      "target": "\"为什么每次遇到机器问题，你总是来找我，`name？你不知道我有多忙吗？而且我是科学家，不是工程师，所以我不明白你为什么总觉得我擅长这种事。虽然现在想想，我好像确实有点擅长了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c14.405": {
+      "target": "琳达向你列举她的抱怨，但暗地里却因为被依赖而显得很高兴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c18.405": {
+      "target": "\"不过好吧，我可以看看。你提到外星人？我们要上他们的船吗？要不要带个礼物？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c20.405": {
+      "target": "是的。而且……是的？顺便说一句，她对这个'外星人存在'的情况倒是很淡定。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c24.405": {
+      "target": "\"你什么意思？这比我生活中其他事更奇怪吗？我是说，我们现在有肉寄生虫这档子事，我被感染了，你，那个奇怪废弃军事基地里住着的怪人辣妹裸女，你，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c27.405": {
+      "target": "那个你让我检查的另一个废弃实验室，你，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c32.405": {
+      "target": "那个完全淫秽的机器椅子，天知道是干什么用的，你，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c37.405": {
+      "target": "那个你让我修好的铁处女机器，你，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c41.405": {
+      "target": "还有你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c43.405": {
+      "target": "再加上你。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c45.405": {
+      "target": "你不确定为什么需要把你包括进去，更不用说最后还重复了好几次，但意思到了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c49.405": {
+      "target": "\"那么，这些外星人喜欢什么？我应该带什么礼物？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c51.102.0": {
+      "target": "工具",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c51.102.1": {
+      "target": "牛奶",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c51.102.2": {
+      "target": "她的口水",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c56.405": {
+      "target": "\"明白了。我会带一些实验室里有的工具。当然，你会给我们报销的，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c58.405": {
+      "target": "……你猜是吧。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c65.405": {
+      "target": "\"牛奶？就像商店里卖的那种牛奶？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c67.405": {
+      "target": "嗯，她自己的'私人'牛奶会更好。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c69.405": {
+      "target": "\"那就商店买的牛奶！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c71.405": {
+      "target": "……只是说说而已。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c78.405": {
+      "target": "\"如果你在耍我，我会揍你的。说真的？我的口水？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c80.405": {
+      "target": "规则不是你定的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c82.405": {
+      "target": "\"……好吧，至少不花钱。……说真的？我的口水？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c90.320": {
+      "target": "U.F.O.",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e37.p0.c97.405": {
+      "target": "你们两个被传送到了外星UFO上！你开始前往会见外星首领。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c99.405": {
+      "target": "\"哇，太棒了！比我想象的好多了。不知道他们会不会让我带点这些东西回家？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c101.405": {
+      "target": "他们可能会。他们看起来挺随和的。另外，她原本期待什么？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c105.405": {
+      "target": "\"我不知道，大概是更黏糊糊的东西吧。也许是在黑暗的昆虫状洞穴结构里的大蛋，外星人自己嘴里还有嘴，还有酸性血液之类的。你知道，就是那种东西。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c107.405": {
+      "target": "真傻。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c115.405": {
+      "target": "你带她去见外星首领。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c117.405": {
+      "target": "\\c[1][之前被捕获、现已获释的奶牛带回了一头新奶牛。这头奶牛有小乳房。产奶量存疑。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c122.405": {
+      "target": "\"它在说什么，`name？你说你能听懂它们的话，对吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c124.102.0": {
+      "target": "说实话",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c124.102.1": {
+      "target": "对她撒谎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c129.405": {
+      "target": "你为她准确地翻译了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c131.405": {
+      "target": "“哈？你这话什么意思？你们对我的胸有意见？能详细说说吗？嗯？嗯？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c137.405": {
+      "target": "首领退缩了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c139.405": {
+      "target": "\\c[1][这对胸虽小，但充满斗志。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c145.405": {
+      "target": "他们说他们喜欢她的胸。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c147.405": {
+      "target": "“哦，呃，谢谢？没想到外星人会对我胸感兴趣，不过好吧。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c149.405": {
+      "target": "\\c[1][那不对。正确的说法是：这头母牛胸小。产奶量存疑。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c152.405": {
+      "target": "“他们现在说什么了？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c154.405": {
+      "target": "他们说她的奶子很美，它想把脸贴上去蹭。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c156.405": {
+      "target": "“外、外星人都这么直接吗？我还是算了吧！我身上爬的怪东西已经够多了！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c162.405": {
+      "target": "\\c[1][心灵翻译有误。不过把脸贴在那对奶子上……倒也不是不行。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c164.405": {
+      "target": "外星首领发出彩虹光芒，但只持续了一瞬。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c171.405": {
+      "target": "你告诉她别搞砸第一印象。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c173.405": {
+      "target": "“对，对。呃，来自地球的问候。我带了礼物。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c178.405": {
+      "target": "她献上工具礼物！外星首领检查着它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c180.405": {
+      "target": "\\c[1][这些地球物品硬度不佳。其冰冷正在吸走我手上的能量。我更想抓着一对柔软温暖的奶子。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c182.405": {
+      "target": "你仔细看去，试图辨认首领所说的“手”。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c186.405": {
+      "target": "琳达打断了你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c188.405": {
+      "target": "“他们怎么说？他们喜欢吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c190.102.0": {
+      "target": "说实话",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c190.102.1": {
+      "target": "撒谎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e37.p0.c195.405": {
+      "target": "你对她说了实话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c197.405": {
+      "target": "“……哦。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c199.405": {
+      "target": "琳达停顿了一会儿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c205.405": {
+      "target": "然后她慢慢伸出手……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c207.405": {
+      "target": "……把工具拿了回去，然后缓慢而微妙地……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c209.405": {
+      "target": "……把它们藏了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c215.405": {
+      "target": "你告诉她收回礼物是不礼貌的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c217.405": {
+      "target": "“随便吧！既然他们是外星人，也许他们不在乎！如果他们不用，那我就用！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c223.405": {
+      "target": "你告诉她，他们认为她的工具是一份很棒的礼物。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c225.405": {
+      "target": "“嗯，我很高兴它被欣赏。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c227.405": {
+      "target": "\\c[1][救命。地球工具吸走了我太多能量。寒冷难以忍受。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c236.405": {
+      "target": "她把瓶装牛奶呈给首领。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c238.405": {
+      "target": "\\c[1][可以接受。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c240.405": {
+      "target": "首领接过牛奶，递给另一个外星人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c244.405": {
+      "target": "\\c[1][更多。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c246.405": {
+      "target": "……看起来首领想要更多。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c248.405": {
+      "target": "“等等，真的吗？你没说他们会想要更多！我就带了这么多！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c252.405": {
+      "target": "\\c[1][她还有更多。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c254.405": {
+      "target": "你向她转达了消息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c256.405": {
+      "target": "\"不，我没有！我看起来像是有更多牛奶藏起来的样子吗……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c260.405": {
+      "target": "呃，算了。我完全知道接下来会怎样。答案是：不，我不会把我的牛奶给你们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c262.405": {
+      "target": "\\c[1][……悲伤。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c271.405": {
+      "target": "琳达犹豫了一下。然后，她走到外星领袖面前，弯下腰，张开了嘴！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c273.405": {
+      "target": "然后……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c281.405": {
+      "target": "\\c[1][为什么这头牛在滴我身上？这种经历既刺激又丢脸。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c287.405": {
+      "target": "琳达对外星领袖流完口水后，退后一步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c289.405": {
+      "target": "\"我——我希望你满意了！如果你想要更多……嗯，也许我可以再给你一点……但不能太多！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c291.405": {
+      "target": "\\c[1][这头牛在说什么？她是不是有妄想症？我需要净化。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c299.405": {
+      "target": "无论如何，你想拆解他们的一座浮空平台，如果他们愿意给你一个的话。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c301.405": {
+      "target": "\\c[1][交易是可能的。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c303.405": {
+      "target": "交易……外星人想要什么作为交换？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c306.405": {
+      "target": "……虽然你基本已经知道答案了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c309.405": {
+      "target": "既然是你得到好处，那么由你来被挤奶也合情合理。但当你准备好时，领袖开口了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c311.405": {
+      "target": "\\c[1][不是你。我们已经有很多你的了。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c313.405": {
+      "target": "如果不是你，那么……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c315.405": {
+      "target": "\\c[1][我们要她的。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c320.405": {
+      "target": "\"所以怎么回事，`name？我们到底能不能拿到那个平台？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c322.405": {
+      "target": "你告诉她交易的条件。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c328.405": {
+      "target": "\"什……！？嘿，我只是来看看机器而已！我不是来被挤奶的！那不是你的工作吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c330.405": {
+      "target": "你确实主动提议了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c334.405": {
+      "target": "再说了，她不好奇吗？被外星人挤奶可不是每天都能体验的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c336.405": {
+      "target": "\"呃，你这么一说，我猜也是……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c338.405": {
+      "target": "这安全吧？我不会做完之后，有只小外星人从胸口爆出来吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c342.405": {
+      "target": "你当然希望不会，否则你就有麻烦了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c344.405": {
+      "target": "\"我是认真的，`name！我可不想因为这事惹上什么奇怪的麻烦。那些肉寄生虫已经够我受的了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c346.405": {
+      "target": "她会没事的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c348.405": {
+      "target": "\"你说得这么轻描淡写，一点说服力都没有！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c355.405": {
+      "target": "最终，你说服了她相信外星人挤奶程序的安全性，她顺从地被铐在其中一台平台上，准备被挤奶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c361.405": {
+      "target": "\"这项技术太不可思议了！站在这平台上，我真的感觉轻快多了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c363.405": {
+      "target": "你又不是在骗她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c365.405": {
+      "target": "\"我知道。但听说是一回事，实际体验又是另一回事？哇！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c371.405": {
+      "target": "好吧，等当前任务完成后，她就有机会拆一台了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c373.405": {
+      "target": "\"呃，别提醒我……我们真的要这么做吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c377.405": {
+      "target": "你把她的平台推到外星人的机器前，让它锁定到位。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c379.405": {
+      "target": "外星人首领和它的同伙们急切地等在附近。你几乎能看到它们身上泛着彩虹色。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c384.405": {
+      "target": "\"……嘿，这事真的需要观众吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c386.405": {
+      "target": "\\c[1][现场观看比之后看录像更刺激。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c390.405": {
+      "target": "你为她翻译。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c392.405": {
+      "target": "\"搞什么鬼！？别录这个！……呃！这些愚蠢、变态的外星人！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c396.405": {
+      "target": "一次外星挤奶之后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c404.405": {
+      "target": "那么……接下来是奶珠，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c406.405": {
+      "target": "\\c[1][不。对这头母牛，特殊处理。]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c408.405": {
+      "target": "特殊处理？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c413.405": {
+      "target": "你理解得很快。外星人正在带他们的挤奶触手生物进来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c415.405": {
+      "target": "\"嘿！那是什么鬼！？你从没提过什么触手怪物！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c421.405": {
+      "target": "显然她正在接受'特殊处理'。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c423.405": {
+      "target": "\"我不需要特殊处理！普通的就行！呃，`name，我会找你算账的！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c425.405": {
+      "target": "为什么你被责怪了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c435.405": {
+      "target": "触手生物被放在琳达赤裸的身体上！它急切地用黏滑的触手缠绕她，滴落的乳白色液体遍布她全身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c437.405": {
+      "target": "\"好恶心！别碰那里……嗯嗯..！这跟挤我的奶……到底有什么关系..！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c439.405": {
+      "target": "琳达的身体周围，无数触手蜿蜒扭动。你看着它们在她大腿间摩擦，挑逗地压在她的私处。它们缠绕她的四肢，沿着它们摩擦滑动，留下体液。几条大胆的触手蠕动着钻进她的耳朵，让她因敏感而绷紧身体、倒吸一口气！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c443.405": {
+      "target": "随着琳达的哭喊和呻吟变得越来越色情，触手瞄准了她颤抖的乳房！它们压上去，推挤柔软的肉体，用黏滑的白色液体涂抹她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c445.405": {
+      "target": "\"嗯嗯..！我的乳头..！？别、别看我..！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c447.405": {
+      "target": "触手摩擦并钻入琳达完全挺立的乳头。她把脸埋进手臂，试图掩饰尴尬。她的脸涨得通红，头发被汗水和触手液体浸湿。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c452.405": {
+      "target": "外星人非常彩虹。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c462.405": {
+      "target": "在让琳达被触手折磨了相当长一段时间后，外星人移除了触手并将其送回原处。在汗水和奇怪液体中，琳达的乳房开始产奶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c464.405": {
+      "target": "\"好了……我们完事了，对吧..？都结束了吧..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c468.405": {
+      "target": "实际上如果你没搞错的话，那只是为了让她产奶。现在，挤奶才开始。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c470.405": {
+      "target": "“……这次你欠我大人情了，`name……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c477.405": {
+      "target": "外星人启动了机器！吸奶器就位，封住她漏奶的乳头。它们开始直接从她身上吸奶！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c479.405": {
+      "target": "“嗯哼..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c481.405": {
+      "target": "琳达呻吟着，感觉吸杯的吸力越来越强。机器开始有节奏地泵动，将她的奶水一股股地挤出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c488.405": {
+      "target": "然后电击探头伸了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c490.405": {
+      "target": "“嘿——嘿！现在又要干嘛！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c496.405": {
+      "target": "“咿！？我以为这只是个挤奶机！为什么我要被电击！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c498.405": {
+      "target": "问得好。为什么她要被电击？这又不会让她的奶水变多什么的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c504.405": {
+      "target": "她那副傲慢的态度让人很想欺负她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c506.405": {
+      "target": "……有道理。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c508.405": {
+      "target": "“嘿！你们在说什么呢！？我能感觉到你们在说我坏话！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c515.405": {
+      "target": "探头继续压着她的胯部和躯干，电击她身体的敏感部位！你可以看到她全身绷紧，扭动身体躲避无数电击！她无处可逃！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c517.405": {
+      "target": "“等——等等……别电我的胯部..！哦..！为什么感觉这么爽..？嗯哼..！停——停下……我不行了..！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c522.405": {
+      "target": "琳达在外星人的悬浮平台上高潮了！她的体液四溅，身体在电击的快感中弓起，引来外星人的疯狂欢呼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c539.405": {
+      "target": "挤奶结束后，你把琳达放下来，让她离开平台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c541.405": {
+      "target": "“天哪，我肌肉酸痛。这次我绝对完事了。感觉就像刚做完一场疯狂的锻炼……”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c545.405": {
+      "target": "你不知道她还锻炼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c547.405": {
+      "target": "“我不锻炼！不然你以为我为什么身材这么差？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c553.405": {
+      "target": "就在这时，外星人围住了她！琳达看起来很紧张。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c555.405": {
+      "target": "“又——又要干嘛？我按你们说的做了，不是吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c561.405": {
+      "target": "\\c[1][再来一次！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c563.405": {
+      "target": "\\c[1][继续挤奶！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c565.405": {
+      "target": "\\c[1][还要！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c571.405": {
+      "target": "看来他们真的很喜欢她挤的奶，所以想让她再来一次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c573.405": {
+      "target": "\"得了吧，你在开玩笑吗？我已经挤不出来了！而且，这不在协议里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c575.405": {
+      "target": "...嘿，住手！别推我！`name，救命！快想想办法...",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c579.405": {
+      "target": "...嗯？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c581.405": {
+      "target": "琳达站在那里，毫不费力地抵抗着外星人，他们正试图把她推回平台上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c587.405": {
+      "target": "...是我的错觉，还是这些外星人真的...很弱？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c589.405": {
+      "target": "可能不只是她的错觉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c591.405": {
+      "target": "\"哈。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c597.405": {
+      "target": "琳达转向外星人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c599.405": {
+      "target": "\"哇哈哈哈！让你们见识一下招惹我的下场！吃我一招！还有这招！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c601.405": {
+      "target": "\\c[1][这头火牛太强了！撤退，同志们，撤退！]\\c[0]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c603.405": {
+      "target": "你看着琳达对着那些体格弱小的外星人尽情发泄她的不满。她之前不是累了吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c611.405": {
+      "target": "终于到了检查浮空平台的时候了。你和琳达围着一个外星人交给你们拆解的平台。琳达身边放着她的工具。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c613.405": {
+      "target": "\"好了，让我们把这玩意儿撬开。大概有铰链或面板之类的地方可以打开...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c617.405": {
+      "target": "她摸索着平台，寻找所说的铰链或面板。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c619.405": {
+      "target": "\"...嗯？这是..？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c624.405": {
+      "target": "她按下了平台侧面的某个东西！你看到顶部打开了，几乎像个盒子。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c626.405": {
+      "target": "\"嗯，比预想的简单。里面有什么？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c628.405": {
+      "target": "你和琳达朝平台里看去，以为会看到某种外星线路和电路板。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c632.405": {
+      "target": "\"什么鬼……里面只有些水晶？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c634.405": {
+      "target": "内部相当空旷，只有周围几个插槽里附着发光的水晶。琳达用随身携带的设备扫描了内部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c636.405": {
+      "target": "\"……看起来挺安全。但机器都哪去了？里面只有这些水晶。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c640.405": {
+      "target": "她伸手抓住一块水晶，轻轻一拔就从插槽里取了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c642.405": {
+      "target": "\"呃……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c647.405": {
+      "target": "琳达上下跳了几下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c651.405": {
+      "target": "然后她把水晶递给你，又跳了几下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c653.405": {
+      "target": "她再次拿起水晶，跳了起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c657.405": {
+      "target": "\"……我想我们找到你的反重力装置了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c659.405": {
+      "target": "你拿起水晶也试着跳了几下。确实感觉轻了一些！只要带着这种水晶，重力对你的影响似乎就会减弱。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c663.405": {
+      "target": "\"天啊，搞什么？我几乎什么都没做！我干嘛要带这么多工具？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c665.405": {
+      "target": "至少过程挺有趣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c669.320": {
+      "target": "科学实验室塔",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e39.p0.c7.405": {
+      "target": "\"嘿，`name，铁处女修好了。要来看看吗？她应该不再危险了，除非你对拥抱过敏。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c12.405": {
+      "target": "[你好，想要个拥抱吗？]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c17.405": {
+      "target": "她还在提供拥抱，嗯？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c19.405": {
+      "target": "\"嗯，是啊。就算我能找到她的行为算法存储位置，我也不会去动它们。最坏的情况是，我可能不小心破坏她的程序，那她就真的只是个超大号门挡了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c21.405": {
+      "target": "而且……我不确定我们一开始就该碰那些东西……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c25.405": {
+      "target": "为什么？她是什么意思？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c27.405": {
+      "target": "\"……好吧，我问你一个问题。你相信机器能有灵魂吗？比如，获得意识……理解道德……可以说是‘活过来’。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c29.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e39.p0.c29.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e39.p0.c33.405": {
+      "target": "“啊，真可爱~。你也会给你的东西起昵称吗？每天晚上睡觉前还会把它们塞进被窝？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c38.405": {
+      "target": "“哇。真是冷酷又算计啊？也许我们该检查一下你里面有没有灵魂。肯定有一颗死黑的心。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c43.405": {
+      "target": "为什么你感觉无论你给出什么答案，她都会挖苦你？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c47.405": {
+      "target": "“当然，从科学角度来说，机器不可能有灵魂。那都是编程，比如，如果X发生，就做Y，诸如此类。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c49.405": {
+      "target": "那她为什么还要提这个？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c53.405": {
+      "target": "“因为想象它可能发生还是很有趣的。也许我这么说有点奇怪，但我确实相信我们拥有的东西有某种形式的生命，所以我们应该善待它们！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c55.405": {
+      "target": "而且，就像我说的，我没找到行为控制系统，所以谁知道呢？也许它真的活着。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c57.405": {
+      "target": "你没想到她这么爱幻想。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c61.405": {
+      "target": "然后回到最初的话题，她还想‘拥抱’别人怎么办？那可是让她变得如此危险的重要原因。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c63.405": {
+      "target": "琳达得意地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c65.405": {
+      "target": "“想试试看吗？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c73.405": {
+      "target": "她按下了遥控器上的一个按钮！铁处女向前驶来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c75.405": {
+      "target": "[收到拥抱请求。启动拥抱协议。]",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c77.405": {
+      "target": "它用爪钩瞄准了你！你开始躲开，但琳达从后面抓住了你！她挟持着你，脸上露出邪恶的笑容！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c79.102.0": {
+      "target": "挣扎",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e39.p0.c79.102.1": {
+      "target": "被抓住",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e39.p0.c89.405": {
+      "target": "你挣脱了琳达的钳制，闪身躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c91.405": {
+      "target": "“啊。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c99.405": {
+      "target": "铁处女的钩子射出，抓住了琳达！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c101.405": {
+      "target": "\"啊！抓`them！别抓我！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c108.405": {
+      "target": "她试图操作遥控器。你一把从她手中夺了过来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c110.405": {
+      "target": "\"不！还给我！啊，`name你这个白痴！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c112.405": {
+      "target": "你看着她被慢慢拉进铁处女。她骂得可真凶。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c120.405": {
+      "target": "另外，现在你站的位置能看到，铁处女里面已经没有尖刺了。它们全被替换成了……肉寄生虫！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c122.405": {
+      "target": "\"你要是拿到了，就把它关掉！它要把我拉进去了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c128.405": {
+      "target": "……你不知道……可能需要点时间才能搞懂这些新遥控器……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c130.405": {
+      "target": "\"你什么意思？它们和之前一模一样！……嘎啊！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c140.405": {
+      "target": "琳达被拉进了铁处女。你能听到她在里面玩得很开心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c142.405": {
+      "target": "\"不——！别碰我！我是你的主人！……咿！救、救命！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c152.405": {
+      "target": "最后，你把她放了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c154.405": {
+      "target": "\"……所以你看，现在它完全安全了。好好玩吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c156.405": {
+      "target": "琳达气冲冲地走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c166.405": {
+      "target": "她又回来了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c168.405": {
+      "target": "\"这是我的地盘。你走。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c170.405": {
+      "target": "看来你可以把铁处女带到卡西的安全屋。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c198.405": {
+      "target": "琳达正忙着处理铁处女。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e39.p0.c202.405": {
+      "target": "\"抱歉，我这里还在忙。你能晚点再来吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c6.405": {
+      "target": "你想逃走，但琳达不让你走！铁处女的钩子射出来抓住了你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c8.405": {
+      "target": "她开始把你拖进去……！你挣扎着想挣脱……琳达让你这么难脱身！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c13.405": {
+      "target": "\"嘘……嘘……就让它发生吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c15.405": {
+      "target": "琳达在你耳边低语，露出恶魔般的笑容。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c22.405": {
+      "target": "然后她推了你一把，把你直接推向铁处女！钩线收紧，迅速消除松弛，借着你的突然冲力把你向前拖去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c24.405": {
+      "target": "你停不下来！它正在把你拉进去！它要把你拉向它致命的尖刺！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c31.405": {
+      "target": "钩子把你强行拉进铁处女的笼子里！它立刻关闭，把你困在里面！你尖叫着，尖刺从四面八方压来！柔软、蠕动的……尖刺？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c33.405": {
+      "target": "你在有限的空间里摸索。这些尖刺……太软太有弹性了，而且湿漉漉的……还在动……？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c41.405": {
+      "target": "肉寄生虫！琳达把尖刺内壁换成了层层肉寄生虫！你感觉到它们在你身上吸吮，从四面八方摩擦着你！在这个狭小的封闭空间里，你根本无法躲避！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c43.405": {
+      "target": "“啊哈哈！你觉得新铁处女怎么样？算是直觉吧，但我有种奇怪的感觉，你会成为它的忠实粉丝~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c47.405": {
+      "target": "你大喊她是个超级变态！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c49.405": {
+      "target": "“嘿，我是跟你学的！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c62.405": {
+      "target": "琳达让你在铁处女里和肉寄生虫待了一会儿。最后，她把你放了出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c64.405": {
+      "target": "“所以你看，现在完全安全了。这是遥控器。好好玩吧~。”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e41.p0.c66.405": {
+      "target": "看来你可以把它带到卡西的安全屋去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

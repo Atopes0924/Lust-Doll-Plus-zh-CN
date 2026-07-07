@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "sourceFile": "Map280.json",
+    "entryCount": 2,
+    "translatedCount": 2,
+    "updatedAt": "2026-07-06T18:34:18.977Z",
+    "formattedAt": "2026-07-06T18:35:00.905Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "商场",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "教堂",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    }
+  }
+}

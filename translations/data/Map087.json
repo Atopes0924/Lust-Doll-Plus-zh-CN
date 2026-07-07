@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "sourceFile": "Map087.json",
+    "entryCount": 10,
+    "translatedCount": 10,
+    "updatedAt": "2026-07-06T18:34:18.306Z",
+    "formattedAt": "2026-07-06T18:34:59.826Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"由于在这里工作了很久，我得以了解到许多人在家关起门来喜欢做的奇怪事情。你简直不敢相信，居民们以为没人注意时会沉迷于多么肮脏的变态行为！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c4.405": {
+      "target": "……呃，我不是在偷窥任何人！只是在这里工作时偶尔听到的。真的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c3.405": {
+      "target": "\"你现在在204号房间。希望你对新安排满意！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c8.405": {
+      "target": "\"你在202号房间。邮箱在你右边，靠墙那边。房间配有基本家具。你也可以在这里借录像带回房间观看。规则很标准。不要搞破坏。深夜不要制造过多噪音。你知道的，那些常规事项。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c10.405": {
+      "target": "差不多就这些。有问题来找我。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c14.405": {
+      "target": "\"你好，你想成为这里的居民吗？一套单元2000信用点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c16.102.0": {
+      "target": "购买一套单元",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c16.102.1": {
+      "target": "算了",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c20.405": {
+      "target": "\"太好了！你在202号房间。邮箱在你右边，靠墙那边。房间配有基本家具。你也可以在这里借录像带回房间观看。规则很标准。不要搞破坏。深夜不要制造过多噪音。你知道的，那些常规事项。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c22.405": {
+      "target": "差不多就这些。有问题来找我。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

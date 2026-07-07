@@ -1,0 +1,186 @@
+{
+  "_meta": {
+    "sourceFile": "Map175.json",
+    "entryCount": 25,
+    "translatedCount": 25,
+    "updatedAt": "2026-07-06T18:34:18.616Z",
+    "formattedAt": "2026-07-06T18:35:00.344Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"大家都觉得我想待在屋里，舒舒服服地读一本厚厚的小说很奇怪。他们说整天闷在屋里不好，我应该像其他人一样出去玩。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "哼，我说他们才蠢呢，我想做什么就做什么！我就要埋在这个舒服的豆袋坐垫里，整天看书！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"天哪，真不敢相信汤姆在斯泰西那样对他之后还会和她复合。这系列太棒了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "真希望那边那个女孩别再闹腾了。搞得我都没法集中精神。她到底在找什么啊？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"哦不，我找不到这个系列的下一本书了……我翻遍了每个书架，哪儿都找不到！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c4.405": {
+      "target": "今晚我怎么睡得着，不知道汤姆和斯泰西有没有复合？尤其是她对他做了那种事之后？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"这是什么……这本书上有一些黏糊糊的白色湿点……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c4.405": {
+      "target": "她用手指蘸了一点，舔了舔。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c6.405": {
+      "target": "\"……冰淇淋？\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c3.405": {
+      "target": "\"通过魔法，我们与世界的 mystical 能量协调一致，并使其服务于我们的目的。你用得越多，就越容易。但也越容易引起守望者的注意。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c5.405": {
+      "target": "什么是守望者？潜伏在这个维度之外的次元生物……与我们所在位面隔绝的恐怖实体，彼此互不知晓，除非有人使用强大的魔法。那种魔法会向它们发出信号，表明我们在这里。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c7.405": {
+      "target": "追求魔法的人最终都会被它们吞噬。就像在鲨鱼出没的海洋中放血一样。做得足够频繁，总有一天，鲨鱼会来把你抓走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c9.405": {
+      "target": "谢天谢地，说到底我们只是小点。除非你非常深入地研究魔法，否则我觉得这永远不用担心。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c0.108t": {
+      "target": "读书",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c4.405": {
+      "target": "读点书？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c10.102.0": {
+      "target": "阅读",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c10.102.1": {
+      "target": "读到筋疲力尽",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c10.102.2": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c14.405": {
+      "target": "你太兴奋了，无法集中精神。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c20.405": {
+      "target": "你太累了，无法集中精神。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c31.405": {
+      "target": "你读了些书来开阔眼界。嗯，这里的很多书确实带有不少情色意味……``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c43.405": {
+      "target": "你太兴奋了，无法集中精神。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "你太累了，无法集中注意力。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c70.405": {
+      "target": "你舒舒服服地坐下，身边堆着一摞书，开始一本接一本地读起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c72.405": {
+      "target": "……你感到非常焦躁不安！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

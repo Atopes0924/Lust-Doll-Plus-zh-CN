@@ -1,0 +1,886 @@
+{
+  "_meta": {
+    "sourceFile": "Map465.json",
+    "entryCount": 125,
+    "translatedCount": 125,
+    "updatedAt": "2026-07-06T18:34:19.530Z",
+    "formattedAt": "2026-07-06T18:35:01.925Z"
+  },
+  "entries": {
+    "e2.p0.c2.405": {
+      "target": "\"你还想再尝尝我的鞭子？哦，难道你对此感到兴奋？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e2.p0.c4.405": {
+      "target": "既然如此，待会儿我会好好打你屁股的~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"别想逃跑！除非你得到魅魔或梦魔的帮助，否则根本逃不出这座监狱！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c4.405": {
+      "target": "往下看！看到地面有多远了吗？是啊，你不想那样吧？如果你从这里跳下去，会摔成肉饼，啪叽！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c17.405": {
+      "target": "你走到桌前。对面的魅魔仔细打量着你，做着记录。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c19.405": {
+      "target": "\"囚犯#177，你将接受体腔搜查！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c28.405": {
+      "target": "她们强迫你接受了一次侵入性搜查……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c39.405": {
+      "target": "你走到桌前。对面的`term仔细打量着你，做着记录。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c41.405": {
+      "target": "\"囚犯#177，你将接受体腔搜查。弯腰，把屁股撅起来！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c43.102.0": {
+      "target": "服从",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c43.102.1": {
+      "target": "拒绝",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e4.p0.c53.405": {
+      "target": "你顺从地摆好姿势，弯腰露出身体接受检查。一个`term走到你身后。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c55.405": {
+      "target": "\"好淫荡的屁股啊，#177！你这里塞过最大的鸡巴有多大？我猜我整只手都能塞进去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c60.405": {
+      "target": "`He 伸手分开你的臀瓣，用`his另一只手开始四处探索！你感到湿润的手指探入体内，在你最私密的地方触碰和戳弄！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c66.405": {
+      "target": "你站着不动，违抗了命令。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c71.405": {
+      "target": "因为你的违抗，你赤裸的屁股上挨了火辣辣的一鞭！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c73.405": {
+      "target": "\"脸贴地，屁股撅起来，#177！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c83.405": {
+      "target": "其他人也加入进来，抓住你强行把你按成那个姿势！你立刻被几根侵入性的手指侵犯了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c98.405": {
+      "target": "\"囚犯#177，允许进入！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c100.405": {
+      "target": "你身后的闸门砰地关上！前面的门打开，示意你向前走……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "锁着的。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"怎么了，新来的？别傻站着，进去吧。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"嘻嘻嘻……欢迎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c4.405": {
+      "target": "请尽情享受……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c3.405": {
+      "target": "\"女王对放进来的人挺挑剔的，所以我们有时候要等很久才能有新囚犯。所以每次来了新人，我们都得好好演一场，狠狠干一场！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c7.405": {
+      "target": "\"怎么？你还想再来一次肛门探视？后面有的是机会。现在快走！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c3.405": {
+      "target": "\"欢迎回来，同志！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c8.405": {
+      "target": "\"继续走！这地方不是让你站着撸你那脏鸡巴的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c12.405": {
+      "target": "\"继续走！这地方不是让你站着往你那脏洞里塞垃圾的！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c3.405": {
+      "target": "\"你现在也是我们的一员了，是吧？不过如果你愿意，我还可以给你检查一下违禁品。我会确保给你来个彻彻底底的检查~。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "\"你们这些囚犯藏着什么美味秘密呢？得好好检查一下~……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "锁上了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c3.320": {
+      "target": "魅魔榨乳监狱",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e13.p0.c6.320": {
+      "target": "魅魔塔？",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e14.p0.c6.405": {
+      "target": "你回到了入口平台。往边缘看下去，发现根本看不到地面……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c8.405": {
+      "target": "\"那么，问题来了：你觉得我们在哪里？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c12.405": {
+      "target": "魅魔榨乳监狱的入口？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c14.405": {
+      "target": "\"那又是哪里的部分？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c18.405": {
+      "target": "魅魔塔？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c20.405": {
+      "target": "\"你也会这么想，对吧？以为我们只是在魅魔塔的高处。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c25.405": {
+      "target": "她探出身子，和你一起望向边缘外。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c27.405": {
+      "target": "\"如果我让你跳下去呢？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c29.102.0": {
+      "target": "说你会跳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c29.102.1": {
+      "target": "说你不跳",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c29.102.2": {
+      "target": "立刻跳下去",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c34.405": {
+      "target": "\"哈哈，真的吗？你就这么信任我？不过，我问你确实是有原因的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c41.405": {
+      "target": "\"是啊，说得有道理。就算我有翅膀，从这么高掉下去也会害怕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c43.405": {
+      "target": "至少正常情况下是这样。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c51.405": {
+      "target": "你毫不犹豫地迈出了边缘！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c53.405": {
+      "target": "\"哇！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c59.405": {
+      "target": "你急速下坠，很快达到了终端速度！尽管下落速度如此之快，你仍然看不到地面！你到底有多高！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c66.405": {
+      "target": "突然，你感觉自己躺在了地板上！你回到了魅魔挤奶监狱的入口平台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c71.405": {
+      "target": "林尼急忙跑过来扶你起来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c73.405": {
+      "target": "\"吓死我了！我没想到你真的会跳下去！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c75.405": {
+      "target": "但我想这意味着你对这个地方的本质有了一点了解。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c81.405": {
+      "target": "那到底是什么？某种自动传送法术？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c83.405": {
+      "target": "\"嗯……是也不是？我不太清楚具体原理，但基本上，每当有什么东西试图穿越梦境的边界时，它们总会被传送回这里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c85.405": {
+      "target": "梦境？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c88.405": {
+      "target": "\"没错！现在，我们就在魅魔女王的梦境里。但别误会，因为是梦境，并不意味着它不真实。因为它是真实的。我们现在真的就站在这梦境里！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c90.405": {
+      "target": "那是怎么做到的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c92.405": {
+      "target": "\"女王有能力将梦境实体化。她甚至可以在清醒时维持梦境！她可不是白当女王的，你知道吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c96.405": {
+      "target": "所以这个梦境实际上是现实？那么你们两个到底在哪里？还有这里的其他人，他们是真实的，还是只是梦境的一部分？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c98.405": {
+      "target": "\"呃……好问题！我觉得他们也都是真实的。我的意思是，即使对女王来说，要维持一个梦境人物而不让他们行为古怪，也是非常困难的，对吧？反正我是这么猜的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c100.405": {
+      "target": "至于我们在哪里……嗯，这里确实被设计成魅魔塔的一部分。但它也可能只是某个偏僻地方的次元口袋。只有女王知道。还有那些她告诉过的人吧？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c104.405": {
+      "target": "那么，最重要的问题来了。你要怎么从这里逃出去？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c106.405": {
+      "target": "\"嗯，这肯定不容易……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c108.405": {
+      "target": "林妮若有所思。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c112.405": {
+      "target": "\"据我所知，有两种方法可以离开这里。一种是请求女王放你出去。另一种是成为足够强大的魅魔，自己逃出去。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c114.405": {
+      "target": "那是不是意味着……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c116.405": {
+      "target": "\"是啊，除非女王允许，否则我也没法离开这里。其他狱卒都是真正的魅魔，她们知道如何操控梦境世界来离开。但我还不够熟练，做不到那一点。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c120.405": {
+      "target": "所以她是为了你才来到这里的，即使这意味着她也会被困住……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c122.405": {
+      "target": "\"嗯，说实话，这不完全是我自己的决定，哈哈。女王想让我说服你留在这里。而且，我确实也有点想让你留下来！那会很有趣的！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c124.405": {
+      "target": "不过我想，如果我们被抓到的话，还是有可能发生的，哈哈。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c128.405": {
+      "target": "……只是想确认一下，她是认真要逃跑的，对吧？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c130.405": {
+      "target": "\"是的是的，我是认真的！别担心，我不会辜负你的信任！无论如何都不会！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c134.405": {
+      "target": "那么，你们两个应该怎么做？你们能做什么来逃跑？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c142.102.0": {
+      "target": "请求女王",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c142.102.1": {
+      "target": "与女王战斗",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c142.102.2": {
+      "target": "向狱卒求助",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c142.102.3": {
+      "target": "学习梦境操控",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c142.102.4": {
+      "target": "（继续）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p0.c147.405": {
+      "target": "\"我们可以试着请求女王放我们出去，但我真的很怀疑那会奏效。女王以固执著称。如果真那么做，反而会让她更想把你留在这里。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c153.405": {
+      "target": "\"呃，那个你可能得靠自己了。我很确定，我对女王举起武器的那天，就是我挨一顿狠揍，然后被头朝下踢出特兰西瓦尼亚的日子。虽然前者可能听起来不错，但后者绝对不！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c155.405": {
+      "target": "而且，她真的非常强。至少和皮克茜一样强，甚至更强！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c161.405": {
+      "target": "\"嗯……我不知道。你得非常有说服力，才能让这里的任何人考虑帮助我们逃跑。他们几乎都喜欢这份工作，所以更可能的是他们会告发我们。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c167.405": {
+      "target": "\"嗯……那……可能是我们最好的办法？我是说，如果我们不能指望别人，只能靠自己，那么想办法自己动手是最合理的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c180.405": {
+      "target": "所以学习梦境操控就是答案？那要怎么做？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c182.405": {
+      "target": "\"嗯，所有真正的魅魔都能做到。所以……如果你和我都变成魅魔，我们就能",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c185.405": {
+      "target": "出去？不过我想，在你的情况下，应该是真正的梦魔。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c189.405": {
+      "target": "出去？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c195.405": {
+      "target": "那真的可能吗？你身上本来也没长出蝙蝠翅膀和恶魔尾巴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c197.405": {
+      "target": "\"嗯……我觉得对你来说，只需要勇气！……大概吧。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c201.405": {
+      "target": "她对你改变身体的能力还真是有信心。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c203.405": {
+      "target": "\"啊哈哈，我不知道！但我相信你能做到！你是那种能把不可能变成可能的人！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c205.405": {
+      "target": "总之，不试试怎么知道！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c216.405": {
+      "target": "好吧，先不说可行性，这就是计划吗？让你或你们中的一个变成真正的`term？那要怎么做？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c218.405": {
+      "target": "\"通过多年的努力和坚持，专心学习诱惑、挑逗和做爱的艺术！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c224.405": {
+      "target": "听起来只要有足够的时间和努力，任何人都能成为真正的魅魔。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c226.405": {
+      "target": "\"哈哈，好吧，我们可能没那么多时间。但我……现在差不多到了能变成魅魔的阶段……也许？我是说，我确实得到了在这里当狱卒的许可，尽管严格来说我还在训练中。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c230.405": {
+      "target": "等等，那你真的也需要变成魅魔吗？如果她变成了，她可以直接带你出去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c232.405": {
+      "target": "\"呃？但……但……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c236.405": {
+      "target": "……不过，如果她刚变成真正的魅魔就帮你逃跑，可能会给她带来麻烦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c238.405": {
+      "target": "\"就……就是！所以你也得变！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c249.405": {
+      "target": "话说回来，如果你变成了真正的`term，女王真的会让你离开吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c251.405": {
+      "target": "\"她会！她一定会！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c255.405": {
+      "target": "她说这话时信心十足。不过，如果你想逃离这个地方，也没有其他选择了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c257.405": {
+      "target": "\"没错！所以放弃抵抗，接受你成为真正的`term与我合为一体的命运吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c261.405": {
+      "target": "...那么你们俩到底是怎么做的？她还没说成为一体的过程。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c263.405": {
+      "target": "\"呃嗯... 这是个很好的问题，我会回答的..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c265.405": {
+      "target": "...等我自己搞清楚之后...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c269.405": {
+      "target": "等等，她也不知道？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c271.405": {
+      "target": "\"如果我知道，我就不会整天像只发情的鸡一样到处乱跑了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c273.405": {
+      "target": "...嗯，也许我还是会。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c277.405": {
+      "target": "好吧，但就算她不知道，其他魅魔狱卒应该也做过吧？去问问她们不是更合理吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c279.405": {
+      "target": "\"呃...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c283.405": {
+      "target": "瑞妮似乎犹豫了。你盯着她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c285.405": {
+      "target": "\"是、是啊，完全合理！我们，呃，去找个看起来不太忙的人问问吧！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p2.c3.405": {
+      "target": "返回清醒世界？``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p2.c5.102.0": {
+      "target": "是",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e14.p2.c5.102.1": {
+      "target": "否",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e15.p0.c1.405": {
+      "target": "她看着你，眨了眨眼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c6.405": {
+      "target": "然后她跳过了平台边缘！你看着她直直坠落，最终变成一个小点，消失在下方遥远的黑暗中！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c11.405": {
+      "target": "突然，她重新出现在平台上，躺在附近的地面上！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c16.405": {
+      "target": "你赶紧跑过去。她站起来，看起来有点摇晃。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c18.405": {
+      "target": "\"呼..！虽然我知道很安全，但这样掉下去还是挺吓人的。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

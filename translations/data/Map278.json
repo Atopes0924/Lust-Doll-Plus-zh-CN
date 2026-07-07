@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "sourceFile": "Map278.json",
+    "entryCount": 13,
+    "translatedCount": 13,
+    "updatedAt": "2026-07-06T18:34:18.974Z",
+    "formattedAt": "2026-07-06T18:35:00.895Z"
+  },
+  "entries": {
+    "e3.p0.c0.108t": {
+      "target": "浓密秀发",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e4.p0.c0.108t": {
+      "target": "孔雀羽毛",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e6.p0.c0.108t": {
+      "target": "肤浅",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e7.p0.c4.405": {
+      "target": "UNA守卫将你逮捕！它立刻把你带走了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c22.405": {
+      "target": "你穿着一件宽大、不显眼的袍子（至少试图不显眼），然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c26.405": {
+      "target": "你穿着一件宽大、不显眼的袍子，然后",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c32.405": {
+      "target": "你被",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c36.405": {
+      "target": "带进一个由一盏灯照明的小暗室。你站着时，一个声音回荡着，向你宣讲在上新亚克城期望你遵守的规则和行为。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c40.405": {
+      "target": "这极其枯燥乏味。你几乎站着睡着了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c49.405": {
+      "target": "终于，训话结束了。你被罚款100信用点，然后被押送出上新亚克城。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c55.405": {
+      "target": "终于，训话结束了。你被罚款100信用点，然后被押送出大楼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c9.405": {
+      "target": "UNA守卫倒下了，但看起来还有更多正在赶来！你溜出上新亚克城，回到电梯码头，在那里等待一切平息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c27.405": {
+      "target": "你逃脱了UNA守卫！摆脱它后，你溜出上新亚克城，回到电梯码头，在那里等待一切平息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

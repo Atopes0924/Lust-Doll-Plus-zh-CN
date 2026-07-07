@@ -1,0 +1,636 @@
+{
+  "_meta": {
+    "sourceFile": "Map203.json",
+    "entryCount": 89,
+    "translatedCount": 89,
+    "updatedAt": "2026-07-06T18:34:18.693Z",
+    "formattedAt": "2026-07-06T18:35:00.471Z"
+  },
+  "entries": {
+    "e3.p0.c0.102.0": {
+      "target": "（返回）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e7.p0.c2.405": {
+      "target": "`term",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c6.405": {
+      "target": "你倒在地上，视野渐渐变黑……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c0.320": {
+      "target": "低语者",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e10.p0.c8.405": {
+      "target": "风中传来微弱的嚎叫声，你因突如其来的寒冷而颤抖。苍白的身影在你眼前显现，有着类似人类的形态，但显然来自异界。它们发出阴森的呻吟，在空中旋转，然后朝你冲来！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c8.405": {
+      "target": "你强行将低语者赶出身体！它飞了出去，与其他低语者会合。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c13.405": {
+      "target": "你无法挣脱`enemy的魔爪！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c18.405": {
+      "target": "一个低语者穿过你的身体，吸取你的能量，让你冷彻骨髓！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c27.405": {
+      "target": "一个低语者低语着奇异的安抚语言。一阵刺痛的快感沿着你的脊背蔓延，它那神秘的言语让你的身体兴奋不已！`ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c35.405": {
+      "target": "一个低语者飞近，擦过你的身体。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c42.405": {
+      "target": "一个低语者飞近，几乎要碰到你……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c49.405": {
+      "target": "一个低语者朝你飞来！你勉强躲开！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c54.405": {
+      "target": "一个低语者进入你的身体，附身于你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c55.122": {
+      "target": "你被一个低语者附身了！",
+      "tier": "core",
+      "reason": "variable-script-text",
+      "type": "variableText",
+      "code": 122,
+      "variableId": 37,
+      "rawScript": "\"You are possessed by a whisperer!\""
+    },
+    "e13.p0.c3.405": {
+      "target": "`Enemy看起来慌乱而犹豫。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c6.405": {
+      "target": "“喵嗷！公、公平战斗！”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c20.405": {
+      "target": "`Enemy用爪子抓伤了你！`dmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "低语者们撤退了，消失在墓地的其他地方。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c5.405": {
+      "target": "低语者们越聚越近……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e16.p0.c29.102.0": {
+      "target": "双重附身",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c29.102.1": {
+      "target": "占有",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c29.102.2": {
+      "target": "耳边低语",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e16.p0.c43.102.0": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e18.p0.c7.405": {
+      "target": "一个低语者飞入你的身体，附身于你，让你失去控制！你试图转向瑞妮警告她，却发现自己从背后抱住了她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c9.405": {
+      "target": "“哇！？`name！？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c11.405": {
+      "target": "不经意间，你把她拉倒在地，踉跄后退，摔成一团。你把她按在地上，跨坐在她身上，开始扯掉她的上衣。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c13.405": {
+      "target": "\"嘿——嘿！不是我不喜欢，但这时候做这个合适吗！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c15.405": {
+      "target": "你赶紧对她大喊，说你的身体被附身了，你控制不了自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c17.405": {
+      "target": "\"哦靠，那可不好！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c19.405": {
+      "target": "她挣扎着想挣脱，但你占尽优势。与此同时，周围的低语者吟唱着奇异诱人的旋律，声音不知怎的撩拨着你的皮肤，让你的神经发麻。毫无疑问，林妮也受到了影响，或者她真的只是被你支配而兴奋不已。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c25.405": {
+      "target": "你扯掉她和自己的衣服，开始用手和舌头蹂躏她，用臀部和双腿压住她的下半身。你的手指滑过她柔软挺拔的乳房和光滑的躯干，啃咬着她的锁骨，在她脖子和肩膀上留下一个个小小的吻痕。这有点奇怪，因为你实际上并没有控制这一切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c27.405": {
+      "target": "林妮试图反抗你，但……她要么是累了，要么更可能是到了这个地步她并不想阻止你。话说回来，即使你现在没有被附身，你也不确定自己能停下来。鬼魂低语的效果已经控制了你们俩，让你们的肉欲变得比什么都迫切。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c31.405": {
+      "target": "你跨坐在她一条大腿上，抬起她的腿，让她大大张开。把她的腿架在你肩上，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c34.405": {
+      "target": "你将硬挺的阴茎插入她体内，开始挺动臀部。她紧紧夹住你，用她自己的方式回应你的爱抚。一股膨胀感流遍全身，你抽插着她，感受着她肉壁摩擦你的茎身。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c36.405": {
+      "target": "林妮闭上双眼，将自己交给你，轻声呻吟从她唇间溢出。看到她因快感而扭曲的脸庞，一股激情而强烈的感觉从你腹股沟升起。意识到高潮即将来临，你绷紧身体，射入她体内，用你的种子填满她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c40.405": {
+      "target": "你像剪刀一样交叉双腿，用湿润的阴部摩擦她的。她回顶着你，用她自己的方式回应你的爱抚。一股膨胀感流遍全身，你摩擦着她，感受着她勃起的阴蒂摩擦着你的。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c42.405": {
+      "target": "林妮闭上双眼，将自己交给你，轻声呻吟从她唇间溢出。看到她因快感而扭曲的脸庞，一股激情而强烈的感觉从你腹股沟升起。意识到高潮即将来临，你绷紧身体，对着她喷涌而出，用你的体液溅湿了她的阴部。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c48.405": {
+      "target": "随着抽搐平息，你感觉重新掌控了身体。你问她还好吗。她对你虚弱地笑了笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e18.p0.c50.405": {
+      "target": "你注意到鬼魂现在消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c3.405": {
+      "target": "在低语者的影响下，你脱掉了衣服！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c18.405": {
+      "target": "你握住自己的阴茎，用力撸动！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c35.405": {
+      "target": "你把手指伸进自己的小穴，揉搓起来！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c52.405": {
+      "target": "你揉捏抚摸自己的乳房，无法自控！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c68.405": {
+      "target": "你捻弄玩弄自己的乳头，感到一种奇怪的冲动！ `ldmg",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c6.405": {
+      "target": "一个低语者进入你的身体，迫使它自行移动！不经意间，你从后面抓住林妮，用 full nelson 锁住她。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c8.405": {
+      "target": "\"嘿——嘿！？你在干什么，`name！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c10.405": {
+      "target": "你试图告诉她你被附身了。但就在这时，另一个低语者朝你们俩扑来，直接跳进了林妮的身体！你感觉自己松开了她，但……很明显她现在被另一种看守囚禁了；和你现在被锁住身体的那种一样。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c12.405": {
+      "target": "\"哦，糟了……我们现在怎么办？\"林妮害怕地问，她的身体踉跄着向你走来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c14.405": {
+      "target": "你什么都做不了。既然你们俩都被附身了，就只能困在这里，直到那些低语的鬼魂决定离开你们的身体。在那之前，它们可以对你们俩为所欲为……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c18.405": {
+      "target": "你们俩被迫面对面站着。你的鬼魂强迫你看着林妮隔着衣服开始自慰。一只手抬起揉捏自己的乳房，另一只手伸下去隔着内裤摩擦自己。她脸红了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c20.405": {
+      "target": "\"是鬼魂在这么做！我控制不了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c26.405": {
+      "target": "当然，你早就知道了。但是……看着她玩弄自己，一脸惊慌羞愧却完全无法控制的样子，有种诱人的感觉。尤其是当她开始慢慢脱掉衣服，挑逗般地展示给你看时。先是上衣脱掉。然后是裙子下面的内裤。看到你对她的脱衣舞的反应，她恢复过来，对你露出一个略带尴尬的微笑，微微伸出舌头。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c28.405": {
+      "target": "\"好吧，既然我们阻止不了，我想我们至少可以享受这个过程。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c30.405": {
+      "target": "等她脱光时，你自己也感觉快要爆发了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c34.405": {
+      "target": "到目前为止，你只是被迫坐在那里看着。但现在你的身体也开始动了。在林妮炽热的目光下，你也开始脱掉自己的衣服。被人看着的感觉不一样。这让它们更尴尬，不知怎的，也更刺激。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c40.405": {
+      "target": "你的阴茎剧烈抽动，渴望行动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c44.405": {
+      "target": "一小滴液体顺着你的大腿流下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c48.405": {
+      "target": "林妮得意地笑了笑，确信并觉得有趣，她不是唯一一个因此感到燥热难耐的人。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c51.405": {
+      "target": "然后她伸手去够你的胯部，脸上带着惊讶的表情。不只是她，令你惊讶的是，你也伸出双臂，明显瞄准了她的胯部。你们的手臂交叉，手接触到彼此的生殖器，开始互相自慰。你的一只手捏弄她的阴蒂，另一只手滑进她的阴道，手指在里面抽插。而她的手",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c54.405": {
+      "target": "握住你的阴茎，手指紧紧缠绕，用力套弄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c58.405": {
+      "target": "开始玩弄你的阴蒂，随着你的抚摸节奏挤压揉搓。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c62.405": {
+      "target": "她的另一只手",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c65.405": {
+      "target": "学着你的样子，将手指伸进你体内，刺激你的内壁。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c70.405": {
+      "target": "托着你的睾丸，在掌心里滚动它们。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c74.405": {
+      "target": "顺着你的会阴向下，用手指探你的后门。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c83.405": {
+      "target": "你的呼吸变得深沉，感觉性欲飙升。一股暖流从你的胯部涌起，你",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c86.405": {
+      "target": "射出了你的精液，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c90.405": {
+      "target": "喷出，",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c94.405": {
+      "target": "用你的体液浸湿了她的手，正好看到她仰起头，也对你做了同样的事。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c98.405": {
+      "target": "当你坐在那里恢复时，你注意到你的身体又能动了，林妮也是。低语者现在已经消失了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e22.p0.c100.405": {
+      "target": "“我完全没有注意到。他们是什么时候离开我们身体的？”",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c3.405": {
+      "target": "这太难以忍受了。他们的声音对你产生了影响，让你的身体感觉很奇怪。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c6.405": {
+      "target": "你的衣服不断摩擦着你。太让人分心了..！为了保持专注，你脱下衣服扔到一边。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c11.405": {
+      "target": "你双手捂住耳朵，试图阻挡那些诱人的声音，希望寂静能恢复你的理智。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c13.405": {
+      "target": "你感觉到低语者在你周围盘旋，他们的声音穿透了你微弱的防御，不断让你的身体颤抖。其中两个靠近，从两侧抓住你的手腕，把你的手从耳朵上拉开。起初你挣扎。但无论你怎么努力，似乎都无法积聚力量挣脱他们的抓握。事实上，你很难动弹。你感觉自己仿佛离开了地面，现在悬浮在半空中，双臂被这些奇异迷人、美丽的幽灵从两侧抓住。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c16.405": {
+      "target": "他们的脸凑近，开始直接对着你毫无防备的耳朵低语着性感的声音。你的身体因刺痛感而活跃起来，感觉极度敏感，并且每秒钟都在变得更加敏感。仿佛声音本身在挑逗你的皮肤，用最轻微的撩人触碰从头到脚温柔地爱抚你。你听不清他们在对你说什么，甚至不知道那是不是你能理解的语言。但不知为何，你，或者说你的身体，理解了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c18.405": {
+      "target": "'你感觉如此敏感……如此非常敏感……'",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c20.405": {
+      "target": "'你的皮肤渴望……渴望被触碰……这让你发狂……'",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c22.405": {
+      "target": "'只需轻轻抚摸你的后背……只需一次挑逗的抚摸……会发生什么呢..？'",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c24.405": {
+      "target": "这让你期待得发狂。你感觉只要身体任何地方被触碰，你就会爆发。你的`toes蜷缩，心跳加速，试图忍受那刺痒的感觉。时不时地，他们的嘴唇擦过你的耳朵，一道电流贯穿全身，立刻挑逗你接近高潮，但还不足以让你越过边缘。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c27.405": {
+      "target": "第三个低语者向你靠近。它慢慢抬起一只幽灵般的手臂，食指伸出。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c30.405": {
+      "target": "它触碰你阴茎的根部，向上抚摸了一次。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c32.405": {
+      "target": "你抽搐着，猛烈地射精！你的精液迅速涌上阴茎，喷涌而出，弧线落在地板上。你感觉到它又用一根手指轻轻向上抚摸，挑逗你的鸡巴。这足以立刻再次将你推向高潮，你像第一次一样猛烈地射精。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c34.405": {
+      "target": "你觉得暂时已经耗尽了射精的能力。但当它再次向上抚摸时，你的阴茎迅速反应，这种感觉轻易地将你带到了第三次高潮。感觉如此美妙，几乎痛苦。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c38.405": {
+      "target": "它直接触碰你突出的阴蒂，轻轻按下。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c40.405": {
+      "target": "你抽搐着，猛烈地高潮。你的胯部肌肉收紧，体液溅出，喷洒在地板上。你感觉到它的手指松开，然后极其轻柔地再次按下。这足以立刻再次将你推向高潮，你像第一次一样猛烈地高潮。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c42.405": {
+      "target": "你感觉自己暂时已经射不出更多了。但当它再次压下时，你的阴蒂迅速做出反应，快感轻易地将你带向第三次高潮。感觉如此美妙，几乎到了痛苦的地步。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c47.405": {
+      "target": "你无力反抗，悬浮在那里，被低语者们抓住，同时它们从你身上挑逗出一波又一波的高潮。它们不会放你走，直到完全耗尽你的精力，再也射不出任何东西……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e23.p0.c54.405": {
+      "target": "过了一段时间你醒来，筋疲力尽，但自由了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

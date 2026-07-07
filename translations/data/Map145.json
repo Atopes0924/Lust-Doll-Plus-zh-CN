@@ -1,0 +1,165 @@
+{
+  "_meta": {
+    "sourceFile": "Map145.json",
+    "entryCount": 22,
+    "translatedCount": 22,
+    "updatedAt": "2026-07-06T18:34:18.490Z",
+    "formattedAt": "2026-07-06T18:35:00.155Z"
+  },
+  "entries": {
+    "e1.p0.c2.405": {
+      "target": "\"我之所以在这里，是因为这里的一位警官说服我来体验一下。他说每个人都应该至少进一次监狱，这样才知道它有多糟糕。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e1.p0.c4.405": {
+      "target": "我得说，这招挺管用。我现在感觉不那么想违法了。虽然之前也没想过要违法，但是……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e3.p0.c2.405": {
+      "target": "\"你是谁？你在这里干什么？你能把我弄出去吗？听着，我不会让你白干的。我有人脉。我认识一个人，那个人又认识另一个人，你懂我意思吧？这可能是你的幸运机会。真的，你要是不把我救出去，你都不知道你会错过什么。你觉得怎么样？帮兄弟一把！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e4.p0.c2.405": {
+      "target": "\"我女朋友是警察。她逮捕我的时候，把我按在墙上铐了起来。我很确定那些指控都是捏造的，但是……还挺刺激的。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e5.p0.c2.405": {
+      "target": "\"我跟你说，是真的！它真的在那里！放我出去，我就带你去！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e6.p0.c2.405": {
+      "target": "\"告诉我，等你把我绑好、好好玩弄取乐的时候，你会对我的青春肉体做些什么~。如果你告诉我，我保证之后不会反抗……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c2.405": {
+      "target": "\"嘿，你想在监狱里过夜吗？这买卖不亏。有床睡，有屋顶遮头，还有一顿热饭。我其实正在考虑犯个罪，好让自己被抓进来。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e8.p0.c2.405": {
+      "target": "\"嘿，你想在监狱里过夜吗？这买卖不亏。有床睡，有屋顶遮头，还有一顿热饭。我其实正在考虑犯个罪，好让自己被抓进来。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "\"嘿，你想在监狱里过夜吗？这买卖不亏。有床睡，有屋顶遮头，还有一顿热饭。我其实正在考虑犯个罪，好让自己被抓进来。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c2.405": {
+      "target": "\"嘿，你想在监狱里过夜吗？这买卖不亏。有床睡，有屋顶遮头，还有一顿热饭。我其实正在考虑犯个罪，好让自己被抓进来。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c2.405": {
+      "target": "\"嘿，你想在监狱里过夜吗？这买卖不亏。有床睡，有屋顶遮头，还有一顿热饭。我其实正在考虑犯个罪，好让自己被抓进来。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c0.108t": {
+      "target": "铃铛",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e13.p0.c6.405": {
+      "target": "这个牢房里关着一个看起来很眼熟的牛仔女郎。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c8.405": {
+      "target": "\"哇啊！救、救救我，`miss `name！我被抓了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c10.405": {
+      "target": "她是怎么从农场一路跑到这里来的？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c12.405": {
+      "target": "\"我、我不知道？对我来说这一切都很神秘……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c16.405": {
+      "target": "你去前台询问她什么时候能被释放。看起来你正好赶上接她出来。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c22.405": {
+      "target": "\"太吓人了……真高兴你能来帮我，`miss `name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c24.405": {
+      "target": "你把她带回了牛奶农场。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e13.p0.c27.320": {
+      "target": "牛奶农场",
+      "tier": "ui",
+      "reason": "actor-name-change",
+      "type": "actorName",
+      "code": 320
+    },
+    "e14.p0.c2.405": {
+      "target": "\"那边那个怪人，一直在胡言乱语。说什么野外有个秘密军事基地。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e14.p0.c4.405": {
+      "target": "就算有，现在大概也已被洗劫一空，只剩下虫子和怪物了。\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "sourceFile": "Map339.json",
+    "entryCount": 7,
+    "translatedCount": 7,
+    "updatedAt": "2026-07-06T18:34:19.155Z",
+    "formattedAt": "2026-07-06T18:35:01.234Z"
+  },
+  "entries": {
+    "e7.p0.c4.405": {
+      "target": "这里的肉壁变色且多孔。你可以看到后面有一条通道的迹象，但太厚了，无法穿过。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c8.405": {
+      "target": "这里的肉壁变色且多孔。你可以看到后面有一条通道的迹象，但太厚了，无法穿过。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c12.405": {
+      "target": "你看着米丝蒂拉。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e7.p0.c14.405": {
+      "target": "\"嗯？你想穿过去？你需要找到对应的肉球并激活它。它就在这区域的某个地方。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p1.c2.405": {
+      "target": "这个肉球已经被激活了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c5.405": {
+      "target": "你注意到琳达不在你身后。你转过身，发现她正走向侧边的通道。你喊她，但她不理你，继续往前走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e10.p0.c7.405": {
+      "target": "\\c[18]她移动的方式有些令人不安，仿佛在梦游。\\c[0] 你看着她转过拐角，消失在视线中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}

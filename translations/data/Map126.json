@@ -1,0 +1,1047 @@
+{
+  "_meta": {
+    "sourceFile": "Map126.json",
+    "entryCount": 148,
+    "translatedCount": 148,
+    "updatedAt": "2026-07-06T18:34:18.443Z",
+    "formattedAt": "2026-07-06T18:35:00.060Z"
+  },
+  "entries": {
+    "e8.p0.c2.405": {
+      "target": "人群太挤了。你过不去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e9.p0.c2.405": {
+      "target": "人群太挤了。你过不去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c1.108t": {
+      "target": "组织者",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p0.c4.405": {
+      "target": "\"嘿，你！想上台打一场吗？男女不限，只要有胆量就行！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c6.405": {
+      "target": "比赛一直持续到一方认输或无法继续战斗为止。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c7.102.0": {
+      "target": "进入",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c7.102.1": {
+      "target": "离开",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e11.p0.c10.405": {
+      "target": "\"太棒了~。你叫什么名字？`name？好吧好吧，让我看看你有什么本事！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p0.c12.405": {
+      "target": "笼门打开了。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c0.108t": {
+      "target": "组织者",
+      "tier": "label",
+      "reason": "map-float-text",
+      "type": "mapLabel",
+      "code": 108
+    },
+    "e11.p1.c4.405": {
+      "target": "\"嗯，`name，今晚要在擂台上再干掉一个吗？如果你懂我意思的话，嘿嘿……\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e11.p1.c8.405": {
+      "target": "\"进去吧，`name！大伙儿都等着你呢！\"``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e12.p0.c2.405": {
+      "target": "人群太挤了。你过不去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e15.p0.c2.405": {
+      "target": "人群太挤了。你过不去。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e17.p0.c2.405": {
+      "target": "这里的人数出乎意料地多。房间中央是一个大型擂台，周围围着铁丝网围栏。围栏两端各有一个开口，允许两人同时进入。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e20.p0.c2.405": {
+      "target": "门关着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e21.p0.c2.405": {
+      "target": "门关着。``",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e25.p0.c2.405": {
+      "target": "人群太挤了。你过不去。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c44.405": {
+      "target": "当你进入擂台时，你的对手从另一端走来。当你们都进入后，门关上了，人群欢呼起来，标志着比赛开始！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c69.405": {
+      "target": "\"哎呀，老板！你好，我是琳琳！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c71.405": {
+      "target": "是那个按摩女郎！她在这里做什么？她会是你的对手吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c73.405": {
+      "target": "\"嗯，老板身体很强壮。琳琳知道。也许老板会打败琳琳？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c75.405": {
+      "target": "看来就这么定了。你不知道她那娇小的身躯里藏着什么奇怪的技术，但你现在不能退缩！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c82.405": {
+      "target": "你听到琳琳愤愤不平的声音在迎接你。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c84.405": {
+      "target": "\"这是什么？老板有这么多障碍。看起来像是属于丑闻俱乐部的东西！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c86.405": {
+      "target": "...真是太低估琳琳了！也许琳琳跟老板玩一玩。给老板一个教训~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c104.405": {
+      "target": "和琳琳对练后，你觉得自己学到了一些技巧……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c106.405": {
+      "target": "你学会了深呼吸！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c202.405": {
+      "target": "当你离开时，笼门在你身后咔嗒一声关上了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c204.405": {
+      "target": "\"今晚的比赛就到这里，女士们先生们！感谢各位的光临，明天同一时间再见，下一场大战不容错过！相信我，各位，你们可不想错过！再见！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c208.405": {
+      "target": "主办方向你打招呼。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c210.405": {
+      "target": "\"`they来了，我们的卫冕冠军，擂台上的霸主与猛将，独一无二的`name！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c212.405": {
+      "target": "冠军，你肯定觉得这里的对手都是软脚虾，很无聊吧？要不要来点挑战，添点乐子？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c214.405": {
+      "target": "他有什么打算？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c217.405": {
+      "target": "\"只是加几样东西，让你的比赛更……'有看头'。也许还能让观众猜不透。你知道，就是一些小障碍，比如不用武器打，蒙着眼睛打之类的。你觉得怎么样？你让观众觉得值回票价，我就让你觉得值回票价。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e27.p0.c219.405": {
+      "target": "他亮出外套口袋里的一叠信用点。现在你可以在竞技场比赛中接受障碍挑战，以赚取额外信用点！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c3.405": {
+      "target": "你瘫倒在擂台地板上，性欲过于强烈，无法继续战斗。你的对手得意洋洋地",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c6.405": {
+      "target": "把你示众，暴露了你羞耻的兴奋状态！你无法隐藏自己……每个人都清楚地看到了你兴奋的生殖器！你感到脸颊涨得通红，观众们在看台上欢呼起哄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c13.405": {
+      "target": "把你推倒在地，`he按住你，让你暴露在外，同时`his手伸向你的生殖器！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c19.405": {
+      "target": "把你带到众人面前游行，暴露你羞耻的 arousal！你赶紧想遮住，但`he抓住你的手拉开，让你一直暴露着，直到每个人都看清了你兴奋的生殖器！你感到脸颊通红，观众们在看台上欢呼起哄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c23.405": {
+      "target": "剥光你的衣服，向所有人暴露你羞耻的 arousal！你赶紧想遮住，但`he抓住你的手拉开，让你一直暴露着，直到每个人都看清了你兴奋的生殖器！你感到脸颊通红，观众们在看台上欢呼起哄。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e34.p0.c32.405": {
+      "target": "把你推倒在地，`he作为比赛胜者命令你：在大家面前自慰！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c3.405": {
+      "target": "\"哈哈，可惜！琳琳更强！老大还得再练一百年才能打败琳琳！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c5.405": {
+      "target": "她似乎完全没注意到你绝望的欲火，收走战利品，把你一个人留在擂台上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c8.405": {
+      "target": "然后，在离开的路上，她转过身说：",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c10.405": {
+      "target": "\"老大要是想解决欲望，就来店里找琳琳吧~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c15.405": {
+      "target": "\"哈哈，可惜！琳琳更强！老大还得再练一百年才能打败琳琳！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e35.p0.c17.405": {
+      "target": "她胜利地微笑着，收走战利品，把你一个人留在擂台上。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c6.405": {
+      "target": "琳琳倒在地上，喘着粗气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c8.405": {
+      "target": "\"哎呀呀……老大打败了琳琳……不只是肉体上的战斗，还有精神上的……琳琳彻底输了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c10.405": {
+      "target": "她泪眼汪汪地看着你，看你会不会放她走。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c11.102.0": {
+      "target": "让她自慰",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e36.p0.c11.102.1": {
+      "target": "放她走",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e36.p0.c18.405": {
+      "target": "你得让她为让你这么难受付出代价。你让她脱光所有衣服。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c20.405": {
+      "target": "\"老大真残忍……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c22.405": {
+      "target": "尽管如此，她还是服从了。她赤身裸体地站在那里，观众们欢呼着嘲笑她，她显然想遮住自己，但双手却不敢动。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c25.405": {
+      "target": "你让她在众人面前自慰。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c27.405": {
+      "target": "她对你的命令撅起了嘴。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c29.405": {
+      "target": "\"哼！老大是个虐待狂。琳琳看错人了。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c33.405": {
+      "target": "不过，她并没有拒绝。她张开双腿，开始抚摸自己。你看着她，随着她的手指在阴蒂和乳头上动作，自己也感到兴奋起来。她看起来很平静，但脸却涨得通红，汗珠顺着脸颊流下。看着她当众自慰……真是迷人。你似乎无法把目光移开。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c37.405": {
+      "target": "她的身体颤抖着。她向后弓起身体，大声喊叫，在众人面前高潮，液体溅满了舞台！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c40.405": {
+      "target": "高潮过后，她慢慢站起来，捡起衣服。然后……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c42.405": {
+      "target": "\"大家玩得开心吗？请之后到琳琳的店里来看看吧，好吗？琳琳可以给你看更多这样的表演哦~ ❤️。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c45.405": {
+      "target": "人群沸腾了！之后，琳琳离开了擂台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c47.405": {
+      "target": "...等等，这场比赛到底谁赢了？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e36.p0.c61.405": {
+      "target": "你让她离开。琳琳站起身来，鞠了一躬，然后离开了擂台。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c4.405": {
+      "target": "`his手裹住你硬挺的肉棒，`he在起哄的人群前开始套弄你！你无力反抗……只能咬牙忍受。当着这么多人的面被弄到高潮，又烫又羞——为什么你会兴奋成这样！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c8.405": {
+      "target": "你高潮了！你弓起身体，射出浓稠的精液，羞耻的快感席卷全身！有那么一瞬间，你感觉自己的意识飘离了这里，沉浸在难以置信的高潮快感中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c10.405": {
+      "target": "然后，你的意识回归，随之而来的是你意识到自己刚刚在所有观众面前高潮了！你离开竞技场，感觉所有人的目光都盯着你，还在滴落，留下淫秽的痕迹……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c15.405": {
+      "target": "`his手圈住你硬挺的阴蒂，`he在起哄的人群前开始用手指玩弄你！你无力反抗……只能咬牙忍受。当着这么多人的面被弄到高潮，又烫又羞——为什么你会兴奋成这样！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c19.405": {
+      "target": "你高潮了！你弓起身体，喷出体液，羞耻的快感席卷全身！有那么一瞬间，你感觉自己的意识飘离了这里，沉浸在难以置信的高潮快感中。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c21.405": {
+      "target": "然后，你的意识回归，随之而来的是你意识到自己刚刚在所有观众面前高潮了！你离开竞技场，感觉所有人的目光都盯着你，还在滴落，留下淫秽的痕迹……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c30.405": {
+      "target": "至少那是意图，但看来你有保护。在试图摸索你的胯部后，`he放弃了，把你推倒在地，不再管你。虽然仍然非常羞辱，但至少你勉强避免了在众人面前高潮……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e37.p0.c32.405": {
+      "target": "...尽管你内心可能有点想……",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c3.102.0": {
+      "target": "自慰（阴茎）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c3.102.1": {
+      "target": "自慰（阴部）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c3.102.2": {
+      "target": "（跳过）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e38.p0.c9.405": {
+      "target": "你犹豫地伸出手，颤抖的手指握住自己过于勃起的阴茎。你的脸涨得通红，感觉快被它散发的热度热晕了。你甚至希望自己真的晕过去，尤其是当你顺从的动作引来更响亮的欢呼和口哨声时。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c11.405": {
+      "target": "试图忽略所有的喊叫声，你开始轻柔地套弄自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c14.405": {
+      "target": "...该死，为什么感觉这么爽？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c16.405": {
+      "target": "你因羞耻和屈辱而窘迫不堪，被迫在所有人面前取悦自己。他们都在看着你，欣赏你赤裸的身体，品味你每一下抽动、完全勃起的阴茎的套弄，嘲笑你试图隐藏愉悦的呻吟和满足的叹息。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c18.405": {
+      "target": "这一切让你如此燥热和饥渴..！不知不觉中，你越动越快，带着极度的狂喜套弄自己！这如此羞耻和尴尬，但也正因为如此，感觉才如此他妈的好！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c22.405": {
+      "target": "你沉溺于堕落的欲望中，将自己揉搓到难以置信的高潮，将精液射在汗湿的擂台地板上！当高潮退去，你才意识到自己刚刚做了什么，于是迅速离开了笼子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c29.405": {
+      "target": "你犹豫地弯下腰，将颤抖的手指伸进自己过于湿润的阴户。你的脸涨得通红，感觉快要被它散发出的热度灼晕过去。你甚至有点希望自己真的晕过去，尤其是当你顺从的举动引来更响亮的欢呼和口哨声时。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c31.405": {
+      "target": "你试图忽略所有喊叫声，开始轻柔地抚摸自己。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c34.405": {
+      "target": "……该死，为什么感觉这么爽？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c36.405": {
+      "target": "你感到羞耻和屈辱，被迫在所有人面前自慰。他们全都看着你，欣赏着你赤裸的身体，沉醉于你每一下抽动、完全勃起的阴蒂，当你试图隐藏愉悦的呻吟和满足的叹息时，他们放声大笑。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c38.405": {
+      "target": "这一切让你变得如此燥热和饥渴..！不知不觉间，你越动越快，带着极度的狂喜抽插自己！这如此羞耻和尴尬，但也正因为如此，感觉才他妈的这么爽！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e38.p0.c42.405": {
+      "target": "你沉溺于堕落的欲望中，将自己揉搓到难以置信的高潮，喷溅在汗湿的擂台地板上！当高潮退去，你才意识到自己刚才做了什么，于是迅速离开了笼子！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c3.405": {
+      "target": "`enemy 倒在地上，被击败了！人群为你欢呼！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c6.405": {
+      "target": "\"何等惊人的技艺！那个`name竟然在裸体、蒙眼、双手被绑在`their背后的情况下获胜！简直……哇哦！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c12.405": {
+      "target": "\"`name 取得了一场辉煌的胜利！多么精彩的战斗！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c17.405": {
+      "target": "\"`name 取得了一场响亮的胜利！如此原始的力量！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e44.p0.c22.405": {
+      "target": "\"`name 取得了一场史诗般的胜利！各位观众，你们都看到了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c2.405": {
+      "target": "你倒在地上，被击败了！人群对你发出嘘声！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c5.405": {
+      "target": "\"强大的 `name 倒下了！看来那些限制条件对 `them 来说还是太多了！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c11.405": {
+      "target": "\"哦，太可惜了，`name。下次好运！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c16.405": {
+      "target": "\"`name 倒下了！把 `them 赶出去！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e45.p0.c21.405": {
+      "target": "\"看来 `name 就是打不过 `enemy 啊！太可惜了，`name！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e46.p0.c27.102.0": {
+      "target": "不使用武器战斗（10% 奖励）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e46.p0.c27.102.1": {
+      "target": "裸体战斗（20% 奖励）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e46.p0.c27.102.2": {
+      "target": "蒙眼战斗（20% 奖励）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e46.p0.c27.102.3": {
+      "target": "裸体、蒙眼、双手反绑战斗（50% 奖励）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e46.p0.c59.102.0": {
+      "target": "（完成）",
+      "tier": "core",
+      "reason": "choice",
+      "type": "choice",
+      "code": 102
+    },
+    "e47.p0.c7.405": {
+      "target": "就这样，你再也无法抵挡琳琳的挑逗攻击！你跪倒在地，向她投降！攻击停止了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c9.405": {
+      "target": "\"带着这样的束缚进来……老板真的以为老板会赢吗？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c11.405": {
+      "target": "你感觉到她弯腰在你面前。你不知道她在做什么，但她似乎在审视你的意图。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c15.405": {
+      "target": "\"也许老板的目标不是赢？啊……琳琳明白了~。老板这样来，是因为老板想输，想在这么多人面前被玩弄~！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c17.405": {
+      "target": "你摇摇头，否认她的下流指控！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c19.405": {
+      "target": "\"老板嘴上说不，但身体却在说好，好，好！你看~……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c24.405": {
+      "target": "突然，她推了你一把，让你仰面摔倒！你想爬起来，然后感到一个重物压在你身上，把你推了回去！她坐在你身上了！？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c27.405": {
+      "target": "\"看看老板这不要脸的东西！老板让琳琳看什么！？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c29.405": {
+      "target": "你感到她拍打你勃起的阴茎！现在想想，你的勃起就那么立着，在众目睽睽之下……！你想抬起腿遮住它，但随后感到琳琳自己的腿挡住了你！她想让所有人都看到你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c32.405": {
+      "target": "当琳琳继续玩弄你的阴茎，又拍又弹时，你听到人群的喧闹声！他们每一秒都乐在其中！光是想到观众的脸，他们笑着指着你，被困在如此屈辱的姿势中，赤身裸体，蒙着眼睛，阴茎被拍打拨弄……真是太丢人了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c34.405": {
+      "target": "最糟糕的是，正是你的傲慢让你陷入这种境地。是你自己让`they以为`they能在被绑住和蒙眼的情况下获胜。你当时在想什么？人群当然喜欢看如此傲慢的人得到`their应有的惩罚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c38.405": {
+      "target": "在感到如此羞耻和屈辱，想要消失的同时，你忍不住注意到这让你多么兴奋！所有人的眼睛都看着你这样被羞辱……这太色情了！你越不想让他们看，他们越盯着……你就越兴奋！被看着的感觉真好……太屈辱了……也太刺激了……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c40.405": {
+      "target": "\"哦？老板的屁股在奇怪地扭动。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c44.405": {
+      "target": "琳琳不再拍打你的阴茎，而是用手抓住它，所有手指都缠绕在上面！你大声喘气，立刻忍住当场射精的冲动！深呼吸，你强迫自己冷静下来！你不能射，不能在这个挤满观众的竞技场里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c46.405": {
+      "target": "\"老板想在这么多人面前射精吗？因为老板的屁股扭得这么淫荡……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c48.405": {
+      "target": "你恳求琳琳放过你。她羞辱你还不够吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c52.405": {
+      "target": "\"嗯，老板想让琳琳停下。也许琳琳该发发慈悲……\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c54.405": {
+      "target": "你感到她放开了你的阴茎，松了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c58.405": {
+      "target": "\"……但话说回来，是老板自己太自负，挑战琳琳的错。琳琳不会手下留情~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c60.405": {
+      "target": "她用双手再次抓住你的阴茎！开始快速上下抽动！她……她根本不给你任何抵抗的余地！立刻，射精的冲动涌遍全身！它来得太快了……你无法阻止……！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c62.405": {
+      "target": "\"嘻嘻，也许老大被羞辱成这样，再也不敢在竞技场露面了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c64.405": {
+      "target": "...或者这只会让老大想回来，再输给琳琳一次？琳琳也不介意。现在大家都在看着，老大可得好好表演哦~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c68.405": {
+      "target": "说完，你射了，滚烫的精液喷在琳琳握着你鸡巴的手上！人群沸腾了！真是太羞耻了..!!!",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c80.405": {
+      "target": "一获得自由，你迅速逃离了竞技场。够了，你再也不会回到那里了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c82.405": {
+      "target": "...至少今天剩下的时间不会。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c86.405": {
+      "target": "\"看看老大湿成什么样了！老大真不要脸！\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c88.405": {
+      "target": "你感到她拍打你湿漉漉的胯部！现在想想，你的私处就这么暴露在所有人面前..！你试图抬起腿遮挡，但琳琳的腿挡住了你！她想让所有人都看到你！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c91.405": {
+      "target": "琳琳继续拍打你的胯部，拨弄你的阴蒂，你听到人群的喧闹声！他们乐在其中！一想到观众们笑着指着你，你被摆成如此屈辱的姿势，赤身裸体，蒙着眼睛，私处被拍打玩弄...真是太羞耻了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c93.405": {
+      "target": "最糟糕的是，正是你的傲慢让你陷入这种境地。是你自己让`they以为`they能在被绑住和蒙眼的情况下获胜。你当时在想什么？人群当然喜欢看如此傲慢的人得到`their应有的惩罚！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c97.405": {
+      "target": "在感到无比羞耻、恨不得消失的同时，你忍不住注意到这让你多么兴奋！所有人的目光都看着你被这样羞辱...这太色情了！你越不想让他们看，他们越盯着...你就越兴奋！被看着的感觉真好...太羞耻了...也太刺激了..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c99.405": {
+      "target": "\"哦？老大的屁股在奇怪地扭动呢。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c103.405": {
+      "target": "琳琳停止拍打，用手指捏住你的阴蒂，轻轻揉搓！你倒吸一口气，立刻忍住当场射精的冲动！深呼吸，你让自己冷静下来！你不能射，不能在这个挤满观众的竞技场里！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c105.405": {
+      "target": "\"老大想在这么多人面前射吗？因为老大正淫荡地扭着屁股...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c107.405": {
+      "target": "你恳求琳琳放过你。她羞辱你还不够吗？",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c111.405": {
+      "target": "\"嗯，老大想让琳琳停下。也许琳琳该发发慈悲...\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c113.405": {
+      "target": "你感到她放开了你的阴蒂，松了一口气。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c117.405": {
+      "target": "\"...但这是老大自己太自负挑战琳琳的错。琳琳可不会手下留情~。\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c119.405": {
+      "target": "她再次抓住你的阴蒂，反复揉搓，同时另一只手的手指插入你的阴道！她开始快速抽插！她...她根本不给你任何反抗的余地！射精的冲动立刻涌遍全身！来得太快了...你无法阻止..！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c121.405": {
+      "target": "\"嘻嘻，也许老大被羞辱成这样，再也不敢在竞技场露面了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c123.405": {
+      "target": "...或者这只会让老大想回来，再输给琳琳一次？琳琳也不介意。现在大家都在看着，老大可得好好表演哦~？\"",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c127.405": {
+      "target": "就这样，你高潮了，液体喷溅在竞技场的地板上！人群欢呼起来。真是太羞耻了……！！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c139.405": {
+      "target": "一获得自由，你迅速逃离了竞技场。就这样，你再也不会回到那里了！",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e47.p0.c141.405": {
+      "target": "……至少今天剩下的时间不会了。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    },
+    "e48.p0.c38.405": {
+      "target": "你准备好了双方商定的限制条件。",
+      "tier": "core",
+      "reason": "dialogue",
+      "type": "dialogue",
+      "code": 405
+    }
+  }
+}
